@@ -22,8 +22,16 @@ enum AiTarget {
     copiedToast: 'ተቀድቷል። DeepSeek ላይ Paste አድርገሽ ላኪ',
   ),
 
-  /// Gemini has no official way to pre-fill, so the prompt is copied.
-  gemini('Gemini', geminiUrl, copiedToast: 'ተቀድቷል። Gemini ላይ Paste አድርገሽ ላኪ');
+  /// Opens Guided Learning with the prompt filled in (`?query=`); she taps
+  /// send. The prompt is copied too, in case the Gemini app ignores it.
+  gemini(
+    'Gemini',
+    geminiUrl,
+    prefillParam: 'query',
+    // "Opened in Gemini. Press send."
+    openedToast: 'Gemini ላይ ተከፍቷል። Send ተጫኚ',
+    copiedToast: 'ተቀድቷል። Gemini ላይ Paste አድርገሽ ላኪ',
+  );
 
   const AiTarget(
     this.label,
