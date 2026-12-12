@@ -6,10 +6,12 @@ import '../../data/providers.dart';
 import '../../theme.dart';
 import '../../widgets/brand.dart';
 import '../courses/course_list_screen.dart';
+import '../news/news.dart';
+import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
 import '../settings/settings_screen.dart';
 
-/// The start page: Read or Take exam, plus "Continue reading".
+/// The start page: News, Continue reading, Study Notes and Exam Practice.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -34,21 +36,23 @@ class HomeScreen extends ConsumerWidget {
             const _Header(),
             PageWidth(
               child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 20, 16, 32),
+                padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    const _NewsCard(),
                     _ContinueReading(list),
+                    const SizedBox(height: 6),
                     IntrinsicHeight(
                       child: Row(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
                           Expanded(
                             child: _BigChoice(
-                              key: const ValueKey('home-read'),
+                              key: const ValueKey('home-study'),
                               icon: Icons.menu_book_rounded,
-                              title: 'Read',
-                              subtitle: 'Notes from your books',
+                              title: 'Study Notes',
+                              subtitle: 'Your courses, unit by unit',
                               color: Brand.red,
                               onTap: () => _open(
                                 context,
@@ -56,13 +60,13 @@ class HomeScreen extends ConsumerWidget {
                               ),
                             ),
                           ),
-                          const SizedBox(width: 12),
+                          const SizedBox(width: 10),
                           Expanded(
                             child: _BigChoice(
                               key: const ValueKey('home-exam'),
-                              icon: Icons.quiz_rounded,
-                              title: 'Take exam',
-                              subtitle: 'Questions and answers',
+                              icon: Icons.fact_check_rounded,
+                              title: 'Exam Practice',
+                              subtitle: 'Questions with explained answers',
                               color: Brand.brown,
                               onTap: () => _open(
                                 context,
@@ -87,7 +91,7 @@ class HomeScreen extends ConsumerWidget {
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
 }
 
-/// Red banner with the logo, name and settings.
+/// Flat red band with the logo, name and settings.
 class _Header extends StatelessWidget {
   const _Header();
 
@@ -95,22 +99,12 @@ class _Header extends StatelessWidget {
   Widget build(BuildContext context) {
     final top = MediaQuery.paddingOf(context).top;
     return Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [Brand.red, Brand.redDark],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
-        borderRadius: BorderRadius.vertical(bottom: Radius.circular(28)),
-      ),
-      padding: EdgeInsets.fromLTRB(20, top + 12, 8, 28),
+      color: Brand.red,
+      padding: EdgeInsets.fromLTRB(20, top + 16, 8, 24),
       child: PageWidth(
         child: Row(
           children: [
-            ClipRRect(
-              borderRadius: BorderRadius.circular(16),
-              child: Image.asset('assets/logo.png', width: 64, height: 64),
-            ),
+            Image.asset('assets/logo.png', width: 60, height: 60),
             const SizedBox(width: 16),
             const Expanded(
               child: Column(
@@ -122,11 +116,12 @@ class _Header extends StatelessWidget {
                       color: Colors.white,
                       fontSize: 28,
                       fontWeight: FontWeight.w800,
+                      height: 1.1,
                     ),
                   ),
-                  SizedBox(height: 2),
+                  SizedBox(height: 4),
                   Text(
-                    'Exit exam study',
+                    'Nursing exit exam preparation',
                     style: TextStyle(color: Brand.cream, fontSize: 15),
                   ),
                 ],
@@ -143,6 +138,36 @@ class _Header extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// The latest news item, marked NEW until she opens the news page.
+class _NewsCard extends ConsumerWidget {
+  const _NewsCard();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final items = ref.watch(newsProvider).valueOrNull ?? const [];
+    final box = ref.watch(uiBoxProvider);
+    return ValueListenableBuilder(
+      valueListenable: box.listenable(keys: [NewsSeen.key]),
+      builder: (context, box, _) {
+        final latest = items.firstOrNull;
+        return ListCard(
+          key: const ValueKey('home-news'),
+          icon: Icons.campaign_rounded,
+          accent: Theme.of(context).colorScheme.secondary,
+          title: 'News',
+          subtitle: latest?.title ?? 'Exit exam news and app updates',
+          trailing: latest != null && NewsSeen.isNew(box, latest)
+              ? const NewTag()
+              : null,
+          onTap: () => Navigator.of(
+            context,
+          ).push(MaterialPageRoute(builder: (_) => const NewsScreen())),
+        );
+      },
     );
   }
 }
@@ -168,20 +193,17 @@ class _ContinueReading extends ConsumerWidget {
     final entry = courses.where((c) => c.id == last.courseId).firstOrNull;
     final note = entry?.course.notesById[last.noteId];
     if (note == null) return const SizedBox.shrink();
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 8),
-      child: FramedTile(
-        key: const ValueKey('continue-reading'),
-        icon: Icons.bookmark_rounded,
-        title: note.title,
-        subtitle: 'Continue reading · ${entry!.course.course}',
-        onTap: () => Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => ReaderScreen(
-              courseId: last.courseId,
-              noteId: last.noteId,
-              initialOffset: last.offset,
-            ),
+    return ListCard(
+      key: const ValueKey('continue-reading'),
+      icon: Icons.bookmark_rounded,
+      title: note.title,
+      subtitle: 'Continue reading · ${entry!.course.course}',
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute(
+          builder: (_) => ReaderScreen(
+            courseId: last.courseId,
+            noteId: last.noteId,
+            initialOffset: last.offset,
           ),
         ),
       ),
@@ -189,6 +211,7 @@ class _ContinueReading extends ConsumerWidget {
   }
 }
 
+/// A large flat block in a brand colour, sharp corners.
 class _BigChoice extends StatelessWidget {
   const _BigChoice({
     super.key,
@@ -209,29 +232,20 @@ class _BigChoice extends StatelessWidget {
   Widget build(BuildContext context) {
     return Material(
       color: color,
-      borderRadius: BorderRadius.circular(20),
-      clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(18, 22, 18, 20),
+          padding: const EdgeInsets.fromLTRB(18, 20, 18, 20),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Container(
-                padding: const EdgeInsets.all(10),
-                decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.18),
-                  borderRadius: BorderRadius.circular(14),
-                ),
-                child: Icon(icon, color: Colors.white, size: 32),
-              ),
-              const SizedBox(height: 28),
+              Icon(icon, color: Colors.white, size: 34),
+              const SizedBox(height: 36),
               Text(
                 title,
                 style: const TextStyle(
                   color: Colors.white,
-                  fontSize: 22,
+                  fontSize: 21,
                   fontWeight: FontWeight.w800,
                 ),
               ),
@@ -241,6 +255,7 @@ class _BigChoice extends StatelessWidget {
                 style: TextStyle(
                   color: Colors.white.withValues(alpha: 0.88),
                   fontSize: 14,
+                  height: 1.3,
                 ),
               ),
             ],

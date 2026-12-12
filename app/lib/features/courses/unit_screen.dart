@@ -33,7 +33,7 @@ class UnitScreen extends ConsumerWidget {
                 for (final topic in unit.topics) ...[
                   SectionLabel(topic.title),
                   for (final (i, note) in topic.notes.indexed)
-                    FramedTile(
+                    ListCard(
                       key: ValueKey('note-${note.id}'),
                       title: note.title,
                       accent: colors.secondary,

@@ -42,7 +42,7 @@ void main() {
   group('read', () {
     testWidgets('Read lists every course with units and notes', (tester) async {
       await openApp(tester);
-      await tap(tester, find.byKey(const ValueKey('home-read')));
+      await tap(tester, find.byKey(const ValueKey('home-study')));
       expect(find.text('Pharmacology'), findsOneWidget);
       expect(find.text('8 units · 51 notes'), findsOneWidget);
       expect(find.text('Medical-Surgical Nursing'), findsOneWidget);
@@ -60,7 +60,7 @@ void main() {
       final note = topic.notes.first;
 
       await openApp(tester);
-      await tap(tester, find.byKey(const ValueKey('home-read')));
+      await tap(tester, find.byKey(const ValueKey('home-study')));
       await tap(tester, find.byKey(const ValueKey('course-medsurg')));
       for (final u in course.units) {
         expect(find.byKey(ValueKey('unit-${u.id}')), findsOneWidget);
@@ -83,7 +83,7 @@ void main() {
 
     testWidgets('search finds notes by title and opens them', (tester) async {
       await openApp(tester);
-      await tap(tester, find.byKey(const ValueKey('home-read')));
+      await tap(tester, find.byKey(const ValueKey('home-study')));
       await tap(tester, find.byKey(const ValueKey('course-pharmacology')));
       await tester.enterText(find.byType(TextField), 'digox');
       await tester.pumpAndSettle();
@@ -144,6 +144,7 @@ void main() {
         find.text('${questionsOf(course).length} questions'),
         findsOneWidget,
       );
+      expect(find.text('Exam Practice'), findsOneWidget);
       await tap(tester, find.byKey(const ValueKey('course-pharmacology')));
       await tap(tester, find.byKey(const ValueKey('exam-cvs')));
       expect(find.text(unit.title), findsOneWidget);

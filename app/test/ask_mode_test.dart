@@ -222,18 +222,14 @@ void main() {
                 .decoration!
             as BoxDecoration;
 
+    // Selected lines are tinted at alpha 170 (a highlight is fully tinted).
     bool isSelected(WidgetTester tester, int n) =>
-        (decoration(tester, n).border! as Border).left.color.a > 0;
+        (decoration(tester, n).color!.a * 255).round() == 170;
 
     AskAiButton askButton(WidgetTester tester) =>
         tester.widget<AskAiButton>(find.byType(AskAiButton));
 
-    Badge badge(WidgetTester tester) => tester.widget<Badge>(
-      find.descendant(
-        of: find.byType(AskAiButton),
-        matching: find.byType(Badge),
-      ),
-    );
+    final count = find.byKey(const ValueKey('ask-count'));
 
     testWidgets('double-tap selects, double-tap again unselects; '
         'single tap does nothing', (tester) async {
@@ -252,7 +248,7 @@ void main() {
         'then shows how many; × clears', (tester) async {
       await pumpReader(tester);
       expect(askButton(tester).count, 0);
-      expect(badge(tester).isLabelVisible, isFalse);
+      expect(count, findsNothing);
       expect(find.byKey(const ValueKey('clear-selection')), findsNothing);
 
       // Tapping it with nothing selected sends nothing.
@@ -263,8 +259,7 @@ void main() {
       await doubleTap(tester, 1);
       await doubleTap(tester, 3);
       expect(askButton(tester).count, 2);
-      expect(badge(tester).isLabelVisible, isTrue);
-      expect((badge(tester).label! as Text).data, '2');
+      expect(tester.widget<Text>(count).data, '2');
 
       await tester.tap(find.byKey(const ValueKey('clear-selection')));
       await tester.pumpAndSettle();

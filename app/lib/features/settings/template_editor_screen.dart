@@ -72,7 +72,6 @@ class _TemplateEditorScreenState extends ConsumerState<TemplateEditorScreen> {
                     textAlignVertical: TextAlignVertical.top,
                     style: const TextStyle(fontSize: 15, height: 1.4),
                     decoration: InputDecoration(
-                      border: const OutlineInputBorder(),
                       errorText: _valid ? null : 'Keep {text} in the prompt',
                     ),
                   ),

@@ -8,6 +8,7 @@ import 'data/content_repository.dart';
 import 'data/providers.dart';
 import 'data/settings.dart';
 import 'features/home/home_screen.dart';
+import 'features/news/news.dart';
 import 'theme.dart';
 
 Future<void> main() async {
@@ -25,6 +26,9 @@ Future<void> main() async {
           ContentRepository(contentBox, loadAsset: rootBundle.loadString),
         ),
         uiBoxProvider.overrideWithValue(uiBox),
+        newsRepositoryProvider.overrideWithValue(
+          NewsRepository(contentBox, loadAsset: rootBundle.loadString),
+        ),
       ],
       child: const GoNurseApp(),
     ),

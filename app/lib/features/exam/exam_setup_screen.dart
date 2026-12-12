@@ -44,26 +44,26 @@ class ExamSetupScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const SectionLabel('Whole course'),
-                FramedTile(
+                const SectionLabel('Full course'),
+                ListCard(
                   key: const ValueKey('exam-all'),
                   icon: Icons.all_inclusive_rounded,
                   accent: colors.primary,
                   title: 'All units',
-                  subtitle: '${all.length} questions, mixed',
+                  subtitle: '${count(all.length, 'question')}, mixed',
                   onTap: all.isEmpty
                       ? () {}
                       : () => start(course.course, [...all]..shuffle()),
                 ),
-                const SectionLabel('One unit'),
+                const SectionLabel('By unit'),
                 for (final unit in course.units)
                   if (all.where((q) => q.unitId == unit.id).toList()
                       case final qs when qs.isNotEmpty)
-                    FramedTile(
+                    ListCard(
                       key: ValueKey('exam-${unit.id}'),
                       accent: colors.secondary,
                       title: unit.title,
-                      subtitle: '${qs.length} questions',
+                      subtitle: count(qs.length, 'question'),
                       onTap: () => start(unit.title, qs),
                     ),
               ],

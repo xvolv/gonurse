@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 
-/// A tappable card framed in [accent]: a coloured stripe on the left and a
-/// thin border, with a leading icon, title, subtitle and a chevron.
-class FramedTile extends StatelessWidget {
-  const FramedTile({
+/// `1 note`, `3 notes`.
+String count(int n, String word) => '$n ${n == 1 ? word : '${word}s'}';
+
+/// A flat, sharp-cornered card row: optional square icon, title,
+/// subtitle and a chevron (or [trailing]).
+class ListCard extends StatelessWidget {
+  const ListCard({
     super.key,
     required this.title,
     required this.onTap,
@@ -16,6 +19,8 @@ class FramedTile extends StatelessWidget {
   final String title;
   final String? subtitle;
   final IconData? icon;
+
+  /// Colour of the icon square; the brand red by default.
   final Color? accent;
   final Widget? trailing;
   final VoidCallback onTap;
@@ -25,63 +30,48 @@ class FramedTile extends StatelessWidget {
     final colors = Theme.of(context).colorScheme;
     final color = accent ?? colors.primary;
     return Card(
-      clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
-        child: IntrinsicHeight(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
           child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Container(width: 6, color: color),
+              if (icon != null) ...[
+                Container(
+                  width: 44,
+                  height: 44,
+                  color: color,
+                  child: Icon(icon, color: Colors.white, size: 24),
+                ),
+                const SizedBox(width: 14),
+              ],
               Expanded(
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
-                  child: Row(
-                    children: [
-                      if (icon != null) ...[
-                        Container(
-                          width: 44,
-                          height: 44,
-                          decoration: BoxDecoration(
-                            color: color.withValues(alpha: 0.12),
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                          child: Icon(icon, color: color),
-                        ),
-                        const SizedBox(width: 14),
-                      ],
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            Text(
-                              title,
-                              style: const TextStyle(
-                                fontSize: 17,
-                                fontWeight: FontWeight.w600,
-                                height: 1.25,
-                              ),
-                            ),
-                            if (subtitle != null) ...[
-                              const SizedBox(height: 4),
-                              Text(
-                                subtitle!,
-                                style: TextStyle(
-                                  fontSize: 14,
-                                  color: colors.onSurfaceVariant,
-                                ),
-                              ),
-                            ],
-                          ],
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      style: const TextStyle(
+                        fontSize: 17,
+                        fontWeight: FontWeight.w600,
+                        height: 1.25,
+                      ),
+                    ),
+                    if (subtitle != null) ...[
+                      const SizedBox(height: 4),
+                      Text(
+                        subtitle!,
+                        style: TextStyle(
+                          fontSize: 14,
+                          color: colors.onSurfaceVariant,
                         ),
                       ),
-                      trailing ??
-                          Icon(Icons.chevron_right, color: colors.outline),
                     ],
-                  ),
+                  ],
                 ),
               ),
+              const SizedBox(width: 8),
+              trailing ?? Icon(Icons.chevron_right, color: colors.outline),
             ],
           ),
         ),

@@ -105,52 +105,46 @@ class _UnitCard extends StatelessWidget {
     return Card(
       key: ValueKey('unit-${unit.id}'),
       margin: EdgeInsets.zero,
-      clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: onTap,
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
-            Container(height: 5, color: colors.primary),
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    CircleAvatar(
-                      radius: 16,
-                      backgroundColor: colors.primaryContainer,
-                      child: Text(
-                        '$number',
-                        style: TextStyle(
-                          fontWeight: FontWeight.w800,
-                          color: colors.onPrimaryContainer,
-                        ),
-                      ),
-                    ),
-                    const SizedBox(height: 10),
-                    Expanded(
-                      child: Text(
-                        unit.title,
-                        maxLines: 3,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
-                          height: 1.25,
-                        ),
-                      ),
-                    ),
-                    Text(
-                      '${unit.topics.length} topics · ${unit.noteCount} notes',
-                      style: TextStyle(fontSize: 13, color: colors.secondary),
-                    ),
-                  ],
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(14, 14, 14, 12),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Container(
+                width: 32,
+                height: 32,
+                color: colors.primary,
+                alignment: Alignment.center,
+                child: Text(
+                  '$number',
+                  style: TextStyle(
+                    fontWeight: FontWeight.w800,
+                    color: colors.onPrimary,
+                  ),
                 ),
               ),
-            ),
-          ],
+              const SizedBox(height: 12),
+              Expanded(
+                child: Text(
+                  unit.title,
+                  maxLines: 3,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                    height: 1.25,
+                  ),
+                ),
+              ),
+              Text(
+                '${count(unit.topics.length, 'topic')} · '
+                '${count(unit.noteCount, 'note')}',
+                style: TextStyle(fontSize: 13, color: colors.secondary),
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -189,11 +183,7 @@ class SearchField extends StatelessWidget {
                 },
               ),
         filled: true,
-        fillColor: colors.secondaryContainer.withValues(alpha: 0.5),
-        border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(28),
-          borderSide: BorderSide.none,
-        ),
+        fillColor: Theme.of(context).cardTheme.color,
       ),
     );
   }
@@ -234,7 +224,7 @@ class SearchResults extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(16, 12, 16, 24),
       children: [
         for (final note in matches)
-          FramedTile(
+          ListCard(
             title: note.title,
             subtitle: note.path.join(' › '),
             onTap: () => Navigator.of(context).push(

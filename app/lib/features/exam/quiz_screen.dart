@@ -101,13 +101,7 @@ class _QuizScreenState extends State<QuizScreen> {
             children: [
               Container(
                 padding: const EdgeInsets.all(18),
-                decoration: BoxDecoration(
-                  color: colors.secondaryContainer,
-                  borderRadius: BorderRadius.circular(16),
-                  border: Border(
-                    left: BorderSide(color: colors.secondary, width: 5),
-                  ),
-                ),
+                color: colors.secondaryContainer,
                 child: Text(
                   q.stem,
                   key: const ValueKey('question-stem'),
@@ -175,19 +169,16 @@ class _QuizScreenState extends State<QuizScreen> {
             mainAxisSize: MainAxisSize.min,
             children: [
               Container(
-                width: 150,
-                height: 150,
+                width: 160,
+                height: 120,
                 alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  shape: BoxShape.circle,
-                  border: Border.all(color: colors.primary, width: 8),
-                ),
+                color: colors.primary,
                 child: Text(
                   '$percent%',
                   style: TextStyle(
-                    fontSize: 40,
+                    fontSize: 44,
                     fontWeight: FontWeight.w800,
-                    color: colors.primary,
+                    color: colors.onPrimary,
                   ),
                 ),
               ),
@@ -246,12 +237,12 @@ class _OptionTile extends StatelessWidget {
       _OptionState.right => (
         _right,
         _right.withValues(alpha: 0.08),
-        Icons.check_circle_rounded,
+        Icons.check,
       ),
       _OptionState.wrong => (
         colors.error,
         colors.error.withValues(alpha: 0.08),
-        Icons.cancel_rounded,
+        Icons.close,
       ),
       _OptionState.other => (colors.outlineVariant, null, null),
     };
@@ -261,7 +252,6 @@ class _OptionTile extends StatelessWidget {
       child: Material(
         color: fill ?? Theme.of(context).cardTheme.color,
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(14),
           side: BorderSide(
             color: border,
             width: state == _OptionState.open ? 1 : 2,
@@ -275,11 +265,11 @@ class _OptionTile extends StatelessWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                CircleAvatar(
-                  radius: 15,
-                  backgroundColor: icon == null
-                      ? colors.secondaryContainer
-                      : border,
+                Container(
+                  width: 30,
+                  height: 30,
+                  alignment: Alignment.center,
+                  color: icon == null ? colors.secondaryContainer : border,
                   child: icon == null
                       ? Text(
                           option.letter.toUpperCase(),

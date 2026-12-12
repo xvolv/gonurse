@@ -73,11 +73,12 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                   ),
                 ),
               ),
-              SwitchListTile(
+              CheckboxListTile(
                 contentPadding: const EdgeInsets.symmetric(horizontal: 20),
                 title: const Text('Dark theme'),
                 value: ref.watch(darkThemeProvider),
-                onChanged: (v) => ref.read(darkThemeProvider.notifier).set(v),
+                onChanged: (v) =>
+                    ref.read(darkThemeProvider.notifier).set(v ?? false),
               ),
 
               const _Header('Ask AI'),

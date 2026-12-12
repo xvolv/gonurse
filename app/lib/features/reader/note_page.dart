@@ -142,19 +142,7 @@ class _NotePageState extends ConsumerState<NotePage> {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: children,
     );
-    if (!worked) return column;
-    // The practice question stands apart in a lightly tinted box.
-    return Container(
-      // A note can have several practice questions: one key per box.
-      key: ValueKey('worked-box-${section.lines.firstOrNull?.n}'),
-      margin: const EdgeInsets.only(top: 24),
-      padding: const EdgeInsets.fromLTRB(8, 0, 12, 10),
-      decoration: BoxDecoration(
-        color: Theme.of(context).colorScheme.secondaryContainer.withAlpha(110),
-        borderRadius: BorderRadius.circular(14),
-      ),
-      child: column,
-    );
+    return column;
   }
 }
 
@@ -217,7 +205,7 @@ class _LineRow extends StatelessWidget {
   final Iterable<String> sourceKeys;
   final ValueChanged<List<SourceRef>> onRefs;
 
-  /// Chosen for Ask AI: tinted, with an accent bar on the left.
+  /// Chosen for Ask AI: tinted.
   final bool selected;
 
   /// Just sent to the AI: briefly tinted when she comes back.
@@ -229,31 +217,20 @@ class _LineRow extends StatelessWidget {
     final refs = parseRefs(line.ref, sourceKeys);
     return Padding(
       padding: const EdgeInsets.only(bottom: 10),
-      child: ClipRRect(
-        borderRadius: BorderRadius.circular(10),
-        child: AnimatedContainer(
-          key: ValueKey('line-${line.n}'),
-          duration: const Duration(milliseconds: 250),
-          decoration: BoxDecoration(
-            color: selected
-                ? colors.primaryContainer.withAlpha(170)
-                : highlighted
-                ? colors.primaryContainer
-                : colors.primaryContainer.withAlpha(0),
-            border: Border(
-              left: BorderSide(
-                width: 4,
-                color: selected ? colors.primary : colors.primary.withAlpha(0),
-              ),
-            ),
-          ),
-          child: InkWell(
-            // Single tap does nothing, so reading and scrolling stay calm.
-            onDoubleTap: onDoubleTap,
-            // Only lines from her files can be opened there.
-            onLongPress: refs.isEmpty ? null : () => onRefs(refs),
-            child: _content(colors),
-          ),
+      child: AnimatedContainer(
+        key: ValueKey('line-${line.n}'),
+        duration: const Duration(milliseconds: 250),
+        color: selected
+            ? colors.primaryContainer.withAlpha(170)
+            : highlighted
+            ? colors.primaryContainer
+            : colors.primaryContainer.withAlpha(0),
+        child: InkWell(
+          // Single tap does nothing, so reading and scrolling stay calm.
+          onDoubleTap: onDoubleTap,
+          // Only lines from her files can be opened there.
+          onLongPress: refs.isEmpty ? null : () => onRefs(refs),
+          child: _content(colors),
         ),
       ),
     );

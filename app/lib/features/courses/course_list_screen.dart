@@ -22,7 +22,7 @@ class CourseListScreen extends ConsumerWidget {
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
-        title: Text(read ? 'Read' : 'Take exam'),
+        title: Text(read ? 'Study Notes' : 'Exam Practice'),
         backgroundColor: read ? null : colors.secondary,
       ),
       body: ListView(
@@ -32,20 +32,22 @@ class CourseListScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                SectionLabel(
-                  read ? 'Choose a course' : 'Exam on which course?',
-                ),
+                SectionLabel('Courses'),
                 for (final c in courses)
-                  FramedTile(
+                  ListCard(
                     key: ValueKey('course-${c.id}'),
-                    icon: read ? Icons.menu_book_rounded : Icons.quiz_rounded,
+                    icon: read
+                        ? Icons.menu_book_rounded
+                        : Icons.fact_check_rounded,
                     accent: read ? colors.primary : colors.secondary,
                     title: c.course.course,
                     subtitle: read
-                        ? '${c.course.units.length} units · '
-                              '${c.course.noteCount} notes'
-                        : '${ref.watch(questionsProvider(c.id)).length} '
-                              'questions',
+                        ? '${count(c.course.units.length, 'unit')} · '
+                              '${count(c.course.noteCount, 'note')}'
+                        : count(
+                            ref.watch(questionsProvider(c.id)).length,
+                            'question',
+                          ),
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(
                         builder: (_) => read

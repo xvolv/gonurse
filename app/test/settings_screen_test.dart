@@ -72,10 +72,11 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  testWidgets('home: Read and Take exam', (tester) async {
+  testWidgets('home: News, Study Notes and Exam Practice', (tester) async {
     await openApp(tester);
-    expect(find.text('Read'), findsOneWidget);
-    expect(find.text('Take exam'), findsOneWidget);
+    expect(find.text('News'), findsOneWidget);
+    expect(find.text('Study Notes'), findsOneWidget);
+    expect(find.text('Exam Practice'), findsOneWidget);
   });
 
   Future<ProviderContainer> openSettings(WidgetTester tester) async {
