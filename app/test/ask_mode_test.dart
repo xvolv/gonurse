@@ -22,7 +22,8 @@ void main() {
         as Map<String, dynamic>,
   );
   final digoxin = course.notesById['v2-digoxin']!;
-  Line line(int n) => digoxin.lines[n - 1];
+  // The n-th block she can select (headings are skipped).
+  Block line(int n) => digoxin.readable[n - 1];
 
   group('templates', () {
     test('fills topic and text', () {
@@ -85,7 +86,7 @@ void main() {
           AskMode.explain.defaultTemplate,
           course,
           note,
-          note.lines,
+          note.readable,
         );
         final link = AiTarget.chatGpt.uriFor(prompt).toString();
         expect(AiTarget.chatGpt.prefills(prompt), isTrue, reason: note.id);
@@ -218,7 +219,9 @@ void main() {
 
     BoxDecoration decoration(WidgetTester tester, int n) =>
         tester
-                .widget<AnimatedContainer>(find.byKey(ValueKey('line-$n')))
+                .widget<AnimatedContainer>(
+                  find.byKey(ValueKey('line-${line(n).n}')),
+                )
                 .decoration!
             as BoxDecoration;
 
@@ -289,7 +292,7 @@ void main() {
       expect(find.text(AiTarget.chatGpt.openedToast!), findsOneWidget);
       expect(uiBox.get('ask_pending'), {
         'note': 'v2-digoxin',
-        'lines': [1, 3],
+        'lines': [line(1).n, line(3).n],
       });
       await tester.pumpAndSettle();
       expect(askButton(tester).count, 0);

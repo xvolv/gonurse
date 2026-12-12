@@ -1,6 +1,6 @@
 {
  "course": "Pharmacology",
- "version": 2,
+ "version": 3,
  "updated": "2026-10-05",
  "language": "en",
  "sources": {
@@ -201,40 +201,6 @@
            "n": 18
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 3-year-old child has a high fever and keeps vomiting. Which route is most appropriate for paracetamol?",
-           "ref": "Gen p.32",
-           "n": 19
-          },
-          {
-           "text": "a. Oral syrup ✗: she will vomit it.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "b. Rectal suppository ✓: works when vomiting; suitable for children.",
-           "ref": "Gen p.32",
-           "n": 21
-          },
-          {
-           "text": "c. Subcutaneous injection ✗: paracetamol isn't given SC.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "d. Transdermal patch ✗: too slow; no paracetamol patch.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          }
-         ]
         }
        ],
        "links": [
@@ -348,40 +314,6 @@
            "text": "Food sometimes HELPS absorption (griseofulvin, propranolol).",
            "ref": "Gen slide 40",
            "n": 14
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient takes tetracycline with a glass of milk every morning, and the infection isn't improving. What is the most likely reason?",
-           "ref": "Gen slide 41",
-           "n": 15
-          },
-          {
-           "text": "a. The dose is too high ✗: a high dose wouldn't cause failure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "b. Calcium in milk binds tetracycline and reduces absorption ✓: milk and antacids form insoluble complexes with tetracycline.",
-           "ref": "Gen slide 41",
-           "n": 17
-          },
-          {
-           "text": "c. Milk speeds up the stomach ✗: that's not the mechanism.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Tetracycline only works by injection ✗: it's an oral drug.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
           }
          ]
         }
@@ -499,40 +431,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A newborn treated with chloramphenicol becomes pale, cyanosed and floppy. What is the most likely cause?",
-           "ref": "Gen p.77",
-           "n": 14
-          },
-          {
-           "text": "a. Normal newborn jaundice ✗: this picture is a drug toxicity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Gray baby syndrome from immature liver metabolism ✓: newborns can't metabolize chloramphenicol.",
-           "ref": "Gen p.77",
-           "n": 16
-          },
-          {
-           "text": "c. Allergy to chloramphenicol ✗: allergy causes rash or anaphylaxis, not this.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Underdosing ✗: it's a toxicity from accumulation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [
@@ -627,40 +525,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman on combined oral contraceptives is started on rifampin for TB. What is the most important teaching?",
-           "ref": "Gen p.79",
-           "n": 12
-          },
-          {
-           "text": "a. Take the pill with food ✗: doesn't solve the problem.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Use an additional or different contraceptive method ✓: rifampin induces liver enzymes and makes the pill fail.",
-           "ref": "Gen p.79",
-           "n": 14
-          },
-          {
-           "text": "c. Stop TB treatment while on the pill ✗: TB treatment must continue.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. No change is needed ✗: the pill may fail.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [
@@ -750,40 +614,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which drug most needs regular blood-level monitoring?",
-           "ref": "CVS p.98",
-           "n": 11
-          },
-          {
-           "text": "a. Paracetamol at normal doses ✗: wide safety margin at normal doses.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Digoxin ✓: narrow therapeutic index; toxic dose close to effective dose.",
-           "ref": "CVS p.98",
-           "n": 13
-          },
-          {
-           "text": "c. Penicillin ✗: wide therapeutic index.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Vitamin C ✗: very safe.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [
@@ -871,40 +701,6 @@
            "text": "Antacids don't use receptors; they neutralize acid chemically.",
            "ref": "Gen slide 80",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A child swallowed a mercury-containing substance. Which antidote acts by chemical antagonism?",
-           "ref": "Gen slide 93",
-           "n": 10
-          },
-          {
-           "text": "a. Atropine ✗: competitive antagonist at muscarinic receptors.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Dimercaprol ✓: binds the metal directly and removes it.",
-           "ref": "Gen slide 93",
-           "n": 12
-          },
-          {
-           "text": "c. Naloxone ✗: competitive antagonist at opioid receptors.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Adrenaline ✗: functional antagonist of histamine.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -1033,40 +829,6 @@
            "n": 15
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient on chloramphenicol develops aplastic anemia, though the dose was normal and few people react this way. This is best described as:",
-           "ref": "Gen slide 119",
-           "n": 16
-          },
-          {
-           "text": "a. Side effect ✗: side effects are common and expected.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Idiosyncrasy ✓: a genetically determined abnormal reaction.",
-           "ref": "Gen slide 119",
-           "n": 18
-          },
-          {
-           "text": "c. Overdose ✗: the dose was normal.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Tolerance ✗: tolerance means a reduced response.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          }
-         ]
         }
        ],
        "links": [
@@ -1176,40 +938,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Five minutes after an IM penicillin injection, a patient has wheeze, swollen lips and BP 80/50. What is the priority drug?",
-           "ref": "ANS p.70",
-           "n": 13
-          },
-          {
-           "text": "a. Oral antihistamine ✗: too slow and too weak for anaphylaxis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Adrenaline ✓: first-line treatment of anaphylactic shock.",
-           "ref": "ANS p.70",
-           "n": 15
-          },
-          {
-           "text": "c. Paracetamol ✗: no role.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Salbutamol inhaler alone ✗: doesn't treat the shock.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [
@@ -1297,40 +1025,6 @@
            "text": "Opioid tolerance develops to pain relief and breathing depression, but NOT to pinpoint pupils or constipation.",
            "ref": "CNS slide 232",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient on prednisolone for 6 months stops it suddenly. Two days later he is weak, dizzy and hypotensive. What is happening?",
-           "ref": "Gen slide 127",
-           "n": 11
-          },
-          {
-           "text": "a. Steroid overdose ✗: he stopped the drug.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Acute adrenal insufficiency from sudden withdrawal ✓: steroids must be tapered.",
-           "ref": "Gen slide 127",
-           "n": 13
-          },
-          {
-           "text": "c. Allergic reaction ✗: no allergic features.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Tolerance ✗: tolerance is a reduced response while taking the drug.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -1428,40 +1122,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "At 6 weeks of pregnancy, a woman asks which time is most dangerous for drug-induced birth defects. The nurse's best answer:",
-           "ref": "Gen slide 128",
-           "n": 12
-          },
-          {
-           "text": "a. The last month ✗: growth problems, not major malformations.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. About days 18 to 55, when organs form ✓: organogenesis is the most vulnerable period.",
-           "ref": "Gen slide 128",
-           "n": 14
-          },
-          {
-           "text": "c. Only the first 2 weeks ✗: this period usually causes pregnancy loss rather than malformation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. All stages carry equal risk ✗: the risk is highest during organ formation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [
@@ -1549,40 +1209,6 @@
            "text": "Pharmacovigilance and post-marketing surveillance = phase IV.",
            "ref": "Gen slide 22, 113",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A drug has been on the market for 2 years. A study now collects reports of rare side effects from thousands of patients. Which phase is this?",
-           "ref": "Gen slide 22",
-           "n": 11
-          },
-          {
-           "text": "a. Phase I ✗: first-in-human, small numbers.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Phase II ✗: first in patients, dose-finding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "c. Phase III ✗: before approval.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Phase IV ✓: post-marketing surveillance.",
-           "ref": "Gen slide 22",
-           "n": 15
           }
          ]
         }
@@ -1687,40 +1313,6 @@
            "text": "Elderly man on an anticholinergic who suddenly can't urinate → urine retention from M3 block.",
            "ref": "ANS p.8, 40",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient took an overdose of an antimuscarinic drug. Which set of findings is expected?",
-           "ref": "ANS p.40",
-           "n": 12
-          },
-          {
-           "text": "a. Pinpoint pupils, salivation, slow pulse ✗: that's the cholinergic pattern.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Dilated pupils, dry mouth, fast pulse, urine retention ✓: the atropine (antimuscarinic) pattern.",
-           "ref": "ANS p.40",
-           "n": 14
-          },
-          {
-           "text": "c. Wheeze, diarrhea, sweating ✗: cholinergic signs.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Low BP with slow pulse ✗: not typical of antimuscarinics.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -1848,40 +1440,6 @@
            "n": 14
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 40-year-old farmer arrives 1 hour after spraying insecticide: drooling, sweating, wheezing, pinpoint pupils, pulse 48. Which drug is the priority?",
-           "ref": "ANS p.32",
-           "n": 15
-          },
-          {
-           "text": "a. Atropine ✓: blocks the excess acetylcholine; the cornerstone.",
-           "ref": "ANS p.32",
-           "n": 16
-          },
-          {
-           "text": "b. Neostigmine ✗: another cholinesterase inhibitor; makes it worse.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "c. Adrenaline ✗: not for cholinergic poisoning.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Naloxone ✗: reverses opioids; this picture is cholinergic.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          }
-         ]
         }
        ],
        "links": [
@@ -1979,40 +1537,6 @@
            "text": "Too much cholinesterase inhibitor → muscle weakness and paralysis too.",
            "ref": "ANS p.27",
            "n": 12
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman cannot pass urine 8 hours after a normal delivery. The bladder is distended and there is no obstruction. Which drug might be ordered?",
-           "ref": "ANS p.14",
-           "n": 13
-          },
-          {
-           "text": "a. Atropine ✗: would worsen retention.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Bethanechol ✓: stimulates the bladder in non-obstructive retention.",
-           "ref": "ANS p.14",
-           "n": 15
-          },
-          {
-           "text": "c. Prazosin ✗: used in men with prostate enlargement.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Oxybutynin ✗: treats overactive bladder; worsens retention.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
           }
          ]
         }
@@ -2137,40 +1661,6 @@
            "n": 15
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "An elderly man becomes confused and can't pass urine after starting an anticholinergic. His pupils are dilated and his mouth is dry. What is the best explanation?",
-           "ref": "ANS p.40",
-           "n": 16
-          },
-          {
-           "text": "a. Stroke ✗: the drug explains every finding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Anticholinergic toxicity ✓: classic dry, retention, dilated pupils, confusion.",
-           "ref": "ANS p.40",
-           "n": 18
-          },
-          {
-           "text": "c. Cholinergic crisis ✗: would cause small pupils and secretions.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Dehydration only ✗: doesn't explain the pupils and retention.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          }
-         ]
         }
        ],
        "links": [
@@ -2277,40 +1767,6 @@
            "ref": "",
            "basis": "practice",
            "n": 12
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "During surgery under halothane and succinylcholine, the patient's temperature rises to 41 °C with muscle rigidity. Which drug is needed?",
-           "ref": "ANS p.56",
-           "n": 13
-          },
-          {
-           "text": "a. Paracetamol ✗: doesn't treat malignant hyperthermia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Dantrolene ✓: the specific treatment.",
-           "ref": "ANS p.56",
-           "n": 15
-          },
-          {
-           "text": "c. Neostigmine ✗: reverses non-depolarizing relaxants.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. More succinylcholine ✗: worsens it.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
           }
          ]
         }
@@ -2445,40 +1901,6 @@
            "n": 15
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient's noradrenaline infusion leaks into the tissue of the forearm, which turns pale and cold. Which drug should be prepared?",
-           "ref": "ANS p.91",
-           "n": 16
-          },
-          {
-           "text": "a. Phentolamine ✓: reverses the vasoconstriction and prevents necrosis.",
-           "ref": "ANS p.91",
-           "n": 17
-          },
-          {
-           "text": "b. Adrenaline ✗: worsens vasoconstriction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "c. Dopamine ✗: also a vasopressor.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Atropine ✗: no role here.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          }
-         ]
         }
        ],
        "links": [
@@ -2580,40 +2002,6 @@
            "text": "Ephedrine also opens airways but is now rarely used.",
            "ref": "ANS p.85",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 20-year-old with known asthma has an acute attack with wheeze and breathlessness. Which drug gives the fastest relief?",
-           "ref": "ANS p.83",
-           "n": 12
-          },
-          {
-           "text": "a. Inhaled salbutamol ✓: short-acting β2 agonist; acts in minutes.",
-           "ref": "ANS p.83",
-           "n": 13
-          },
-          {
-           "text": "b. Oral prednisolone ✗: takes hours.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "c. Inhaled salmeterol ✗: long-acting; for maintenance.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Propranolol ✗: causes bronchospasm.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -2723,40 +2111,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which patient should NOT receive propranolol?",
-           "ref": "ANS p.100",
-           "n": 13
-          },
-          {
-           "text": "a. A man with stage fright before speaking ✗: a common use.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. A woman with asthma ✓: non-selective β-blockers cause bronchospasm.",
-           "ref": "ANS p.100",
-           "n": 15
-          },
-          {
-           "text": "c. A patient with migraine ✗: propranolol prevents migraine.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. A patient with hyperthyroid tremor ✗: reduces symptoms.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [
@@ -2861,40 +2215,6 @@
            "text": "Yohimbine (α2-blocker) does the opposite of clonidine: raises BP and heart rate.",
            "ref": "ANS p.90",
            "n": 12
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 68-year-old man starts prazosin for prostate enlargement. What is the most important teaching about the first dose?",
-           "ref": "ANS p.92",
-           "n": 13
-          },
-          {
-           "text": "a. Take it in the morning with breakfast ✗: fainting risk while active.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Take it at bedtime and get up slowly ✓: first-dose orthostatic hypotension.",
-           "ref": "ANS p.92",
-           "n": 15
-          },
-          {
-           "text": "c. Double the dose if urine doesn't improve ✗: unsafe.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Avoid fluids ✗: not relevant.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
           }
          ]
         }
@@ -3044,40 +2364,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 35-year-old woman has had generalized anxiety for a year. She drives a taxi and fears becoming addicted to pills. Which drug is most appropriate for long-term treatment?",
-           "ref": "CNS slide 33-35",
-           "n": 18
-          },
-          {
-           "text": "a. Diazepam ✗: sedating and causes dependence long-term.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "b. Buspirone ✓: non-sedating, no dependence; suits long-term anxiety.",
-           "ref": "CNS slide 33-35",
-           "n": 20
-          },
-          {
-           "text": "c. Phenobarbital ✗: sedating and addictive.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Midazolam ✗: for procedures, not long-term anxiety.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
         }
        ],
        "links": [
@@ -3172,40 +2458,6 @@
            "text": "Barbiturates cause tolerance faster than benzodiazepines, and their withdrawal can kill.",
            "ref": "CNS slide 64, 67",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient is brought in drowsy with slow breathing after swallowing many diazepam tablets. After securing the airway, which drug reverses the effect?",
-           "ref": "CNS slide 55",
-           "n": 11
-          },
-          {
-           "text": "a. Naloxone ✗: reverses opioids.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Flumazenil ✓: benzodiazepine antagonist.",
-           "ref": "CNS slide 55",
-           "n": 13
-          },
-          {
-           "text": "c. Atropine ✗: no role.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Physostigmine ✗: for anticholinergic overdose.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -3313,40 +2565,6 @@
            "text": "Alcohol multiplies the effect of benzodiazepines, antihistamines and barbiturates.",
            "ref": "CNS slide 82",
            "n": 12
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient treated with metronidazole drinks beer and develops flushing, palpitations and vomiting. What explains this?",
-           "ref": "CNS slide 84",
-           "n": 13
-          },
-          {
-           "text": "a. Allergy to metronidazole ✗: this is a drug-alcohol interaction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Disulfiram-like reaction ✓: acetaldehyde builds up.",
-           "ref": "CNS slide 84",
-           "n": 15
-          },
-          {
-           "text": "c. Alcohol withdrawal ✗: he just drank.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Methanol poisoning ✗: no blurred vision or acidosis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
           }
          ]
         }
@@ -3462,40 +2680,6 @@
            "n": 14
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 7-year-old girl has many brief episodes a day of blank staring and eye blinking, without falling. Which drug is most appropriate?",
-           "ref": "CNS slide 98, 119",
-           "n": 15
-          },
-          {
-           "text": "a. Carbamazepine ✗: can worsen absence seizures.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "b. Ethosuximide ✓: used only for absence seizures; first choice.",
-           "ref": "CNS slide 98, 119",
-           "n": 17
-          },
-          {
-           "text": "c. Phenytoin ✗: not effective for absence seizures.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Phenobarbital ✗: not the drug of choice for absence.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          }
-         ]
         }
        ],
        "links": [
@@ -3597,40 +2781,6 @@
            "text": "IV phenytoin can cause severe hypotension and arrhythmias; give slowly with monitoring.",
            "ref": "CNS slide 108",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man with epilepsy has been seizing for 10 minutes without regaining consciousness. After airway and oxygen, which drug comes first?",
-           "ref": "CNS slide 131",
-           "n": 12
-          },
-          {
-           "text": "a. Oral carbamazepine ✗: can't swallow; too slow.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. IV lorazepam or diazepam ✓: fast-acting first line in status epilepticus.",
-           "ref": "CNS slide 131",
-           "n": 14
-          },
-          {
-           "text": "c. IV phenytoin alone ✗: given after the benzodiazepine.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Paracetamol ✗: no role.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -3752,40 +2902,6 @@
            "text": "Phenytoin follows zero-order kinetics: a small dose increase can cause big toxicity.",
            "ref": "Gen slide 77",
            "n": 15
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 25-year-old on phenytoin for 2 years has swollen, overgrown gums. What is the most likely cause?",
-           "ref": "CNS slide 108",
-           "n": 16
-          },
-          {
-           "text": "a. Vitamin C deficiency ✗: the drug is the classic cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Phenytoin side effect (gingival hyperplasia) ✓: typical of phenytoin.",
-           "ref": "CNS slide 108",
-           "n": 18
-          },
-          {
-           "text": "c. Valproate side effect ✗: valproate causes hair loss and liver problems.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Allergy ✗: allergy causes rash.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
           }
          ]
         }
@@ -3911,40 +3027,6 @@
            "text": "Alzheimer's drugs only slow decline; none stop the disease.",
            "ref": "CNS slide 157",
            "n": 15
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A Parkinson's patient on levodopa-carbidopa is vomiting. Which antiemetic should the nurse question?",
-           "ref": "CNS slide 143",
-           "n": 16
-          },
-          {
-           "text": "a. Metoclopramide ✓: blocks dopamine and worsens Parkinson's.",
-           "ref": "CNS slide 143",
-           "n": 17
-          },
-          {
-           "text": "b. Ondansetron ✗: doesn't block dopamine.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "c. Small frequent meals ✗: a reasonable measure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Taking levodopa with a snack ✗: can reduce nausea.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
           }
          ]
         }
@@ -4082,74 +3164,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Three days after starting haloperidol, a young man suddenly has his neck twisted to one side and his eyes rolled up. What is the most appropriate drug?",
-           "ref": "ANS p.43",
-           "n": 18
-          },
-          {
-           "text": "a. Benztropine ✓: treats acute dystonia (EPS).",
-           "ref": "ANS p.43",
-           "n": 19
-          },
-          {
-           "text": "b. More haloperidol ✗: worsens it.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "c. Levodopa ✗: not used for drug-induced EPS.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Paracetamol ✗: no role.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient on clozapine has fever and a sore throat. What is the priority?",
-           "ref": "CNS slide 181",
-           "n": 23
-          },
-          {
-           "text": "a. Give paracetamol and continue ✗: may hide agranulocytosis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          },
-          {
-           "text": "b. Hold clozapine and check the WBC count ✓: clozapine can cause agranulocytosis.",
-           "ref": "CNS slide 181",
-           "n": 25
-          },
-          {
-           "text": "c. Start an antibiotic ✗: check WBC first.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          },
-          {
-           "text": "d. Increase the dose ✗: harmful.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          }
-         ]
         }
        ],
        "links": [
@@ -4271,40 +3285,6 @@
            "n": 15
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man started fluoxetine 5 days ago and says it isn't working, so he wants to stop. What is the nurse's best response?",
-           "ref": "CNS slide 187",
-           "n": 16
-          },
-          {
-           "text": "a. Stop it and try another drug ✗: too early to judge.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Antidepressants take at least 2 weeks to start working; continue ✓: effect needs time.",
-           "ref": "CNS slide 187",
-           "n": 18
-          },
-          {
-           "text": "c. Double the dose today ✗: not the nurse's decision; not needed.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Add a benzodiazepine ✗: doesn't address the issue.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          }
-         ]
         }
        ],
        "links": [
@@ -4411,40 +3391,6 @@
            "text": "Hydrochlorothiazide for a patient on lithium → toxicity risk.",
            "ref": "CNS slide 206",
            "n": 12
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman on lithium is started on hydrochlorothiazide. A week later she has vomiting, diarrhea, a coarse tremor and confusion. What is the most likely cause?",
-           "ref": "CNS slide 206",
-           "n": 13
-          },
-          {
-           "text": "a. Gastroenteritis ✗: the drug combination explains everything.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Lithium toxicity ✓: thiazides raise lithium levels.",
-           "ref": "CNS slide 206",
-           "n": 15
-          },
-          {
-           "text": "c. Low thyroid ✗: doesn't cause these acute signs.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Worsening mania ✗: these are signs of toxicity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
           }
          ]
         }
@@ -4599,40 +3545,6 @@
            "n": 18
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 10-year-old with chickenpox has a fever of 38.9 °C. Which drug is most appropriate?",
-           "ref": "CNS slide 217, 219",
-           "n": 19
-          },
-          {
-           "text": "a. Aspirin ✗: risk of Reye's syndrome in children with viral illness.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "b. Paracetamol ✓: safe for fever in children.",
-           "ref": "CNS slide 217, 219",
-           "n": 21
-          },
-          {
-           "text": "c. Morphine ✗: not for fever.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "d. Diclofenac injection ✗: not appropriate for simple fever in a child.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          }
-         ]
         }
        ],
        "links": [
@@ -4748,40 +3660,6 @@
            "text": "Pentazocine (partial agonist) in someone on morphine → can block it and cause withdrawal.",
            "ref": "CNS slide 228",
            "n": 14
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Two hours after morphine, a post-operative patient is hard to wake, breathing 6/min, with pinpoint pupils. After supporting breathing, what does the nurse give?",
-           "ref": "CNS slide 236",
-           "n": 15
-          },
-          {
-           "text": "a. Flumazenil ✗: reverses benzodiazepines.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "b. Naloxone ✓: opioid antagonist; drug of choice for overdose.",
-           "ref": "CNS slide 236",
-           "n": 17
-          },
-          {
-           "text": "c. Atropine ✗: no role.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Another dose of morphine ✗: dangerous.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
           }
          ]
         }
@@ -4914,40 +3792,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient in hypovolemic shock with asthma needs emergency surgery. Which IV anesthetic is most suitable for induction?",
-           "ref": "CNS slide 257",
-           "n": 18
-          },
-          {
-           "text": "a. Thiopental ✗: lowers BP; can cause laryngospasm.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "b. Ketamine ✓: raises BP and doesn't depress breathing.",
-           "ref": "CNS slide 257",
-           "n": 20
-          },
-          {
-           "text": "c. Propofol ✗: lowers BP and depresses breathing.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Halothane ✗: an inhaled agent; lowers BP.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
         }
        ],
        "links": [
@@ -5037,40 +3881,6 @@
            "text": "Lowering BP aggressively in the first days of ischemic stroke → less blood to the brain, worse symptoms.",
            "ref": "CNS-sum p.42",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 70-year-old has had right-sided weakness for 2 hours. BP 185/100. CT shows an ischemic stroke. What is correct about the BP?",
-           "ref": "CNS-sum p.44",
-           "n": 10
-          },
-          {
-           "text": "a. Lower it quickly to 120/80 ✗: reduces brain blood flow.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Leave it untreated unless above 220/120 or another emergency ✓: the recommended approach.",
-           "ref": "CNS-sum p.44",
-           "n": 12
-          },
-          {
-           "text": "c. Give sublingual nifedipine ✗: sudden drops are dangerous.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Give furosemide ✗: not the treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -5279,74 +4089,6 @@
            "n": 27
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 60-year-old man is admitted with acute pulmonary edema: severe breathlessness and crackles in both lungs. Which drug will the nurse expect to give first?",
-           "ref": "CVS p.24",
-           "n": 28
-          },
-          {
-           "text": "a. Hydrochlorothiazide by mouth ✗: too weak and too slow for an emergency.",
-           "ref": "",
-           "basis": "practice",
-           "n": 29
-          },
-          {
-           "text": "b. IV furosemide ✓: the strongest, fastest diuretic; the key drug in acute pulmonary edema.",
-           "ref": "CVS p.24",
-           "n": 30
-          },
-          {
-           "text": "c. Spironolactone ✗: weak on its own; used for aldosterone excess.",
-           "ref": "",
-           "basis": "practice",
-           "n": 31
-          },
-          {
-           "text": "d. Acetazolamide ✗: weak diuretic; used for glaucoma.",
-           "ref": "",
-           "basis": "practice",
-           "n": 32
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient on furosemide for 2 weeks has muscle cramps, weakness and an irregular pulse. Which result does the nurse expect?",
-           "ref": "RCVS p.12",
-           "n": 33
-          },
-          {
-           "text": "a. Potassium 2.9 mEq/L ✓: furosemide causes potassium loss.",
-           "ref": "RCVS p.12",
-           "n": 34
-          },
-          {
-           "text": "b. Potassium 5.9 mEq/L ✗: high potassium is caused by spironolactone, not furosemide.",
-           "ref": "",
-           "basis": "practice",
-           "n": 35
-          },
-          {
-           "text": "c. Calcium 11.5 mg/dL ✗: loop diuretics lower calcium.",
-           "ref": "",
-           "basis": "practice",
-           "n": 36
-          },
-          {
-           "text": "d. Blood sugar 60 mg/dL ✗: diuretics tend to raise blood sugar.",
-           "ref": "",
-           "basis": "practice",
-           "n": 37
-          }
-         ]
         }
        ],
        "links": [
@@ -5478,40 +4220,6 @@
            "text": "Below 90/60 mmHg is hypotension.",
            "ref": "CVS p.4",
            "n": 15
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 45-year-old man has a BP of 150/95 mmHg at a routine visit. He has no symptoms and no previous readings. What is the most appropriate next step?",
-           "ref": "CVS p.4",
-           "n": 16
-          },
-          {
-           "text": "a. Start amlodipine today ✗: one reading is not enough to diagnose hypertension.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Repeat the BP on another day to confirm ✓: diagnosis needs raised readings on two different days.",
-           "ref": "CVS p.4",
-           "n": 18
-          },
-          {
-           "text": "c. Refer for emergency care ✗: he has no signs of an emergency.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Tell him the reading is normal ✗: 150/95 is raised and must be rechecked.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
           }
          ]
         }
@@ -5648,74 +4356,6 @@
            "n": 19
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 32-year-old woman at 24 weeks of pregnancy has BP 150/100 mmHg. She has taken lisinopril since before the pregnancy. What is the most appropriate change?",
-           "ref": "CVS p.86",
-           "n": 20
-          },
-          {
-           "text": "a. Continue lisinopril ✗: ACE inhibitors harm the fetus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "b. Switch to methyldopa ✓: the preferred BP drug in pregnancy.",
-           "ref": "CVS p.86",
-           "n": 22
-          },
-          {
-           "text": "c. Add hydrochlorothiazide ✗: thiazides are avoided in pregnancy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          },
-          {
-           "text": "d. Switch to losartan ✗: ARBs are also contraindicated in pregnancy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 56-year-old man with diabetes and hypertension has had a dry, tickly cough for a month since starting enalapril. What is the most appropriate action?",
-           "ref": "RCVS p.52",
-           "n": 25
-          },
-          {
-           "text": "a. Add a cough syrup and continue enalapril ✗: treats the symptom, not the cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          },
-          {
-           "text": "b. Switch to losartan ✓: ARBs give the same kidney protection without the bradykinin cough.",
-           "ref": "RCVS p.52",
-           "n": 27
-          },
-          {
-           "text": "c. Stop all BP drugs ✗: his hypertension still needs treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 28
-          },
-          {
-           "text": "d. Switch to propranolol ✗: doesn't protect the kidneys; not the logical replacement.",
-           "ref": "",
-           "basis": "practice",
-           "n": 29
-          }
-         ]
         }
        ],
        "links": [
@@ -5844,74 +4484,6 @@
            "text": "A diabetic on propranolol may not feel hypoglycemia; the β-blocker hides the warning signs.",
            "ref": "CVS p.51",
            "n": 18
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 50-year-old woman started amlodipine 3 weeks ago. She now has swelling of both ankles but no breathlessness. What is the most likely cause?",
-           "ref": "CVS p.66",
-           "n": 19
-          },
-          {
-           "text": "a. Heart failure ✗: no breathlessness or crackles; the timing fits the drug.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "b. Side effect of amlodipine ✓: dihydropyridine CCBs commonly cause ankle edema.",
-           "ref": "CVS p.66",
-           "n": 21
-          },
-          {
-           "text": "c. Kidney failure ✗: nothing else suggests kidney disease.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "d. Allergy to amlodipine ✗: allergy would cause rash or angioedema, not ankle edema.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man on clonidine forgot his tablets for two days. He now has a headache, sweating, palpitations and BP 200/120. What happened?",
-           "ref": "CVS p.44",
-           "n": 24
-          },
-          {
-           "text": "a. Clonidine overdose ✗: overdose lowers BP and causes sleepiness.",
-           "ref": "",
-           "basis": "practice",
-           "n": 25
-          },
-          {
-           "text": "b. Rebound hypertension from stopping clonidine suddenly ✓: receptors are up-regulated; stopping causes a crisis.",
-           "ref": "CVS p.44",
-           "n": 26
-          },
-          {
-           "text": "c. Anxiety attack ✗: BP this high after missed clonidine is rebound until proven otherwise.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          },
-          {
-           "text": "d. Normal variation ✗: 200/120 is a hypertensive crisis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 28
           }
          ]
         }
@@ -6050,40 +4622,6 @@
            "text": "Dobutamine is IV only, for a few days; tolerance after about 72 hours.",
            "ref": "CVS p.102",
            "n": 16
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 65-year-old woman with chronic heart failure asks which of her drugs will help her live longer. Which pair is correct?",
-           "ref": "RCVS p.112-113",
-           "n": 17
-          },
-          {
-           "text": "a. Furosemide and digoxin ✗: they relieve symptoms but don't improve survival.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "b. Enalapril and carvedilol ✓: ACE inhibitors and β-blockers improve survival in heart failure.",
-           "ref": "RCVS p.112-113",
-           "n": 19
-          },
-          {
-           "text": "c. Dobutamine and furosemide ✗: dobutamine is short-term IV for acute failure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "d. Nifedipine and hydralazine ✗: not first-line heart failure drugs.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
           }
          ]
         }
@@ -6244,40 +4782,6 @@
            "n": 20
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 70-year-old man with heart failure takes digoxin and furosemide. He reports nausea and yellow halos. Pulse 54/min, irregular. K⁺ 2.8 mEq/L. What is the nurse's most appropriate action?",
-           "ref": "RCVS p.119",
-           "n": 21
-          },
-          {
-           "text": "a. Give the morning digoxin dose as scheduled ✗: signs of toxicity, pulse below 60.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "b. Hold digoxin and report; check potassium and digoxin level ✓: toxicity from low potassium; stop and correct.",
-           "ref": "RCVS p.119",
-           "n": 23
-          },
-          {
-           "text": "c. Increase the furosemide ✗: lowers potassium further.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          },
-          {
-           "text": "d. Reassure him that nausea is harmless ✗: nausea is an early toxicity sign.",
-           "ref": "",
-           "basis": "practice",
-           "n": 25
-          }
-         ]
         }
        ],
        "links": [
@@ -6422,74 +4926,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 48-year-old woman has chest pain that wakes her at night, at rest. ECG during pain shows changes that return to normal. Exercise testing is normal. Which drug is most appropriate for prevention?",
-           "ref": "CVS p.136",
-           "n": 18
-          },
-          {
-           "text": "a. Propranolol ✗: β-blockers are not useful in variant angina.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "b. A calcium channel blocker ✓: most effective prevention of coronary spasm (variant angina).",
-           "ref": "CVS p.136",
-           "n": 20
-          },
-          {
-           "text": "c. Furosemide ✗: not an antianginal.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Digoxin ✗: not an antianginal.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 62-year-old man with known stable angina says his chest pain now comes several times a day, even when sitting. What is the most appropriate action?",
-           "ref": "RCVS p.98",
-           "n": 23
-          },
-          {
-           "text": "a. Increase his walking to build tolerance ✗: worsening pain at rest means danger.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          },
-          {
-           "text": "b. Refer urgently: this is unstable angina ✓: unstable angina needs hospital admission and aggressive treatment.",
-           "ref": "RCVS p.98",
-           "n": 25
-          },
-          {
-           "text": "c. Reassure and review in a month ✗: risk of heart attack and death.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          },
-          {
-           "text": "d. Stop his aspirin ✗: aspirin is essential in unstable angina.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          }
-         ]
         }
        ],
        "links": [
@@ -6600,40 +5036,6 @@
            "text": "Stopping long-term nitrates suddenly can cause severe ischemia.",
            "ref": "CVS p.130",
            "n": 13
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man using nitroglycerin patches for angina asks whether he can take sildenafil for erectile problems. What is the nurse's best response?",
-           "ref": "CVS p.130",
-           "n": 14
-          },
-          {
-           "text": "a. Yes, at a lower dose ✗: even a low dose can cause severe hypotension.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. No, together they can cause a dangerous fall in BP ✓: sildenafil with nitrates is contraindicated.",
-           "ref": "CVS p.130",
-           "n": 16
-          },
-          {
-           "text": "c. Yes, if he removes the patch an hour before ✗: still dangerous; needs the prescriber's decision.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Only if his BP is high ✗: the combination is contraindicated regardless.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
           }
          ]
         }
@@ -6814,74 +5216,6 @@
            "n": 23
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 30-year-old woman has sudden palpitations. Pulse 190/min, regular, narrow-complex tachycardia; BP is stable. Vagal maneuvers failed. Which drug is the nurse most likely to prepare?",
-           "ref": "RCVS p.153",
-           "n": 24
-          },
-          {
-           "text": "a. Adenosine IV ✓: drug of choice for paroxysmal SVT.",
-           "ref": "RCVS p.153",
-           "n": 25
-          },
-          {
-           "text": "b. Atropine IV ✗: speeds the heart; used for bradycardia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          },
-          {
-           "text": "c. Magnesium sulfate ✗: for torsades de pointes.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          },
-          {
-           "text": "d. Digoxin by mouth ✗: too slow for an acute attack.",
-           "ref": "",
-           "basis": "practice",
-           "n": 28
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man on long-term amiodarone develops a dry cough and increasing breathlessness. What should the nurse suspect?",
-           "ref": "RCVS p.150",
-           "n": 29
-          },
-          {
-           "text": "a. Asthma ✗: new cough on amiodarone points to the drug.",
-           "ref": "",
-           "basis": "practice",
-           "n": 30
-          },
-          {
-           "text": "b. Pulmonary fibrosis from amiodarone ✓: a known serious toxicity.",
-           "ref": "RCVS p.150",
-           "n": 31
-          },
-          {
-           "text": "c. ACE inhibitor cough ✗: he is on amiodarone, not an ACE inhibitor.",
-           "ref": "",
-           "basis": "practice",
-           "n": 32
-          },
-          {
-           "text": "d. Normal aging ✗: new breathlessness needs investigation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 33
-          }
-         ]
         }
        ],
        "links": [
@@ -7029,40 +5363,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 58-year-old man started atorvastatin and gemfibrozil 2 weeks ago. He now has severe muscle pain and dark brown urine. What is the priority?",
-           "ref": "RCVS p.163",
-           "n": 18
-          },
-          {
-           "text": "a. Give paracetamol for the pain ✗: misses a dangerous drug reaction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "b. Hold the drugs, report, and check CK and kidney function ✓: suspected rhabdomyolysis; worse with gemfibrozil.",
-           "ref": "RCVS p.163",
-           "n": 20
-          },
-          {
-           "text": "c. Encourage more exercise ✗: worsens muscle damage.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Increase the statin dose ✗: harmful.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
         }
        ],
        "links": [
@@ -7194,74 +5494,6 @@
            "n": 15
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 40-year-old has a duodenal ulcer and a positive H. pylori test. He is allergic to penicillin. Which regimen is most appropriate?",
-           "ref": "GI slide 14",
-           "n": 16
-          },
-          {
-           "text": "a. PPI + amoxicillin + clarithromycin ✗: amoxicillin is a penicillin.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. PPI + metronidazole + clarithromycin ✓: metronidazole replaces amoxicillin in penicillin allergy.",
-           "ref": "GI slide 14",
-           "n": 18
-          },
-          {
-           "text": "c. Antacid alone ✗: doesn't eradicate H. pylori.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Misoprostol alone ✗: doesn't eradicate H. pylori.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A pregnant woman with an NSAID-related stomach ulcer needs treatment. Which drug must be avoided?",
-           "ref": "GI slide 12",
-           "n": 21
-          },
-          {
-           "text": "a. Omeprazole ✗: not the main concern here.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "b. Misoprostol ✓: contraindicated in pregnancy; can cause abortion.",
-           "ref": "GI slide 12",
-           "n": 23
-          },
-          {
-           "text": "c. Antacid ✗: commonly used.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          },
-          {
-           "text": "d. Sucralfate ✗: acts locally.",
-           "ref": "",
-           "basis": "practice",
-           "n": 25
-          }
-         ]
         }
        ],
        "links": [
@@ -7350,40 +5582,6 @@
            "text": "Laxatives can reduce the effect of slow-release tablets by rushing them through.",
            "ref": "GI slide 20 notes",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient taking bismuth subsalicylate for traveler's diarrhea is worried because his stools are black. What should the nurse say?",
-           "ref": "GI slide 18",
-           "n": 11
-          },
-          {
-           "text": "a. This is internal bleeding; go to the emergency room ✗: bismuth causes harmless black stools.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Black stools are an expected, harmless effect of bismuth ✓: correct.",
-           "ref": "GI slide 18",
-           "n": 13
-          },
-          {
-           "text": "c. Stop the drug and start loperamide ✗: not needed.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Black stools mean the diarrhea is getting worse ✗: unrelated.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -7507,40 +5705,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man with TB feels better after 3 weeks and wants to stop his tablets. What is the nurse's best response?",
-           "ref": "TB slide 3",
-           "n": 14
-          },
-          {
-           "text": "a. Stop, since symptoms are gone ✗: early stopping causes relapse and resistance.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Continue the full course; stopping early causes relapse and drug resistance ✓: correct.",
-           "ref": "TB slide 3",
-           "n": 16
-          },
-          {
-           "text": "c. Take only isoniazid from now ✗: single-drug treatment causes resistance.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Take the tablets only when coughing ✗: irregular use causes resistance.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [
@@ -7638,74 +5802,6 @@
            "text": "Ethambutol in a child too young to report vision problems: avoided.",
            "ref": "TB slide 20",
            "n": 12
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 35-year-old diabetic on TB treatment for 6 weeks has burning and numbness in both feet. What is the most appropriate intervention?",
-           "ref": "TB slide 10",
-           "n": 13
-          },
-          {
-           "text": "a. Give pyridoxine (vitamin B6) as ordered ✓: isoniazid neuropathy; diabetes raises the risk.",
-           "ref": "TB slide 10",
-           "n": 14
-          },
-          {
-           "text": "b. Stop all TB drugs ✗: managed with B6, not by stopping treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "c. Tell him it's from rifampin ✗: rifampin causes orange fluids.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Check his color vision ✗: that's for ethambutol.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman on combined oral contraceptives starts TB treatment. What should the nurse teach?",
-           "ref": "TB slide 15",
-           "n": 18
-          },
-          {
-           "text": "a. No change is needed ✗: rifampin can make the pill fail.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "b. Use an additional or different contraceptive method ✓: rifampin speeds the breakdown of the pill's hormones.",
-           "ref": "TB slide 15",
-           "n": 20
-          },
-          {
-           "text": "c. Stop TB treatment while on the pill ✗: TB treatment must continue.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Double the pill dose ✗: not the recommended approach.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
           }
          ]
         }
@@ -7854,76 +5950,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 28-year-old multiparous woman is 14 days postpartum and not breastfeeding. She has no chronic disease. What is the most appropriate contraceptive method?",
-           "ref": "Contra p.13",
-           "n": 18
-          },
-          {
-           "text": "a. Progestin-only injectable ✓: safe right after delivery; no estrogen.",
-           "ref": "Contra p.13",
-           "n": 19
-          },
-          {
-           "text": "b. Combined oral contraceptive ✗: estrogen before 21 days postpartum.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "c. Female sterilization ✗: permanent; nothing suggests she wants that.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Combined vaginal ring ✗: also contains estrogen.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 30-year-old woman had unprotected sex 4 days ago. Which is the most effective emergency contraception?",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          },
-          {
-           "text": "a. Levonorgestrel pills ✗: best within 72 hours; less effective at 4 days.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          },
-          {
-           "text": "b. Copper IUD insertion ✓: most effective, works up to 5 days.",
-           "ref": "",
-           "basis": "practice",
-           "n": 25
-          },
-          {
-           "text": "c. Combined pill started today ✗: not emergency contraception.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          },
-          {
-           "text": "d. Condoms from now on ✗: doesn't prevent pregnancy from the past act.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          }
-         ]
         }
        ],
        "links": [
@@ -8034,40 +6060,6 @@
            "text": "Missing the timing of the mini pill matters more than with the combined pill (slightly higher failure).",
            "ref": "Contra p.10",
            "n": 13
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman on the combined pill for 6 months has pain and swelling of one calf. What is the most likely concern?",
-           "ref": "Contra p.8",
-           "n": 14
-          },
-          {
-           "text": "a. Muscle strain ✗: the pill raises clot risk.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Deep vein thrombosis from estrogen ✓: estrogen increases thromboembolism.",
-           "ref": "Contra p.8",
-           "n": 16
-          },
-          {
-           "text": "c. Progestin side effect ✗: progestin effects are weight gain, mood change.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Normal pill effect ✗: this is a danger sign.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
           }
          ]
         }
@@ -8199,40 +6191,6 @@
            "n": 16
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 22-year-old woman with severe cystic acne is to start oral isotretinoin. What is the most important nursing action first?",
-           "ref": "Derm p.10-11",
-           "n": 17
-          },
-          {
-           "text": "a. Teach her to wash her face more often ✗: doesn't address the main risk.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "b. Confirm she is not pregnant and uses reliable contraception ✓: isotretinoin causes birth defects.",
-           "ref": "Derm p.10-11",
-           "n": 19
-          },
-          {
-           "text": "c. Apply benzoyl peroxide together ✗: not the priority.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "d. Advise sun exposure ✗: retinoids cause photosensitivity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          }
-         ]
         }
        ],
        "links": [
@@ -8241,6 +6199,1688 @@
        "flags": []
       }
      ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "v2-route-q1",
+   "unit": "gen",
+   "note": "v2-route",
+   "stem": "A 3-year-old child has a high fever and keeps vomiting. Which route is most appropriate for paracetamol?",
+   "options": [
+    {
+     "text": "Oral syrup",
+     "correct": false,
+     "why": "she will vomit it."
+    },
+    {
+     "text": "Rectal suppository",
+     "correct": true,
+     "why": "works when vomiting; suitable for children."
+    },
+    {
+     "text": "Subcutaneous injection",
+     "correct": false,
+     "why": "paracetamol isn't given SC."
+    },
+    {
+     "text": "Transdermal patch",
+     "correct": false,
+     "why": "too slow; no paracetamol patch."
+    }
+   ]
+  },
+  {
+   "id": "v2-absorption-q1",
+   "unit": "gen",
+   "note": "v2-absorption",
+   "stem": "A patient takes tetracycline with a glass of milk every morning, and the infection isn't improving. What is the most likely reason?",
+   "options": [
+    {
+     "text": "The dose is too high",
+     "correct": false,
+     "why": "a high dose wouldn't cause failure."
+    },
+    {
+     "text": "Calcium in milk binds tetracycline and reduces absorption",
+     "correct": true,
+     "why": "milk and antacids form insoluble complexes with tetracycline."
+    },
+    {
+     "text": "Milk speeds up the stomach",
+     "correct": false,
+     "why": "that's not the mechanism."
+    },
+    {
+     "text": "Tetracycline only works by injection",
+     "correct": false,
+     "why": "it's an oral drug."
+    }
+   ]
+  },
+  {
+   "id": "v2-special-patients-q1",
+   "unit": "gen",
+   "note": "v2-special-patients",
+   "stem": "A newborn treated with chloramphenicol becomes pale, cyanosed and floppy. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Normal newborn jaundice",
+     "correct": false,
+     "why": "this picture is a drug toxicity."
+    },
+    {
+     "text": "Gray baby syndrome from immature liver metabolism",
+     "correct": true,
+     "why": "newborns can't metabolize chloramphenicol."
+    },
+    {
+     "text": "Allergy to chloramphenicol",
+     "correct": false,
+     "why": "allergy causes rash or anaphylaxis, not this."
+    },
+    {
+     "text": "Underdosing",
+     "correct": false,
+     "why": "it's a toxicity from accumulation."
+    }
+   ]
+  },
+  {
+   "id": "v2-interactions-q1",
+   "unit": "gen",
+   "note": "v2-interactions",
+   "stem": "A woman on combined oral contraceptives is started on rifampin for TB. What is the most important teaching?",
+   "options": [
+    {
+     "text": "Take the pill with food",
+     "correct": false,
+     "why": "doesn't solve the problem."
+    },
+    {
+     "text": "Use an additional or different contraceptive method",
+     "correct": true,
+     "why": "rifampin induces liver enzymes and makes the pill fail."
+    },
+    {
+     "text": "Stop TB treatment while on the pill",
+     "correct": false,
+     "why": "TB treatment must continue."
+    },
+    {
+     "text": "No change is needed",
+     "correct": false,
+     "why": "the pill may fail."
+    }
+   ]
+  },
+  {
+   "id": "v2-half-life-q1",
+   "unit": "gen",
+   "note": "v2-half-life",
+   "stem": "Which drug most needs regular blood-level monitoring?",
+   "options": [
+    {
+     "text": "Paracetamol at normal doses",
+     "correct": false,
+     "why": "wide safety margin at normal doses."
+    },
+    {
+     "text": "Digoxin",
+     "correct": true,
+     "why": "narrow therapeutic index; toxic dose close to effective dose."
+    },
+    {
+     "text": "Penicillin",
+     "correct": false,
+     "why": "wide therapeutic index."
+    },
+    {
+     "text": "Vitamin C",
+     "correct": false,
+     "why": "very safe."
+    }
+   ]
+  },
+  {
+   "id": "v2-antagonists-q1",
+   "unit": "gen",
+   "note": "v2-antagonists",
+   "stem": "A child swallowed a mercury-containing substance. Which antidote acts by chemical antagonism?",
+   "options": [
+    {
+     "text": "Atropine",
+     "correct": false,
+     "why": "competitive antagonist at muscarinic receptors."
+    },
+    {
+     "text": "Dimercaprol",
+     "correct": true,
+     "why": "binds the metal directly and removes it."
+    },
+    {
+     "text": "Naloxone",
+     "correct": false,
+     "why": "competitive antagonist at opioid receptors."
+    },
+    {
+     "text": "Adrenaline",
+     "correct": false,
+     "why": "functional antagonist of histamine."
+    }
+   ]
+  },
+  {
+   "id": "v2-adr-q1",
+   "unit": "gen",
+   "note": "v2-adr",
+   "stem": "A patient on chloramphenicol develops aplastic anemia, though the dose was normal and few people react this way. This is best described as:",
+   "options": [
+    {
+     "text": "Side effect",
+     "correct": false,
+     "why": "side effects are common and expected."
+    },
+    {
+     "text": "Idiosyncrasy",
+     "correct": true,
+     "why": "a genetically determined abnormal reaction."
+    },
+    {
+     "text": "Overdose",
+     "correct": false,
+     "why": "the dose was normal."
+    },
+    {
+     "text": "Tolerance",
+     "correct": false,
+     "why": "tolerance means a reduced response."
+    }
+   ]
+  },
+  {
+   "id": "v2-allergy-q1",
+   "unit": "gen",
+   "note": "v2-allergy",
+   "stem": "Five minutes after an IM penicillin injection, a patient has wheeze, swollen lips and BP 80/50. What is the priority drug?",
+   "options": [
+    {
+     "text": "Oral antihistamine",
+     "correct": false,
+     "why": "too slow and too weak for anaphylaxis."
+    },
+    {
+     "text": "Adrenaline",
+     "correct": true,
+     "why": "first-line treatment of anaphylactic shock."
+    },
+    {
+     "text": "Paracetamol",
+     "correct": false,
+     "why": "no role."
+    },
+    {
+     "text": "Salbutamol inhaler alone",
+     "correct": false,
+     "why": "doesn't treat the shock."
+    }
+   ]
+  },
+  {
+   "id": "v2-dependence-q1",
+   "unit": "gen",
+   "note": "v2-dependence",
+   "stem": "A patient on prednisolone for 6 months stops it suddenly. Two days later he is weak, dizzy and hypotensive. What is happening?",
+   "options": [
+    {
+     "text": "Steroid overdose",
+     "correct": false,
+     "why": "he stopped the drug."
+    },
+    {
+     "text": "Acute adrenal insufficiency from sudden withdrawal",
+     "correct": true,
+     "why": "steroids must be tapered."
+    },
+    {
+     "text": "Allergic reaction",
+     "correct": false,
+     "why": "no allergic features."
+    },
+    {
+     "text": "Tolerance",
+     "correct": false,
+     "why": "tolerance is a reduced response while taking the drug."
+    }
+   ]
+  },
+  {
+   "id": "v2-pregnancy-drugs-q1",
+   "unit": "gen",
+   "note": "v2-pregnancy-drugs",
+   "stem": "At 6 weeks of pregnancy, a woman asks which time is most dangerous for drug-induced birth defects. The nurse's best answer:",
+   "options": [
+    {
+     "text": "The last month",
+     "correct": false,
+     "why": "growth problems, not major malformations."
+    },
+    {
+     "text": "About days 18 to 55, when organs form",
+     "correct": true,
+     "why": "organogenesis is the most vulnerable period."
+    },
+    {
+     "text": "Only the first 2 weeks",
+     "correct": false,
+     "why": "this period usually causes pregnancy loss rather than malformation."
+    },
+    {
+     "text": "All stages carry equal risk",
+     "correct": false,
+     "why": "the risk is highest during organ formation."
+    }
+   ]
+  },
+  {
+   "id": "v2-drug-basics-q1",
+   "unit": "gen",
+   "note": "v2-drug-basics",
+   "stem": "A drug has been on the market for 2 years. A study now collects reports of rare side effects from thousands of patients. Which phase is this?",
+   "options": [
+    {
+     "text": "Phase I",
+     "correct": false,
+     "why": "first-in-human, small numbers."
+    },
+    {
+     "text": "Phase II",
+     "correct": false,
+     "why": "first in patients, dose-finding."
+    },
+    {
+     "text": "Phase III",
+     "correct": false,
+     "why": "before approval."
+    },
+    {
+     "text": "Phase IV",
+     "correct": true,
+     "why": "post-marketing surveillance."
+    }
+   ]
+  },
+  {
+   "id": "v2-ans-patterns-q1",
+   "unit": "ans",
+   "note": "v2-ans-patterns",
+   "stem": "A patient took an overdose of an antimuscarinic drug. Which set of findings is expected?",
+   "options": [
+    {
+     "text": "Pinpoint pupils, salivation, slow pulse",
+     "correct": false,
+     "why": "that's the cholinergic pattern."
+    },
+    {
+     "text": "Dilated pupils, dry mouth, fast pulse, urine retention",
+     "correct": true,
+     "why": "the atropine (antimuscarinic) pattern."
+    },
+    {
+     "text": "Wheeze, diarrhea, sweating",
+     "correct": false,
+     "why": "cholinergic signs."
+    },
+    {
+     "text": "Low BP with slow pulse",
+     "correct": false,
+     "why": "not typical of antimuscarinics."
+    }
+   ]
+  },
+  {
+   "id": "v2-op-poisoning-q1",
+   "unit": "ans",
+   "note": "v2-op-poisoning",
+   "stem": "A 40-year-old farmer arrives 1 hour after spraying insecticide: drooling, sweating, wheezing, pinpoint pupils, pulse 48. Which drug is the priority?",
+   "options": [
+    {
+     "text": "Atropine",
+     "correct": true,
+     "why": "blocks the excess acetylcholine; the cornerstone."
+    },
+    {
+     "text": "Neostigmine",
+     "correct": false,
+     "why": "another cholinesterase inhibitor; makes it worse."
+    },
+    {
+     "text": "Adrenaline",
+     "correct": false,
+     "why": "not for cholinergic poisoning."
+    },
+    {
+     "text": "Naloxone",
+     "correct": false,
+     "why": "reverses opioids; this picture is cholinergic."
+    }
+   ]
+  },
+  {
+   "id": "v2-cholinergic-uses-q1",
+   "unit": "ans",
+   "note": "v2-cholinergic-uses",
+   "stem": "A woman cannot pass urine 8 hours after a normal delivery. The bladder is distended and there is no obstruction. Which drug might be ordered?",
+   "options": [
+    {
+     "text": "Atropine",
+     "correct": false,
+     "why": "would worsen retention."
+    },
+    {
+     "text": "Bethanechol",
+     "correct": true,
+     "why": "stimulates the bladder in non-obstructive retention."
+    },
+    {
+     "text": "Prazosin",
+     "correct": false,
+     "why": "used in men with prostate enlargement."
+    },
+    {
+     "text": "Oxybutynin",
+     "correct": false,
+     "why": "treats overactive bladder; worsens retention."
+    }
+   ]
+  },
+  {
+   "id": "v2-anticholinergics-q1",
+   "unit": "ans",
+   "note": "v2-anticholinergics",
+   "stem": "An elderly man becomes confused and can't pass urine after starting an anticholinergic. His pupils are dilated and his mouth is dry. What is the best explanation?",
+   "options": [
+    {
+     "text": "Stroke",
+     "correct": false,
+     "why": "the drug explains every finding."
+    },
+    {
+     "text": "Anticholinergic toxicity",
+     "correct": true,
+     "why": "classic dry, retention, dilated pupils, confusion."
+    },
+    {
+     "text": "Cholinergic crisis",
+     "correct": false,
+     "why": "would cause small pupils and secretions."
+    },
+    {
+     "text": "Dehydration only",
+     "correct": false,
+     "why": "doesn't explain the pupils and retention."
+    }
+   ]
+  },
+  {
+   "id": "v2-muscle-relaxants-q1",
+   "unit": "ans",
+   "note": "v2-muscle-relaxants",
+   "stem": "During surgery under halothane and succinylcholine, the patient's temperature rises to 41 °C with muscle rigidity. Which drug is needed?",
+   "options": [
+    {
+     "text": "Paracetamol",
+     "correct": false,
+     "why": "doesn't treat malignant hyperthermia."
+    },
+    {
+     "text": "Dantrolene",
+     "correct": true,
+     "why": "the specific treatment."
+    },
+    {
+     "text": "Neostigmine",
+     "correct": false,
+     "why": "reverses non-depolarizing relaxants."
+    },
+    {
+     "text": "More succinylcholine",
+     "correct": false,
+     "why": "worsens it."
+    }
+   ]
+  },
+  {
+   "id": "v2-shock-drugs-q1",
+   "unit": "ans",
+   "note": "v2-shock-drugs",
+   "stem": "A patient's noradrenaline infusion leaks into the tissue of the forearm, which turns pale and cold. Which drug should be prepared?",
+   "options": [
+    {
+     "text": "Phentolamine",
+     "correct": true,
+     "why": "reverses the vasoconstriction and prevents necrosis."
+    },
+    {
+     "text": "Adrenaline",
+     "correct": false,
+     "why": "worsens vasoconstriction."
+    },
+    {
+     "text": "Dopamine",
+     "correct": false,
+     "why": "also a vasopressor."
+    },
+    {
+     "text": "Atropine",
+     "correct": false,
+     "why": "no role here."
+    }
+   ]
+  },
+  {
+   "id": "v2-asthma-q1",
+   "unit": "ans",
+   "note": "v2-asthma",
+   "stem": "A 20-year-old with known asthma has an acute attack with wheeze and breathlessness. Which drug gives the fastest relief?",
+   "options": [
+    {
+     "text": "Inhaled salbutamol",
+     "correct": true,
+     "why": "short-acting β2 agonist; acts in minutes."
+    },
+    {
+     "text": "Oral prednisolone",
+     "correct": false,
+     "why": "takes hours."
+    },
+    {
+     "text": "Inhaled salmeterol",
+     "correct": false,
+     "why": "long-acting; for maintenance."
+    },
+    {
+     "text": "Propranolol",
+     "correct": false,
+     "why": "causes bronchospasm."
+    }
+   ]
+  },
+  {
+   "id": "v2-beta-blockers-q1",
+   "unit": "ans",
+   "note": "v2-beta-blockers",
+   "stem": "Which patient should NOT receive propranolol?",
+   "options": [
+    {
+     "text": "A man with stage fright before speaking",
+     "correct": false,
+     "why": "a common use."
+    },
+    {
+     "text": "A woman with asthma",
+     "correct": true,
+     "why": "non-selective β-blockers cause bronchospasm."
+    },
+    {
+     "text": "A patient with migraine",
+     "correct": false,
+     "why": "propranolol prevents migraine."
+    },
+    {
+     "text": "A patient with hyperthyroid tremor",
+     "correct": false,
+     "why": "reduces symptoms."
+    }
+   ]
+  },
+  {
+   "id": "v2-alpha-drugs-q1",
+   "unit": "ans",
+   "note": "v2-alpha-drugs",
+   "stem": "A 68-year-old man starts prazosin for prostate enlargement. What is the most important teaching about the first dose?",
+   "options": [
+    {
+     "text": "Take it in the morning with breakfast",
+     "correct": false,
+     "why": "fainting risk while active."
+    },
+    {
+     "text": "Take it at bedtime and get up slowly",
+     "correct": true,
+     "why": "first-dose orthostatic hypotension."
+    },
+    {
+     "text": "Double the dose if urine doesn't improve",
+     "correct": false,
+     "why": "unsafe."
+    },
+    {
+     "text": "Avoid fluids",
+     "correct": false,
+     "why": "not relevant."
+    }
+   ]
+  },
+  {
+   "id": "v2-anxiety-sleep-q1",
+   "unit": "cns",
+   "note": "v2-anxiety-sleep",
+   "stem": "A 35-year-old woman has had generalized anxiety for a year. She drives a taxi and fears becoming addicted to pills. Which drug is most appropriate for long-term treatment?",
+   "options": [
+    {
+     "text": "Diazepam",
+     "correct": false,
+     "why": "sedating and causes dependence long-term."
+    },
+    {
+     "text": "Buspirone",
+     "correct": true,
+     "why": "non-sedating, no dependence; suits long-term anxiety."
+    },
+    {
+     "text": "Phenobarbital",
+     "correct": false,
+     "why": "sedating and addictive."
+    },
+    {
+     "text": "Midazolam",
+     "correct": false,
+     "why": "for procedures, not long-term anxiety."
+    }
+   ]
+  },
+  {
+   "id": "v2-sedative-overdose-q1",
+   "unit": "cns",
+   "note": "v2-sedative-overdose",
+   "stem": "A patient is brought in drowsy with slow breathing after swallowing many diazepam tablets. After securing the airway, which drug reverses the effect?",
+   "options": [
+    {
+     "text": "Naloxone",
+     "correct": false,
+     "why": "reverses opioids."
+    },
+    {
+     "text": "Flumazenil",
+     "correct": true,
+     "why": "benzodiazepine antagonist."
+    },
+    {
+     "text": "Atropine",
+     "correct": false,
+     "why": "no role."
+    },
+    {
+     "text": "Physostigmine",
+     "correct": false,
+     "why": "for anticholinergic overdose."
+    }
+   ]
+  },
+  {
+   "id": "v2-alcohol-q1",
+   "unit": "cns",
+   "note": "v2-alcohol",
+   "stem": "A patient treated with metronidazole drinks beer and develops flushing, palpitations and vomiting. What explains this?",
+   "options": [
+    {
+     "text": "Allergy to metronidazole",
+     "correct": false,
+     "why": "this is a drug-alcohol interaction."
+    },
+    {
+     "text": "Disulfiram-like reaction",
+     "correct": true,
+     "why": "acetaldehyde builds up."
+    },
+    {
+     "text": "Alcohol withdrawal",
+     "correct": false,
+     "why": "he just drank."
+    },
+    {
+     "text": "Methanol poisoning",
+     "correct": false,
+     "why": "no blurred vision or acidosis."
+    }
+   ]
+  },
+  {
+   "id": "v2-seizure-drugs-q1",
+   "unit": "cns",
+   "note": "v2-seizure-drugs",
+   "stem": "A 7-year-old girl has many brief episodes a day of blank staring and eye blinking, without falling. Which drug is most appropriate?",
+   "options": [
+    {
+     "text": "Carbamazepine",
+     "correct": false,
+     "why": "can worsen absence seizures."
+    },
+    {
+     "text": "Ethosuximide",
+     "correct": true,
+     "why": "used only for absence seizures; first choice."
+    },
+    {
+     "text": "Phenytoin",
+     "correct": false,
+     "why": "not effective for absence seizures."
+    },
+    {
+     "text": "Phenobarbital",
+     "correct": false,
+     "why": "not the drug of choice for absence."
+    }
+   ]
+  },
+  {
+   "id": "v2-status-epilepticus-q1",
+   "unit": "cns",
+   "note": "v2-status-epilepticus",
+   "stem": "A man with epilepsy has been seizing for 10 minutes without regaining consciousness. After airway and oxygen, which drug comes first?",
+   "options": [
+    {
+     "text": "Oral carbamazepine",
+     "correct": false,
+     "why": "can't swallow; too slow."
+    },
+    {
+     "text": "IV lorazepam or diazepam",
+     "correct": true,
+     "why": "fast-acting first line in status epilepticus."
+    },
+    {
+     "text": "IV phenytoin alone",
+     "correct": false,
+     "why": "given after the benzodiazepine."
+    },
+    {
+     "text": "Paracetamol",
+     "correct": false,
+     "why": "no role."
+    }
+   ]
+  },
+  {
+   "id": "v2-aed-side-effects-q1",
+   "unit": "cns",
+   "note": "v2-aed-side-effects",
+   "stem": "A 25-year-old on phenytoin for 2 years has swollen, overgrown gums. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Vitamin C deficiency",
+     "correct": false,
+     "why": "the drug is the classic cause."
+    },
+    {
+     "text": "Phenytoin side effect (gingival hyperplasia)",
+     "correct": true,
+     "why": "typical of phenytoin."
+    },
+    {
+     "text": "Valproate side effect",
+     "correct": false,
+     "why": "valproate causes hair loss and liver problems."
+    },
+    {
+     "text": "Allergy",
+     "correct": false,
+     "why": "allergy causes rash."
+    }
+   ]
+  },
+  {
+   "id": "v2-parkinson-q1",
+   "unit": "cns",
+   "note": "v2-parkinson",
+   "stem": "A Parkinson's patient on levodopa-carbidopa is vomiting. Which antiemetic should the nurse question?",
+   "options": [
+    {
+     "text": "Metoclopramide",
+     "correct": true,
+     "why": "blocks dopamine and worsens Parkinson's."
+    },
+    {
+     "text": "Ondansetron",
+     "correct": false,
+     "why": "doesn't block dopamine."
+    },
+    {
+     "text": "Small frequent meals",
+     "correct": false,
+     "why": "a reasonable measure."
+    },
+    {
+     "text": "Taking levodopa with a snack",
+     "correct": false,
+     "why": "can reduce nausea."
+    }
+   ]
+  },
+  {
+   "id": "v2-psychosis-q1",
+   "unit": "cns",
+   "note": "v2-psychosis",
+   "stem": "Three days after starting haloperidol, a young man suddenly has his neck twisted to one side and his eyes rolled up. What is the most appropriate drug?",
+   "options": [
+    {
+     "text": "Benztropine",
+     "correct": true,
+     "why": "treats acute dystonia (EPS)."
+    },
+    {
+     "text": "More haloperidol",
+     "correct": false,
+     "why": "worsens it."
+    },
+    {
+     "text": "Levodopa",
+     "correct": false,
+     "why": "not used for drug-induced EPS."
+    },
+    {
+     "text": "Paracetamol",
+     "correct": false,
+     "why": "no role."
+    }
+   ]
+  },
+  {
+   "id": "v2-psychosis-q2",
+   "unit": "cns",
+   "note": "v2-psychosis",
+   "stem": "A patient on clozapine has fever and a sore throat. What is the priority?",
+   "options": [
+    {
+     "text": "Give paracetamol and continue",
+     "correct": false,
+     "why": "may hide agranulocytosis."
+    },
+    {
+     "text": "Hold clozapine and check the WBC count",
+     "correct": true,
+     "why": "clozapine can cause agranulocytosis."
+    },
+    {
+     "text": "Start an antibiotic",
+     "correct": false,
+     "why": "check WBC first."
+    },
+    {
+     "text": "Increase the dose",
+     "correct": false,
+     "why": "harmful."
+    }
+   ]
+  },
+  {
+   "id": "v2-depression-q1",
+   "unit": "cns",
+   "note": "v2-depression",
+   "stem": "A man started fluoxetine 5 days ago and says it isn't working, so he wants to stop. What is the nurse's best response?",
+   "options": [
+    {
+     "text": "Stop it and try another drug",
+     "correct": false,
+     "why": "too early to judge."
+    },
+    {
+     "text": "Antidepressants take at least 2 weeks to start working; continue",
+     "correct": true,
+     "why": "effect needs time."
+    },
+    {
+     "text": "Double the dose today",
+     "correct": false,
+     "why": "not the nurse's decision; not needed."
+    },
+    {
+     "text": "Add a benzodiazepine",
+     "correct": false,
+     "why": "doesn't address the issue."
+    }
+   ]
+  },
+  {
+   "id": "v2-lithium-q1",
+   "unit": "cns",
+   "note": "v2-lithium",
+   "stem": "A woman on lithium is started on hydrochlorothiazide. A week later she has vomiting, diarrhea, a coarse tremor and confusion. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Gastroenteritis",
+     "correct": false,
+     "why": "the drug combination explains everything."
+    },
+    {
+     "text": "Lithium toxicity",
+     "correct": true,
+     "why": "thiazides raise lithium levels."
+    },
+    {
+     "text": "Low thyroid",
+     "correct": false,
+     "why": "doesn't cause these acute signs."
+    },
+    {
+     "text": "Worsening mania",
+     "correct": false,
+     "why": "these are signs of toxicity."
+    }
+   ]
+  },
+  {
+   "id": "v2-analgesic-choice-q1",
+   "unit": "cns",
+   "note": "v2-analgesic-choice",
+   "stem": "A 10-year-old with chickenpox has a fever of 38.9 °C. Which drug is most appropriate?",
+   "options": [
+    {
+     "text": "Aspirin",
+     "correct": false,
+     "why": "risk of Reye's syndrome in children with viral illness."
+    },
+    {
+     "text": "Paracetamol",
+     "correct": true,
+     "why": "safe for fever in children."
+    },
+    {
+     "text": "Morphine",
+     "correct": false,
+     "why": "not for fever."
+    },
+    {
+     "text": "Diclofenac injection",
+     "correct": false,
+     "why": "not appropriate for simple fever in a child."
+    }
+   ]
+  },
+  {
+   "id": "v2-opioids-q1",
+   "unit": "cns",
+   "note": "v2-opioids",
+   "stem": "Two hours after morphine, a post-operative patient is hard to wake, breathing 6/min, with pinpoint pupils. After supporting breathing, what does the nurse give?",
+   "options": [
+    {
+     "text": "Flumazenil",
+     "correct": false,
+     "why": "reverses benzodiazepines."
+    },
+    {
+     "text": "Naloxone",
+     "correct": true,
+     "why": "opioid antagonist; drug of choice for overdose."
+    },
+    {
+     "text": "Atropine",
+     "correct": false,
+     "why": "no role."
+    },
+    {
+     "text": "Another dose of morphine",
+     "correct": false,
+     "why": "dangerous."
+    }
+   ]
+  },
+  {
+   "id": "v2-anesthesia-q1",
+   "unit": "cns",
+   "note": "v2-anesthesia",
+   "stem": "A patient in hypovolemic shock with asthma needs emergency surgery. Which IV anesthetic is most suitable for induction?",
+   "options": [
+    {
+     "text": "Thiopental",
+     "correct": false,
+     "why": "lowers BP; can cause laryngospasm."
+    },
+    {
+     "text": "Ketamine",
+     "correct": true,
+     "why": "raises BP and doesn't depress breathing."
+    },
+    {
+     "text": "Propofol",
+     "correct": false,
+     "why": "lowers BP and depresses breathing."
+    },
+    {
+     "text": "Halothane",
+     "correct": false,
+     "why": "an inhaled agent; lowers BP."
+    }
+   ]
+  },
+  {
+   "id": "v2-stroke-q1",
+   "unit": "cns",
+   "note": "v2-stroke",
+   "stem": "A 70-year-old has had right-sided weakness for 2 hours. BP 185/100. CT shows an ischemic stroke. What is correct about the BP?",
+   "options": [
+    {
+     "text": "Lower it quickly to 120/80",
+     "correct": false,
+     "why": "reduces brain blood flow."
+    },
+    {
+     "text": "Leave it untreated unless above 220/120 or another emergency",
+     "correct": true,
+     "why": "the recommended approach."
+    },
+    {
+     "text": "Give sublingual nifedipine",
+     "correct": false,
+     "why": "sudden drops are dangerous."
+    },
+    {
+     "text": "Give furosemide",
+     "correct": false,
+     "why": "not the treatment."
+    }
+   ]
+  },
+  {
+   "id": "v2-diuretics-q1",
+   "unit": "cvs",
+   "note": "v2-diuretics",
+   "stem": "A 60-year-old man is admitted with acute pulmonary edema: severe breathlessness and crackles in both lungs. Which drug will the nurse expect to give first?",
+   "options": [
+    {
+     "text": "Hydrochlorothiazide by mouth",
+     "correct": false,
+     "why": "too weak and too slow for an emergency."
+    },
+    {
+     "text": "IV furosemide",
+     "correct": true,
+     "why": "the strongest, fastest diuretic; the key drug in acute pulmonary edema."
+    },
+    {
+     "text": "Spironolactone",
+     "correct": false,
+     "why": "weak on its own; used for aldosterone excess."
+    },
+    {
+     "text": "Acetazolamide",
+     "correct": false,
+     "why": "weak diuretic; used for glaucoma."
+    }
+   ]
+  },
+  {
+   "id": "v2-diuretics-q2",
+   "unit": "cvs",
+   "note": "v2-diuretics",
+   "stem": "A patient on furosemide for 2 weeks has muscle cramps, weakness and an irregular pulse. Which result does the nurse expect?",
+   "options": [
+    {
+     "text": "Potassium 2.9 mEq/L",
+     "correct": true,
+     "why": "furosemide causes potassium loss."
+    },
+    {
+     "text": "Potassium 5.9 mEq/L",
+     "correct": false,
+     "why": "high potassium is caused by spironolactone, not furosemide."
+    },
+    {
+     "text": "Calcium 11.5 mg/dL",
+     "correct": false,
+     "why": "loop diuretics lower calcium."
+    },
+    {
+     "text": "Blood sugar 60 mg/dL",
+     "correct": false,
+     "why": "diuretics tend to raise blood sugar."
+    }
+   ]
+  },
+  {
+   "id": "v2-htn-basics-q1",
+   "unit": "cvs",
+   "note": "v2-htn-basics",
+   "stem": "A 45-year-old man has a BP of 150/95 mmHg at a routine visit. He has no symptoms and no previous readings. What is the most appropriate next step?",
+   "options": [
+    {
+     "text": "Start amlodipine today",
+     "correct": false,
+     "why": "one reading is not enough to diagnose hypertension."
+    },
+    {
+     "text": "Repeat the BP on another day to confirm",
+     "correct": true,
+     "why": "diagnosis needs raised readings on two different days."
+    },
+    {
+     "text": "Refer for emergency care",
+     "correct": false,
+     "why": "he has no signs of an emergency."
+    },
+    {
+     "text": "Tell him the reading is normal",
+     "correct": false,
+     "why": "150/95 is raised and must be rechecked."
+    }
+   ]
+  },
+  {
+   "id": "v2-choose-bp-drug-q1",
+   "unit": "cvs",
+   "note": "v2-choose-bp-drug",
+   "stem": "A 32-year-old woman at 24 weeks of pregnancy has BP 150/100 mmHg. She has taken lisinopril since before the pregnancy. What is the most appropriate change?",
+   "options": [
+    {
+     "text": "Continue lisinopril",
+     "correct": false,
+     "why": "ACE inhibitors harm the fetus."
+    },
+    {
+     "text": "Switch to methyldopa",
+     "correct": true,
+     "why": "the preferred BP drug in pregnancy."
+    },
+    {
+     "text": "Add hydrochlorothiazide",
+     "correct": false,
+     "why": "thiazides are avoided in pregnancy."
+    },
+    {
+     "text": "Switch to losartan",
+     "correct": false,
+     "why": "ARBs are also contraindicated in pregnancy."
+    }
+   ]
+  },
+  {
+   "id": "v2-choose-bp-drug-q2",
+   "unit": "cvs",
+   "note": "v2-choose-bp-drug",
+   "stem": "A 56-year-old man with diabetes and hypertension has had a dry, tickly cough for a month since starting enalapril. What is the most appropriate action?",
+   "options": [
+    {
+     "text": "Add a cough syrup and continue enalapril",
+     "correct": false,
+     "why": "treats the symptom, not the cause."
+    },
+    {
+     "text": "Switch to losartan",
+     "correct": true,
+     "why": "ARBs give the same kidney protection without the bradykinin cough."
+    },
+    {
+     "text": "Stop all BP drugs",
+     "correct": false,
+     "why": "his hypertension still needs treatment."
+    },
+    {
+     "text": "Switch to propranolol",
+     "correct": false,
+     "why": "doesn't protect the kidneys; not the logical replacement."
+    }
+   ]
+  },
+  {
+   "id": "v2-bp-side-effects-q1",
+   "unit": "cvs",
+   "note": "v2-bp-side-effects",
+   "stem": "A 50-year-old woman started amlodipine 3 weeks ago. She now has swelling of both ankles but no breathlessness. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Heart failure",
+     "correct": false,
+     "why": "no breathlessness or crackles; the timing fits the drug."
+    },
+    {
+     "text": "Side effect of amlodipine",
+     "correct": true,
+     "why": "dihydropyridine CCBs commonly cause ankle edema."
+    },
+    {
+     "text": "Kidney failure",
+     "correct": false,
+     "why": "nothing else suggests kidney disease."
+    },
+    {
+     "text": "Allergy to amlodipine",
+     "correct": false,
+     "why": "allergy would cause rash or angioedema, not ankle edema."
+    }
+   ]
+  },
+  {
+   "id": "v2-bp-side-effects-q2",
+   "unit": "cvs",
+   "note": "v2-bp-side-effects",
+   "stem": "A man on clonidine forgot his tablets for two days. He now has a headache, sweating, palpitations and BP 200/120. What happened?",
+   "options": [
+    {
+     "text": "Clonidine overdose",
+     "correct": false,
+     "why": "overdose lowers BP and causes sleepiness."
+    },
+    {
+     "text": "Rebound hypertension from stopping clonidine suddenly",
+     "correct": true,
+     "why": "receptors are up-regulated; stopping causes a crisis."
+    },
+    {
+     "text": "Anxiety attack",
+     "correct": false,
+     "why": "BP this high after missed clonidine is rebound until proven otherwise."
+    },
+    {
+     "text": "Normal variation",
+     "correct": false,
+     "why": "200/120 is a hypertensive crisis."
+    }
+   ]
+  },
+  {
+   "id": "v2-hf-drugs-q1",
+   "unit": "cvs",
+   "note": "v2-hf-drugs",
+   "stem": "A 65-year-old woman with chronic heart failure asks which of her drugs will help her live longer. Which pair is correct?",
+   "options": [
+    {
+     "text": "Furosemide and digoxin",
+     "correct": false,
+     "why": "they relieve symptoms but don't improve survival."
+    },
+    {
+     "text": "Enalapril and carvedilol",
+     "correct": true,
+     "why": "ACE inhibitors and β-blockers improve survival in heart failure."
+    },
+    {
+     "text": "Dobutamine and furosemide",
+     "correct": false,
+     "why": "dobutamine is short-term IV for acute failure."
+    },
+    {
+     "text": "Nifedipine and hydralazine",
+     "correct": false,
+     "why": "not first-line heart failure drugs."
+    }
+   ]
+  },
+  {
+   "id": "v2-digoxin-q1",
+   "unit": "cvs",
+   "note": "v2-digoxin",
+   "stem": "A 70-year-old man with heart failure takes digoxin and furosemide. He reports nausea and yellow halos. Pulse 54/min, irregular. K⁺ 2.8 mEq/L. What is the nurse's most appropriate action?",
+   "options": [
+    {
+     "text": "Give the morning digoxin dose as scheduled",
+     "correct": false,
+     "why": "signs of toxicity, pulse below 60."
+    },
+    {
+     "text": "Hold digoxin and report; check potassium and digoxin level",
+     "correct": true,
+     "why": "toxicity from low potassium; stop and correct."
+    },
+    {
+     "text": "Increase the furosemide",
+     "correct": false,
+     "why": "lowers potassium further."
+    },
+    {
+     "text": "Reassure him that nausea is harmless",
+     "correct": false,
+     "why": "nausea is an early toxicity sign."
+    }
+   ]
+  },
+  {
+   "id": "v2-chest-pain-q1",
+   "unit": "cvs",
+   "note": "v2-chest-pain",
+   "stem": "A 48-year-old woman has chest pain that wakes her at night, at rest. ECG during pain shows changes that return to normal. Exercise testing is normal. Which drug is most appropriate for prevention?",
+   "options": [
+    {
+     "text": "Propranolol",
+     "correct": false,
+     "why": "β-blockers are not useful in variant angina."
+    },
+    {
+     "text": "A calcium channel blocker",
+     "correct": true,
+     "why": "most effective prevention of coronary spasm (variant angina)."
+    },
+    {
+     "text": "Furosemide",
+     "correct": false,
+     "why": "not an antianginal."
+    },
+    {
+     "text": "Digoxin",
+     "correct": false,
+     "why": "not an antianginal."
+    }
+   ]
+  },
+  {
+   "id": "v2-chest-pain-q2",
+   "unit": "cvs",
+   "note": "v2-chest-pain",
+   "stem": "A 62-year-old man with known stable angina says his chest pain now comes several times a day, even when sitting. What is the most appropriate action?",
+   "options": [
+    {
+     "text": "Increase his walking to build tolerance",
+     "correct": false,
+     "why": "worsening pain at rest means danger."
+    },
+    {
+     "text": "Refer urgently: this is unstable angina",
+     "correct": true,
+     "why": "unstable angina needs hospital admission and aggressive treatment."
+    },
+    {
+     "text": "Reassure and review in a month",
+     "correct": false,
+     "why": "risk of heart attack and death."
+    },
+    {
+     "text": "Stop his aspirin",
+     "correct": false,
+     "why": "aspirin is essential in unstable angina."
+    }
+   ]
+  },
+  {
+   "id": "v2-nitrates-q1",
+   "unit": "cvs",
+   "note": "v2-nitrates",
+   "stem": "A man using nitroglycerin patches for angina asks whether he can take sildenafil for erectile problems. What is the nurse's best response?",
+   "options": [
+    {
+     "text": "Yes, at a lower dose",
+     "correct": false,
+     "why": "even a low dose can cause severe hypotension."
+    },
+    {
+     "text": "No, together they can cause a dangerous fall in BP",
+     "correct": true,
+     "why": "sildenafil with nitrates is contraindicated."
+    },
+    {
+     "text": "Yes, if he removes the patch an hour before",
+     "correct": false,
+     "why": "still dangerous; needs the prescriber's decision."
+    },
+    {
+     "text": "Only if his BP is high",
+     "correct": false,
+     "why": "the combination is contraindicated regardless."
+    }
+   ]
+  },
+  {
+   "id": "v2-arrhythmia-q1",
+   "unit": "cvs",
+   "note": "v2-arrhythmia",
+   "stem": "A 30-year-old woman has sudden palpitations. Pulse 190/min, regular, narrow-complex tachycardia; BP is stable. Vagal maneuvers failed. Which drug is the nurse most likely to prepare?",
+   "options": [
+    {
+     "text": "Adenosine IV",
+     "correct": true,
+     "why": "drug of choice for paroxysmal SVT."
+    },
+    {
+     "text": "Atropine IV",
+     "correct": false,
+     "why": "speeds the heart; used for bradycardia."
+    },
+    {
+     "text": "Magnesium sulfate",
+     "correct": false,
+     "why": "for torsades de pointes."
+    },
+    {
+     "text": "Digoxin by mouth",
+     "correct": false,
+     "why": "too slow for an acute attack."
+    }
+   ]
+  },
+  {
+   "id": "v2-arrhythmia-q2",
+   "unit": "cvs",
+   "note": "v2-arrhythmia",
+   "stem": "A man on long-term amiodarone develops a dry cough and increasing breathlessness. What should the nurse suspect?",
+   "options": [
+    {
+     "text": "Asthma",
+     "correct": false,
+     "why": "new cough on amiodarone points to the drug."
+    },
+    {
+     "text": "Pulmonary fibrosis from amiodarone",
+     "correct": true,
+     "why": "a known serious toxicity."
+    },
+    {
+     "text": "ACE inhibitor cough",
+     "correct": false,
+     "why": "he is on amiodarone, not an ACE inhibitor."
+    },
+    {
+     "text": "Normal aging",
+     "correct": false,
+     "why": "new breathlessness needs investigation."
+    }
+   ]
+  },
+  {
+   "id": "v2-lipids-q1",
+   "unit": "cvs",
+   "note": "v2-lipids",
+   "stem": "A 58-year-old man started atorvastatin and gemfibrozil 2 weeks ago. He now has severe muscle pain and dark brown urine. What is the priority?",
+   "options": [
+    {
+     "text": "Give paracetamol for the pain",
+     "correct": false,
+     "why": "misses a dangerous drug reaction."
+    },
+    {
+     "text": "Hold the drugs, report, and check CK and kidney function",
+     "correct": true,
+     "why": "suspected rhabdomyolysis; worse with gemfibrozil."
+    },
+    {
+     "text": "Encourage more exercise",
+     "correct": false,
+     "why": "worsens muscle damage."
+    },
+    {
+     "text": "Increase the statin dose",
+     "correct": false,
+     "why": "harmful."
+    }
+   ]
+  },
+  {
+   "id": "v2-pud-q1",
+   "unit": "gi",
+   "note": "v2-pud",
+   "stem": "A 40-year-old has a duodenal ulcer and a positive H. pylori test. He is allergic to penicillin. Which regimen is most appropriate?",
+   "options": [
+    {
+     "text": "PPI + amoxicillin + clarithromycin",
+     "correct": false,
+     "why": "amoxicillin is a penicillin."
+    },
+    {
+     "text": "PPI + metronidazole + clarithromycin",
+     "correct": true,
+     "why": "metronidazole replaces amoxicillin in penicillin allergy."
+    },
+    {
+     "text": "Antacid alone",
+     "correct": false,
+     "why": "doesn't eradicate H. pylori."
+    },
+    {
+     "text": "Misoprostol alone",
+     "correct": false,
+     "why": "doesn't eradicate H. pylori."
+    }
+   ]
+  },
+  {
+   "id": "v2-pud-q2",
+   "unit": "gi",
+   "note": "v2-pud",
+   "stem": "A pregnant woman with an NSAID-related stomach ulcer needs treatment. Which drug must be avoided?",
+   "options": [
+    {
+     "text": "Omeprazole",
+     "correct": false,
+     "why": "not the main concern here."
+    },
+    {
+     "text": "Misoprostol",
+     "correct": true,
+     "why": "contraindicated in pregnancy; can cause abortion."
+    },
+    {
+     "text": "Antacid",
+     "correct": false,
+     "why": "commonly used."
+    },
+    {
+     "text": "Sucralfate",
+     "correct": false,
+     "why": "acts locally."
+    }
+   ]
+  },
+  {
+   "id": "v2-bowel-q1",
+   "unit": "gi",
+   "note": "v2-bowel",
+   "stem": "A patient taking bismuth subsalicylate for traveler's diarrhea is worried because his stools are black. What should the nurse say?",
+   "options": [
+    {
+     "text": "This is internal bleeding; go to the emergency room",
+     "correct": false,
+     "why": "bismuth causes harmless black stools."
+    },
+    {
+     "text": "Black stools are an expected, harmless effect of bismuth",
+     "correct": true,
+     "why": "correct."
+    },
+    {
+     "text": "Stop the drug and start loperamide",
+     "correct": false,
+     "why": "not needed."
+    },
+    {
+     "text": "Black stools mean the diarrhea is getting worse",
+     "correct": false,
+     "why": "unrelated."
+    }
+   ]
+  },
+  {
+   "id": "v2-tb-treatment-q1",
+   "unit": "tb",
+   "note": "v2-tb-treatment",
+   "stem": "A man with TB feels better after 3 weeks and wants to stop his tablets. What is the nurse's best response?",
+   "options": [
+    {
+     "text": "Stop, since symptoms are gone",
+     "correct": false,
+     "why": "early stopping causes relapse and resistance."
+    },
+    {
+     "text": "Continue the full course; stopping early causes relapse and drug resistance",
+     "correct": true,
+     "why": "correct."
+    },
+    {
+     "text": "Take only isoniazid from now",
+     "correct": false,
+     "why": "single-drug treatment causes resistance."
+    },
+    {
+     "text": "Take the tablets only when coughing",
+     "correct": false,
+     "why": "irregular use causes resistance."
+    }
+   ]
+  },
+  {
+   "id": "v2-tb-side-effects-q1",
+   "unit": "tb",
+   "note": "v2-tb-side-effects",
+   "stem": "A 35-year-old diabetic on TB treatment for 6 weeks has burning and numbness in both feet. What is the most appropriate intervention?",
+   "options": [
+    {
+     "text": "Give pyridoxine (vitamin B6) as ordered",
+     "correct": true,
+     "why": "isoniazid neuropathy; diabetes raises the risk."
+    },
+    {
+     "text": "Stop all TB drugs",
+     "correct": false,
+     "why": "managed with B6, not by stopping treatment."
+    },
+    {
+     "text": "Tell him it's from rifampin",
+     "correct": false,
+     "why": "rifampin causes orange fluids."
+    },
+    {
+     "text": "Check his color vision",
+     "correct": false,
+     "why": "that's for ethambutol."
+    }
+   ]
+  },
+  {
+   "id": "v2-tb-side-effects-q2",
+   "unit": "tb",
+   "note": "v2-tb-side-effects",
+   "stem": "A woman on combined oral contraceptives starts TB treatment. What should the nurse teach?",
+   "options": [
+    {
+     "text": "No change is needed",
+     "correct": false,
+     "why": "rifampin can make the pill fail."
+    },
+    {
+     "text": "Use an additional or different contraceptive method",
+     "correct": true,
+     "why": "rifampin speeds the breakdown of the pill's hormones."
+    },
+    {
+     "text": "Stop TB treatment while on the pill",
+     "correct": false,
+     "why": "TB treatment must continue."
+    },
+    {
+     "text": "Double the pill dose",
+     "correct": false,
+     "why": "not the recommended approach."
+    }
+   ]
+  },
+  {
+   "id": "v2-choose-contraception-q1",
+   "unit": "contra",
+   "note": "v2-choose-contraception",
+   "stem": "A 28-year-old multiparous woman is 14 days postpartum and not breastfeeding. She has no chronic disease. What is the most appropriate contraceptive method?",
+   "options": [
+    {
+     "text": "Progestin-only injectable",
+     "correct": true,
+     "why": "safe right after delivery; no estrogen."
+    },
+    {
+     "text": "Combined oral contraceptive",
+     "correct": false,
+     "why": "estrogen before 21 days postpartum."
+    },
+    {
+     "text": "Female sterilization",
+     "correct": false,
+     "why": "permanent; nothing suggests she wants that."
+    },
+    {
+     "text": "Combined vaginal ring",
+     "correct": false,
+     "why": "also contains estrogen."
+    }
+   ]
+  },
+  {
+   "id": "v2-choose-contraception-q2",
+   "unit": "contra",
+   "note": "v2-choose-contraception",
+   "stem": "A 30-year-old woman had unprotected sex 4 days ago. Which is the most effective emergency contraception?",
+   "options": [
+    {
+     "text": "Levonorgestrel pills",
+     "correct": false,
+     "why": "best within 72 hours; less effective at 4 days."
+    },
+    {
+     "text": "Copper IUD insertion",
+     "correct": true,
+     "why": "most effective, works up to 5 days."
+    },
+    {
+     "text": "Combined pill started today",
+     "correct": false,
+     "why": "not emergency contraception."
+    },
+    {
+     "text": "Condoms from now on",
+     "correct": false,
+     "why": "doesn't prevent pregnancy from the past act."
+    }
+   ]
+  },
+  {
+   "id": "v2-pill-problems-q1",
+   "unit": "contra",
+   "note": "v2-pill-problems",
+   "stem": "A woman on the combined pill for 6 months has pain and swelling of one calf. What is the most likely concern?",
+   "options": [
+    {
+     "text": "Muscle strain",
+     "correct": false,
+     "why": "the pill raises clot risk."
+    },
+    {
+     "text": "Deep vein thrombosis from estrogen",
+     "correct": true,
+     "why": "estrogen increases thromboembolism."
+    },
+    {
+     "text": "Progestin side effect",
+     "correct": false,
+     "why": "progestin effects are weight gain, mood change."
+    },
+    {
+     "text": "Normal pill effect",
+     "correct": false,
+     "why": "this is a danger sign."
+    }
+   ]
+  },
+  {
+   "id": "v2-skin-drugs-q1",
+   "unit": "derm",
+   "note": "v2-skin-drugs",
+   "stem": "A 22-year-old woman with severe cystic acne is to start oral isotretinoin. What is the most important nursing action first?",
+   "options": [
+    {
+     "text": "Teach her to wash her face more often",
+     "correct": false,
+     "why": "doesn't address the main risk."
+    },
+    {
+     "text": "Confirm she is not pregnant and uses reliable contraception",
+     "correct": true,
+     "why": "isotretinoin causes birth defects."
+    },
+    {
+     "text": "Apply benzoyl peroxide together",
+     "correct": false,
+     "why": "not the priority."
+    },
+    {
+     "text": "Advise sun exposure",
+     "correct": false,
+     "why": "retinoids cause photosensitivity."
     }
    ]
   }

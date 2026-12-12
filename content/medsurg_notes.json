@@ -1,6 +1,6 @@
 {
  "course": "Medical-Surgical Nursing",
- "version": 2,
+ "version": 3,
  "updated": "2026-10-13",
  "language": "en",
  "sources": {
@@ -200,40 +200,6 @@
            "n": 18
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with known angina has chest pain at home. He took one nitroglycerin tablet 5 minutes ago and the pain continues. What should he do?",
-           "ref": "CVS slide 85",
-           "n": 19
-          },
-          {
-           "text": "a. Wait 30 minutes before another tablet ✗: too long; the next dose is due after 5 minutes.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "b. Take a second tablet and call for emergency help if pain persists ✓: repeat every 5 minutes up to 3; persistent pain may be MI.",
-           "ref": "CVS slide 85",
-           "n": 21
-          },
-          {
-           "text": "c. Take aspirin and go to sleep ✗: unrelieved pain needs urgent assessment, not rest at home.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "d. Take three tablets at once ✗: dangerous drop in BP; doses are spaced 5 minutes apart.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          }
-         ]
         }
        ],
        "links": [],
@@ -398,40 +364,6 @@
            "n": 23
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 60-year-old with chest pain for 1 hour has ST elevation on ECG. Which nursing action comes first?",
-           "ref": "CVS slide 102",
-           "n": 24
-          },
-          {
-           "text": "a. Teach about a low-fat diet ✗: teaching waits until the patient is stable.",
-           "ref": "",
-           "basis": "practice",
-           "n": 25
-          },
-          {
-           "text": "b. Give aspirin, oxygen if hypoxic, and place on a cardiac monitor ✓: immediate MI care limits damage and detects arrhythmia.",
-           "ref": "CVS slide 102",
-           "n": 26
-          },
-          {
-           "text": "c. Send the patient for a walk to test exercise tolerance ✗: activity increases oxygen demand and worsens infarction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          },
-          {
-           "text": "d. Give an IM analgesic injection ✗: IM injections are avoided in MI; morphine is given IV.",
-           "ref": "",
-           "basis": "practice",
-           "n": 28
-          }
-         ]
         }
        ],
        "links": [],
@@ -591,40 +523,6 @@
            "n": 21
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with heart failure on furosemide and digoxin complains of nausea, poor appetite and seeing yellow halos. Pulse is 52/min. What should the nurse do first?",
-           "ref": "CVS slide 178",
-           "n": 22
-          },
-          {
-           "text": "a. Give the next digoxin dose ✗: these are digoxin toxicity signs; giving more is dangerous.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          },
-          {
-           "text": "b. Hold digoxin and report; check potassium and digoxin level ✓: low K from furosemide makes digoxin toxicity more likely.",
-           "ref": "CVS slide 178",
-           "n": 24
-          },
-          {
-           "text": "c. Give extra furosemide ✗: more diuretic lowers potassium further.",
-           "ref": "",
-           "basis": "practice",
-           "n": 25
-          },
-          {
-           "text": "d. Encourage a high-salt diet ✗: salt worsens fluid retention in heart failure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          }
-         ]
         }
        ],
        "links": [],
@@ -715,40 +613,6 @@
            "text": "Running IV fluid fast in an elderly or heart patient can cause it: check fluid rate and lungs during infusions.",
            "ref": "CVS slide 193",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient receiving IV fluids becomes acutely breathless with crackles and pink frothy sputum. What is the first action?",
-           "ref": "CVS slide 196",
-           "n": 12
-          },
-          {
-           "text": "a. Increase the IV rate ✗: more fluid worsens the overload.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Stop the infusion, sit the patient upright and give oxygen ✓: removes the cause and eases breathing immediately.",
-           "ref": "CVS slide 196",
-           "n": 14
-          },
-          {
-           "text": "c. Place the patient flat with legs raised ✗: increases venous return and worsens lung congestion.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Give a sedative and observe ✗: delays urgent treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -893,40 +757,6 @@
            "n": 19
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A nurse finds an adult patient unresponsive, not breathing, with no carotid pulse. What should she do first after calling for help?",
-           "ref": "CVS slide 183",
-           "n": 20
-          },
-          {
-           "text": "a. Take the blood pressure ✗: wastes time; absent pulse is enough to act.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "b. Start chest compressions at 100–120/min ✓: compressions first keep blood flowing to the brain.",
-           "ref": "CVS slide 183",
-           "n": 22
-          },
-          {
-           "text": "c. Give atropine IV ✗: not a first step and not used for arrest anymore.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          },
-          {
-           "text": "d. Look for the cause in the chart ✗: causes are searched during CPR, not before it.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          }
-         ]
         }
        ],
        "links": [],
@@ -1000,40 +830,6 @@
            "text": "Ask about dizziness and fainting; keep antiarrhythmic levels steady.",
            "ref": "CVS slide 60, 61",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A monitor shows ventricular fibrillation. The patient is unresponsive with no pulse. What is the priority?",
-           "ref": "CVS slide 188",
-           "n": 10
-          },
-          {
-           "text": "a. Give atropine ✗: used for symptomatic bradycardia, not VF.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Defibrillate and start CPR ✓: VF is a shockable rhythm; shock as soon as possible.",
-           "ref": "CVS slide 188",
-           "n": 12
-          },
-          {
-           "text": "c. Record a 12-lead ECG ✗: wastes critical time.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Check the blood pressure ✗: no pulse means no measurable BP; act at once.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -1132,40 +928,6 @@
            "ref": "",
            "basis": "practice",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A COPD patient has leg edema, raised JVP and hematocrit 57%. Which condition best explains this?",
-           "ref": "CVS slide 197",
-           "n": 12
-          },
-          {
-           "text": "a. Left-sided heart failure from MI ✗: would show mainly lung congestion, not a COPD picture.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Cor pulmonale ✓: right heart failure from chronic lung disease; hypoxia raises hematocrit.",
-           "ref": "CVS slide 197",
-           "n": 14
-          },
-          {
-           "text": "c. Iron deficiency anemia ✗: anemia lowers hematocrit.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Cardiac tamponade ✗: sudden, with low BP and muffled heart sounds.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -1282,40 +1044,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A young woman with rheumatic heart disease has palpitations, an irregularly irregular pulse and a diastolic rumble at the apex. Which complication should the nurse watch for most?",
-           "ref": "CVS slide 110",
-           "n": 14
-          },
-          {
-           "text": "a. Hypoglycemia ✗: not related to mitral stenosis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Stroke from a clot ✓: AF with mitral stenosis forms clots in the left atrium that travel to the brain.",
-           "ref": "CVS slide 110",
-           "n": 16
-          },
-          {
-           "text": "c. Hyperkalemia ✗: not a feature of valve disease.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Hypothyroidism ✗: unrelated.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [],
@@ -1409,40 +1137,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with RHD has fever for 2 weeks, a changed murmur and splinter hemorrhages. What should the nurse do before the first antibiotic dose?",
-           "ref": "CVS slide 129",
-           "n": 12
-          },
-          {
-           "text": "a. Give paracetamol and wait ✗: delays diagnosis and treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Draw blood cultures ✓: cultures before antibiotics identify the organism.",
-           "ref": "CVS slide 129",
-           "n": 14
-          },
-          {
-           "text": "c. Start oral antibiotics at home ✗: endocarditis needs IV antibiotics.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Schedule dental extraction ✗: not before infection is controlled.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [],
@@ -1530,40 +1224,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "After chest trauma a patient has BP 80/60, distended neck veins and very faint heart sounds. What is the most likely problem?",
-           "ref": "CVS slide 136",
-           "n": 11
-          },
-          {
-           "text": "a. Hypovolemic shock ✗: neck veins would be flat, not distended.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Cardiac tamponade ✓: Beck's triad: low BP, raised JVP, muffled heart sounds.",
-           "ref": "CVS slide 136",
-           "n": 13
-          },
-          {
-           "text": "c. Left heart failure ✗: would show lung crackles, not muffled sounds.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Pneumonia ✗: fever and cough, not this triad.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -1645,40 +1305,6 @@
            "ref": "",
            "basis": "practice",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A young athlete with hypertrophic cardiomyopathy asks about returning to football. What should the nurse teach?",
-           "ref": "CVS slide 151",
-           "n": 10
-          },
-          {
-           "text": "a. Start intense training to strengthen the heart ✗: strenuous exertion can trigger sudden death.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Avoid strenuous competitive sports ✓: exertion is the main trigger of sudden death in HCM.",
-           "ref": "CVS slide 151",
-           "n": 12
-          },
-          {
-           "text": "c. Take digoxin before games ✗: digoxin can worsen outflow obstruction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Limit water intake during exercise ✗: dehydration worsens obstruction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -1818,40 +1444,6 @@
            "n": 16
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient newly diagnosed with hypertension says he will stop his tablets when his headache goes away. What should the nurse teach?",
-           "ref": "CVS slide 267, 277",
-           "n": 17
-          },
-          {
-           "text": "a. Stopping is fine once symptoms go ✗: hypertension is usually silent; symptoms do not show BP control.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "b. Continue the drug daily even when feeling well; stopping suddenly can cause a crisis ✓: lifelong control prevents stroke, MI and kidney damage.",
-           "ref": "CVS slide 267, 277",
-           "n": 19
-          },
-          {
-           "text": "c. Take the tablet only when BP is very high ✗: intermittent use leaves BP uncontrolled.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "d. Double the dose when headache occurs ✗: unsafe; dose changes are made by the prescriber.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          }
-         ]
         }
        ],
        "links": [],
@@ -1921,40 +1513,6 @@
            "ref": "",
            "basis": "practice",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient has BP 230/130 with confusion and chest pain. What is the goal of initial treatment?",
-           "ref": "CVS slide 277, 278",
-           "n": 9
-          },
-          {
-           "text": "a. Bring BP to 120/80 within minutes ✗: too fast a drop reduces brain and heart perfusion.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Lower BP gradually, about 25% in the first hour, with IV drugs ✓: controlled reduction protects organs.",
-           "ref": "CVS slide 277, 278",
-           "n": 11
-          },
-          {
-           "text": "c. Give oral drugs and send home ✗: organ damage means emergency IV treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Wait for BP to settle on its own ✗: emergency with organ damage needs immediate treatment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -2111,40 +1669,6 @@
            "n": 22
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A trauma patient is anxious and thirsty, pulse 118/min, BP 112/72, urine 20 ml in the last hour. What is the best interpretation?",
-           "ref": "CVS slide 297, 310",
-           "n": 23
-          },
-          {
-           "text": "a. Normal stress response, no action needed ✗: fast pulse and low urine show compensated shock.",
-           "ref": "",
-           "basis": "practice",
-           "n": 24
-          },
-          {
-           "text": "b. Early (compensated) hypovolemic shock ✓: BP holds up by vasoconstriction while perfusion falls.",
-           "ref": "CVS slide 297, 310",
-           "n": 25
-          },
-          {
-           "text": "c. Neurogenic shock ✗: would show slow pulse and warm skin.",
-           "ref": "",
-           "basis": "practice",
-           "n": 26
-          },
-          {
-           "text": "d. Cardiogenic shock ✗: trauma blood loss is the clear cause; no pump failure signs.",
-           "ref": "",
-           "basis": "practice",
-           "n": 27
-          }
-         ]
         }
        ],
        "links": [],
@@ -2224,40 +1748,6 @@
            "text": "Watch response: pulse, BP, mental state, capillary refill, urine output.",
            "ref": "CVS slide 309",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 70 kg adult injured in an accident is confused, pulse 125/min, BP 85/55, urine 10 ml/hour. Which class of hemorrhage is this?",
-           "ref": "CVS slide 311",
-           "n": 10
-          },
-          {
-           "text": "a. Class I ✗: pulse would be under 100 with normal BP.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Class II ✗: BP is still normal in class II.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "c. Class III ✓: confusion, pulse over 120, falling BP, urine 5–15 ml/h: 30–40% loss.",
-           "ref": "CVS slide 311",
-           "n": 13
-          },
-          {
-           "text": "d. No hemorrhage ✗: the signs clearly show major blood loss.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -2374,40 +1864,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A post-operative patient has a swollen, tender left calf. Which nursing action is contraindicated?",
-           "ref": "CVS slide 353",
-           "n": 14
-          },
-          {
-           "text": "a. Elevating the leg ✗: reduces swelling; this is correct care.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Massaging the calf ✓: can dislodge the clot and cause pulmonary embolism.",
-           "ref": "CVS slide 353",
-           "n": 16
-          },
-          {
-           "text": "c. Giving ordered heparin ✗: standard treatment for DVT.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Monitoring for chest pain and dyspnea ✗: detects pulmonary embolism early.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [],
@@ -2466,40 +1922,6 @@
            "text": "Varicose veins: elevate legs, compression stockings, avoid standing long or crossing legs, walk regularly.",
            "ref": "CVS slide 360, 361",
            "n": 6
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with a known abdominal aortic aneurysm suddenly has severe back pain, BP 80/50 and pulse 130. What is happening?",
-           "ref": "CVS slide 253",
-           "n": 7
-          },
-          {
-           "text": "a. Muscle strain ✗: would not cause shock.",
-           "ref": "",
-           "basis": "practice",
-           "n": 8
-          },
-          {
-           "text": "b. Aneurysm rupture ✓: sudden pain with shock means bleeding from the aorta.",
-           "ref": "CVS slide 253",
-           "n": 9
-          },
-          {
-           "text": "c. Kidney stone ✗: severe pain but not usually with shock.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "d. Varicose vein bleeding ✗: superficial and visible, not this picture.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
           }
          ]
         }
@@ -2591,40 +2013,6 @@
            "ref": "",
            "basis": "practice",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A child with tetralogy of Fallot becomes deeply cyanotic and breathless while crying. What should the nurse do first?",
-           "ref": "CVS slide 247",
-           "n": 12
-          },
-          {
-           "text": "a. Lay the child flat on the back ✗: does not reduce the right-to-left shunt.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Place the child in knee-chest position ✓: raises systemic resistance and sends more blood to the lungs.",
-           "ref": "CVS slide 247",
-           "n": 14
-          },
-          {
-           "text": "c. Give IV fluids rapidly ✗: not the first step.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Encourage crying to expand the lungs ✗: crying worsens the spell.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -2724,40 +2112,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "After a bronchoscopy, a patient wants to drink. What should the nurse do first?",
-           "ref": "Resp slide 17",
-           "n": 12
-          },
-          {
-           "text": "a. Give water immediately ✗: the throat is numb; he may aspirate.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Check that the gag and cough reflexes have returned ✓: oral intake is safe only after reflexes return.",
-           "ref": "Resp slide 17",
-           "n": 14
-          },
-          {
-           "text": "c. Give a full meal to prevent hypoglycemia ✗: aspiration risk remains until reflexes return.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Lay him flat on his back ✗: increases aspiration risk.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [],
@@ -2851,40 +2205,6 @@
            "text": "Tracheostomy: suction with sterile technique, no more than 10–15 seconds, pre-oxygenate.",
            "ref": "Resp slide 163",
            "n": 13
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "The water level in a chest drain no longer rises and falls with breathing. What is the most likely reason?",
-           "ref": "Resp slide 161",
-           "n": 14
-          },
-          {
-           "text": "a. The system is broken and must be replaced at once ✗: first check simpler causes.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. The lung has re-expanded or the tube is kinked/blocked ✓: tidaling stops when the lung is expanded or the tube is obstructed.",
-           "ref": "Resp slide 161",
-           "n": 16
-          },
-          {
-           "text": "c. The bottle is placed too low ✗: position below the chest is correct.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Normal early after insertion ✗: tidaling is expected while the space is open.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
           }
          ]
         }
@@ -2982,40 +2302,6 @@
            "ref": "",
            "basis": "practice",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Why is a full course of penicillin important for streptococcal tonsillitis?",
-           "ref": "Resp slide 19",
-           "n": 12
-          },
-          {
-           "text": "a. To prevent the common cold ✗: colds are viral.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. To prevent rheumatic fever and heart valve damage ✓: untreated strep can trigger rheumatic fever.",
-           "ref": "Resp slide 19",
-           "n": 14
-          },
-          {
-           "text": "c. Because the infection is viral ✗: antibiotics do nothing against viruses.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. To prevent asthma ✗: unrelated.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -3130,40 +2416,6 @@
            "n": 14
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A pneumonia patient has RR 34/min, BP 85/50 and new confusion. What is the best decision?",
-           "ref": "Resp slide 58",
-           "n": 15
-          },
-          {
-           "text": "a. Treat at home with oral amoxicillin ✗: these are markers of severe pneumonia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "b. Admit as severe pneumonia for IV antibiotics and oxygen ✓: RR over 30, hypotension and confusion mean severe disease.",
-           "ref": "Resp slide 58",
-           "n": 17
-          },
-          {
-           "text": "c. Give cough syrup and review in a week ✗: dangerous delay.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Start TB treatment immediately ✗: acute picture fits bacterial pneumonia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          }
-         ]
         }
        ],
        "links": [],
@@ -3242,40 +2494,6 @@
            "text": "High-protein, high-calorie diet; plenty of fluids.",
            "ref": "Resp slide 45, 72",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "When is the best time to do postural drainage?",
-           "ref": "Resp slide 157",
-           "n": 11
-          },
-          {
-           "text": "a. Right after meals ✗: causes vomiting and aspiration.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Before meals and at bedtime ✓: empty stomach, and clears secretions before sleep.",
-           "ref": "Resp slide 157",
-           "n": 13
-          },
-          {
-           "text": "c. Only at night ✗: usually needed 2–4 times daily.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Only when fever is high ✗: it is part of daily routine care.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -3380,40 +2598,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A COPD patient receiving oxygen at 6 L/min by mask becomes drowsy and his breathing slows. What should the nurse do?",
-           "ref": "Resp slide 78",
-           "n": 13
-          },
-          {
-           "text": "a. Increase oxygen to 10 L/min ✗: more oxygen worsens CO2 retention.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Reduce to low-flow controlled oxygen and notify the doctor ✓: high oxygen removed his drive to breathe; target 88–92%.",
-           "ref": "Resp slide 78",
-           "n": 15
-          },
-          {
-           "text": "c. Give a sedative so he can rest ✗: sedatives further depress breathing.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Lay him flat ✗: worsens breathing.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [],
@@ -3472,40 +2656,6 @@
            "text": "Clear secretions, deep breathing, oxygen, pain relief, emotional support.",
            "ref": "Resp slide 132",
            "n": 6
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which is the most important way to prevent lung cancer?",
-           "ref": "Resp slide 130",
-           "n": 7
-          },
-          {
-           "text": "a. Avoid cold weather ✗: not a cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 8
-          },
-          {
-           "text": "b. Stop or never start smoking ✓: smoking is the leading cause.",
-           "ref": "Resp slide 130",
-           "n": 9
-          },
-          {
-           "text": "c. Take antibiotics yearly ✗: no preventive role.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "d. Drink more milk ✗: no effect.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
           }
          ]
         }
@@ -3583,40 +2733,6 @@
            "n": 8
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with pleurisy has sharp pain on breathing. Which position helps most?",
-           "ref": "Resp slide 102",
-           "n": 9
-          },
-          {
-           "text": "a. Lying on the unaffected side ✗: lets the painful side move more.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Lying on the affected side ✓: splints the chest wall and reduces pleural stretching.",
-           "ref": "Resp slide 102",
-           "n": 11
-          },
-          {
-           "text": "c. Flat on the back with no pillow ✗: does not limit painful movement.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Prone position ✗: not used for pleurisy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          }
-         ]
         }
        ],
        "links": [],
@@ -3685,40 +2801,6 @@
            "text": "Prevention: early walking, leg exercises, compression stockings, no leg crossing, anticoagulants for high-risk patients.",
            "ref": "Resp slide 111, 114",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A post-operative patient suddenly develops chest pain, breathlessness, RR 32 and pulse 120. What should the nurse suspect first?",
-           "ref": "Resp slide 109",
-           "n": 9
-          },
-          {
-           "text": "a. Pulmonary embolism ✓: sudden chest pain and dyspnea after surgery is classic.",
-           "ref": "Resp slide 109",
-           "n": 10
-          },
-          {
-           "text": "b. Atelectasis ✗: develops gradually with fever, not sudden.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "c. Asthma ✗: would show wheeze and history.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Anxiety ✗: dangerous to assume without ruling out PE.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -3794,40 +2876,6 @@
            "text": "Hemothorax: chest tube in the 4th–6th intercostal space, mid-axillary line.",
            "ref": "Resp slide 145",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A trauma patient has severe dyspnea, tracheal deviation to the opposite side, distended neck veins and hypotension. What is the immediate intervention?",
-           "ref": "Resp slide 143",
-           "n": 10
-          },
-          {
-           "text": "a. Chest X-ray before any treatment ✗: delay can be fatal; this is a clinical diagnosis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Needle decompression of the affected side ✓: releases trapped air and restores circulation.",
-           "ref": "Resp slide 143",
-           "n": 12
-          },
-          {
-           "text": "c. Give IV fluids only ✗: does not relieve the pressure on the heart.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Lay the patient flat and observe ✗: the patient will deteriorate.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -3934,40 +2982,6 @@
            "text": "Infection control: cough etiquette, mask for patient, open windows; N95 for staff in high-risk areas.",
            "ref": "RespD slide 226",
            "n": 13
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which finding best indicates that a person needs testing for pulmonary TB?",
-           "ref": "RespD slide 187",
-           "n": 14
-          },
-          {
-           "text": "a. Cough for 3 days with runny nose ✗: short cough with cold symptoms is usually viral.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Cough for 2 weeks or more with night sweats and weight loss ✓: classic presumptive TB.",
-           "ref": "RespD slide 187",
-           "n": 16
-          },
-          {
-           "text": "c. Sharp pain after a rib injury ✗: trauma, not TB.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Wheezing after exercise ✗: suggests asthma.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
           }
          ]
         }
@@ -4080,40 +3094,6 @@
            "text": "Good nutrition; avoid alcohol; ventilated home.",
            "ref": "RespD slide 226",
            "n": 15
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient on anti-TB drugs complains of tingling and numbness in the feet. Which drug is responsible and what helps?",
-           "ref": "RespD slide 202",
-           "n": 16
-          },
-          {
-           "text": "a. Rifampicin; stop all drugs ✗: rifampicin causes orange urine, not neuropathy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Isoniazid; give pyridoxine (vitamin B6) ✓: isoniazid depletes B6 and causes peripheral neuropathy.",
-           "ref": "RespD slide 202",
-           "n": 18
-          },
-          {
-           "text": "c. Ethambutol; give vitamin K ✗: ethambutol affects vision.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Pyrazinamide; give iron ✗: pyrazinamide causes joint pain and liver injury.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
           }
          ]
         }
@@ -4260,40 +3240,6 @@
            "n": 18
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient starting ferrous sulfate tablets asks how to take them. What is the best advice?",
-           "ref": "CVS slide 400",
-           "n": 19
-          },
-          {
-           "text": "a. Take with milk to protect the stomach ✗: calcium in milk blocks iron absorption.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "b. Take with orange juice between meals ✓: vitamin C increases iron absorption.",
-           "ref": "CVS slide 400",
-           "n": 21
-          },
-          {
-           "text": "c. Take with tea after meals ✗: tea tannins reduce absorption.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "d. Stop if stools turn black ✗: black stools are an expected harmless effect.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          }
-         ]
         }
        ],
        "links": [],
@@ -4367,40 +3313,6 @@
            "text": "Avoid hot baths if itching; avoid iron supplements.",
            "ref": "CVS slide 409",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with polycythemia vera asks which complication is most dangerous. What is the answer?",
-           "ref": "CVS slide 406",
-           "n": 10
-          },
-          {
-           "text": "a. Iron overload ✗: phlebotomy actually lowers iron.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Thrombosis such as stroke or MI ✓: thick blood clots easily; thrombosis is the main cause of death.",
-           "ref": "CVS slide 406",
-           "n": 12
-          },
-          {
-           "text": "c. Hypoglycemia ✗: not a feature.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Hypotension ✗: blood volume is increased, not decreased.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -4515,40 +3427,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient on chemotherapy has neutrophils of 400/mm³. Which visitor rule is right?",
-           "ref": "CVS slide 459",
-           "n": 14
-          },
-          {
-           "text": "a. Bring fresh flowers to cheer him up ✗: flowers and plants carry bacteria and fungi.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Visitors with a cold may come if they wear a mask ✗: infected visitors should not visit.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "c. Visitors wash hands and people who are sick stay away ✓: protects a patient with very low neutrophils.",
-           "ref": "CVS slide 459",
-           "n": 17
-          },
-          {
-           "text": "d. Visitors can share fresh fruit from home ✗: raw fruit can carry organisms.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [],
@@ -4622,40 +3500,6 @@
            "text": "Myeloma: regular pain relief, plenty of fluids (protect kidneys), move carefully to prevent fractures.",
            "ref": "CVS slide 464",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 68-year-old has back pain, a fracture after a minor fall, high calcium and protein in urine. What is most likely?",
-           "ref": "CVS slide 460, 463",
-           "n": 10
-          },
-          {
-           "text": "a. Iron deficiency anemia ✗: does not cause bone fractures and high calcium.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Multiple myeloma ✓: plasma cell cancer destroys bone and damages kidneys.",
-           "ref": "CVS slide 460, 463",
-           "n": 12
-          },
-          {
-           "text": "c. Hodgkin lymphoma ✗: presents with painless lymph nodes in young adults.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Polycythemia vera ✗: causes thick blood and clots, not bone destruction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -4760,40 +3604,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A boy with hemophilia A has a painful swollen knee after a fall. What is the most appropriate immediate action?",
-           "ref": "CVS slide 487",
-           "n": 13
-          },
-          {
-           "text": "a. Apply heat and encourage walking ✗: heat increases bleeding; movement worsens it.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Give aspirin for pain ✗: aspirin impairs platelets and increases bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "c. Rest, ice, elevation and give factor VIII ✓: stops joint bleeding and replaces the missing factor.",
-           "ref": "CVS slide 487",
-           "n": 16
-          },
-          {
-           "text": "d. Aspirate the joint immediately ✗: not the first step and risks more bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [],
@@ -4862,40 +3672,6 @@
            "text": "Monitor for organ damage: urine output, breathing, consciousness.",
            "ref": "CVS slide 492, 493",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient with severe sepsis develops oozing from IV sites, petechiae, low platelets and prolonged PT. What is most likely?",
-           "ref": "CVS slide 491, 501",
-           "n": 9
-          },
-          {
-           "text": "a. Hemophilia A ✗: inherited, starts in childhood, platelets normal.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. DIC ✓: sepsis triggers widespread clotting that consumes platelets and factors.",
-           "ref": "CVS slide 491, 501",
-           "n": 11
-          },
-          {
-           "text": "c. Iron deficiency anemia ✗: does not cause bleeding with prolonged PT.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Polycythemia vera ✗: causes clots, high Hct, not consumption bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -5014,40 +3790,6 @@
            "text": "Transfusion usually considered when Hgb is below 7 g/dl in stable patients; below 6 strongly recommended.",
            "ref": "CVS slide 519",
            "n": 15
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "During a blood transfusion the patient develops chills, back pain and hypotension. What is the nurse's first action?",
-           "ref": "CVS slide 526",
-           "n": 16
-          },
-          {
-           "text": "a. Slow the transfusion rate ✗: any blood still entering worsens hemolysis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "b. Stop the transfusion and keep the line open with normal saline ✓: stops the reaction and keeps IV access for treatment.",
-           "ref": "CVS slide 526",
-           "n": 18
-          },
-          {
-           "text": "c. Give paracetamol and continue ✗: masks a dangerous hemolytic reaction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "d. Flush the line with dextrose 5% ✗: dextrose damages red cells; only saline is used.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
           }
          ]
         }
@@ -5193,40 +3935,6 @@
            "n": 18
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 30-year-old man (60 kg) has fever and headache; RDT shows P. vivax. He has no danger signs and is not anemic. What is the correct treatment?",
-           "ref": "Mal p. 48, 49",
-           "n": 19
-          },
-          {
-           "text": "a. AL for 3 days only ✗: AL is for falciparum; vivax needs chloroquine and radical cure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          },
-          {
-           "text": "b. Chloroquine for 3 days + primaquine for 14 days ✓: chloroquine clears blood forms; primaquine kills liver forms to prevent relapse.",
-           "ref": "Mal p. 48, 49",
-           "n": 21
-          },
-          {
-           "text": "c. IV artesunate ✗: reserved for severe malaria.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          },
-          {
-           "text": "d. Primaquine single dose only ✗: single dose is for falciparum transmission; vivax needs 14 days.",
-           "ref": "",
-           "basis": "practice",
-           "n": 23
-          }
-         ]
         }
        ],
        "links": [],
@@ -5354,40 +4062,6 @@
            "n": 17
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A child with falciparum malaria becomes unconscious. What should be checked immediately along with ABC?",
-           "ref": "Mal p. 103, 121",
-           "n": 18
-          },
-          {
-           "text": "a. Serum potassium ✗: not the most urgent reversible cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "b. Blood glucose ✓: hypoglycemia is common in severe malaria and quickly reversible.",
-           "ref": "Mal p. 103, 121",
-           "n": 20
-          },
-          {
-           "text": "c. Liver enzymes ✗: not urgent at this moment.",
-           "ref": "",
-           "basis": "practice",
-           "n": 21
-          },
-          {
-           "text": "d. Stool exam ✗: not relevant to the emergency.",
-           "ref": "",
-           "basis": "practice",
-           "n": 22
-          }
-         ]
         }
        ],
        "links": [],
@@ -5477,40 +4151,6 @@
            "text": "Intermittent preventive treatment in pregnancy (IPTp) is NOT used in Ethiopia.",
            "ref": "Mal p. 143",
            "n": 11
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A pregnant woman in her first trimester has uncomplicated P. falciparum malaria. Which treatment is recommended in Ethiopia?",
-           "ref": "Mal p. 142",
-           "n": 12
-          },
-          {
-           "text": "a. Artemether-lumefantrine ✓: recommended in all trimesters for uncomplicated falciparum.",
-           "ref": "Mal p. 142",
-           "n": 13
-          },
-          {
-           "text": "b. AL plus primaquine ✗: primaquine is contraindicated in pregnancy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "c. No treatment until second trimester ✗: untreated malaria endangers mother and fetus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. IV artesunate ✗: reserved for severe malaria.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
           }
          ]
         }
@@ -5638,40 +4278,6 @@
            "n": 14
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient's CSF is cloudy with 3,000 WBC (mostly neutrophils), protein 300 mg/dl and glucose 15 mg/dl. What is the most likely diagnosis?",
-           "ref": "Men slide 14",
-           "n": 15
-          },
-          {
-           "text": "a. Viral meningitis ✗: would show lymphocytes and normal glucose.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "b. Bacterial meningitis ✓: neutrophils, high protein and low glucose.",
-           "ref": "Men slide 14",
-           "n": 17
-          },
-          {
-           "text": "c. Normal CSF ✗: normal WBC is under 5.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Tension headache ✗: CSF would be normal.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          }
-         ]
         }
        ],
        "links": [],
@@ -5771,40 +4377,6 @@
            "text": "Duration: meningococcus and H. influenzae 7 days; pneumococcus 10–14; group B strep 14–21; Listeria 21+.",
            "ref": "Men slide 26",
            "n": 13
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "When should dexamethasone be given in suspected bacterial meningitis?",
-           "ref": "Men slide 22",
-           "n": 14
-          },
-          {
-           "text": "a. One week after antibiotics ✗: too late to prevent inflammation damage.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Shortly before or with the first antibiotic dose ✓: blocks the inflammatory burst when bacteria are killed.",
-           "ref": "Men slide 22",
-           "n": 16
-          },
-          {
-           "text": "c. Only if the patient becomes deaf ✗: it is given to prevent deafness, not treat it.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Never ✗: it reduces hearing loss and neurologic sequelae.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
           }
          ]
         }
@@ -5916,40 +4488,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient in an asthma attack had loud wheezing; now the wheeze is gone, he is drowsy and his lips are blue. What does this mean?",
-           "ref": "Asthma slide 12",
-           "n": 13
-          },
-          {
-           "text": "a. The attack is resolving ✗: silent chest with cyanosis is a sign of severe obstruction.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Life-threatening asthma: call for help and treat urgently ✓: little air movement, exhaustion and hypoxia.",
-           "ref": "Asthma slide 12",
-           "n": 15
-          },
-          {
-           "text": "c. He fell asleep after treatment ✗: drowsiness here reflects hypoxia/CO2 retention.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Anxiety attack ✗: cyanosis and silent chest are not anxiety.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [],
@@ -6035,40 +4573,6 @@
            "text": "Reversibility: FEV1 improves 12% (200 ml) 15 min after salbutamol → asthma.",
            "ref": "Asthma slide 13",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A patient using a beclomethasone inhaler develops white patches in the mouth. What teaching prevents this?",
-           "ref": "Asthma slide 22",
-           "n": 11
-          },
-          {
-           "text": "a. Stop the inhaler ✗: controller therapy should continue.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Rinse the mouth with water after each use ✓: removes steroid residue that causes oral thrush.",
-           "ref": "Asthma slide 22",
-           "n": 13
-          },
-          {
-           "text": "c. Use it only during attacks ✗: it is a daily controller, not a reliever.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Take it with milk ✗: has no effect on thrush.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -6183,40 +4687,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man's arm caught fire. After the flames are out, what is the best first aid?",
-           "ref": "Burns slide 27",
-           "n": 14
-          },
-          {
-           "text": "a. Apply ice directly ✗: ice worsens tissue damage and causes hypothermia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Cool with running water for at least 20 minutes ✓: stops ongoing heat damage and reduces pain.",
-           "ref": "Burns slide 27",
-           "n": 16
-          },
-          {
-           "text": "c. Apply butter to the burn ✗: traps heat and introduces infection.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Burst the blisters to release fluid ✗: blisters protect against infection.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [],
@@ -6323,40 +4793,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 60 kg woman has 30% TBSA burns. Using Parkland, how much fluid should she get in the first 8 hours?",
-           "ref": "Burns slide 26",
-           "n": 13
-          },
-          {
-           "text": "a. 1,800 ml ✗: that is 1 ml × kg × %; Parkland uses 4 ml.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. 3,600 ml ✓: total 4 × 60 × 30 = 7,200 ml; half (3,600) in the first 8 hours.",
-           "ref": "Burns slide 26",
-           "n": 15
-          },
-          {
-           "text": "c. 7,200 ml ✗: that is the full 24-hour total.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. 14,400 ml ✗: double the correct 24-hour total.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [],
@@ -6442,46 +4878,1330 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Several people develop vomiting and cramps 2 hours after eating cream cakes at a party. What is the most likely cause?",
-           "ref": "Food slide 4",
-           "n": 11
-          },
-          {
-           "text": "a. Salmonella ✗: incubation is 1–3 days, not 2 hours.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Staphylococcus aureus toxin ✓: preformed toxin acts within 1–6 hours.",
-           "ref": "Food slide 4",
-           "n": 13
-          },
-          {
-           "text": "c. Clostridium botulinum ✗: causes paralysis, not vomiting within hours.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Hepatitis A ✗: incubation about 4 weeks.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
        "flags": []
       }
      ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "ms-angina-q1",
+   "unit": "ms-cvs",
+   "note": "ms-angina",
+   "stem": "A patient with known angina has chest pain at home. He took one nitroglycerin tablet 5 minutes ago and the pain continues. What should he do?",
+   "options": [
+    {
+     "text": "Wait 30 minutes before another tablet",
+     "correct": false,
+     "why": "too long; the next dose is due after 5 minutes."
+    },
+    {
+     "text": "Take a second tablet and call for emergency help if pain persists",
+     "correct": true,
+     "why": "repeat every 5 minutes up to 3; persistent pain may be MI."
+    },
+    {
+     "text": "Take aspirin and go to sleep",
+     "correct": false,
+     "why": "unrelieved pain needs urgent assessment, not rest at home."
+    },
+    {
+     "text": "Take three tablets at once",
+     "correct": false,
+     "why": "dangerous drop in BP; doses are spaced 5 minutes apart."
+    }
+   ]
+  },
+  {
+   "id": "ms-mi-q1",
+   "unit": "ms-cvs",
+   "note": "ms-mi",
+   "stem": "A 60-year-old with chest pain for 1 hour has ST elevation on ECG. Which nursing action comes first?",
+   "options": [
+    {
+     "text": "Teach about a low-fat diet",
+     "correct": false,
+     "why": "teaching waits until the patient is stable."
+    },
+    {
+     "text": "Give aspirin, oxygen if hypoxic, and place on a cardiac monitor",
+     "correct": true,
+     "why": "immediate MI care limits damage and detects arrhythmia."
+    },
+    {
+     "text": "Send the patient for a walk to test exercise tolerance",
+     "correct": false,
+     "why": "activity increases oxygen demand and worsens infarction."
+    },
+    {
+     "text": "Give an IM analgesic injection",
+     "correct": false,
+     "why": "IM injections are avoided in MI; morphine is given IV."
+    }
+   ]
+  },
+  {
+   "id": "ms-hf-q1",
+   "unit": "ms-cvs",
+   "note": "ms-hf",
+   "stem": "A patient with heart failure on furosemide and digoxin complains of nausea, poor appetite and seeing yellow halos. Pulse is 52/min. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Give the next digoxin dose",
+     "correct": false,
+     "why": "these are digoxin toxicity signs; giving more is dangerous."
+    },
+    {
+     "text": "Hold digoxin and report; check potassium and digoxin level",
+     "correct": true,
+     "why": "low K from furosemide makes digoxin toxicity more likely."
+    },
+    {
+     "text": "Give extra furosemide",
+     "correct": false,
+     "why": "more diuretic lowers potassium further."
+    },
+    {
+     "text": "Encourage a high-salt diet",
+     "correct": false,
+     "why": "salt worsens fluid retention in heart failure."
+    }
+   ]
+  },
+  {
+   "id": "ms-pulm-edema-q1",
+   "unit": "ms-cvs",
+   "note": "ms-pulm-edema",
+   "stem": "A patient receiving IV fluids becomes acutely breathless with crackles and pink frothy sputum. What is the first action?",
+   "options": [
+    {
+     "text": "Increase the IV rate",
+     "correct": false,
+     "why": "more fluid worsens the overload."
+    },
+    {
+     "text": "Stop the infusion, sit the patient upright and give oxygen",
+     "correct": true,
+     "why": "removes the cause and eases breathing immediately."
+    },
+    {
+     "text": "Place the patient flat with legs raised",
+     "correct": false,
+     "why": "increases venous return and worsens lung congestion."
+    },
+    {
+     "text": "Give a sedative and observe",
+     "correct": false,
+     "why": "delays urgent treatment."
+    }
+   ]
+  },
+  {
+   "id": "ms-cardiac-arrest-q1",
+   "unit": "ms-cvs",
+   "note": "ms-cardiac-arrest",
+   "stem": "A nurse finds an adult patient unresponsive, not breathing, with no carotid pulse. What should she do first after calling for help?",
+   "options": [
+    {
+     "text": "Take the blood pressure",
+     "correct": false,
+     "why": "wastes time; absent pulse is enough to act."
+    },
+    {
+     "text": "Start chest compressions at 100–120/min",
+     "correct": true,
+     "why": "compressions first keep blood flowing to the brain."
+    },
+    {
+     "text": "Give atropine IV",
+     "correct": false,
+     "why": "not a first step and not used for arrest anymore."
+    },
+    {
+     "text": "Look for the cause in the chart",
+     "correct": false,
+     "why": "causes are searched during CPR, not before it."
+    }
+   ]
+  },
+  {
+   "id": "ms-arrhythmias-q1",
+   "unit": "ms-cvs",
+   "note": "ms-arrhythmias",
+   "stem": "A monitor shows ventricular fibrillation. The patient is unresponsive with no pulse. What is the priority?",
+   "options": [
+    {
+     "text": "Give atropine",
+     "correct": false,
+     "why": "used for symptomatic bradycardia, not VF."
+    },
+    {
+     "text": "Defibrillate and start CPR",
+     "correct": true,
+     "why": "VF is a shockable rhythm; shock as soon as possible."
+    },
+    {
+     "text": "Record a 12-lead ECG",
+     "correct": false,
+     "why": "wastes critical time."
+    },
+    {
+     "text": "Check the blood pressure",
+     "correct": false,
+     "why": "no pulse means no measurable BP; act at once."
+    }
+   ]
+  },
+  {
+   "id": "ms-cor-pulmonale-q1",
+   "unit": "ms-cvs",
+   "note": "ms-cor-pulmonale",
+   "stem": "A COPD patient has leg edema, raised JVP and hematocrit 57%. Which condition best explains this?",
+   "options": [
+    {
+     "text": "Left-sided heart failure from MI",
+     "correct": false,
+     "why": "would show mainly lung congestion, not a COPD picture."
+    },
+    {
+     "text": "Cor pulmonale",
+     "correct": true,
+     "why": "right heart failure from chronic lung disease; hypoxia raises hematocrit."
+    },
+    {
+     "text": "Iron deficiency anemia",
+     "correct": false,
+     "why": "anemia lowers hematocrit."
+    },
+    {
+     "text": "Cardiac tamponade",
+     "correct": false,
+     "why": "sudden, with low BP and muffled heart sounds."
+    }
+   ]
+  },
+  {
+   "id": "ms-valves-q1",
+   "unit": "ms-cvs",
+   "note": "ms-valves",
+   "stem": "A young woman with rheumatic heart disease has palpitations, an irregularly irregular pulse and a diastolic rumble at the apex. Which complication should the nurse watch for most?",
+   "options": [
+    {
+     "text": "Hypoglycemia",
+     "correct": false,
+     "why": "not related to mitral stenosis."
+    },
+    {
+     "text": "Stroke from a clot",
+     "correct": true,
+     "why": "AF with mitral stenosis forms clots in the left atrium that travel to the brain."
+    },
+    {
+     "text": "Hyperkalemia",
+     "correct": false,
+     "why": "not a feature of valve disease."
+    },
+    {
+     "text": "Hypothyroidism",
+     "correct": false,
+     "why": "unrelated."
+    }
+   ]
+  },
+  {
+   "id": "ms-rhd-ie-q1",
+   "unit": "ms-cvs",
+   "note": "ms-rhd-ie",
+   "stem": "A patient with RHD has fever for 2 weeks, a changed murmur and splinter hemorrhages. What should the nurse do before the first antibiotic dose?",
+   "options": [
+    {
+     "text": "Give paracetamol and wait",
+     "correct": false,
+     "why": "delays diagnosis and treatment."
+    },
+    {
+     "text": "Draw blood cultures",
+     "correct": true,
+     "why": "cultures before antibiotics identify the organism."
+    },
+    {
+     "text": "Start oral antibiotics at home",
+     "correct": false,
+     "why": "endocarditis needs IV antibiotics."
+    },
+    {
+     "text": "Schedule dental extraction",
+     "correct": false,
+     "why": "not before infection is controlled."
+    }
+   ]
+  },
+  {
+   "id": "ms-pericarditis-q1",
+   "unit": "ms-cvs",
+   "note": "ms-pericarditis",
+   "stem": "After chest trauma a patient has BP 80/60, distended neck veins and very faint heart sounds. What is the most likely problem?",
+   "options": [
+    {
+     "text": "Hypovolemic shock",
+     "correct": false,
+     "why": "neck veins would be flat, not distended."
+    },
+    {
+     "text": "Cardiac tamponade",
+     "correct": true,
+     "why": "Beck's triad: low BP, raised JVP, muffled heart sounds."
+    },
+    {
+     "text": "Left heart failure",
+     "correct": false,
+     "why": "would show lung crackles, not muffled sounds."
+    },
+    {
+     "text": "Pneumonia",
+     "correct": false,
+     "why": "fever and cough, not this triad."
+    }
+   ]
+  },
+  {
+   "id": "ms-cardiomyopathy-q1",
+   "unit": "ms-cvs",
+   "note": "ms-cardiomyopathy",
+   "stem": "A young athlete with hypertrophic cardiomyopathy asks about returning to football. What should the nurse teach?",
+   "options": [
+    {
+     "text": "Start intense training to strengthen the heart",
+     "correct": false,
+     "why": "strenuous exertion can trigger sudden death."
+    },
+    {
+     "text": "Avoid strenuous competitive sports",
+     "correct": true,
+     "why": "exertion is the main trigger of sudden death in HCM."
+    },
+    {
+     "text": "Take digoxin before games",
+     "correct": false,
+     "why": "digoxin can worsen outflow obstruction."
+    },
+    {
+     "text": "Limit water intake during exercise",
+     "correct": false,
+     "why": "dehydration worsens obstruction."
+    }
+   ]
+  },
+  {
+   "id": "ms-htn-q1",
+   "unit": "ms-cvs",
+   "note": "ms-htn",
+   "stem": "A patient newly diagnosed with hypertension says he will stop his tablets when his headache goes away. What should the nurse teach?",
+   "options": [
+    {
+     "text": "Stopping is fine once symptoms go",
+     "correct": false,
+     "why": "hypertension is usually silent; symptoms do not show BP control."
+    },
+    {
+     "text": "Continue the drug daily even when feeling well; stopping suddenly can cause a crisis",
+     "correct": true,
+     "why": "lifelong control prevents stroke, MI and kidney damage."
+    },
+    {
+     "text": "Take the tablet only when BP is very high",
+     "correct": false,
+     "why": "intermittent use leaves BP uncontrolled."
+    },
+    {
+     "text": "Double the dose when headache occurs",
+     "correct": false,
+     "why": "unsafe; dose changes are made by the prescriber."
+    }
+   ]
+  },
+  {
+   "id": "ms-htn-crisis-q1",
+   "unit": "ms-cvs",
+   "note": "ms-htn-crisis",
+   "stem": "A patient has BP 230/130 with confusion and chest pain. What is the goal of initial treatment?",
+   "options": [
+    {
+     "text": "Bring BP to 120/80 within minutes",
+     "correct": false,
+     "why": "too fast a drop reduces brain and heart perfusion."
+    },
+    {
+     "text": "Lower BP gradually, about 25% in the first hour, with IV drugs",
+     "correct": true,
+     "why": "controlled reduction protects organs."
+    },
+    {
+     "text": "Give oral drugs and send home",
+     "correct": false,
+     "why": "organ damage means emergency IV treatment."
+    },
+    {
+     "text": "Wait for BP to settle on its own",
+     "correct": false,
+     "why": "emergency with organ damage needs immediate treatment."
+    }
+   ]
+  },
+  {
+   "id": "ms-shock-q1",
+   "unit": "ms-cvs",
+   "note": "ms-shock",
+   "stem": "A trauma patient is anxious and thirsty, pulse 118/min, BP 112/72, urine 20 ml in the last hour. What is the best interpretation?",
+   "options": [
+    {
+     "text": "Normal stress response, no action needed",
+     "correct": false,
+     "why": "fast pulse and low urine show compensated shock."
+    },
+    {
+     "text": "Early (compensated) hypovolemic shock",
+     "correct": true,
+     "why": "BP holds up by vasoconstriction while perfusion falls."
+    },
+    {
+     "text": "Neurogenic shock",
+     "correct": false,
+     "why": "would show slow pulse and warm skin."
+    },
+    {
+     "text": "Cardiogenic shock",
+     "correct": false,
+     "why": "trauma blood loss is the clear cause; no pump failure signs."
+    }
+   ]
+  },
+  {
+   "id": "ms-hemorrhage-classes-q1",
+   "unit": "ms-cvs",
+   "note": "ms-hemorrhage-classes",
+   "stem": "A 70 kg adult injured in an accident is confused, pulse 125/min, BP 85/55, urine 10 ml/hour. Which class of hemorrhage is this?",
+   "options": [
+    {
+     "text": "Class I",
+     "correct": false,
+     "why": "pulse would be under 100 with normal BP."
+    },
+    {
+     "text": "Class II",
+     "correct": false,
+     "why": "BP is still normal in class II."
+    },
+    {
+     "text": "Class III",
+     "correct": true,
+     "why": "confusion, pulse over 120, falling BP, urine 5–15 ml/h: 30–40% loss."
+    },
+    {
+     "text": "No hemorrhage",
+     "correct": false,
+     "why": "the signs clearly show major blood loss."
+    }
+   ]
+  },
+  {
+   "id": "ms-dvt-q1",
+   "unit": "ms-cvs",
+   "note": "ms-dvt",
+   "stem": "A post-operative patient has a swollen, tender left calf. Which nursing action is contraindicated?",
+   "options": [
+    {
+     "text": "Elevating the leg",
+     "correct": false,
+     "why": "reduces swelling; this is correct care."
+    },
+    {
+     "text": "Massaging the calf",
+     "correct": true,
+     "why": "can dislodge the clot and cause pulmonary embolism."
+    },
+    {
+     "text": "Giving ordered heparin",
+     "correct": false,
+     "why": "standard treatment for DVT."
+    },
+    {
+     "text": "Monitoring for chest pain and dyspnea",
+     "correct": false,
+     "why": "detects pulmonary embolism early."
+    }
+   ]
+  },
+  {
+   "id": "ms-aneurysm-varicose-q1",
+   "unit": "ms-cvs",
+   "note": "ms-aneurysm-varicose",
+   "stem": "A patient with a known abdominal aortic aneurysm suddenly has severe back pain, BP 80/50 and pulse 130. What is happening?",
+   "options": [
+    {
+     "text": "Muscle strain",
+     "correct": false,
+     "why": "would not cause shock."
+    },
+    {
+     "text": "Aneurysm rupture",
+     "correct": true,
+     "why": "sudden pain with shock means bleeding from the aorta."
+    },
+    {
+     "text": "Kidney stone",
+     "correct": false,
+     "why": "severe pain but not usually with shock."
+    },
+    {
+     "text": "Varicose vein bleeding",
+     "correct": false,
+     "why": "superficial and visible, not this picture."
+    }
+   ]
+  },
+  {
+   "id": "ms-congenital-q1",
+   "unit": "ms-cvs",
+   "note": "ms-congenital",
+   "stem": "A child with tetralogy of Fallot becomes deeply cyanotic and breathless while crying. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Lay the child flat on the back",
+     "correct": false,
+     "why": "does not reduce the right-to-left shunt."
+    },
+    {
+     "text": "Place the child in knee-chest position",
+     "correct": true,
+     "why": "raises systemic resistance and sends more blood to the lungs."
+    },
+    {
+     "text": "Give IV fluids rapidly",
+     "correct": false,
+     "why": "not the first step."
+    },
+    {
+     "text": "Encourage crying to expand the lungs",
+     "correct": false,
+     "why": "crying worsens the spell."
+    }
+   ]
+  },
+  {
+   "id": "ms-resp-assessment-q1",
+   "unit": "ms-resp",
+   "note": "ms-resp-assessment",
+   "stem": "After a bronchoscopy, a patient wants to drink. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Give water immediately",
+     "correct": false,
+     "why": "the throat is numb; he may aspirate."
+    },
+    {
+     "text": "Check that the gag and cough reflexes have returned",
+     "correct": true,
+     "why": "oral intake is safe only after reflexes return."
+    },
+    {
+     "text": "Give a full meal to prevent hypoglycemia",
+     "correct": false,
+     "why": "aspiration risk remains until reflexes return."
+    },
+    {
+     "text": "Lay him flat on his back",
+     "correct": false,
+     "why": "increases aspiration risk."
+    }
+   ]
+  },
+  {
+   "id": "ms-oxygen-chest-drain-q1",
+   "unit": "ms-resp",
+   "note": "ms-oxygen-chest-drain",
+   "stem": "The water level in a chest drain no longer rises and falls with breathing. What is the most likely reason?",
+   "options": [
+    {
+     "text": "The system is broken and must be replaced at once",
+     "correct": false,
+     "why": "first check simpler causes."
+    },
+    {
+     "text": "The lung has re-expanded or the tube is kinked/blocked",
+     "correct": true,
+     "why": "tidaling stops when the lung is expanded or the tube is obstructed."
+    },
+    {
+     "text": "The bottle is placed too low",
+     "correct": false,
+     "why": "position below the chest is correct."
+    },
+    {
+     "text": "Normal early after insertion",
+     "correct": false,
+     "why": "tidaling is expected while the space is open."
+    }
+   ]
+  },
+  {
+   "id": "ms-uri-q1",
+   "unit": "ms-resp",
+   "note": "ms-uri",
+   "stem": "Why is a full course of penicillin important for streptococcal tonsillitis?",
+   "options": [
+    {
+     "text": "To prevent the common cold",
+     "correct": false,
+     "why": "colds are viral."
+    },
+    {
+     "text": "To prevent rheumatic fever and heart valve damage",
+     "correct": true,
+     "why": "untreated strep can trigger rheumatic fever."
+    },
+    {
+     "text": "Because the infection is viral",
+     "correct": false,
+     "why": "antibiotics do nothing against viruses."
+    },
+    {
+     "text": "To prevent asthma",
+     "correct": false,
+     "why": "unrelated."
+    }
+   ]
+  },
+  {
+   "id": "ms-pneumonia-q1",
+   "unit": "ms-resp",
+   "note": "ms-pneumonia",
+   "stem": "A pneumonia patient has RR 34/min, BP 85/50 and new confusion. What is the best decision?",
+   "options": [
+    {
+     "text": "Treat at home with oral amoxicillin",
+     "correct": false,
+     "why": "these are markers of severe pneumonia."
+    },
+    {
+     "text": "Admit as severe pneumonia for IV antibiotics and oxygen",
+     "correct": true,
+     "why": "RR over 30, hypotension and confusion mean severe disease."
+    },
+    {
+     "text": "Give cough syrup and review in a week",
+     "correct": false,
+     "why": "dangerous delay."
+    },
+    {
+     "text": "Start TB treatment immediately",
+     "correct": false,
+     "why": "acute picture fits bacterial pneumonia."
+    }
+   ]
+  },
+  {
+   "id": "ms-atelectasis-abscess-q1",
+   "unit": "ms-resp",
+   "note": "ms-atelectasis-abscess",
+   "stem": "When is the best time to do postural drainage?",
+   "options": [
+    {
+     "text": "Right after meals",
+     "correct": false,
+     "why": "causes vomiting and aspiration."
+    },
+    {
+     "text": "Before meals and at bedtime",
+     "correct": true,
+     "why": "empty stomach, and clears secretions before sleep."
+    },
+    {
+     "text": "Only at night",
+     "correct": false,
+     "why": "usually needed 2–4 times daily."
+    },
+    {
+     "text": "Only when fever is high",
+     "correct": false,
+     "why": "it is part of daily routine care."
+    }
+   ]
+  },
+  {
+   "id": "ms-copd-q1",
+   "unit": "ms-resp",
+   "note": "ms-copd",
+   "stem": "A COPD patient receiving oxygen at 6 L/min by mask becomes drowsy and his breathing slows. What should the nurse do?",
+   "options": [
+    {
+     "text": "Increase oxygen to 10 L/min",
+     "correct": false,
+     "why": "more oxygen worsens CO2 retention."
+    },
+    {
+     "text": "Reduce to low-flow controlled oxygen and notify the doctor",
+     "correct": true,
+     "why": "high oxygen removed his drive to breathe; target 88–92%."
+    },
+    {
+     "text": "Give a sedative so he can rest",
+     "correct": false,
+     "why": "sedatives further depress breathing."
+    },
+    {
+     "text": "Lay him flat",
+     "correct": false,
+     "why": "worsens breathing."
+    }
+   ]
+  },
+  {
+   "id": "ms-lung-cancer-q1",
+   "unit": "ms-resp",
+   "note": "ms-lung-cancer",
+   "stem": "Which is the most important way to prevent lung cancer?",
+   "options": [
+    {
+     "text": "Avoid cold weather",
+     "correct": false,
+     "why": "not a cause."
+    },
+    {
+     "text": "Stop or never start smoking",
+     "correct": true,
+     "why": "smoking is the leading cause."
+    },
+    {
+     "text": "Take antibiotics yearly",
+     "correct": false,
+     "why": "no preventive role."
+    },
+    {
+     "text": "Drink more milk",
+     "correct": false,
+     "why": "no effect."
+    }
+   ]
+  },
+  {
+   "id": "ms-pleural-q1",
+   "unit": "ms-resp",
+   "note": "ms-pleural",
+   "stem": "A patient with pleurisy has sharp pain on breathing. Which position helps most?",
+   "options": [
+    {
+     "text": "Lying on the unaffected side",
+     "correct": false,
+     "why": "lets the painful side move more."
+    },
+    {
+     "text": "Lying on the affected side",
+     "correct": true,
+     "why": "splints the chest wall and reduces pleural stretching."
+    },
+    {
+     "text": "Flat on the back with no pillow",
+     "correct": false,
+     "why": "does not limit painful movement."
+    },
+    {
+     "text": "Prone position",
+     "correct": false,
+     "why": "not used for pleurisy."
+    }
+   ]
+  },
+  {
+   "id": "ms-pulm-embolism-q1",
+   "unit": "ms-resp",
+   "note": "ms-pulm-embolism",
+   "stem": "A post-operative patient suddenly develops chest pain, breathlessness, RR 32 and pulse 120. What should the nurse suspect first?",
+   "options": [
+    {
+     "text": "Pulmonary embolism",
+     "correct": true,
+     "why": "sudden chest pain and dyspnea after surgery is classic."
+    },
+    {
+     "text": "Atelectasis",
+     "correct": false,
+     "why": "develops gradually with fever, not sudden."
+    },
+    {
+     "text": "Asthma",
+     "correct": false,
+     "why": "would show wheeze and history."
+    },
+    {
+     "text": "Anxiety",
+     "correct": false,
+     "why": "dangerous to assume without ruling out PE."
+    }
+   ]
+  },
+  {
+   "id": "ms-chest-trauma-q1",
+   "unit": "ms-resp",
+   "note": "ms-chest-trauma",
+   "stem": "A trauma patient has severe dyspnea, tracheal deviation to the opposite side, distended neck veins and hypotension. What is the immediate intervention?",
+   "options": [
+    {
+     "text": "Chest X-ray before any treatment",
+     "correct": false,
+     "why": "delay can be fatal; this is a clinical diagnosis."
+    },
+    {
+     "text": "Needle decompression of the affected side",
+     "correct": true,
+     "why": "releases trapped air and restores circulation."
+    },
+    {
+     "text": "Give IV fluids only",
+     "correct": false,
+     "why": "does not relieve the pressure on the heart."
+    },
+    {
+     "text": "Lay the patient flat and observe",
+     "correct": false,
+     "why": "the patient will deteriorate."
+    }
+   ]
+  },
+  {
+   "id": "ms-tb-diagnosis-q1",
+   "unit": "ms-resp",
+   "note": "ms-tb-diagnosis",
+   "stem": "Which finding best indicates that a person needs testing for pulmonary TB?",
+   "options": [
+    {
+     "text": "Cough for 3 days with runny nose",
+     "correct": false,
+     "why": "short cough with cold symptoms is usually viral."
+    },
+    {
+     "text": "Cough for 2 weeks or more with night sweats and weight loss",
+     "correct": true,
+     "why": "classic presumptive TB."
+    },
+    {
+     "text": "Sharp pain after a rib injury",
+     "correct": false,
+     "why": "trauma, not TB."
+    },
+    {
+     "text": "Wheezing after exercise",
+     "correct": false,
+     "why": "suggests asthma."
+    }
+   ]
+  },
+  {
+   "id": "ms-tb-treatment-q1",
+   "unit": "ms-resp",
+   "note": "ms-tb-treatment",
+   "stem": "A patient on anti-TB drugs complains of tingling and numbness in the feet. Which drug is responsible and what helps?",
+   "options": [
+    {
+     "text": "Rifampicin; stop all drugs",
+     "correct": false,
+     "why": "rifampicin causes orange urine, not neuropathy."
+    },
+    {
+     "text": "Isoniazid; give pyridoxine (vitamin B6)",
+     "correct": true,
+     "why": "isoniazid depletes B6 and causes peripheral neuropathy."
+    },
+    {
+     "text": "Ethambutol; give vitamin K",
+     "correct": false,
+     "why": "ethambutol affects vision."
+    },
+    {
+     "text": "Pyrazinamide; give iron",
+     "correct": false,
+     "why": "pyrazinamide causes joint pain and liver injury."
+    }
+   ]
+  },
+  {
+   "id": "ms-anemia-q1",
+   "unit": "ms-heme",
+   "note": "ms-anemia",
+   "stem": "A patient starting ferrous sulfate tablets asks how to take them. What is the best advice?",
+   "options": [
+    {
+     "text": "Take with milk to protect the stomach",
+     "correct": false,
+     "why": "calcium in milk blocks iron absorption."
+    },
+    {
+     "text": "Take with orange juice between meals",
+     "correct": true,
+     "why": "vitamin C increases iron absorption."
+    },
+    {
+     "text": "Take with tea after meals",
+     "correct": false,
+     "why": "tea tannins reduce absorption."
+    },
+    {
+     "text": "Stop if stools turn black",
+     "correct": false,
+     "why": "black stools are an expected harmless effect."
+    }
+   ]
+  },
+  {
+   "id": "ms-polycythemia-q1",
+   "unit": "ms-heme",
+   "note": "ms-polycythemia",
+   "stem": "A patient with polycythemia vera asks which complication is most dangerous. What is the answer?",
+   "options": [
+    {
+     "text": "Iron overload",
+     "correct": false,
+     "why": "phlebotomy actually lowers iron."
+    },
+    {
+     "text": "Thrombosis such as stroke or MI",
+     "correct": true,
+     "why": "thick blood clots easily; thrombosis is the main cause of death."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": false,
+     "why": "not a feature."
+    },
+    {
+     "text": "Hypotension",
+     "correct": false,
+     "why": "blood volume is increased, not decreased."
+    }
+   ]
+  },
+  {
+   "id": "ms-leukemia-neutropenia-q1",
+   "unit": "ms-heme",
+   "note": "ms-leukemia-neutropenia",
+   "stem": "A patient on chemotherapy has neutrophils of 400/mm³. Which visitor rule is right?",
+   "options": [
+    {
+     "text": "Bring fresh flowers to cheer him up",
+     "correct": false,
+     "why": "flowers and plants carry bacteria and fungi."
+    },
+    {
+     "text": "Visitors with a cold may come if they wear a mask",
+     "correct": false,
+     "why": "infected visitors should not visit."
+    },
+    {
+     "text": "Visitors wash hands and people who are sick stay away",
+     "correct": true,
+     "why": "protects a patient with very low neutrophils."
+    },
+    {
+     "text": "Visitors can share fresh fruit from home",
+     "correct": false,
+     "why": "raw fruit can carry organisms."
+    }
+   ]
+  },
+  {
+   "id": "ms-lymphoma-myeloma-q1",
+   "unit": "ms-heme",
+   "note": "ms-lymphoma-myeloma",
+   "stem": "A 68-year-old has back pain, a fracture after a minor fall, high calcium and protein in urine. What is most likely?",
+   "options": [
+    {
+     "text": "Iron deficiency anemia",
+     "correct": false,
+     "why": "does not cause bone fractures and high calcium."
+    },
+    {
+     "text": "Multiple myeloma",
+     "correct": true,
+     "why": "plasma cell cancer destroys bone and damages kidneys."
+    },
+    {
+     "text": "Hodgkin lymphoma",
+     "correct": false,
+     "why": "presents with painless lymph nodes in young adults."
+    },
+    {
+     "text": "Polycythemia vera",
+     "correct": false,
+     "why": "causes thick blood and clots, not bone destruction."
+    }
+   ]
+  },
+  {
+   "id": "ms-bleeding-disorders-q1",
+   "unit": "ms-heme",
+   "note": "ms-bleeding-disorders",
+   "stem": "A boy with hemophilia A has a painful swollen knee after a fall. What is the most appropriate immediate action?",
+   "options": [
+    {
+     "text": "Apply heat and encourage walking",
+     "correct": false,
+     "why": "heat increases bleeding; movement worsens it."
+    },
+    {
+     "text": "Give aspirin for pain",
+     "correct": false,
+     "why": "aspirin impairs platelets and increases bleeding."
+    },
+    {
+     "text": "Rest, ice, elevation and give factor VIII",
+     "correct": true,
+     "why": "stops joint bleeding and replaces the missing factor."
+    },
+    {
+     "text": "Aspirate the joint immediately",
+     "correct": false,
+     "why": "not the first step and risks more bleeding."
+    }
+   ]
+  },
+  {
+   "id": "ms-dic-q1",
+   "unit": "ms-heme",
+   "note": "ms-dic",
+   "stem": "A patient with severe sepsis develops oozing from IV sites, petechiae, low platelets and prolonged PT. What is most likely?",
+   "options": [
+    {
+     "text": "Hemophilia A",
+     "correct": false,
+     "why": "inherited, starts in childhood, platelets normal."
+    },
+    {
+     "text": "DIC",
+     "correct": true,
+     "why": "sepsis triggers widespread clotting that consumes platelets and factors."
+    },
+    {
+     "text": "Iron deficiency anemia",
+     "correct": false,
+     "why": "does not cause bleeding with prolonged PT."
+    },
+    {
+     "text": "Polycythemia vera",
+     "correct": false,
+     "why": "causes clots, high Hct, not consumption bleeding."
+    }
+   ]
+  },
+  {
+   "id": "ms-transfusion-q1",
+   "unit": "ms-heme",
+   "note": "ms-transfusion",
+   "stem": "During a blood transfusion the patient develops chills, back pain and hypotension. What is the nurse's first action?",
+   "options": [
+    {
+     "text": "Slow the transfusion rate",
+     "correct": false,
+     "why": "any blood still entering worsens hemolysis."
+    },
+    {
+     "text": "Stop the transfusion and keep the line open with normal saline",
+     "correct": true,
+     "why": "stops the reaction and keeps IV access for treatment."
+    },
+    {
+     "text": "Give paracetamol and continue",
+     "correct": false,
+     "why": "masks a dangerous hemolytic reaction."
+    },
+    {
+     "text": "Flush the line with dextrose 5%",
+     "correct": false,
+     "why": "dextrose damages red cells; only saline is used."
+    }
+   ]
+  },
+  {
+   "id": "ms-malaria-uncomplicated-q1",
+   "unit": "ms-malaria",
+   "note": "ms-malaria-uncomplicated",
+   "stem": "A 30-year-old man (60 kg) has fever and headache; RDT shows P. vivax. He has no danger signs and is not anemic. What is the correct treatment?",
+   "options": [
+    {
+     "text": "AL for 3 days only",
+     "correct": false,
+     "why": "AL is for falciparum; vivax needs chloroquine and radical cure."
+    },
+    {
+     "text": "Chloroquine for 3 days + primaquine for 14 days",
+     "correct": true,
+     "why": "chloroquine clears blood forms; primaquine kills liver forms to prevent relapse."
+    },
+    {
+     "text": "IV artesunate",
+     "correct": false,
+     "why": "reserved for severe malaria."
+    },
+    {
+     "text": "Primaquine single dose only",
+     "correct": false,
+     "why": "single dose is for falciparum transmission; vivax needs 14 days."
+    }
+   ]
+  },
+  {
+   "id": "ms-malaria-severe-q1",
+   "unit": "ms-malaria",
+   "note": "ms-malaria-severe",
+   "stem": "A child with falciparum malaria becomes unconscious. What should be checked immediately along with ABC?",
+   "options": [
+    {
+     "text": "Serum potassium",
+     "correct": false,
+     "why": "not the most urgent reversible cause."
+    },
+    {
+     "text": "Blood glucose",
+     "correct": true,
+     "why": "hypoglycemia is common in severe malaria and quickly reversible."
+    },
+    {
+     "text": "Liver enzymes",
+     "correct": false,
+     "why": "not urgent at this moment."
+    },
+    {
+     "text": "Stool exam",
+     "correct": false,
+     "why": "not relevant to the emergency."
+    }
+   ]
+  },
+  {
+   "id": "ms-malaria-pregnancy-q1",
+   "unit": "ms-malaria",
+   "note": "ms-malaria-pregnancy",
+   "stem": "A pregnant woman in her first trimester has uncomplicated P. falciparum malaria. Which treatment is recommended in Ethiopia?",
+   "options": [
+    {
+     "text": "Artemether-lumefantrine",
+     "correct": true,
+     "why": "recommended in all trimesters for uncomplicated falciparum."
+    },
+    {
+     "text": "AL plus primaquine",
+     "correct": false,
+     "why": "primaquine is contraindicated in pregnancy."
+    },
+    {
+     "text": "No treatment until second trimester",
+     "correct": false,
+     "why": "untreated malaria endangers mother and fetus."
+    },
+    {
+     "text": "IV artesunate",
+     "correct": false,
+     "why": "reserved for severe malaria."
+    }
+   ]
+  },
+  {
+   "id": "ms-meningitis-recognize-q1",
+   "unit": "ms-neuroinf",
+   "note": "ms-meningitis-recognize",
+   "stem": "A patient's CSF is cloudy with 3,000 WBC (mostly neutrophils), protein 300 mg/dl and glucose 15 mg/dl. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Viral meningitis",
+     "correct": false,
+     "why": "would show lymphocytes and normal glucose."
+    },
+    {
+     "text": "Bacterial meningitis",
+     "correct": true,
+     "why": "neutrophils, high protein and low glucose."
+    },
+    {
+     "text": "Normal CSF",
+     "correct": false,
+     "why": "normal WBC is under 5."
+    },
+    {
+     "text": "Tension headache",
+     "correct": false,
+     "why": "CSF would be normal."
+    }
+   ]
+  },
+  {
+   "id": "ms-meningitis-treat-q1",
+   "unit": "ms-neuroinf",
+   "note": "ms-meningitis-treat",
+   "stem": "When should dexamethasone be given in suspected bacterial meningitis?",
+   "options": [
+    {
+     "text": "One week after antibiotics",
+     "correct": false,
+     "why": "too late to prevent inflammation damage."
+    },
+    {
+     "text": "Shortly before or with the first antibiotic dose",
+     "correct": true,
+     "why": "blocks the inflammatory burst when bacteria are killed."
+    },
+    {
+     "text": "Only if the patient becomes deaf",
+     "correct": false,
+     "why": "it is given to prevent deafness, not treat it."
+    },
+    {
+     "text": "Never",
+     "correct": false,
+     "why": "it reduces hearing loss and neurologic sequelae."
+    }
+   ]
+  },
+  {
+   "id": "ms-asthma-attack-q1",
+   "unit": "ms-resp-burns",
+   "note": "ms-asthma-attack",
+   "stem": "A patient in an asthma attack had loud wheezing; now the wheeze is gone, he is drowsy and his lips are blue. What does this mean?",
+   "options": [
+    {
+     "text": "The attack is resolving",
+     "correct": false,
+     "why": "silent chest with cyanosis is a sign of severe obstruction."
+    },
+    {
+     "text": "Life-threatening asthma: call for help and treat urgently",
+     "correct": true,
+     "why": "little air movement, exhaustion and hypoxia."
+    },
+    {
+     "text": "He fell asleep after treatment",
+     "correct": false,
+     "why": "drowsiness here reflects hypoxia/CO2 retention."
+    },
+    {
+     "text": "Anxiety attack",
+     "correct": false,
+     "why": "cyanosis and silent chest are not anxiety."
+    }
+   ]
+  },
+  {
+   "id": "ms-asthma-control-q1",
+   "unit": "ms-resp-burns",
+   "note": "ms-asthma-control",
+   "stem": "A patient using a beclomethasone inhaler develops white patches in the mouth. What teaching prevents this?",
+   "options": [
+    {
+     "text": "Stop the inhaler",
+     "correct": false,
+     "why": "controller therapy should continue."
+    },
+    {
+     "text": "Rinse the mouth with water after each use",
+     "correct": true,
+     "why": "removes steroid residue that causes oral thrush."
+    },
+    {
+     "text": "Use it only during attacks",
+     "correct": false,
+     "why": "it is a daily controller, not a reliever."
+    },
+    {
+     "text": "Take it with milk",
+     "correct": false,
+     "why": "has no effect on thrush."
+    }
+   ]
+  },
+  {
+   "id": "ms-burns-first-aid-q1",
+   "unit": "ms-resp-burns",
+   "note": "ms-burns-first-aid",
+   "stem": "A man's arm caught fire. After the flames are out, what is the best first aid?",
+   "options": [
+    {
+     "text": "Apply ice directly",
+     "correct": false,
+     "why": "ice worsens tissue damage and causes hypothermia."
+    },
+    {
+     "text": "Cool with running water for at least 20 minutes",
+     "correct": true,
+     "why": "stops ongoing heat damage and reduces pain."
+    },
+    {
+     "text": "Apply butter to the burn",
+     "correct": false,
+     "why": "traps heat and introduces infection."
+    },
+    {
+     "text": "Burst the blisters to release fluid",
+     "correct": false,
+     "why": "blisters protect against infection."
+    }
+   ]
+  },
+  {
+   "id": "ms-burns-fluids-q1",
+   "unit": "ms-resp-burns",
+   "note": "ms-burns-fluids",
+   "stem": "A 60 kg woman has 30% TBSA burns. Using Parkland, how much fluid should she get in the first 8 hours?",
+   "options": [
+    {
+     "text": "1,800 ml",
+     "correct": false,
+     "why": "that is 1 ml × kg × %; Parkland uses 4 ml."
+    },
+    {
+     "text": "3,600 ml",
+     "correct": true,
+     "why": "total 4 × 60 × 30 = 7,200 ml; half (3,600) in the first 8 hours."
+    },
+    {
+     "text": "7,200 ml",
+     "correct": false,
+     "why": "that is the full 24-hour total."
+    },
+    {
+     "text": "14,400 ml",
+     "correct": false,
+     "why": "double the correct 24-hour total."
+    }
+   ]
+  },
+  {
+   "id": "ms-food-poisoning-q1",
+   "unit": "ms-resp-burns",
+   "note": "ms-food-poisoning",
+   "stem": "Several people develop vomiting and cramps 2 hours after eating cream cakes at a party. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Salmonella",
+     "correct": false,
+     "why": "incubation is 1–3 days, not 2 hours."
+    },
+    {
+     "text": "Staphylococcus aureus toxin",
+     "correct": true,
+     "why": "preformed toxin acts within 1–6 hours."
+    },
+    {
+     "text": "Clostridium botulinum",
+     "correct": false,
+     "why": "causes paralysis, not vomiting within hours."
+    },
+    {
+     "text": "Hepatitis A",
+     "correct": false,
+     "why": "incubation about 4 weeks."
     }
    ]
   }

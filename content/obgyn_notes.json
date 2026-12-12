@@ -1,6 +1,6 @@
 {
  "course": "Obstetrics & Gynecology Nursing",
- "version": 1,
+ "version": 2,
  "updated": "2026-11-25",
  "language": "en",
  "sources": {
@@ -83,40 +83,6 @@
            "n": 8
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which finding is a positive sign of pregnancy?",
-           "ref": "OG slide 215, 217",
-           "n": 9
-          },
-          {
-           "text": "a. Positive urine hCG test ✗: a probable sign: tests can be wrong.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Hegar's sign ✗: a probable sign found by the examiner.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "c. Fetal heart beat seen on ultrasound ✓: only the fetus itself proves pregnancy.",
-           "ref": "OG slide 215, 217",
-           "n": 12
-          },
-          {
-           "text": "d. Quickening felt by the woman ✗: a presumptive sign: subjective.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          }
-         ]
         }
        ],
        "links": [],
@@ -196,40 +162,6 @@
            "text": "Gestational age by fundal height: from 20 weeks, cm ≈ weeks (1 cm = 1 week); finger method 1 finger ≈ 2 weeks, less accurate.",
            "ref": "OG slide 245",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman with 3 living children (one set of twins among them, born at term), no abortions, is pregnant now. She had 2 deliveries before. What is her gravida and para?",
-           "ref": "OG slide 225",
-           "n": 10
-          },
-          {
-           "text": "a. G4 P3 ✗: twins count as one delivery for parity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. G3 P2 ✓: two previous deliveries (one was twins) plus current pregnancy = G3; para counts deliveries, not babies.",
-           "ref": "OG slide 225",
-           "n": 12
-          },
-          {
-           "text": "c. G3 P3 ✗: para counts births beyond viability, not number of babies.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. G2 P2 ✗: the current pregnancy is counted in gravida.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -315,40 +247,6 @@
            "text": "Inspect for size, shape, skin changes and scars before palpating.",
            "ref": "OG slide 232",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "During Leopold's maneuver the nurse feels a hard round movable mass in the fundus. What does this suggest?",
-           "ref": "OG slide 235",
-           "n": 11
-          },
-          {
-           "text": "a. Vertex presentation ✗: the head would be at the pelvis, not the fundus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Breech presentation ✓: the head is in the fundus, so the buttocks present.",
-           "ref": "OG slide 235",
-           "n": 13
-          },
-          {
-           "text": "c. Transverse lie ✗: in transverse lie the fundus is empty of poles.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Twin pregnancy ✗: one finding does not show twins.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -442,40 +340,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A pregnant woman received TT1 at her first visit. When is the earliest she can get TT2?",
-           "ref": "OG slide 273",
-           "n": 12
-          },
-          {
-           "text": "a. After 1 week ✗: too short to build immunity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. After 4 weeks ✓: minimum interval between TT1 and TT2 is 4 weeks.",
-           "ref": "OG slide 273",
-           "n": 14
-          },
-          {
-           "text": "c. After 6 months ✗: that is the interval between TT2 and TT3.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. After 1 year ✗: that is the interval for TT3 to TT4.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [],
@@ -555,40 +419,6 @@
            "text": "No mineral oil (removes fat-soluble vitamins A, D, E, K) and no enemas (can start labor).",
            "ref": "OG slide 294",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A pregnant woman with constipation asks about mineral oil. What should the nurse say?",
-           "ref": "OG slide 293, 294",
-           "n": 10
-          },
-          {
-           "text": "a. It is the best laxative in pregnancy ✗: it removes fat-soluble vitamins.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Avoid it; increase fibre and water instead ✓: diet measures are first-line and safe.",
-           "ref": "OG slide 293, 294",
-           "n": 12
-          },
-          {
-           "text": "c. Use an enema daily ✗: enemas may start labor.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Stop iron tablets permanently ✗: iron is needed; manage constipation instead.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -708,40 +538,6 @@
            "n": 14
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman has irregular contractions felt only in the lower abdomen that stop when she walks. The cervix has not changed. What is this?",
-           "ref": "OG slide 312",
-           "n": 15
-          },
-          {
-           "text": "a. Active labor ✗: active labor has regular contractions and cervical change.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "b. False labor ✓: irregular, abdominal, relieved by walking, no cervical change.",
-           "ref": "OG slide 312",
-           "n": 17
-          },
-          {
-           "text": "c. Transition phase ✗: transition has strong frequent contractions at 8–10 cm.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "d. Second stage ✗: requires full dilatation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          }
-         ]
         }
        ],
        "links": [],
@@ -799,40 +595,6 @@
            "text": "Fear and tension increase pain and slow labor: support matters.",
            "ref": "OG slide 321",
            "n": 7
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "What is the correct order of the cardinal movements of labor?",
-           "ref": "OG slide 337",
-           "n": 8
-          },
-          {
-           "text": "a. Flexion, descent, extension, internal rotation ✗: descent comes first; rotation precedes extension.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "b. Descent, flexion, internal rotation, extension, external rotation, expulsion ✓: the correct sequence.",
-           "ref": "OG slide 337",
-           "n": 10
-          },
-          {
-           "text": "c. Descent, extension, flexion, expulsion ✗: extension happens after rotation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. Internal rotation, descent, flexion, expulsion ✗: descent begins the process.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
           }
          ]
         }
@@ -903,40 +665,6 @@
            "text": "Contractions: count how many in 10 minutes and how long each lasts (under 20 s, 20–40 s, over 40 s).",
            "ref": "OG slide 388",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "On a partograph the cervicogram crosses the action line. What does this mean?",
-           "ref": "OG slide 385",
-           "n": 9
-          },
-          {
-           "text": "a. Labor is progressing normally ✗: normal progress stays left of the alert line.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Labor is abnormal: urgent assessment and intervention needed ✓: crossing the action line means 4 hours behind expected progress.",
-           "ref": "OG slide 385",
-           "n": 11
-          },
-          {
-           "text": "c. The woman is in the latent phase ✗: the partograph tracks the active phase.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. The baby will be born in 1 hour ✗: no such meaning.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -1025,40 +753,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which is the first step of active management of the third stage of labor?",
-           "ref": "OG slide 370, 376",
-           "n": 11
-          },
-          {
-           "text": "a. Pull the cord immediately after birth ✗: uterotonic and contraction come first; counter-traction is needed.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Give oxytocin 10 IU IM within 1 minute after birth (after excluding another baby) ✓: the uterotonic is the most important step.",
-           "ref": "OG slide 370, 376",
-           "n": 13
-          },
-          {
-           "text": "c. Massage the uterus before the baby is born ✗: massage follows placental delivery.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Wait 1 hour for the placenta ✗: that is expectant management, with more bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -1130,40 +824,6 @@
            "n": 8
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "During labor a nurse finds FHR 98/min after contractions and meconium-stained fluid. What should she do first?",
-           "ref": "OG slide 355, 356",
-           "n": 9
-          },
-          {
-           "text": "a. Continue routine observation ✗: these are signs of fetal distress.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Turn the mother to her left side, stop oxytocin, give oxygen and inform the midwife/doctor ✓: improves placental flow and starts urgent care.",
-           "ref": "OG slide 355, 356",
-           "n": 11
-          },
-          {
-           "text": "c. Encourage pushing at 6 cm ✗: pushing before full dilatation is harmful.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Give pethidine ✗: sedation does not treat fetal hypoxia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          }
-         ]
         }
        ],
        "links": [],
@@ -1233,40 +893,6 @@
            "ref": "",
            "basis": "practice",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman bleeds bright red steadily after birth though her uterus is firm and well contracted. What is the likely cause?",
-           "ref": "OG slide 772",
-           "n": 9
-          },
-          {
-           "text": "a. Uterine atony ✗: the uterus would be soft and boggy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Genital tract laceration ✓: a firm uterus with bright bleeding suggests a tear.",
-           "ref": "OG slide 772",
-           "n": 11
-          },
-          {
-           "text": "c. Normal lochia ✗: lochia is not steady bright bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Retained placenta ✗: would usually give a soft uterus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -1353,40 +979,6 @@
            "text": "Do not bathe in the first 24 hours; leave vernix on.",
            "ref": "OG slide 398",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A newborn at 1 minute: pink body with blue extremities, HR 110, grimace, some flexion, weak irregular cry. What is the APGAR score?",
-           "ref": "OG slide 400",
-           "n": 10
-          },
-          {
-           "text": "a. 4 ✗: too low; count each sign.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. 6 ✓: appearance 1 + pulse 2 + grimace 1 + activity 1 + respiration 1 = 6.",
-           "ref": "OG slide 400",
-           "n": 12
-          },
-          {
-           "text": "c. 8 ✗: would need vigorous cry or active motion.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. 10 ✗: requires all signs scored 2.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -1485,40 +1077,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "On day 3 postpartum, which finding needs reporting?",
-           "ref": "OG slide 432, 434",
-           "n": 12
-          },
-          {
-           "text": "a. Red lochia with small clots ✗: normal lochia rubra in the first days.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Foul-smelling lochia and fever ✓: suggests puerperal infection.",
-           "ref": "OG slide 432, 434",
-           "n": 14
-          },
-          {
-           "text": "c. Afterpains during breastfeeding ✗: normal oxytocin effect.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Fundus 3 cm below the umbilicus ✗: normal involution.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [],
@@ -1594,40 +1152,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "An HIV-positive mother on ART asks how to feed her baby. What is the best advice?",
-           "ref": "OG slide 503",
-           "n": 10
-          },
-          {
-           "text": "a. Mixed feeding with formula and breast milk ✗: mixed feeding increases transmission risk.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Exclusive breastfeeding for 6 months while continuing ART ✓: safe and protects the baby when the mother is on ART.",
-           "ref": "OG slide 503",
-           "n": 12
-          },
-          {
-           "text": "c. Stop ART while breastfeeding ✗: ART must continue to protect mother and baby.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Never breastfeed ✗: exclusive breastfeeding is recommended unless replacement feeding is AFASS.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -1691,40 +1215,6 @@
            "text": "Example: 21 − 18 = day 3; 34 − 11 = day 23 → avoid sex from day 3 to day 23 (wide because cycles are irregular).",
            "ref": "OG slide 442",
            "n": 6
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A breastfeeding mother using LAM tells you her baby is now 7 months old. What should the nurse advise?",
-           "ref": "OG slide 444",
-           "n": 7
-          },
-          {
-           "text": "a. Continue LAM, it is still reliable ✗: LAM is reliable only until 6 months.",
-           "ref": "",
-           "basis": "practice",
-           "n": 8
-          },
-          {
-           "text": "b. Start another method now ✓: after 6 months LAM no longer protects.",
-           "ref": "OG slide 444",
-           "n": 9
-          },
-          {
-           "text": "c. Stop breastfeeding ✗: breastfeeding should continue.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "d. Use the calendar method immediately ✗: cycles may not be regular yet; choose a reliable method.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
           }
          ]
         }
@@ -1797,40 +1287,6 @@
            "n": 8
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A breastfeeding mother 6 weeks after birth wants an oral contraceptive. Which is most appropriate?",
-           "ref": "OG slide 459",
-           "n": 9
-          },
-          {
-           "text": "a. Combined oral contraceptive ✗: estrogen reduces milk supply; avoid before 6 months of breastfeeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Progestin-only pill ✓: no estrogen; safe during breastfeeding.",
-           "ref": "OG slide 459",
-           "n": 11
-          },
-          {
-           "text": "c. No contraception needed while breastfeeding ✗: partial breastfeeding does not protect reliably.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Emergency pills monthly ✗: not a regular method.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          }
-         ]
         }
        ],
        "links": [],
@@ -1900,40 +1356,6 @@
            "ref": "",
            "basis": "practice",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A man asks if he can stop other contraception the day after his vasectomy. What should the nurse say?",
-           "ref": "OG slide 480",
-           "n": 9
-          },
-          {
-           "text": "a. Yes, it works immediately ✗: sperm remain in the tubes for weeks.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Use another method until two semen tests show no sperm ✓: confirmation takes about 3 months.",
-           "ref": "OG slide 480",
-           "n": 11
-          },
-          {
-           "text": "c. Only for 1 week ✗: too short.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Vasectomy does not prevent pregnancy ✗: it is highly effective once confirmed.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -2033,40 +1455,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman at 34 weeks has painless bright red bleeding. What should the nurse avoid?",
-           "ref": "OG slide 518",
-           "n": 11
-          },
-          {
-           "text": "a. Checking vital signs ✗: needed to detect shock.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Digital vaginal examination ✓: may tear the placenta and cause massive hemorrhage.",
-           "ref": "OG slide 518",
-           "n": 13
-          },
-          {
-           "text": "c. Starting an IV line ✗: needed for fluids and blood.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Monitoring fetal heart rate ✗: essential to assess the fetus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -2145,40 +1533,6 @@
            "text": "Deliver: cesarean if baby alive and distressed; vaginal if baby dead or delivery is near.",
            "ref": "OG slide 534",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which finding best differentiates abruptio placenta from placenta previa?",
-           "ref": "OG slide 529, 531",
-           "n": 11
-          },
-          {
-           "text": "a. Bright red painless bleeding ✗: typical of previa.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Painful, rigid, tender uterus ✓: typical of abruption.",
-           "ref": "OG slide 529, 531",
-           "n": 13
-          },
-          {
-           "text": "c. Soft uterus ✗: seen in previa.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Malpresentation ✗: more common in previa.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -2272,40 +1626,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A pregnant woman's AFI is 3 cm at 38 weeks. What is this called?",
-           "ref": "OG slide 557",
-           "n": 11
-          },
-          {
-           "text": "a. Normal amniotic fluid ✗: normal is 5–25 cm.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Oligohydramnios ✓: AFI below 5 cm.",
-           "ref": "OG slide 557",
-           "n": 13
-          },
-          {
-           "text": "c. Polyhydramnios ✗: AFI above 25 cm.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Hydrops ✗: a fetal condition, not an AFI value.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -2381,40 +1701,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman at 31 weeks has PROM without signs of infection. Which action is contraindicated?",
-           "ref": "OG slide 565, 567",
-           "n": 10
-          },
-          {
-           "text": "a. Giving betamethasone ✗: matures fetal lungs; recommended.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Repeated digital vaginal examinations ✓: increase the risk of ascending infection.",
-           "ref": "OG slide 565, 567",
-           "n": 12
-          },
-          {
-           "text": "c. Monitoring maternal temperature ✗: detects chorioamnionitis early.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Giving prophylactic antibiotics ✗: recommended in expectant management.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -2478,40 +1764,6 @@
            "text": "If labor cannot be stopped: continuous monitoring, prepare newborn resuscitation and warmth.",
            "ref": "OG slide 576",
            "n": 7
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Why is betamethasone given to a woman in preterm labor at 30 weeks?",
-           "ref": "OG slide 575",
-           "n": 8
-          },
-          {
-           "text": "a. To stop contractions ✗: it is not a tocolytic.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "b. To speed fetal lung maturity ✓: reduces respiratory distress syndrome.",
-           "ref": "OG slide 575",
-           "n": 10
-          },
-          {
-           "text": "c. To treat infection ✗: it is a steroid, not an antibiotic.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. To lower blood pressure ✗: no such effect.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
           }
          ]
         }
@@ -2594,40 +1846,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A newborn with IUGR is 2 hours old and jittery. What should the nurse check first?",
-           "ref": "OG slide 585",
-           "n": 10
-          },
-          {
-           "text": "a. Blood glucose ✓: IUGR babies have low glycogen stores and develop hypoglycemia.",
-           "ref": "OG slide 585",
-           "n": 11
-          },
-          {
-           "text": "b. Hearing ✗: not urgent.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "c. Hip dysplasia ✗: not related to jitteriness.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Bilirubin ✗: jaundice is not the first concern at 2 hours.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -2691,40 +1909,6 @@
            "text": "Twins: watch for PPH after delivery (over-stretched uterus); oxytocin after the last baby.",
            "ref": "OG slide 601",
            "n": 7
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "In a twin delivery, which situation is an indication for cesarean section?",
-           "ref": "OG slide 604",
-           "n": 8
-          },
-          {
-           "text": "a. Both twins vertex ✗: vaginal delivery is recommended.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "b. First twin breech ✓: a non-vertex first twin → cesarean.",
-           "ref": "OG slide 604",
-           "n": 10
-          },
-          {
-           "text": "c. First twin vertex, second breech ✗: vaginal for twin A, then assisted breech/version for twin B.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. Mother is a multipara ✗: not an indication.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
           }
          ]
         }
@@ -2833,40 +2017,6 @@
            "n": 13
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman at 35 weeks has BP 168/114 and proteinuria 3+ with severe headache. What drug is given to prevent convulsions?",
-           "ref": "OG slide 647",
-           "n": 14
-          },
-          {
-           "text": "a. Diazepam as first choice ✗: a second-line option; causes neonatal depression.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "b. Magnesium sulfate ✓: drug of choice to prevent and treat eclamptic fits.",
-           "ref": "OG slide 647",
-           "n": 16
-          },
-          {
-           "text": "c. Ergometrine ✗: raises BP; contraindicated.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "d. Furosemide ✗: does not prevent seizures.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          }
-         ]
         }
        ],
        "links": [],
@@ -2953,40 +2103,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Before giving the next MgSO4 maintenance dose, the nurse finds RR 10/min and absent knee reflexes. What should she do?",
-           "ref": "OG slide 650, 652",
-           "n": 11
-          },
-          {
-           "text": "a. Give the dose as scheduled ✗: these are signs of magnesium toxicity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Withhold MgSO4 and give calcium gluconate as ordered ✓: calcium gluconate is the antidote.",
-           "ref": "OG slide 650, 652",
-           "n": 13
-          },
-          {
-           "text": "c. Double the next dose ✗: would worsen toxicity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Give diazepam ✗: would further depress breathing.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -3044,40 +2160,6 @@
            "text": "Indirect Coombs test checks if the mother already has antibodies (at booking and 28 weeks).",
            "ref": "OG slide 269",
            "n": 6
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "An Rh-negative mother delivered an Rh-positive baby and her indirect Coombs test is negative. When should anti-D be given?",
-           "ref": "OG slide 661",
-           "n": 7
-          },
-          {
-           "text": "a. Before the next pregnancy only ✗: too late; sensitization happens now.",
-           "ref": "",
-           "basis": "practice",
-           "n": 8
-          },
-          {
-           "text": "b. Within 72 hours after delivery ✓: prevents antibody formation.",
-           "ref": "OG slide 661",
-           "n": 9
-          },
-          {
-           "text": "c. Only if the baby is jaundiced ✗: it protects future pregnancies, not this baby.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "d. Never, because Coombs is negative ✗: negative Coombs means she is not yet sensitized; give anti-D.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
           }
          ]
         }
@@ -3143,40 +2225,6 @@
            "text": "Reintroduce small amounts of clear fluids, then dry carbohydrates every 2–3 hours.",
            "ref": "OG slide 667",
            "n": 7
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman with hyperemesis gravidarum is admitted. What is the initial management?",
-           "ref": "OG slide 665, 666",
-           "n": 8
-          },
-          {
-           "text": "a. Encourage large meals ✗: will provoke vomiting.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "b. Withhold oral intake and give IV fluids with vitamins ✓: rests the gut and corrects dehydration.",
-           "ref": "OG slide 665, 666",
-           "n": 10
-          },
-          {
-           "text": "c. Give only oral fluids ✗: she cannot keep them down.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. Discharge with advice ✗: she is dehydrated and ketotic.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
           }
          ]
         }
@@ -3254,40 +2302,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "What is the most common cause of anemia in pregnancy?",
-           "ref": "OG slide 670",
-           "n": 10
-          },
-          {
-           "text": "a. Vitamin B12 deficiency ✗: uncommon.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Iron deficiency ✓: accounts for 80–95% of cases.",
-           "ref": "OG slide 670",
-           "n": 12
-          },
-          {
-           "text": "c. Sickle cell disease ✗: uncommon cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Thalassemia ✗: uncommon in Ethiopia.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -3356,40 +2370,6 @@
            "text": "Repeat 75 g OGTT 6–12 weeks after delivery; higher lifelong risk of type 2 diabetes.",
            "ref": "OG slide 691",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A baby of a diabetic mother is 1 hour old. Which complication should the nurse watch for first?",
-           "ref": "OG slide 688",
-           "n": 9
-          },
-          {
-           "text": "a. Hyperglycemia ✗: the baby's high insulin causes LOW glucose.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Hypoglycemia ✓: fetal hyperinsulinemia continues after the glucose supply stops.",
-           "ref": "OG slide 688",
-           "n": 11
-          },
-          {
-           "text": "c. Hypertension ✗: not typical.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Post-maturity ✗: not related.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -3489,40 +2469,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman with obstructed labor has a Bandl's ring and fetal distress. What is the correct management?",
-           "ref": "OG slide 698, 699",
-           "n": 11
-          },
-          {
-           "text": "a. Start oxytocin augmentation ✗: dangerous: can rupture the uterus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Rehydrate, catheterize, antibiotics and immediate cesarean section ✓: relieves obstruction safely.",
-           "ref": "OG slide 698, 699",
-           "n": 13
-          },
-          {
-           "text": "c. Wait 4 more hours ✗: delay risks rupture and fetal death.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Apply fundal pressure ✗: can rupture the uterus.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -3614,40 +2560,6 @@
            "n": 11
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "During oxytocin infusion, contractions come every 90 seconds lasting 90 seconds and FHR drops to 95. What should the nurse do first?",
-           "ref": "OG slide 730",
-           "n": 12
-          },
-          {
-           "text": "a. Increase the oxytocin rate ✗: worsens hyperstimulation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "b. Stop the oxytocin infusion ✓: removes the cause of hyperstimulation and fetal distress.",
-           "ref": "OG slide 730",
-           "n": 14
-          },
-          {
-           "text": "c. Ask her to push ✗: she may not be fully dilated; does not treat the cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "d. Lay her flat on her back ✗: supine position reduces placental flow.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          }
-         ]
         }
        ],
        "links": [],
@@ -3728,40 +2640,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which presentation at term with a live fetus requires cesarean section?",
-           "ref": "OG slide 743, 713",
-           "n": 10
-          },
-          {
-           "text": "a. Occiput anterior vertex ✗: the ideal presentation.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Brow presentation ✓: presents the largest diameter; vaginal delivery is not possible.",
-           "ref": "OG slide 743, 713",
-           "n": 12
-          },
-          {
-           "text": "c. Face presentation with chin anterior ✗: can deliver vaginally.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Occiput posterior in good labor ✗: most rotate and deliver.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -3828,40 +2706,6 @@
            "n": 7
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "During labor the membranes rupture and the nurse sees the umbilical cord at the vulva. What is the first action?",
-           "ref": "OG slide 763",
-           "n": 8
-          },
-          {
-           "text": "a. Push the cord back into the vagina ✗: handling causes spasm and does not relieve compression.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "b. Relieve pressure on the cord by lifting the presenting part and positioning knee-chest ✓: keeps blood flowing through the cord.",
-           "ref": "OG slide 763",
-           "n": 10
-          },
-          {
-           "text": "c. Ask the woman to push hard ✗: increases cord compression.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. Start oxytocin ✗: worsens compression.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          }
-         ]
         }
        ],
        "links": [],
@@ -3924,40 +2768,6 @@
            "text": "Signs of scar rupture: pain over the scar, maternal tachycardia, fetal distress, poor progress, vaginal bleeding.",
            "ref": "OG slide 819",
            "n": 7
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman with a previous cesarean is in labor and develops pain over the scar, rising pulse and fetal bradycardia. What should the nurse suspect?",
-           "ref": "OG slide 819",
-           "n": 8
-          },
-          {
-           "text": "a. Normal labor pain ✗: scar pain with tachycardia and fetal distress is not normal.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "b. Impending uterine rupture ✓: classic signs of scar rupture.",
-           "ref": "OG slide 819",
-           "n": 10
-          },
-          {
-           "text": "c. False labor ✗: would not cause fetal distress.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. Urinary tract infection ✗: does not cause these signs.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
           }
          ]
         }
@@ -4052,40 +2862,6 @@
            "n": 10
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman bleeds heavily after delivery and her uterus is soft and boggy. What is the first nursing action?",
-           "ref": "OG slide 825, 826",
-           "n": 11
-          },
-          {
-           "text": "a. Massage the fundus ✓: stimulates contraction to control atonic bleeding.",
-           "ref": "OG slide 825, 826",
-           "n": 12
-          },
-          {
-           "text": "b. Pack the vagina ✗: does not treat atony.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "c. Give ergometrine without checking BP ✗: check for hypertension first; massage comes first.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Place her in Trendelenburg and wait ✗: does not stop bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
         }
        ],
        "links": [],
@@ -4156,40 +2932,6 @@
            "n": 8
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A breastfeeding mother has a red, hot, tender area on one breast and fever. What should the nurse advise?",
-           "ref": "OG slide 839",
-           "n": 9
-          },
-          {
-           "text": "a. Stop breastfeeding from that breast ✗: milk stasis worsens mastitis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Continue breastfeeding or express milk, apply warm compresses and take antibiotics as ordered ✓: emptying the breast resolves stasis.",
-           "ref": "OG slide 839",
-           "n": 11
-          },
-          {
-           "text": "c. Bind the breasts tightly ✗: used for suppressing lactation, not mastitis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Apply cold only and wait ✗: milk must be removed.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          }
-         ]
         }
        ],
        "links": [],
@@ -4258,40 +3000,6 @@
            "text": "Psychosis: do not leave mother alone with the baby; psychiatric admission.",
            "ref": "OG slide 852",
            "n": 8
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A mother 2 weeks after birth hears voices telling her the baby is evil. What is the priority?",
-           "ref": "OG slide 849, 851",
-           "n": 9
-          },
-          {
-           "text": "a. Reassure her it is postpartum blues ✗: hallucinations are not blues.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "b. Ensure the safety of mother and baby and refer urgently to psychiatry ✓: postpartum psychosis is an emergency.",
-           "ref": "OG slide 849, 851",
-           "n": 11
-          },
-          {
-           "text": "c. Encourage more rest at home ✗: inadequate for psychosis.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "d. Teach breastfeeding technique ✗: not the priority.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
           }
          ]
         }
@@ -4380,40 +3088,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A 38-year-old reports bleeding after intercourse. What must be ruled out first?",
-           "ref": "OG slide 859",
-           "n": 10
-          },
-          {
-           "text": "a. Normal ovulation bleeding ✗: not a cause of contact bleeding.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Cervical cancer ✓: postcoital bleeding is cervical cancer until proven otherwise.",
-           "ref": "OG slide 859",
-           "n": 12
-          },
-          {
-           "text": "c. Menopause ✗: she is 38 and bleeding is linked to intercourse.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Constipation ✗: unrelated.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -4494,40 +3168,6 @@
            "ref": "",
            "basis": "practice",
            "n": 10
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman has lower abdominal pain, fever and cervical motion tenderness. What is the most important complication to prevent through prompt treatment?",
-           "ref": "OG slide 870",
-           "n": 11
-          },
-          {
-           "text": "a. Cervical cancer ✗: PID does not directly cause cervical cancer.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "b. Infertility and ectopic pregnancy from tubal damage ✓: scarred tubes are the main long-term harm.",
-           "ref": "OG slide 870",
-           "n": 13
-          },
-          {
-           "text": "c. Menopause ✗: unrelated.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "d. Fibroids ✗: not caused by infection.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
           }
          ]
         }
@@ -4625,40 +3265,6 @@
            "n": 12
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman at 8 weeks has light bleeding and mild cramps; the cervix is closed and ultrasound shows a live fetus. What is the diagnosis?",
-           "ref": "OG slide 883",
-           "n": 13
-          },
-          {
-           "text": "a. Inevitable abortion ✗: the cervix would be open.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "b. Threatened abortion ✓: bleeding with closed cervix and live fetus.",
-           "ref": "OG slide 883",
-           "n": 15
-          },
-          {
-           "text": "c. Incomplete abortion ✗: tissue passed and open cervix.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "d. Missed abortion ✗: the fetus would be dead.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          }
-         ]
         }
        ],
        "links": [],
@@ -4723,40 +3329,6 @@
            "ref": "",
            "basis": "practice",
            "n": 7
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Under Ethiopian law, which situation allows legal termination of pregnancy?",
-           "ref": "OG slide 894",
-           "n": 8
-          },
-          {
-           "text": "a. Pregnancy resulting from rape ✓: rape and incest are legal grounds.",
-           "ref": "OG slide 894",
-           "n": 9
-          },
-          {
-           "text": "b. Wanting a baby of a different sex ✗: not a legal ground.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "c. Partner refuses to marry ✗: not a legal ground.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "d. Pregnancy at 35 weeks for convenience ✗: not allowed.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
           }
          ]
         }
@@ -4832,40 +3404,6 @@
            "text": "Anti-D for Rh-negative women.",
            "ref": "OG slide 907",
            "n": 9
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman with 6 weeks amenorrhea has sudden severe pelvic pain, shoulder pain, and BP 85/50. What is the priority?",
-           "ref": "OG slide 904, 906",
-           "n": 10
-          },
-          {
-           "text": "a. Give analgesics and observe ✗: she is in shock from probable rupture.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. Resuscitate and prepare for emergency laparotomy ✓: ruptured ectopic needs urgent surgery.",
-           "ref": "OG slide 904, 906",
-           "n": 12
-          },
-          {
-           "text": "c. Schedule ultrasound next week ✗: dangerous delay.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Start methotrexate ✗: only for unruptured, stable ectopic.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
           }
          ]
         }
@@ -4954,40 +3492,6 @@
            "n": 9
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "What is the main cause of cervical cancer?",
-           "ref": "OG slide 911",
-           "n": 10
-          },
-          {
-           "text": "a. Herpes simplex virus ✗: not the main cause.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          },
-          {
-           "text": "b. High-risk human papillomavirus (types 16 and 18) ✓: persistent infection causes most cervical cancers.",
-           "ref": "OG slide 911",
-           "n": 12
-          },
-          {
-           "text": "c. Candida infection ✗: not carcinogenic.",
-           "ref": "",
-           "basis": "practice",
-           "n": 13
-          },
-          {
-           "text": "d. Oral contraceptive use alone ✗: a minor factor only.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          }
-         ]
         }
        ],
        "links": [],
@@ -5042,40 +3546,6 @@
            "n": 6
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which factor protects against ovarian cancer?",
-           "ref": "OG slide 925",
-           "n": 7
-          },
-          {
-           "text": "a. Nulliparity ✗: a risk factor.",
-           "ref": "",
-           "basis": "practice",
-           "n": 8
-          },
-          {
-           "text": "b. Long-term oral contraceptive use ✓: suppressing ovulation lowers risk.",
-           "ref": "OG slide 925",
-           "n": 9
-          },
-          {
-           "text": "c. Family history ✗: a risk factor.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "d. Age over 60 ✗: a risk factor.",
-           "ref": "",
-           "basis": "practice",
-           "n": 11
-          }
-         ]
         }
        ],
        "links": [],
@@ -5128,40 +3598,6 @@
            "text": "Clomiphene induces ovulation (pregnancy about 40%, twins about 5%).",
            "ref": "OG slide 936",
            "n": 5
-          }
-         ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "A woman has never conceived after 18 months of trying. What is this called?",
-           "ref": "OG slide 929",
-           "n": 6
-          },
-          {
-           "text": "a. Secondary infertility ✗: means she had a previous pregnancy.",
-           "ref": "",
-           "basis": "practice",
-           "n": 7
-          },
-          {
-           "text": "b. Primary infertility ✓: never pregnant after 1 year of trying.",
-           "ref": "OG slide 929",
-           "n": 8
-          },
-          {
-           "text": "c. Sterility ✗: means permanent inability to conceive.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "d. Recurrent abortion ✗: requires pregnancy losses.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
           }
          ]
         }
@@ -5219,46 +3655,1330 @@
            "n": 5
           }
          ]
-        },
-        {
-         "type": "worked",
-         "title": "Practice question",
-         "lines": [
-          {
-           "text": "Which exercise helps a woman with mild uterine prolapse?",
-           "ref": "OG slide 940",
-           "n": 6
-          },
-          {
-           "text": "a. Sit-ups ✗: increase abdominal pressure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 7
-          },
-          {
-           "text": "b. Kegel (pelvic floor) exercises ✓: strengthen pelvic support.",
-           "ref": "OG slide 940",
-           "n": 8
-          },
-          {
-           "text": "c. Heavy lifting ✗: worsens prolapse.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "d. Running long distances ✗: increases downward pressure.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          }
-         ]
         }
        ],
        "links": [],
        "flags": []
       }
      ]
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "og-preg-signs-q1",
+   "unit": "og-preg",
+   "note": "og-preg-signs",
+   "stem": "Which finding is a positive sign of pregnancy?",
+   "options": [
+    {
+     "text": "Positive urine hCG test",
+     "correct": false,
+     "why": "a probable sign: tests can be wrong."
+    },
+    {
+     "text": "Hegar's sign",
+     "correct": false,
+     "why": "a probable sign found by the examiner."
+    },
+    {
+     "text": "Fetal heart beat seen on ultrasound",
+     "correct": true,
+     "why": "only the fetus itself proves pregnancy."
+    },
+    {
+     "text": "Quickening felt by the woman",
+     "correct": false,
+     "why": "a presumptive sign: subjective."
+    }
+   ]
+  },
+  {
+   "id": "og-edd-gtpal-q1",
+   "unit": "og-preg",
+   "note": "og-edd-gtpal",
+   "stem": "A woman with 3 living children (one set of twins among them, born at term), no abortions, is pregnant now. She had 2 deliveries before. What is her gravida and para?",
+   "options": [
+    {
+     "text": "G4 P3",
+     "correct": false,
+     "why": "twins count as one delivery for parity."
+    },
+    {
+     "text": "G3 P2",
+     "correct": true,
+     "why": "two previous deliveries (one was twins) plus current pregnancy = G3; para counts deliveries, not babies."
+    },
+    {
+     "text": "G3 P3",
+     "correct": false,
+     "why": "para counts births beyond viability, not number of babies."
+    },
+    {
+     "text": "G2 P2",
+     "correct": false,
+     "why": "the current pregnancy is counted in gravida."
+    }
+   ]
+  },
+  {
+   "id": "og-leopold-q1",
+   "unit": "og-preg",
+   "note": "og-leopold",
+   "stem": "During Leopold's maneuver the nurse feels a hard round movable mass in the fundus. What does this suggest?",
+   "options": [
+    {
+     "text": "Vertex presentation",
+     "correct": false,
+     "why": "the head would be at the pelvis, not the fundus."
+    },
+    {
+     "text": "Breech presentation",
+     "correct": true,
+     "why": "the head is in the fundus, so the buttocks present."
+    },
+    {
+     "text": "Transverse lie",
+     "correct": false,
+     "why": "in transverse lie the fundus is empty of poles."
+    },
+    {
+     "text": "Twin pregnancy",
+     "correct": false,
+     "why": "one finding does not show twins."
+    }
+   ]
+  },
+  {
+   "id": "og-anc-q1",
+   "unit": "og-preg",
+   "note": "og-anc",
+   "stem": "A pregnant woman received TT1 at her first visit. When is the earliest she can get TT2?",
+   "options": [
+    {
+     "text": "After 1 week",
+     "correct": false,
+     "why": "too short to build immunity."
+    },
+    {
+     "text": "After 4 weeks",
+     "correct": true,
+     "why": "minimum interval between TT1 and TT2 is 4 weeks."
+    },
+    {
+     "text": "After 6 months",
+     "correct": false,
+     "why": "that is the interval between TT2 and TT3."
+    },
+    {
+     "text": "After 1 year",
+     "correct": false,
+     "why": "that is the interval for TT3 to TT4."
+    }
+   ]
+  },
+  {
+   "id": "og-minor-disorders-q1",
+   "unit": "og-preg",
+   "note": "og-minor-disorders",
+   "stem": "A pregnant woman with constipation asks about mineral oil. What should the nurse say?",
+   "options": [
+    {
+     "text": "It is the best laxative in pregnancy",
+     "correct": false,
+     "why": "it removes fat-soluble vitamins."
+    },
+    {
+     "text": "Avoid it; increase fibre and water instead",
+     "correct": true,
+     "why": "diet measures are first-line and safe."
+    },
+    {
+     "text": "Use an enema daily",
+     "correct": false,
+     "why": "enemas may start labor."
+    },
+    {
+     "text": "Stop iron tablets permanently",
+     "correct": false,
+     "why": "iron is needed; manage constipation instead."
+    }
+   ]
+  },
+  {
+   "id": "og-labor-stages-q1",
+   "unit": "og-labor",
+   "note": "og-labor-stages",
+   "stem": "A woman has irregular contractions felt only in the lower abdomen that stop when she walks. The cervix has not changed. What is this?",
+   "options": [
+    {
+     "text": "Active labor",
+     "correct": false,
+     "why": "active labor has regular contractions and cervical change."
+    },
+    {
+     "text": "False labor",
+     "correct": true,
+     "why": "irregular, abdominal, relieved by walking, no cervical change."
+    },
+    {
+     "text": "Transition phase",
+     "correct": false,
+     "why": "transition has strong frequent contractions at 8–10 cm."
+    },
+    {
+     "text": "Second stage",
+     "correct": false,
+     "why": "requires full dilatation."
+    }
+   ]
+  },
+  {
+   "id": "og-mechanism-q1",
+   "unit": "og-labor",
+   "note": "og-mechanism",
+   "stem": "What is the correct order of the cardinal movements of labor?",
+   "options": [
+    {
+     "text": "Flexion, descent, extension, internal rotation",
+     "correct": false,
+     "why": "descent comes first; rotation precedes extension."
+    },
+    {
+     "text": "Descent, flexion, internal rotation, extension, external rotation, expulsion",
+     "correct": true,
+     "why": "the correct sequence."
+    },
+    {
+     "text": "Descent, extension, flexion, expulsion",
+     "correct": false,
+     "why": "extension happens after rotation."
+    },
+    {
+     "text": "Internal rotation, descent, flexion, expulsion",
+     "correct": false,
+     "why": "descent begins the process."
+    }
+   ]
+  },
+  {
+   "id": "og-partograph-q1",
+   "unit": "og-labor",
+   "note": "og-partograph",
+   "stem": "On a partograph the cervicogram crosses the action line. What does this mean?",
+   "options": [
+    {
+     "text": "Labor is progressing normally",
+     "correct": false,
+     "why": "normal progress stays left of the alert line."
+    },
+    {
+     "text": "Labor is abnormal: urgent assessment and intervention needed",
+     "correct": true,
+     "why": "crossing the action line means 4 hours behind expected progress."
+    },
+    {
+     "text": "The woman is in the latent phase",
+     "correct": false,
+     "why": "the partograph tracks the active phase."
+    },
+    {
+     "text": "The baby will be born in 1 hour",
+     "correct": false,
+     "why": "no such meaning."
+    }
+   ]
+  },
+  {
+   "id": "og-amtsl-q1",
+   "unit": "og-labor",
+   "note": "og-amtsl",
+   "stem": "Which is the first step of active management of the third stage of labor?",
+   "options": [
+    {
+     "text": "Pull the cord immediately after birth",
+     "correct": false,
+     "why": "uterotonic and contraction come first; counter-traction is needed."
+    },
+    {
+     "text": "Give oxytocin 10 IU IM within 1 minute after birth (after excluding another baby)",
+     "correct": true,
+     "why": "the uterotonic is the most important step."
+    },
+    {
+     "text": "Massage the uterus before the baby is born",
+     "correct": false,
+     "why": "massage follows placental delivery."
+    },
+    {
+     "text": "Wait 1 hour for the placenta",
+     "correct": false,
+     "why": "that is expectant management, with more bleeding."
+    }
+   ]
+  },
+  {
+   "id": "og-labor-monitoring-q1",
+   "unit": "og-labor",
+   "note": "og-labor-monitoring",
+   "stem": "During labor a nurse finds FHR 98/min after contractions and meconium-stained fluid. What should she do first?",
+   "options": [
+    {
+     "text": "Continue routine observation",
+     "correct": false,
+     "why": "these are signs of fetal distress."
+    },
+    {
+     "text": "Turn the mother to her left side, stop oxytocin, give oxygen and inform the midwife/doctor",
+     "correct": true,
+     "why": "improves placental flow and starts urgent care."
+    },
+    {
+     "text": "Encourage pushing at 6 cm",
+     "correct": false,
+     "why": "pushing before full dilatation is harmful."
+    },
+    {
+     "text": "Give pethidine",
+     "correct": false,
+     "why": "sedation does not treat fetal hypoxia."
+    }
+   ]
+  },
+  {
+   "id": "og-episiotomy-tears-q1",
+   "unit": "og-labor",
+   "note": "og-episiotomy-tears",
+   "stem": "A woman bleeds bright red steadily after birth though her uterus is firm and well contracted. What is the likely cause?",
+   "options": [
+    {
+     "text": "Uterine atony",
+     "correct": false,
+     "why": "the uterus would be soft and boggy."
+    },
+    {
+     "text": "Genital tract laceration",
+     "correct": true,
+     "why": "a firm uterus with bright bleeding suggests a tear."
+    },
+    {
+     "text": "Normal lochia",
+     "correct": false,
+     "why": "lochia is not steady bright bleeding."
+    },
+    {
+     "text": "Retained placenta",
+     "correct": false,
+     "why": "would usually give a soft uterus."
+    }
+   ]
+  },
+  {
+   "id": "og-newborn-care-q1",
+   "unit": "og-labor",
+   "note": "og-newborn-care",
+   "stem": "A newborn at 1 minute: pink body with blue extremities, HR 110, grimace, some flexion, weak irregular cry. What is the APGAR score?",
+   "options": [
+    {
+     "text": "4",
+     "correct": false,
+     "why": "too low; count each sign."
+    },
+    {
+     "text": "6",
+     "correct": true,
+     "why": "appearance 1 + pulse 2 + grimace 1 + activity 1 + respiration 1 = 6."
+    },
+    {
+     "text": "8",
+     "correct": false,
+     "why": "would need vigorous cry or active motion."
+    },
+    {
+     "text": "10",
+     "correct": false,
+     "why": "requires all signs scored 2."
+    }
+   ]
+  },
+  {
+   "id": "og-puerperium-q1",
+   "unit": "og-post",
+   "note": "og-puerperium",
+   "stem": "On day 3 postpartum, which finding needs reporting?",
+   "options": [
+    {
+     "text": "Red lochia with small clots",
+     "correct": false,
+     "why": "normal lochia rubra in the first days."
+    },
+    {
+     "text": "Foul-smelling lochia and fever",
+     "correct": true,
+     "why": "suggests puerperal infection."
+    },
+    {
+     "text": "Afterpains during breastfeeding",
+     "correct": false,
+     "why": "normal oxytocin effect."
+    },
+    {
+     "text": "Fundus 3 cm below the umbilicus",
+     "correct": false,
+     "why": "normal involution."
+    }
+   ]
+  },
+  {
+   "id": "og-pmtct-q1",
+   "unit": "og-post",
+   "note": "og-pmtct",
+   "stem": "An HIV-positive mother on ART asks how to feed her baby. What is the best advice?",
+   "options": [
+    {
+     "text": "Mixed feeding with formula and breast milk",
+     "correct": false,
+     "why": "mixed feeding increases transmission risk."
+    },
+    {
+     "text": "Exclusive breastfeeding for 6 months while continuing ART",
+     "correct": true,
+     "why": "safe and protects the baby when the mother is on ART."
+    },
+    {
+     "text": "Stop ART while breastfeeding",
+     "correct": false,
+     "why": "ART must continue to protect mother and baby."
+    },
+    {
+     "text": "Never breastfeed",
+     "correct": false,
+     "why": "exclusive breastfeeding is recommended unless replacement feeding is AFASS."
+    }
+   ]
+  },
+  {
+   "id": "og-fp-natural-q1",
+   "unit": "og-post",
+   "note": "og-fp-natural",
+   "stem": "A breastfeeding mother using LAM tells you her baby is now 7 months old. What should the nurse advise?",
+   "options": [
+    {
+     "text": "Continue LAM, it is still reliable",
+     "correct": false,
+     "why": "LAM is reliable only until 6 months."
+    },
+    {
+     "text": "Start another method now",
+     "correct": true,
+     "why": "after 6 months LAM no longer protects."
+    },
+    {
+     "text": "Stop breastfeeding",
+     "correct": false,
+     "why": "breastfeeding should continue."
+    },
+    {
+     "text": "Use the calendar method immediately",
+     "correct": false,
+     "why": "cycles may not be regular yet; choose a reliable method."
+    }
+   ]
+  },
+  {
+   "id": "og-fp-hormonal-q1",
+   "unit": "og-post",
+   "note": "og-fp-hormonal",
+   "stem": "A breastfeeding mother 6 weeks after birth wants an oral contraceptive. Which is most appropriate?",
+   "options": [
+    {
+     "text": "Combined oral contraceptive",
+     "correct": false,
+     "why": "estrogen reduces milk supply; avoid before 6 months of breastfeeding."
+    },
+    {
+     "text": "Progestin-only pill",
+     "correct": true,
+     "why": "no estrogen; safe during breastfeeding."
+    },
+    {
+     "text": "No contraception needed while breastfeeding",
+     "correct": false,
+     "why": "partial breastfeeding does not protect reliably."
+    },
+    {
+     "text": "Emergency pills monthly",
+     "correct": false,
+     "why": "not a regular method."
+    }
+   ]
+  },
+  {
+   "id": "og-fp-iucd-barrier-q1",
+   "unit": "og-post",
+   "note": "og-fp-iucd-barrier",
+   "stem": "A man asks if he can stop other contraception the day after his vasectomy. What should the nurse say?",
+   "options": [
+    {
+     "text": "Yes, it works immediately",
+     "correct": false,
+     "why": "sperm remain in the tubes for weeks."
+    },
+    {
+     "text": "Use another method until two semen tests show no sperm",
+     "correct": true,
+     "why": "confirmation takes about 3 months."
+    },
+    {
+     "text": "Only for 1 week",
+     "correct": false,
+     "why": "too short."
+    },
+    {
+     "text": "Vasectomy does not prevent pregnancy",
+     "correct": false,
+     "why": "it is highly effective once confirmed."
+    }
+   ]
+  },
+  {
+   "id": "og-previa-q1",
+   "unit": "og-comp",
+   "note": "og-previa",
+   "stem": "A woman at 34 weeks has painless bright red bleeding. What should the nurse avoid?",
+   "options": [
+    {
+     "text": "Checking vital signs",
+     "correct": false,
+     "why": "needed to detect shock."
+    },
+    {
+     "text": "Digital vaginal examination",
+     "correct": true,
+     "why": "may tear the placenta and cause massive hemorrhage."
+    },
+    {
+     "text": "Starting an IV line",
+     "correct": false,
+     "why": "needed for fluids and blood."
+    },
+    {
+     "text": "Monitoring fetal heart rate",
+     "correct": false,
+     "why": "essential to assess the fetus."
+    }
+   ]
+  },
+  {
+   "id": "og-abruption-q1",
+   "unit": "og-comp",
+   "note": "og-abruption",
+   "stem": "Which finding best differentiates abruptio placenta from placenta previa?",
+   "options": [
+    {
+     "text": "Bright red painless bleeding",
+     "correct": false,
+     "why": "typical of previa."
+    },
+    {
+     "text": "Painful, rigid, tender uterus",
+     "correct": true,
+     "why": "typical of abruption."
+    },
+    {
+     "text": "Soft uterus",
+     "correct": false,
+     "why": "seen in previa."
+    },
+    {
+     "text": "Malpresentation",
+     "correct": false,
+     "why": "more common in previa."
+    }
+   ]
+  },
+  {
+   "id": "og-amniotic-fluid-q1",
+   "unit": "og-comp",
+   "note": "og-amniotic-fluid",
+   "stem": "A pregnant woman's AFI is 3 cm at 38 weeks. What is this called?",
+   "options": [
+    {
+     "text": "Normal amniotic fluid",
+     "correct": false,
+     "why": "normal is 5–25 cm."
+    },
+    {
+     "text": "Oligohydramnios",
+     "correct": true,
+     "why": "AFI below 5 cm."
+    },
+    {
+     "text": "Polyhydramnios",
+     "correct": false,
+     "why": "AFI above 25 cm."
+    },
+    {
+     "text": "Hydrops",
+     "correct": false,
+     "why": "a fetal condition, not an AFI value."
+    }
+   ]
+  },
+  {
+   "id": "og-prom-q1",
+   "unit": "og-comp",
+   "note": "og-prom",
+   "stem": "A woman at 31 weeks has PROM without signs of infection. Which action is contraindicated?",
+   "options": [
+    {
+     "text": "Giving betamethasone",
+     "correct": false,
+     "why": "matures fetal lungs; recommended."
+    },
+    {
+     "text": "Repeated digital vaginal examinations",
+     "correct": true,
+     "why": "increase the risk of ascending infection."
+    },
+    {
+     "text": "Monitoring maternal temperature",
+     "correct": false,
+     "why": "detects chorioamnionitis early."
+    },
+    {
+     "text": "Giving prophylactic antibiotics",
+     "correct": false,
+     "why": "recommended in expectant management."
+    }
+   ]
+  },
+  {
+   "id": "og-preterm-q1",
+   "unit": "og-comp",
+   "note": "og-preterm",
+   "stem": "Why is betamethasone given to a woman in preterm labor at 30 weeks?",
+   "options": [
+    {
+     "text": "To stop contractions",
+     "correct": false,
+     "why": "it is not a tocolytic."
+    },
+    {
+     "text": "To speed fetal lung maturity",
+     "correct": true,
+     "why": "reduces respiratory distress syndrome."
+    },
+    {
+     "text": "To treat infection",
+     "correct": false,
+     "why": "it is a steroid, not an antibiotic."
+    },
+    {
+     "text": "To lower blood pressure",
+     "correct": false,
+     "why": "no such effect."
+    }
+   ]
+  },
+  {
+   "id": "og-iugr-iufd-q1",
+   "unit": "og-comp",
+   "note": "og-iugr-iufd",
+   "stem": "A newborn with IUGR is 2 hours old and jittery. What should the nurse check first?",
+   "options": [
+    {
+     "text": "Blood glucose",
+     "correct": true,
+     "why": "IUGR babies have low glycogen stores and develop hypoglycemia."
+    },
+    {
+     "text": "Hearing",
+     "correct": false,
+     "why": "not urgent."
+    },
+    {
+     "text": "Hip dysplasia",
+     "correct": false,
+     "why": "not related to jitteriness."
+    },
+    {
+     "text": "Bilirubin",
+     "correct": false,
+     "why": "jaundice is not the first concern at 2 hours."
+    }
+   ]
+  },
+  {
+   "id": "og-postterm-twins-q1",
+   "unit": "og-comp",
+   "note": "og-postterm-twins",
+   "stem": "In a twin delivery, which situation is an indication for cesarean section?",
+   "options": [
+    {
+     "text": "Both twins vertex",
+     "correct": false,
+     "why": "vaginal delivery is recommended."
+    },
+    {
+     "text": "First twin breech",
+     "correct": true,
+     "why": "a non-vertex first twin → cesarean."
+    },
+    {
+     "text": "First twin vertex, second breech",
+     "correct": false,
+     "why": "vaginal for twin A, then assisted breech/version for twin B."
+    },
+    {
+     "text": "Mother is a multipara",
+     "correct": false,
+     "why": "not an indication."
+    }
+   ]
+  },
+  {
+   "id": "og-preeclampsia-q1",
+   "unit": "og-comp",
+   "note": "og-preeclampsia",
+   "stem": "A woman at 35 weeks has BP 168/114 and proteinuria 3+ with severe headache. What drug is given to prevent convulsions?",
+   "options": [
+    {
+     "text": "Diazepam as first choice",
+     "correct": false,
+     "why": "a second-line option; causes neonatal depression."
+    },
+    {
+     "text": "Magnesium sulfate",
+     "correct": true,
+     "why": "drug of choice to prevent and treat eclamptic fits."
+    },
+    {
+     "text": "Ergometrine",
+     "correct": false,
+     "why": "raises BP; contraindicated."
+    },
+    {
+     "text": "Furosemide",
+     "correct": false,
+     "why": "does not prevent seizures."
+    }
+   ]
+  },
+  {
+   "id": "og-eclampsia-mgso4-q1",
+   "unit": "og-comp",
+   "note": "og-eclampsia-mgso4",
+   "stem": "Before giving the next MgSO4 maintenance dose, the nurse finds RR 10/min and absent knee reflexes. What should she do?",
+   "options": [
+    {
+     "text": "Give the dose as scheduled",
+     "correct": false,
+     "why": "these are signs of magnesium toxicity."
+    },
+    {
+     "text": "Withhold MgSO4 and give calcium gluconate as ordered",
+     "correct": true,
+     "why": "calcium gluconate is the antidote."
+    },
+    {
+     "text": "Double the next dose",
+     "correct": false,
+     "why": "would worsen toxicity."
+    },
+    {
+     "text": "Give diazepam",
+     "correct": false,
+     "why": "would further depress breathing."
+    }
+   ]
+  },
+  {
+   "id": "og-rh-q1",
+   "unit": "og-comp",
+   "note": "og-rh",
+   "stem": "An Rh-negative mother delivered an Rh-positive baby and her indirect Coombs test is negative. When should anti-D be given?",
+   "options": [
+    {
+     "text": "Before the next pregnancy only",
+     "correct": false,
+     "why": "too late; sensitization happens now."
+    },
+    {
+     "text": "Within 72 hours after delivery",
+     "correct": true,
+     "why": "prevents antibody formation."
+    },
+    {
+     "text": "Only if the baby is jaundiced",
+     "correct": false,
+     "why": "it protects future pregnancies, not this baby."
+    },
+    {
+     "text": "Never, because Coombs is negative",
+     "correct": false,
+     "why": "negative Coombs means she is not yet sensitized; give anti-D."
+    }
+   ]
+  },
+  {
+   "id": "og-hyperemesis-q1",
+   "unit": "og-comp",
+   "note": "og-hyperemesis",
+   "stem": "A woman with hyperemesis gravidarum is admitted. What is the initial management?",
+   "options": [
+    {
+     "text": "Encourage large meals",
+     "correct": false,
+     "why": "will provoke vomiting."
+    },
+    {
+     "text": "Withhold oral intake and give IV fluids with vitamins",
+     "correct": true,
+     "why": "rests the gut and corrects dehydration."
+    },
+    {
+     "text": "Give only oral fluids",
+     "correct": false,
+     "why": "she cannot keep them down."
+    },
+    {
+     "text": "Discharge with advice",
+     "correct": false,
+     "why": "she is dehydrated and ketotic."
+    }
+   ]
+  },
+  {
+   "id": "og-anemia-preg-q1",
+   "unit": "og-comp",
+   "note": "og-anemia-preg",
+   "stem": "What is the most common cause of anemia in pregnancy?",
+   "options": [
+    {
+     "text": "Vitamin B12 deficiency",
+     "correct": false,
+     "why": "uncommon."
+    },
+    {
+     "text": "Iron deficiency",
+     "correct": true,
+     "why": "accounts for 80–95% of cases."
+    },
+    {
+     "text": "Sickle cell disease",
+     "correct": false,
+     "why": "uncommon cause."
+    },
+    {
+     "text": "Thalassemia",
+     "correct": false,
+     "why": "uncommon in Ethiopia."
+    }
+   ]
+  },
+  {
+   "id": "og-gdm-q1",
+   "unit": "og-comp",
+   "note": "og-gdm",
+   "stem": "A baby of a diabetic mother is 1 hour old. Which complication should the nurse watch for first?",
+   "options": [
+    {
+     "text": "Hyperglycemia",
+     "correct": false,
+     "why": "the baby's high insulin causes LOW glucose."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": true,
+     "why": "fetal hyperinsulinemia continues after the glucose supply stops."
+    },
+    {
+     "text": "Hypertension",
+     "correct": false,
+     "why": "not typical."
+    },
+    {
+     "text": "Post-maturity",
+     "correct": false,
+     "why": "not related."
+    }
+   ]
+  },
+  {
+   "id": "og-obstructed-labor-q1",
+   "unit": "og-abnlabor",
+   "note": "og-obstructed-labor",
+   "stem": "A woman with obstructed labor has a Bandl's ring and fetal distress. What is the correct management?",
+   "options": [
+    {
+     "text": "Start oxytocin augmentation",
+     "correct": false,
+     "why": "dangerous: can rupture the uterus."
+    },
+    {
+     "text": "Rehydrate, catheterize, antibiotics and immediate cesarean section",
+     "correct": true,
+     "why": "relieves obstruction safely."
+    },
+    {
+     "text": "Wait 4 more hours",
+     "correct": false,
+     "why": "delay risks rupture and fetal death."
+    },
+    {
+     "text": "Apply fundal pressure",
+     "correct": false,
+     "why": "can rupture the uterus."
+    }
+   ]
+  },
+  {
+   "id": "og-induction-q1",
+   "unit": "og-abnlabor",
+   "note": "og-induction",
+   "stem": "During oxytocin infusion, contractions come every 90 seconds lasting 90 seconds and FHR drops to 95. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Increase the oxytocin rate",
+     "correct": false,
+     "why": "worsens hyperstimulation."
+    },
+    {
+     "text": "Stop the oxytocin infusion",
+     "correct": true,
+     "why": "removes the cause of hyperstimulation and fetal distress."
+    },
+    {
+     "text": "Ask her to push",
+     "correct": false,
+     "why": "she may not be fully dilated; does not treat the cause."
+    },
+    {
+     "text": "Lay her flat on her back",
+     "correct": false,
+     "why": "supine position reduces placental flow."
+    }
+   ]
+  },
+  {
+   "id": "og-malpresentation-q1",
+   "unit": "og-abnlabor",
+   "note": "og-malpresentation",
+   "stem": "Which presentation at term with a live fetus requires cesarean section?",
+   "options": [
+    {
+     "text": "Occiput anterior vertex",
+     "correct": false,
+     "why": "the ideal presentation."
+    },
+    {
+     "text": "Brow presentation",
+     "correct": true,
+     "why": "presents the largest diameter; vaginal delivery is not possible."
+    },
+    {
+     "text": "Face presentation with chin anterior",
+     "correct": false,
+     "why": "can deliver vaginally."
+    },
+    {
+     "text": "Occiput posterior in good labor",
+     "correct": false,
+     "why": "most rotate and deliver."
+    }
+   ]
+  },
+  {
+   "id": "og-shoulder-cord-inversion-q1",
+   "unit": "og-abnlabor",
+   "note": "og-shoulder-cord-inversion",
+   "stem": "During labor the membranes rupture and the nurse sees the umbilical cord at the vulva. What is the first action?",
+   "options": [
+    {
+     "text": "Push the cord back into the vagina",
+     "correct": false,
+     "why": "handling causes spasm and does not relieve compression."
+    },
+    {
+     "text": "Relieve pressure on the cord by lifting the presenting part and positioning knee-chest",
+     "correct": true,
+     "why": "keeps blood flowing through the cord."
+    },
+    {
+     "text": "Ask the woman to push hard",
+     "correct": false,
+     "why": "increases cord compression."
+    },
+    {
+     "text": "Start oxytocin",
+     "correct": false,
+     "why": "worsens compression."
+    }
+   ]
+  },
+  {
+   "id": "og-instrumental-cs-q1",
+   "unit": "og-abnlabor",
+   "note": "og-instrumental-cs",
+   "stem": "A woman with a previous cesarean is in labor and develops pain over the scar, rising pulse and fetal bradycardia. What should the nurse suspect?",
+   "options": [
+    {
+     "text": "Normal labor pain",
+     "correct": false,
+     "why": "scar pain with tachycardia and fetal distress is not normal."
+    },
+    {
+     "text": "Impending uterine rupture",
+     "correct": true,
+     "why": "classic signs of scar rupture."
+    },
+    {
+     "text": "False labor",
+     "correct": false,
+     "why": "would not cause fetal distress."
+    },
+    {
+     "text": "Urinary tract infection",
+     "correct": false,
+     "why": "does not cause these signs."
+    }
+   ]
+  },
+  {
+   "id": "og-pph-q1",
+   "unit": "og-ppcomp",
+   "note": "og-pph",
+   "stem": "A woman bleeds heavily after delivery and her uterus is soft and boggy. What is the first nursing action?",
+   "options": [
+    {
+     "text": "Massage the fundus",
+     "correct": true,
+     "why": "stimulates contraction to control atonic bleeding."
+    },
+    {
+     "text": "Pack the vagina",
+     "correct": false,
+     "why": "does not treat atony."
+    },
+    {
+     "text": "Give ergometrine without checking BP",
+     "correct": false,
+     "why": "check for hypertension first; massage comes first."
+    },
+    {
+     "text": "Place her in Trendelenburg and wait",
+     "correct": false,
+     "why": "does not stop bleeding."
+    }
+   ]
+  },
+  {
+   "id": "og-puerperal-infection-q1",
+   "unit": "og-ppcomp",
+   "note": "og-puerperal-infection",
+   "stem": "A breastfeeding mother has a red, hot, tender area on one breast and fever. What should the nurse advise?",
+   "options": [
+    {
+     "text": "Stop breastfeeding from that breast",
+     "correct": false,
+     "why": "milk stasis worsens mastitis."
+    },
+    {
+     "text": "Continue breastfeeding or express milk, apply warm compresses and take antibiotics as ordered",
+     "correct": true,
+     "why": "emptying the breast resolves stasis."
+    },
+    {
+     "text": "Bind the breasts tightly",
+     "correct": false,
+     "why": "used for suppressing lactation, not mastitis."
+    },
+    {
+     "text": "Apply cold only and wait",
+     "correct": false,
+     "why": "milk must be removed."
+    }
+   ]
+  },
+  {
+   "id": "og-postpartum-mood-q1",
+   "unit": "og-ppcomp",
+   "note": "og-postpartum-mood",
+   "stem": "A mother 2 weeks after birth hears voices telling her the baby is evil. What is the priority?",
+   "options": [
+    {
+     "text": "Reassure her it is postpartum blues",
+     "correct": false,
+     "why": "hallucinations are not blues."
+    },
+    {
+     "text": "Ensure the safety of mother and baby and refer urgently to psychiatry",
+     "correct": true,
+     "why": "postpartum psychosis is an emergency."
+    },
+    {
+     "text": "Encourage more rest at home",
+     "correct": false,
+     "why": "inadequate for psychosis."
+    },
+    {
+     "text": "Teach breastfeeding technique",
+     "correct": false,
+     "why": "not the priority."
+    }
+   ]
+  },
+  {
+   "id": "og-aub-q1",
+   "unit": "og-gyn",
+   "note": "og-aub",
+   "stem": "A 38-year-old reports bleeding after intercourse. What must be ruled out first?",
+   "options": [
+    {
+     "text": "Normal ovulation bleeding",
+     "correct": false,
+     "why": "not a cause of contact bleeding."
+    },
+    {
+     "text": "Cervical cancer",
+     "correct": true,
+     "why": "postcoital bleeding is cervical cancer until proven otherwise."
+    },
+    {
+     "text": "Menopause",
+     "correct": false,
+     "why": "she is 38 and bleeding is linked to intercourse."
+    },
+    {
+     "text": "Constipation",
+     "correct": false,
+     "why": "unrelated."
+    }
+   ]
+  },
+  {
+   "id": "og-pid-q1",
+   "unit": "og-gyn",
+   "note": "og-pid",
+   "stem": "A woman has lower abdominal pain, fever and cervical motion tenderness. What is the most important complication to prevent through prompt treatment?",
+   "options": [
+    {
+     "text": "Cervical cancer",
+     "correct": false,
+     "why": "PID does not directly cause cervical cancer."
+    },
+    {
+     "text": "Infertility and ectopic pregnancy from tubal damage",
+     "correct": true,
+     "why": "scarred tubes are the main long-term harm."
+    },
+    {
+     "text": "Menopause",
+     "correct": false,
+     "why": "unrelated."
+    },
+    {
+     "text": "Fibroids",
+     "correct": false,
+     "why": "not caused by infection."
+    }
+   ]
+  },
+  {
+   "id": "og-abortion-types-q1",
+   "unit": "og-gyn",
+   "note": "og-abortion-types",
+   "stem": "A woman at 8 weeks has light bleeding and mild cramps; the cervix is closed and ultrasound shows a live fetus. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Inevitable abortion",
+     "correct": false,
+     "why": "the cervix would be open."
+    },
+    {
+     "text": "Threatened abortion",
+     "correct": true,
+     "why": "bleeding with closed cervix and live fetus."
+    },
+    {
+     "text": "Incomplete abortion",
+     "correct": false,
+     "why": "tissue passed and open cervix."
+    },
+    {
+     "text": "Missed abortion",
+     "correct": false,
+     "why": "the fetus would be dead."
+    }
+   ]
+  },
+  {
+   "id": "og-safe-abortion-q1",
+   "unit": "og-gyn",
+   "note": "og-safe-abortion",
+   "stem": "Under Ethiopian law, which situation allows legal termination of pregnancy?",
+   "options": [
+    {
+     "text": "Pregnancy resulting from rape",
+     "correct": true,
+     "why": "rape and incest are legal grounds."
+    },
+    {
+     "text": "Wanting a baby of a different sex",
+     "correct": false,
+     "why": "not a legal ground."
+    },
+    {
+     "text": "Partner refuses to marry",
+     "correct": false,
+     "why": "not a legal ground."
+    },
+    {
+     "text": "Pregnancy at 35 weeks for convenience",
+     "correct": false,
+     "why": "not allowed."
+    }
+   ]
+  },
+  {
+   "id": "og-ectopic-q1",
+   "unit": "og-gyn",
+   "note": "og-ectopic",
+   "stem": "A woman with 6 weeks amenorrhea has sudden severe pelvic pain, shoulder pain, and BP 85/50. What is the priority?",
+   "options": [
+    {
+     "text": "Give analgesics and observe",
+     "correct": false,
+     "why": "she is in shock from probable rupture."
+    },
+    {
+     "text": "Resuscitate and prepare for emergency laparotomy",
+     "correct": true,
+     "why": "ruptured ectopic needs urgent surgery."
+    },
+    {
+     "text": "Schedule ultrasound next week",
+     "correct": false,
+     "why": "dangerous delay."
+    },
+    {
+     "text": "Start methotrexate",
+     "correct": false,
+     "why": "only for unruptured, stable ectopic."
+    }
+   ]
+  },
+  {
+   "id": "og-cervical-cancer-q1",
+   "unit": "og-gyn",
+   "note": "og-cervical-cancer",
+   "stem": "What is the main cause of cervical cancer?",
+   "options": [
+    {
+     "text": "Herpes simplex virus",
+     "correct": false,
+     "why": "not the main cause."
+    },
+    {
+     "text": "High-risk human papillomavirus (types 16 and 18)",
+     "correct": true,
+     "why": "persistent infection causes most cervical cancers."
+    },
+    {
+     "text": "Candida infection",
+     "correct": false,
+     "why": "not carcinogenic."
+    },
+    {
+     "text": "Oral contraceptive use alone",
+     "correct": false,
+     "why": "a minor factor only."
+    }
+   ]
+  },
+  {
+   "id": "og-ovarian-cancer-q1",
+   "unit": "og-gyn",
+   "note": "og-ovarian-cancer",
+   "stem": "Which factor protects against ovarian cancer?",
+   "options": [
+    {
+     "text": "Nulliparity",
+     "correct": false,
+     "why": "a risk factor."
+    },
+    {
+     "text": "Long-term oral contraceptive use",
+     "correct": true,
+     "why": "suppressing ovulation lowers risk."
+    },
+    {
+     "text": "Family history",
+     "correct": false,
+     "why": "a risk factor."
+    },
+    {
+     "text": "Age over 60",
+     "correct": false,
+     "why": "a risk factor."
+    }
+   ]
+  },
+  {
+   "id": "og-infertility-q1",
+   "unit": "og-gyn",
+   "note": "og-infertility",
+   "stem": "A woman has never conceived after 18 months of trying. What is this called?",
+   "options": [
+    {
+     "text": "Secondary infertility",
+     "correct": false,
+     "why": "means she had a previous pregnancy."
+    },
+    {
+     "text": "Primary infertility",
+     "correct": true,
+     "why": "never pregnant after 1 year of trying."
+    },
+    {
+     "text": "Sterility",
+     "correct": false,
+     "why": "means permanent inability to conceive."
+    },
+    {
+     "text": "Recurrent abortion",
+     "correct": false,
+     "why": "requires pregnancy losses."
+    }
+   ]
+  },
+  {
+   "id": "og-prolapse-q1",
+   "unit": "og-gyn",
+   "note": "og-prolapse",
+   "stem": "Which exercise helps a woman with mild uterine prolapse?",
+   "options": [
+    {
+     "text": "Sit-ups",
+     "correct": false,
+     "why": "increase abdominal pressure."
+    },
+    {
+     "text": "Kegel (pelvic floor) exercises",
+     "correct": true,
+     "why": "strengthen pelvic support."
+    },
+    {
+     "text": "Heavy lifting",
+     "correct": false,
+     "why": "worsens prolapse."
+    },
+    {
+     "text": "Running long distances",
+     "correct": false,
+     "why": "increases downward pressure."
     }
    ]
   }

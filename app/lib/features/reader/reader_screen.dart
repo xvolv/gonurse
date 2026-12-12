@@ -124,8 +124,8 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   /// Sends the selected lines (in note order) to the AI with [mode].
   void _send(Note note, AskMode mode) {
     final lines = [
-      for (final l in note.lines)
-        if (_selected.contains(l.n)) l,
+      for (final b in note.readable)
+        if (_selected.contains(b.n)) b,
     ];
     if (lines.isEmpty) return;
     setState(_selected.clear);
@@ -195,6 +195,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
           key: ValueKey(notes[i].id),
           course: course,
           note: notes[i],
+          nextNote: i + 1 < notes.length ? notes[i + 1] : null,
           initialOffset: notes[i].id == widget.noteId
               ? widget.initialOffset
               : 0,

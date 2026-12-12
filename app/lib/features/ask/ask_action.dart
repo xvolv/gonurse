@@ -45,13 +45,13 @@ String buildPrompt(
   String template,
   Course course,
   Note note,
-  Iterable<Line> lines,
+  Iterable<Block> lines,
 ) {
   final ordered = lines.toList()..sort((a, b) => a.n.compareTo(b.n));
   return fillTemplate(
     template,
     topic: '${note.title} (${[course.course, ...note.path].join(' › ')})',
-    text: joinLines([for (final l in ordered) l.text]),
+    text: joinLines([for (final l in ordered) l.plainText]),
   );
 }
 
@@ -63,7 +63,7 @@ Future<void> askAboutLines({
   required WidgetRef ref,
   required Course course,
   required Note note,
-  required Iterable<Line> lines,
+  required Iterable<Block> lines,
   required AskMode mode,
 }) async {
   final prompt = buildPrompt(

@@ -3,7 +3,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gonurse/data/providers.dart';
-import 'package:gonurse/features/exam/question.dart';
 import 'package:gonurse/main.dart';
 import 'package:hive/hive.dart';
 
@@ -108,42 +107,16 @@ void main() {
   });
 
   group('exam', () {
-    test('every course has its practice questions, each with one answer', () {
-      for (final c in courses.values) {
-        final qs = questionsOf(c);
-        expect(qs, isNotEmpty, reason: c.course);
-        for (final q in qs) {
-          expect(q.options.map((o) => o.letter), ['a', 'b', 'c', 'd']);
-          expect(q.options.where((o) => o.correct), hasLength(1));
-          expect(q.options.every((o) => o.text.isNotEmpty), isTrue);
-          expect(q.stem, isNot(contains('✓')));
-        }
-      }
-    });
-
-    test('an option line is split into text, answer and reason', () {
-      final o = Option.parse(
-        'b. Hold digoxin and report ✓: toxicity from low potassium.',
-      )!;
-      expect(o.letter, 'b');
-      expect(o.text, 'Hold digoxin and report');
-      expect(o.correct, isTrue);
-      expect(o.why, 'toxicity from low potassium.');
-    });
-
     testWidgets('one unit: answer, see why, next, score at the end', (
       tester,
     ) async {
       final course = courses['pharmacology']!;
       final unit = course.units.firstWhere((u) => u.id == 'cvs');
-      final qs = questionsOf(course).where((q) => q.unitId == 'cvs').toList();
+      final qs = course.questions.where((q) => q.unitId == 'cvs').toList();
 
       await openApp(tester);
       await tap(tester, find.byKey(const ValueKey('home-exam')));
-      expect(
-        find.text('${questionsOf(course).length} questions'),
-        findsOneWidget,
-      );
+      expect(find.text('${course.questions.length} questions'), findsOneWidget);
       expect(find.text('Exam Practice'), findsOneWidget);
       await tap(tester, find.byKey(const ValueKey('course-pharmacology')));
       await tap(tester, find.byKey(const ValueKey('exam-cvs')));

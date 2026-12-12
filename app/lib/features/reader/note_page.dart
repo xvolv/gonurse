@@ -5,10 +5,12 @@ import '../../data/ref_parser.dart';
 import '../../data/settings.dart';
 import '../../models/course.dart';
 import '../pdf/open_source.dart';
-import 'section_style.dart';
 
-/// One note: breadcrumb, title, sections with numbered lines, flags and
-/// related notes.
+/// One note to read: breadcrumb, title, then its blocks (headings,
+/// paragraphs, lists, steps, Remember), related notes and the next note.
+///
+/// Double-tap a block to select it for Ask AI; long-press it to open the
+/// page of her course file it comes from.
 class NotePage extends ConsumerStatefulWidget {
   const NotePage({
     super.key,
@@ -17,6 +19,7 @@ class NotePage extends ConsumerStatefulWidget {
     required this.onOpenNote,
     required this.onScrolled,
     required this.onToggleLine,
+    this.nextNote,
     this.initialOffset = 0,
     this.selectedLines = const {},
     this.highlightedLines = const {},
@@ -24,15 +27,16 @@ class NotePage extends ConsumerStatefulWidget {
 
   final Course course;
   final Note note;
+  final Note? nextNote;
   final ValueChanged<String> onOpenNote;
   final ValueChanged<double> onScrolled;
   final double initialOffset;
 
-  /// Double-tap on a line selects or unselects it (by line number `n`).
+  /// Double-tap selects or unselects a block (by its number `n`).
   final ValueChanged<int> onToggleLine;
   final Set<int> selectedLines;
 
-  /// Lines briefly highlighted after she comes back from the AI.
+  /// Blocks briefly highlighted after she comes back from the AI.
   final Set<int> highlightedLines;
 
   @override
@@ -55,139 +59,154 @@ class _NotePageState extends ConsumerState<NotePage> {
     final body = ref.watch(bodyFontSizeProvider);
     final colors = Theme.of(context).colorScheme;
     final note = widget.note;
-    final related = [
-      for (final id in note.links)
-        if (widget.course.notesById[id] != null) widget.course.notesById[id]!,
-    ];
+    final course = widget.course;
+    final related = [for (final id in note.links) ?course.notesById[id]];
+    final next = widget.nextNote;
 
     return NotificationListener<ScrollEndNotification>(
-      onNotification: (n) {
+      onNotification: (_) {
         widget.onScrolled(_scroll.offset);
         return false;
       },
-      child: Center(
+      child: Align(
+        alignment: Alignment.topCenter,
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
-          child: _content(context, body, colors, note, related),
+          child: ListView(
+            controller: _scroll,
+            padding: const EdgeInsets.fromLTRB(20, 20, 20, 48),
+            children: [
+              Text(
+                note.path.join('  ·  ').toUpperCase(),
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 0.9,
+                  color: colors.secondary,
+                ),
+              ),
+              const SizedBox(height: 10),
+              Text(
+                note.title,
+                style: TextStyle(
+                  fontSize: body * 1.5,
+                  fontWeight: FontWeight.w800,
+                  height: 1.2,
+                ),
+              ),
+              const SizedBox(height: 8),
+              for (final block in note.blocks)
+                _BlockView(
+                  block: block,
+                  body: body,
+                  selected: widget.selectedLines.contains(block.n),
+                  highlighted: widget.highlightedLines.contains(block.n),
+                  onDoubleTap: block.isHeading
+                      ? null
+                      : () => widget.onToggleLine(block.n),
+                  sourceKeys: course.sources.keys,
+                  onRefs: (refs) => openRefs(context, course, refs),
+                ),
+              if (related.isNotEmpty) ...[
+                const _Label('Related notes'),
+                for (final r in related)
+                  _NoteLink(
+                    label: r.title,
+                    onTap: () => widget.onOpenNote(r.id),
+                  ),
+              ],
+              if (next != null) ...[
+                const _Label('Next'),
+                _NoteLink(
+                  key: const ValueKey('next-note'),
+                  label: next.title,
+                  filled: true,
+                  onTap: () => widget.onOpenNote(next.id),
+                ),
+              ],
+            ],
+          ),
         ),
       ),
     );
   }
-
-  Widget _content(
-    BuildContext context,
-    double body,
-    ColorScheme colors,
-    Note note,
-    List<Note> related,
-  ) {
-    return ListView(
-      controller: _scroll,
-      padding: const EdgeInsets.fromLTRB(20, 8, 20, 112),
-      children: [
-        Text(
-          [widget.course.course, ...note.path].join(' › '),
-          style: TextStyle(fontSize: 13, color: colors.onSurfaceVariant),
-        ),
-        const SizedBox(height: 8),
-        Text(
-          note.title,
-          style: TextStyle(
-            fontSize: body * 1.45,
-            fontWeight: FontWeight.w700,
-            height: 1.2,
-          ),
-        ),
-        // Refs, practice tags and flags stay in the data but are not shown:
-        // the page is only text. Long-press a line to open it in her notes.
-        // Practice questions are in Take exam, not in the reading.
-        for (final section in note.sections)
-          if (section.type != 'worked') _section(section, body),
-        if (related.isNotEmpty) ...[
-          const _Label('Related'),
-          Wrap(
-            spacing: 8,
-            runSpacing: 4,
-            children: [
-              for (final r in related)
-                ActionChip(
-                  label: Text(r.title, style: const TextStyle(fontSize: 15)),
-                  onPressed: () => widget.onOpenNote(r.id),
-                ),
-            ],
-          ),
-        ],
-      ],
-    );
-  }
-
-  Widget _section(Section section, double body) {
-    final kind = sectionKind(section.type);
-    final worked = kind == SectionKind.worked;
-    final children = [
-      _SectionLabel(section, top: worked ? 16 : 28),
-      for (final line in section.lines)
-        _LineRow(
-          line: line,
-          selected: widget.selectedLines.contains(line.n),
-          highlighted: widget.highlightedLines.contains(line.n),
-          lead: kind == SectionKind.lead,
-          body: body,
-          onDoubleTap: () => widget.onToggleLine(line.n),
-          sourceKeys: widget.course.sources.keys,
-          onRefs: (refs) => openRefs(context, widget.course, refs),
-        ),
-    ];
-    final column = Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: children,
-    );
-    return column;
-  }
 }
 
 class _Label extends StatelessWidget {
-  const _Label(this.text, {this.color, this.top = 28});
+  const _Label(this.text);
 
   final String text;
-  final Color? color;
-  final double top;
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: EdgeInsets.only(top: top, bottom: 8),
+    padding: const EdgeInsets.only(top: 32, bottom: 10),
     child: Text(
       text.toUpperCase(),
       style: TextStyle(
-        fontSize: 13,
+        fontSize: 12,
         fontWeight: FontWeight.w700,
-        letterSpacing: 1.1,
-        color: color ?? Theme.of(context).colorScheme.primary,
+        letterSpacing: 0.9,
+        color: Theme.of(context).colorScheme.secondary,
       ),
     ),
   );
 }
 
-class _SectionLabel extends StatelessWidget {
-  const _SectionLabel(this.section, {this.top = 28});
+/// A flat row that opens another note.
+class _NoteLink extends StatelessWidget {
+  const _NoteLink({
+    super.key,
+    required this.label,
+    required this.onTap,
+    this.filled = false,
+  });
 
-  final Section section;
-  final double top;
+  final String label;
+  final VoidCallback onTap;
+  final bool filled;
 
   @override
-  Widget build(BuildContext context) => _Label(
-    sectionTitle(section),
-    top: top,
-    color: sectionKind(section.type) == SectionKind.danger
-        ? Theme.of(context).colorScheme.error
-        : null,
-  );
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final fg = filled ? colors.onPrimary : colors.onSurface;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Material(
+        color: filled ? colors.primary : Theme.of(context).cardTheme.color,
+        shape: filled
+            ? const RoundedRectangleBorder()
+            : RoundedRectangleBorder(
+                side: BorderSide(color: colors.outlineVariant),
+              ),
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Text(
+                    label,
+                    style: TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                      color: fg,
+                    ),
+                  ),
+                ),
+                Icon(Icons.arrow_forward, color: fg),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }
 
-class _LineRow extends StatelessWidget {
-  const _LineRow({
-    required this.line,
-    required this.lead,
+class _BlockView extends StatelessWidget {
+  const _BlockView({
+    required this.block,
     required this.body,
     required this.onDoubleTap,
     required this.sourceKeys,
@@ -196,12 +215,11 @@ class _LineRow extends StatelessWidget {
     this.highlighted = false,
   });
 
-  final Line line;
-  final bool lead;
+  final Block block;
   final double body;
-  final VoidCallback onDoubleTap;
+  final VoidCallback? onDoubleTap;
 
-  /// The course's source keys, to read [Line.ref].
+  /// The course's source keys, to read [Block.ref].
   final Iterable<String> sourceKeys;
   final ValueChanged<List<SourceRef>> onRefs;
 
@@ -214,63 +232,134 @@ class _LineRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
-    final refs = parseRefs(line.ref, sourceKeys);
+    if (block.isHeading) {
+      return Padding(
+        padding: const EdgeInsets.only(top: 26, bottom: 4),
+        child: Text(
+          block.text,
+          style: TextStyle(
+            fontSize: body * 1.15,
+            fontWeight: FontWeight.w800,
+            height: 1.3,
+            color: colors.primary,
+          ),
+        ),
+      );
+    }
+    final refs = parseRefs(block.ref, sourceKeys);
+    final remember = block.type == BlockType.remember;
     return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+      padding: EdgeInsets.only(
+        top: remember ? 14 : 6,
+        bottom: remember ? 8 : 4,
+      ),
       child: AnimatedContainer(
-        key: ValueKey('line-${line.n}'),
+        key: ValueKey('line-${block.n}'),
         duration: const Duration(milliseconds: 250),
         color: selected
             ? colors.primaryContainer.withAlpha(170)
             : highlighted
             ? colors.primaryContainer
+            : remember
+            ? colors.secondaryContainer
             : colors.primaryContainer.withAlpha(0),
         child: InkWell(
           // Single tap does nothing, so reading and scrolling stay calm.
           onDoubleTap: onDoubleTap,
-          // Only lines from her files can be opened there.
+          // Only blocks from her files can be opened there.
           onLongPress: refs.isEmpty ? null : () => onRefs(refs),
-          child: _content(colors),
+          child: Padding(
+            padding: remember
+                ? const EdgeInsets.fromLTRB(16, 14, 16, 16)
+                : const EdgeInsets.symmetric(vertical: 4, horizontal: 2),
+            child: _content(colors),
+          ),
         ),
       ),
     );
   }
 
-  Widget _content(ColorScheme colors) {
-    return Row(
+  TextStyle get _text => TextStyle(fontSize: body, height: 1.6);
+
+  Widget _content(ColorScheme colors) => switch (block.type) {
+    BlockType.bullets => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        for (final item in block.items)
+          _Item(
+            marker: Container(
+              width: 7,
+              height: 7,
+              margin: EdgeInsets.only(top: body * 0.62),
+              color: colors.primary,
+            ),
+            text: Text(item, style: _text),
+          ),
+      ],
+    ),
+    BlockType.steps => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        for (final (i, item) in block.items.indexed)
+          _Item(
+            marker: Container(
+              width: 24,
+              height: 24,
+              margin: EdgeInsets.only(top: body * 0.18),
+              alignment: Alignment.center,
+              color: colors.secondary,
+              child: Text(
+                '${i + 1}',
+                style: TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w800,
+                  color: colors.onSecondary,
+                ),
+              ),
+            ),
+            text: Text(item, style: _text),
+          ),
+      ],
+    ),
+    BlockType.remember => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          'REMEMBER',
+          style: TextStyle(
+            fontSize: 12,
+            fontWeight: FontWeight.w800,
+            letterSpacing: 1,
+            color: colors.secondary,
+          ),
+        ),
+        const SizedBox(height: 6),
+        Text(block.text, style: _text.copyWith(fontWeight: FontWeight.w600)),
+      ],
+    ),
+    _ => Text(block.text, style: _text),
+  };
+}
+
+class _Item extends StatelessWidget {
+  const _Item({required this.marker, required this.text});
+
+  final Widget marker;
+  final Widget text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 6),
+    child: Row(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         SizedBox(
-          width: 30,
-          child: Padding(
-            padding: EdgeInsets.only(top: body * 0.2),
-            child: Text(
-              '${line.n}',
-              textAlign: TextAlign.right,
-              style: TextStyle(
-                fontSize: body * 0.8,
-                color: colors.onSurfaceVariant,
-              ),
-            ),
-          ),
+          width: 26,
+          child: Align(alignment: Alignment.topLeft, child: marker),
         ),
-        const SizedBox(width: 14),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                line.text,
-                style: TextStyle(
-                  fontSize: lead ? body * 1.15 : body,
-                  fontStyle: lead ? FontStyle.italic : null,
-                  height: 1.5,
-                ),
-              ),
-            ],
-          ),
-        ),
+        const SizedBox(width: 6),
+        Expanded(child: text),
       ],
-    );
-  }
+    ),
+  );
 }

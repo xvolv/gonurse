@@ -158,10 +158,13 @@ void main() {
 
   testWidgets('check for updated notes reports the result', (tester) async {
     await openSettings(tester);
-    expect(find.text('Version 2 · 51 notes'), findsOneWidget);
-    expect(find.text('Medical-Surgical Nursing'), findsOneWidget);
-    expect(find.text('Version 2 · 47 notes'), findsOneWidget);
-    expect(find.text('Version 1 · 47 notes'), findsOneWidget);
+    for (final c in courses.values) {
+      expect(find.text(c.course), findsOneWidget);
+      expect(
+        find.text('Version ${c.version} · ${c.noteCount} notes'),
+        findsOneWidget,
+      );
+    }
 
     await tester.tap(find.text('Check for updated notes'));
     await tester.pumpAndSettle();

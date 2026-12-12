@@ -1,5 +1,3 @@
-import 'dart:convert';
-import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
@@ -10,11 +8,87 @@ import 'package:gonurse/features/reader/reader_screen.dart';
 import 'package:gonurse/models/course.dart';
 import 'package:hive/hive.dart';
 
+/// A small course in the reading format, independent of the real notes.
+final sample = Course.fromJson({
+  'course': 'Sample Course',
+  'version': 1,
+  'sources': {
+    'CVS p.': {'file': 'CVS pharmacology (1).pdf', 'pages': 159},
+    'RCVS p.': {
+      'file': 'Renal & cardiovascular pharmacology.pdf',
+      'pages': 171,
+    },
+  },
+  'units': [
+    {
+      'id': 'u1',
+      'title': 'Heart',
+      'topics': [
+        {
+          'title': 'Heart failure',
+          'notes': [
+            {
+              'id': 'digoxin',
+              'title': 'Digoxin',
+              'path': ['Heart', 'Heart failure'],
+              'links': ['nitrates'],
+              'blocks': [
+                {
+                  'type': 'p',
+                  'text': 'Digoxin makes the heart beat more strongly.',
+                  'ref': 'CVS p.96',
+                },
+                {'type': 'h', 'text': 'How it works'},
+                {
+                  'type': 'p',
+                  'text': 'It blocks the sodium–potassium pump.',
+                  'ref': 'CVS p.97, RCVS p.114',
+                },
+                {
+                  'type': 'list',
+                  'items': ['Congestive heart failure', 'Atrial fibrillation'],
+                  'ref': 'CVS p.98',
+                },
+                {
+                  'type': 'steps',
+                  'items': ['Stop digoxin.', 'Stop the diuretic.'],
+                  'ref': 'RCVS p.119',
+                },
+                {
+                  'type': 'key',
+                  'text': 'Low potassium makes a normal dose toxic.',
+                },
+              ],
+            },
+            {
+              'id': 'dobutamine',
+              'title': 'Dobutamine',
+              'path': ['Heart', 'Heart failure'],
+              'blocks': [
+                {'type': 'p', 'text': 'Dobutamine is given by IV infusion.'},
+              ],
+            },
+          ],
+        },
+        {
+          'title': 'Angina',
+          'notes': [
+            {
+              'id': 'nitrates',
+              'title': 'Nitrates',
+              'path': ['Heart', 'Angina'],
+              'blocks': [
+                {'type': 'p', 'text': 'Nitrates relieve chest pain.'},
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  ],
+});
+
 void main() {
-  final realJson =
-      jsonDecode(File('../content/pharmacology_notes.json').readAsStringSync())
-          as Map<String, dynamic>;
-  final course = Course.fromJson(realJson);
   late Box uiBox;
 
   // In memory: a file-backed box never finishes writing inside widget tests.
@@ -24,7 +98,7 @@ void main() {
   Future<void> pumpReader(
     WidgetTester tester,
     String noteId, {
-    Course? withCourse,
+    Course? course,
   }) async {
     tester.view.physicalSize = const Size(800, 3000);
     tester.view.devicePixelRatio = 1;
@@ -32,11 +106,11 @@ void main() {
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
-          courseProvider.overrideWith((ref, id) => withCourse ?? course),
+          courseProvider.overrideWith((ref, id) => course ?? sample),
           uiBoxProvider.overrideWithValue(uiBox),
         ],
         child: MaterialApp(
-          home: ReaderScreen(courseId: 'pharmacology', noteId: noteId),
+          home: ReaderScreen(courseId: 'sample', noteId: noteId),
         ),
       ),
     );
@@ -45,170 +119,118 @@ void main() {
 
   String? savedNote() => (uiBox.get('last_note') as Map?)?['note'] as String?;
 
-  testWidgets(
-    'shows a note with breadcrumb, position, numbered lines and refs',
-    (tester) async {
-      await pumpReader(tester, 'v2-digoxin');
-      final topic = course.topicByNoteId['v2-digoxin']!;
-      final pos = topic.notes.indexWhere((n) => n.id == 'v2-digoxin') + 1;
-
-      expect(
-        find.text('Is this digoxin toxicity? What do you do?'),
-        findsOneWidget,
-      );
-      expect(
-        find.text('Pharmacology › Renal & Cardiovascular › Heart failure'),
-        findsOneWidget,
-      );
-      expect(find.text('$pos / ${topic.notes.length}'), findsOneWidget);
-      expect(find.text('THE SITUATION'), findsOneWidget);
-      expect(find.text('COMMON TRAPS'), findsOneWidget);
-      expect(
-        find.text('CVS p.98, RCVS p.117, 119'),
-        findsNothing,
-        reason: 'refs hidden',
-      );
-      expect(find.text('1'), findsOneWidget);
-      expect(find.text('RELATED'), findsOneWidget);
-      expect(savedNote(), 'v2-digoxin');
-    },
-  );
+  testWidgets('a note reads as text: headings, paragraphs, bullets, steps, '
+      'Remember; no refs shown', (tester) async {
+    await pumpReader(tester, 'digoxin');
+    expect(find.text('HEART  ·  HEART FAILURE'), findsOneWidget);
+    expect(find.text('Digoxin'), findsOneWidget);
+    expect(find.text('1 / 2'), findsOneWidget, reason: 'position in topic');
+    expect(find.text('How it works'), findsOneWidget);
+    expect(find.text('It blocks the sodium–potassium pump.'), findsOneWidget);
+    expect(find.text('Congestive heart failure'), findsOneWidget);
+    expect(find.text('Atrial fibrillation'), findsOneWidget);
+    expect(find.text('Stop digoxin.'), findsOneWidget);
+    expect(find.text('1'), findsOneWidget, reason: 'step number');
+    expect(find.text('2'), findsOneWidget);
+    expect(find.text('REMEMBER'), findsOneWidget);
+    expect(
+      find.text('Low potassium makes a normal dose toxic.'),
+      findsOneWidget,
+    );
+    expect(find.textContaining('p.9'), findsNothing);
+    expect(savedNote(), 'digoxin');
+  });
 
   testWidgets('swiping past the end of a topic continues into the next topic', (
     tester,
   ) async {
-    final hf = course.units
-        .expand((u) => u.topics)
-        .firstWhere((t) => t.title == 'Heart failure');
-    final next = course.allNotes[course.allNotes.indexOf(hf.notes.last) + 1];
-    await pumpReader(tester, hf.notes.last.id);
-    expect(
-      find.text('${hf.notes.length} / ${hf.notes.length}'),
-      findsOneWidget,
-    );
-
-    await tester.fling(find.byType(PageView), const Offset(-600, 0), 2000);
+    await pumpReader(tester, 'dobutamine');
+    await tester.fling(find.byType(PageView), const Offset(-400, 0), 2000);
     await tester.pumpAndSettle();
-    expect(find.text(next.title), findsWidgets);
-    expect(
-      find.text('1 / ${course.topicByNoteId[next.id]!.notes.length}'),
-      findsOneWidget,
-    );
-    expect(savedNote(), next.id);
-
-    await tester.fling(find.byType(PageView), const Offset(600, 0), 2000);
-    await tester.pumpAndSettle();
-    expect(savedNote(), hf.notes.last.id);
+    expect(find.text('Nitrates relieve chest pain.'), findsOneWidget);
+    expect(find.text('Angina'), findsOneWidget, reason: 'app bar: topic');
+    expect(savedNote(), 'nitrates');
   });
 
-  testWidgets('related chip jumps to the linked note', (tester) async {
-    await pumpReader(tester, 'v2-digoxin');
-    final linked =
-        course.notesById[course.notesById['v2-digoxin']!.links.first]!;
-    await tester.tap(find.widgetWithText(ActionChip, linked.title));
-    await tester.pumpAndSettle();
-    expect(
-      find.text([course.course, ...linked.path].join(' › ')),
-      findsOneWidget,
-    );
-    expect(savedNote(), linked.id);
-  });
-
-  testWidgets('long-press a line: "Open in my notes" for each of its refs', (
+  testWidgets('"Next" opens the next note; related notes open too', (
     tester,
   ) async {
-    await pumpReader(tester, 'v2-digoxin');
-    // "CVS p.98, RCVS p.117, 119": three refs.
-    final line1 = course.notesById['v2-digoxin']!.lines.first;
-    await tester.longPress(find.text(line1.text));
+    await pumpReader(tester, 'digoxin');
+    expect(find.text('RELATED NOTES'), findsOneWidget);
+    await tester.tap(find.byKey(const ValueKey('next-note')));
     await tester.pumpAndSettle();
-    expect(find.text('Open in my notes · CVS p.98'), findsOneWidget);
-    expect(find.text('Open in my notes · RCVS p.117'), findsOneWidget);
-    expect(find.text('Open in my notes · RCVS p.119'), findsOneWidget);
-    expect(find.text('CVS pharmacology (1).pdf · page 98'), findsOneWidget);
-    expect(
-      find.text('Renal & cardiovascular pharmacology.pdf · page 119'),
-      findsOneWidget,
-    );
+    expect(find.text('Dobutamine is given by IV infusion.'), findsOneWidget);
+
+    await pumpReader(tester, 'digoxin');
+    await tester.tap(find.text('Nitrates'));
+    await tester.pumpAndSettle();
+    expect(find.text('Nitrates relieve chest pain.'), findsOneWidget);
+    expect(savedNote(), 'nitrates');
   });
 
-  testWidgets('long-press a line with one ref shows a single entry', (
+  testWidgets('long-press a block: "Open in my notes" for each of its refs', (
     tester,
   ) async {
-    await pumpReader(tester, 'v2-digoxin');
-    final line13 = course.notesById['v2-digoxin']!.lines[12]; // "CVS p.97"
-    expect(line13.ref, 'CVS p.97');
-    await tester.ensureVisible(find.text(line13.text));
-    await tester.longPress(find.text(line13.text));
+    await pumpReader(tester, 'digoxin');
+    await tester.longPress(find.text('It blocks the sodium–potassium pump.'));
     await tester.pumpAndSettle();
-    expect(find.text('Open in my notes'), findsOneWidget);
+    expect(find.text('Open in my notes · CVS p.97'), findsOneWidget);
+    expect(find.text('Open in my notes · RCVS p.114'), findsOneWidget);
     expect(find.text('CVS pharmacology (1).pdf · page 97'), findsOneWidget);
   });
 
-  testWidgets('bedside format: new sections, practice tag, unknown type', (
-    tester,
-  ) async {
-    final bedside = Course.fromJson({
-      ...realJson,
+  testWidgets('long-press a list item opens the list\'s page; a block without '
+      'a ref offers nothing', (tester) async {
+    await pumpReader(tester, 'digoxin');
+    await tester.longPress(find.text('Atrial fibrillation'));
+    await tester.pumpAndSettle();
+    expect(find.text('Open in my notes'), findsOneWidget);
+    expect(find.text('CVS pharmacology (1).pdf · page 98'), findsOneWidget);
+    await tester.tapAt(const Offset(10, 10));
+    await tester.pumpAndSettle();
+
+    await tester.longPress(
+      find.text('Low potassium makes a normal dose toxic.'),
+    );
+    await tester.pumpAndSettle();
+    expect(find.textContaining('Open in my notes'), findsNothing);
+  });
+
+  testWidgets('older notes (sections of lines) read as headings and '
+      'paragraphs; practice questions are left out', (tester) async {
+    final legacy = Course.fromJson({
+      'course': 'Old',
+      'version': 1,
+      'sources': <String, dynamic>{},
       'units': [
         {
-          'id': 'cvs',
-          'title': 'Renal & Cardiovascular',
+          'id': 'u',
+          'title': 'U',
           'topics': [
             {
-              'title': 'Heart failure',
+              'title': 'T',
               'notes': [
                 {
-                  'id': 'digoxin',
-                  'title': 'Digoxin',
-                  'path': ['Renal & Cardiovascular', 'Heart failure'],
-                  'flags': [
-                    {'kind': 'conflict', 'text': 'Her two files disagree.'},
-                  ],
+                  'id': 'old',
+                  'title': 'Old note',
                   'sections': [
                     {
                       'type': 'scene',
-                      'title': "The patient you'll meet",
                       'lines': [
-                        {
-                          'n': 1,
-                          'text': 'An older patient with heart failure.',
-                          'ref': 'CVS p.98',
-                        },
+                        {'n': 1, 'text': 'A patient arrives.'},
                       ],
                     },
                     {
-                      'type': 'actions',
-                      'title': 'What the nurse does',
+                      'type': 'notice',
+                      'title': 'Signs',
                       'lines': [
-                        {
-                          'n': 2,
-                          'text': 'Check apical pulse for a full minute.',
-                          'ref': '',
-                          'basis': 'practice',
-                        },
+                        {'n': 2, 'text': 'Slow pulse.'},
                       ],
                     },
                     {
-                      'type': 'traps',
-                      'title': '',
+                      'type': 'worked',
                       'lines': [
-                        {
-                          'n': 3,
-                          'text': 'Never give more digoxin.',
-                          'ref': 'RCVS p.117',
-                        },
-                      ],
-                    },
-                    {
-                      'type': 'mnemonic',
-                      'title': 'Memory trick',
-                      'lines': [
-                        {
-                          'n': 4,
-                          'text': 'Yellow vision = digoxin.',
-                          'ref': 'CVS p.100',
-                        },
+                        {'n': 3, 'text': 'Which is right?'},
                       ],
                     },
                   ],
@@ -219,40 +241,14 @@ void main() {
         },
       ],
     });
-    await pumpReader(tester, 'digoxin', withCourse: bedside);
-
-    expect(find.text("THE PATIENT YOU'LL MEET"), findsOneWidget);
-    expect(find.text('WHAT THE NURSE DOES'), findsOneWidget);
-    expect(
-      find.text('HOW THE EXAM TRICKS YOU'),
-      findsOneWidget,
-      reason: 'default title',
-    );
-    expect(
-      find.text('MEMORY TRICK'),
-      findsOneWidget,
-      reason: 'unknown type, title from JSON',
-    );
-    expect(find.text('Standard practice – confirm'), findsNothing);
-    // Flags stay in the data but are not shown.
-    expect(bedside.notesById['digoxin']!.flags, isNotEmpty);
-    expect(find.text('Check'), findsNothing);
-    expect(find.text('Her two files disagree.'), findsNothing);
-    expect(find.text('4'), findsOneWidget);
-
-    // A practice line has no ref, so long-press offers nothing.
-    await tester.longPress(find.text('Check apical pulse for a full minute.'));
-    await tester.pumpAndSettle();
-    expect(find.textContaining('Open in my notes'), findsNothing);
-
-    final scene = tester.widget<Text>(
-      find.text('An older patient with heart failure.'),
-    );
-    expect(scene.style!.fontStyle, FontStyle.italic);
-    final context = tester.element(find.text('HOW THE EXAM TRICKS YOU'));
-    expect(
-      tester.widget<Text>(find.text('HOW THE EXAM TRICKS YOU')).style!.color,
-      Theme.of(context).colorScheme.error,
-    );
+    expect(legacy.notesById['old']!.readable.map((b) => b.text), [
+      'A patient arrives.',
+      'Slow pulse.',
+    ]);
+    await pumpReader(tester, 'old', course: legacy);
+    expect(find.text('The situation'), findsOneWidget, reason: 'default');
+    expect(find.text('Signs'), findsOneWidget);
+    expect(find.text('Slow pulse.'), findsOneWidget);
+    expect(find.text('Which is right?'), findsNothing);
   });
 }

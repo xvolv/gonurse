@@ -83,33 +83,53 @@ void main() {
       await tester.pumpAndSettle();
     }
 
+    /// The first text block (not a list) whose only ref is to [key].
+    (Note, Block, SourceRef) blockFor(Course course, String key) => [
+      for (final n in course.allNotes)
+        for (final b in n.readable)
+          if (b.text.isNotEmpty)
+            if (parseRefs(b.ref, course.sources.keys) case [
+              final r,
+            ] when r.sourceKey == key)
+              (n, b, r),
+    ].first;
+
     testWidgets('"Open in my notes" opens the right file at the right page, '
-        'and Back returns to the note', (tester) async {
+        'the title follows the page, and Back returns to the note', (
+      tester,
+    ) async {
+      final (note, block, ref) = blockFor(course, 'CVS p.');
       await pump(
         tester,
-        const ReaderScreen(courseId: 'pharmacology', noteId: 'v2-digoxin'),
+        ReaderScreen(courseId: 'pharmacology', noteId: note.id),
       );
-      final line1 = course.notesById['v2-digoxin']!.lines.first;
-      await tester.longPress(find.text(line1.text));
+      await tester.scrollUntilVisible(
+        find.text(block.text),
+        300,
+        scrollable: find.byWidgetPredicate(
+          (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
+        ),
+      );
+      await tester.longPress(find.text(block.text));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Open in my notes · CVS p.98'));
+      await tester.tap(find.text('Open in my notes'));
       await tester.pumpAndSettle();
 
       expect(shown.last, (
         '${sourceFilesAssetDir}CVS pharmacology (1).pdf',
-        98,
+        ref.page,
       ));
       expect(find.text('CVS pharmacology (1).pdf'), findsOneWidget);
-      expect(find.text('Page 98 of 159'), findsOneWidget);
+      expect(find.text('Page ${ref.page} of 159'), findsOneWidget);
 
-      turnPage(99);
+      turnPage(ref.page + 1);
       await tester.pump();
-      expect(find.text('Page 99 of 159'), findsOneWidget);
+      expect(find.text('Page ${ref.page + 1} of 159'), findsOneWidget);
 
       await tester.pageBack();
       await tester.pumpAndSettle();
-      expect(find.text(line1.text), findsOneWidget);
-      expect((uiBox.get('last_note') as Map)['note'], 'v2-digoxin');
+      expect(find.text(block.text), findsOneWidget);
+      expect((uiBox.get('last_note') as Map)['note'], note.id);
     });
 
     // Each course's refs open that course's files.
@@ -126,15 +146,7 @@ void main() {
     ]) {
       testWidgets('$courseId "$key" ref opens $file', (tester) async {
         final course = courses[courseId]!;
-        // A line whose only ref is to this source.
-        final (note, line, ref) = [
-          for (final n in course.allNotes)
-            for (final l in n.lines)
-              if (parseRefs(l.ref, course.sources.keys) case [
-                final r,
-              ] when r.sourceKey == key)
-                (n, l, r),
-        ].first;
+        final (note, line, ref) = blockFor(course, key);
 
         await pump(tester, ReaderScreen(courseId: courseId, noteId: note.id));
         await tester.scrollUntilVisible(

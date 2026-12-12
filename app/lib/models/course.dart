@@ -1,6 +1,10 @@
-/// Data models for a course notes file (`content/<course>_notes.json`).
+/// Data models for a course file (`content/<course>_notes.json`).
 ///
-/// The JSON format is fixed; these classes only read it.
+/// A course has units → topics → notes to read, and a separate list of
+/// exam questions. A note is a list of blocks: headings, paragraphs, bullet
+/// lists, numbered steps and "Remember" boxes. Older files whose notes have
+/// `sections` of numbered lines are still read: each section becomes a
+/// heading and each line a paragraph.
 library;
 
 class Course {
@@ -10,6 +14,7 @@ class Course {
   final String language;
   final Map<String, Source> sources;
   final List<Unit> units;
+  final List<Question> questions;
 
   /// Every note in reading order, and a lookup by note ID.
   final List<Note> allNotes;
@@ -25,6 +30,7 @@ class Course {
     required this.language,
     required this.sources,
     required this.units,
+    this.questions = const [],
   }) : allNotes = [
          for (final u in units)
            for (final t in u.topics) ...t.notes,
@@ -52,6 +58,10 @@ class Course {
     units: [
       for (final u in json['units'] as List)
         Unit.fromJson(u as Map<String, dynamic>),
+    ],
+    questions: [
+      for (final q in json['questions'] as List? ?? const [])
+        Question.fromJson(q as Map<String, dynamic>),
     ],
   );
 
@@ -120,91 +130,204 @@ class Topic {
 class Note {
   final String id;
   final String title;
+
+  /// Unit and topic titles, for the breadcrumb.
   final List<String> path;
-  final List<Section> sections;
+  final List<Block> blocks;
+
+  /// IDs of related notes.
   final List<String> links;
-  final List<Flag> flags;
 
   const Note({
     required this.id,
     required this.title,
     required this.path,
-    required this.sections,
-    required this.links,
-    required this.flags,
+    required this.blocks,
+    this.links = const [],
   });
 
-  factory Note.fromJson(Map<String, dynamic> json) => Note(
-    id: json['id'] as String,
-    title: json['title'] as String,
-    path: [for (final p in json['path'] as List? ?? const []) p as String],
-    sections: [
-      for (final s in json['sections'] as List)
-        Section.fromJson(s as Map<String, dynamic>),
-    ],
-    links: [for (final l in json['links'] as List? ?? const []) l as String],
-    flags: [
-      for (final f in json['flags'] as List? ?? const [])
-        Flag.fromJson(f as Map<String, dynamic>),
-    ],
-  );
+  factory Note.fromJson(Map<String, dynamic> json) {
+    final raw = json['blocks'] as List?;
+    final blocks = raw != null
+        ? [
+            for (final (i, b) in raw.indexed)
+              Block.fromJson(b as Map<String, dynamic>, i + 1),
+          ]
+        : _fromSections(json['sections'] as List? ?? const []);
+    return Note(
+      id: json['id'] as String,
+      title: json['title'] as String,
+      path: [for (final p in json['path'] as List? ?? const []) p as String],
+      blocks: blocks,
+      links: [for (final l in json['links'] as List? ?? const []) l as String],
+    );
+  }
 
-  List<Line> get lines => [for (final s in sections) ...s.lines];
+  /// Blocks she can select and ask about (all but headings).
+  List<Block> get readable => [
+    for (final b in blocks)
+      if (!b.isHeading) b,
+  ];
 }
 
-class Section {
-  /// Original format: `big_idea`, `how`, `patient`, `facts`, `trap`.
-  /// Bedside format: `scene`, `notice`, `actions`, `why`, `traps`, `numbers`.
-  /// Other values are allowed and shown plainly.
-  final String type;
-  final String title;
-  final List<Line> lines;
+/// Older format: section title → heading, each line → paragraph. Practice
+/// questions (`worked`) are left out: they belong in the exam.
+List<Block> _fromSections(List sections) {
+  final blocks = <Block>[];
+  for (final s in sections.cast<Map<String, dynamic>>()) {
+    final type = s['type'] as String;
+    if (type == 'worked') continue;
+    final title = s['title'] as String? ?? '';
+    blocks.add(
+      Block(
+        n: blocks.length + 1,
+        type: BlockType.heading,
+        text: title.isNotEmpty ? title : _legacyTitles[type] ?? type,
+      ),
+    );
+    for (final l in (s['lines'] as List).cast<Map<String, dynamic>>()) {
+      blocks.add(
+        Block(
+          n: blocks.length + 1,
+          type: BlockType.paragraph,
+          text: l['text'] as String,
+          ref: l['ref'] as String? ?? '',
+        ),
+      );
+    }
+  }
+  return blocks;
+}
 
-  const Section({required this.type, required this.title, required this.lines});
+const _legacyTitles = {
+  'big_idea': 'The big idea',
+  'how': 'How it works',
+  'patient': 'For the patient',
+  'facts': 'Remember',
+  'trap': 'Exam trap',
+  'scene': 'The situation',
+  'rules': 'The rules',
+  'notice': 'What you notice',
+  'actions': 'What the nurse does',
+  'why': 'Why',
+  'traps': 'Common traps',
+  'numbers': 'Key numbers',
+};
 
-  factory Section.fromJson(Map<String, dynamic> json) => Section(
-    type: json['type'] as String,
-    title: json['title'] as String? ?? '',
-    lines: [
-      for (final l in json['lines'] as List)
-        Line.fromJson(l as Map<String, dynamic>),
-    ],
+enum BlockType {
+  heading('h'),
+  paragraph('p'),
+  bullets('list'),
+  steps('steps'),
+  remember('key');
+
+  const BlockType(this.code);
+  final String code;
+
+  static BlockType parse(String code) => values.firstWhere(
+    (t) => t.code == code,
+    orElse: () => BlockType.paragraph,
   );
 }
 
-class Line {
+/// One piece of a note.
+class Block {
+  /// Position in the note, from 1. Selection and Ask AI use it.
   final int n;
+  final BlockType type;
+
+  /// Heading, paragraph or Remember text.
   final String text;
+
+  /// Bullet or step items.
+  final List<String> items;
+
+  /// Where it comes from, e.g. `CVS p.97, 98`. Long-press opens it.
   final String ref;
 
-  /// `notes` (from her files, has a [ref]) or `practice` (standard nursing
-  /// practice, [ref] may be empty).
-  final String basis;
-
-  const Line({
+  const Block({
     required this.n,
-    required this.text,
-    required this.ref,
-    this.basis = 'notes',
+    required this.type,
+    this.text = '',
+    this.items = const [],
+    this.ref = '',
   });
 
-  factory Line.fromJson(Map<String, dynamic> json) => Line(
-    n: json['n'] as int,
-    text: json['text'] as String,
+  factory Block.fromJson(Map<String, dynamic> json, int n) => Block(
+    n: n,
+    type: BlockType.parse(json['type'] as String),
+    text: json['text'] as String? ?? '',
+    items: [for (final i in json['items'] as List? ?? const []) i as String],
     ref: json['ref'] as String? ?? '',
-    basis: json['basis'] as String? ?? 'notes',
   );
 
-  bool get isPractice => basis == 'practice';
+  bool get isHeading => type == BlockType.heading;
+
+  /// The block as plain text, e.g. for the AI prompt.
+  String get plainText => switch (type) {
+    BlockType.bullets => [for (final i in items) '• $i'].join('\n'),
+    BlockType.steps => [
+      for (final (k, i) in items.indexed) '${k + 1}) $i',
+    ].join('\n'),
+    _ => text,
+  };
 }
 
-class Flag {
-  /// `conflict` or `outside`.
-  final String kind;
+/// One multiple-choice exam question.
+class Question {
+  final String id;
+  final String unitId;
+
+  /// The note to read about it, if any.
+  final String noteId;
+  final String stem;
+  final List<Option> options;
+
+  const Question({
+    required this.id,
+    required this.unitId,
+    required this.stem,
+    required this.options,
+    this.noteId = '',
+  });
+
+  factory Question.fromJson(Map<String, dynamic> json) {
+    final options = json['options'] as List;
+    return Question(
+      id: json['id'] as String,
+      unitId: json['unit'] as String,
+      noteId: json['note'] as String? ?? '',
+      stem: json['stem'] as String,
+      options: [
+        for (final (i, o) in options.indexed)
+          Option.fromJson(o as Map<String, dynamic>, 'abcdefgh'[i]),
+      ],
+    );
+  }
+
+  int get answer => options.indexWhere((o) => o.correct);
+}
+
+class Option {
+  /// `a`, `b`, `c`, ...
+  final String letter;
   final String text;
+  final bool correct;
 
-  const Flag({required this.kind, required this.text});
+  /// Why this option is right or wrong.
+  final String why;
 
-  factory Flag.fromJson(Map<String, dynamic> json) =>
-      Flag(kind: json['kind'] as String, text: json['text'] as String? ?? '');
+  const Option({
+    required this.letter,
+    required this.text,
+    required this.correct,
+    this.why = '',
+  });
+
+  factory Option.fromJson(Map<String, dynamic> json, String letter) => Option(
+    letter: letter,
+    text: json['text'] as String,
+    correct: json['correct'] as bool? ?? false,
+    why: json['why'] as String? ?? '',
+  );
 }
