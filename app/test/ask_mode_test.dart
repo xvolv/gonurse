@@ -21,7 +21,7 @@ void main() {
     jsonDecode(File('../content/pharmacology_notes.json').readAsStringSync())
         as Map<String, dynamic>,
   );
-  final digoxin = course.notesById['v2-digoxin']!;
+  final digoxin = course.notesById['cvs-digoxin']!;
   // The n-th block she can select (headings are skipped).
   Block line(int n) => digoxin.readable[n - 1];
 
@@ -73,7 +73,7 @@ void main() {
       expect(
         prompt,
         contains(
-          'Topic: Is this digoxin toxicity? What do you do? '
+          'Topic: ${digoxin.title} '
           '(Pharmacology › Renal & Cardiovascular › Heart failure)',
         ),
       );
@@ -193,7 +193,7 @@ void main() {
             }),
           ],
           child: const MaterialApp(
-            home: ReaderScreen(courseId: 'pharmacology', noteId: 'v2-digoxin'),
+            home: ReaderScreen(courseId: 'pharmacology', noteId: 'cvs-digoxin'),
           ),
         ),
       );
@@ -291,7 +291,7 @@ void main() {
       expect(opened.single.queryParameters['q'], prompt);
       expect(find.text(AiTarget.chatGpt.openedToast!), findsOneWidget);
       expect(uiBox.get('ask_pending'), {
-        'note': 'v2-digoxin',
+        'note': 'cvs-digoxin',
         'lines': [line(1).n, line(3).n],
       });
       await tester.pumpAndSettle();

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:gonurse/widgets/brand.dart';
 import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/main.dart';
 import 'package:hive/hive.dart';
@@ -43,11 +44,16 @@ void main() {
       await openApp(tester);
       await tap(tester, find.byKey(const ValueKey('home-study')));
       expect(find.text('Pharmacology'), findsOneWidget);
-      expect(find.text('8 units · 51 notes'), findsOneWidget);
       expect(find.text('Medical-Surgical Nursing'), findsOneWidget);
-      expect(find.text('6 units · 47 notes'), findsOneWidget);
       expect(find.text('Obstetrics & Gynecology Nursing'), findsOneWidget);
-      expect(find.text('7 units · 47 notes'), findsOneWidget);
+      for (final c in courses.values) {
+        expect(
+          find.text(
+            '${count(c.units.length, 'unit')} · ${count(c.allNotes.length, 'note')}',
+          ),
+          findsOneWidget,
+        );
+      }
     });
 
     testWidgets('course → unit cards → topics with notes → reading', (
@@ -86,10 +92,10 @@ void main() {
       await tap(tester, find.byKey(const ValueKey('course-pharmacology')));
       await tester.enterText(find.byType(TextField), 'digox');
       await tester.pumpAndSettle();
-      final note = courses['pharmacology']!.notesById['v2-digoxin']!;
+      final note = courses['pharmacology']!.notesById['cvs-digoxin']!;
       expect(find.text(note.title), findsOneWidget);
       await tap(tester, find.text(note.title));
-      expect((uiBox.get('last_note') as Map)['note'], 'v2-digoxin');
+      expect((uiBox.get('last_note') as Map)['note'], 'cvs-digoxin');
     });
 
     testWidgets('home offers to continue the last note', (tester) async {

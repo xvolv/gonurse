@@ -205,7 +205,7 @@
        ],
        "links": [
         "v2-absorption",
-        "v2-nitrates"
+        "cvs-nitrates"
        ],
        "flags": []
       },
@@ -617,7 +617,7 @@
         }
        ],
        "links": [
-        "v2-digoxin",
+        "cvs-digoxin",
         "v2-special-patients"
        ],
        "flags": []
@@ -1125,7 +1125,7 @@
         }
        ],
        "links": [
-        "v2-choose-bp-drug",
+        "cvs-acei",
         "v2-seizure-drugs"
        ],
        "flags": []
@@ -2115,8 +2115,8 @@
        ],
        "links": [
         "v2-asthma",
-        "v2-choose-bp-drug",
-        "v2-chest-pain"
+        "cvs-acei",
+        "cvs-angina"
        ],
        "flags": []
       },
@@ -2220,7 +2220,7 @@
         }
        ],
        "links": [
-        "v2-choose-bp-drug",
+        "cvs-acei",
         "v2-shock-drugs"
        ],
        "flags": []
@@ -3397,7 +3397,7 @@
        ],
        "links": [
         "v2-depression",
-        "v2-diuretics"
+        "cvs-kidney-diuretics"
        ],
        "flags": []
       }
@@ -3886,7 +3886,7 @@
         }
        ],
        "links": [
-        "v2-chest-pain"
+        "cvs-angina"
        ],
        "flags": []
       }
@@ -3902,201 +3902,681 @@
      "title": "Diuretics",
      "notes": [
       {
-       "id": "v2-diuretics",
-       "title": "Choosing and watching a diuretic",
+       "id": "cvs-kidney-diuretics",
+       "title": "How the kidney works and how diuretics act",
        "path": [
         "Renal & Cardiovascular",
         "Diuretics"
        ],
-       "sections": [
+       "links": [
+        "cvs-loop",
+        "cvs-thiazides",
+        "cvs-k-sparing"
+       ],
+       "blocks": [
         {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient has fluid overload (edema, pulmonary edema), high BP, or raised pressure in the brain or eye. The diuretic is chosen by how strong and how fast it must work, and the nurse watches the electrolytes.",
-           "ref": "CVS p.36-38",
-           "n": 1
-          }
-         ]
+         "type": "p",
+         "text": "The kidney removes metabolic wastes, drugs and toxins from the body. It also keeps the body in balance: it controls water (by making urine more dilute or more concentrated), electrolytes such as K+, Na+, Ca2+ and Mg2+, and the acid–base balance (H+ and HCO3-). It makes hormones (erythropoietin, renin, prostaglandins), activates vitamin D and makes new glucose.",
+         "ref": "RCVS p.3"
         },
         {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Acute pulmonary edema or severe edema → loop diuretic (furosemide), the strongest.",
-           "ref": "CVS p.24, 36",
-           "n": 2
-          },
-          {
-           "text": "Mild edema or everyday hypertension → thiazide (hydrochlorothiazide), once daily.",
-           "ref": "CVS p.36-37, 39",
-           "n": 3
-          },
-          {
-           "text": "Hypertension with kidney failure → loop diuretic; thiazides work poorly when kidneys fail.",
-           "ref": "CVS p.24, 39",
-           "n": 4
-          },
-          {
-           "text": "Too much aldosterone (cirrhosis, heart failure, hyperaldosteronism) → spironolactone.",
-           "ref": "CVS p.34, 36",
-           "n": 5
-          },
-          {
-           "text": "Raised intracranial pressure after head injury → mannitol IV.",
-           "ref": "CVS p.38, RCVS p.24",
-           "n": 6
-          },
-          {
-           "text": "Glaucoma or mountain sickness → acetazolamide.",
-           "ref": "RCVS p.7",
-           "n": 7
-          },
-          {
-           "text": "Elderly woman with osteoporosis and hypertension → thiazide (it keeps calcium).",
-           "ref": "CVS p.39",
-           "n": 8
-          }
-         ]
+         "type": "p",
+         "text": "A diuretic is a drug that increases the volume of urine. Most diuretics work by blocking the reabsorption of sodium (and chloride) in the nephron; where sodium stays in the tubule, water stays with it. Osmotic diuretics work differently: they create an osmotic pressure inside the nephron that stops water from being reabsorbed.",
+         "ref": "RCVS p.4, CVS p.16"
         },
         {
-         "type": "notice",
-         "title": "What you notice → what it means",
-         "lines": [
-          {
-           "text": "Weakness, cramps, irregular pulse on furosemide or thiazide → LOW potassium.",
-           "ref": "RCVS p.12, 18",
-           "n": 9
-          },
-          {
-           "text": "Ringing in the ears or hearing loss on furosemide (worse with gentamicin) → ototoxicity.",
-           "ref": "CVS p.25, RCVS p.26",
-           "n": 10
-          },
-          {
-           "text": "Painful big toe on a thiazide → gout from high uric acid.",
-           "ref": "RCVS p.18",
-           "n": 11
-          },
-          {
-           "text": "High blood sugar in a diabetic on a thiazide or loop → expected metabolic effect.",
-           "ref": "RCVS p.18, 26",
-           "n": 12
-          },
-          {
-           "text": "Muscle weakness and arrhythmia on spironolactone + ACE inhibitor → HIGH potassium.",
-           "ref": "CVS p.35, RCVS p.53",
-           "n": 13
-          },
-          {
-           "text": "Breast enlargement in a man on spironolactone → gynecomastia.",
-           "ref": "CVS p.35",
-           "n": 14
-          }
-         ]
+         "type": "h",
+         "text": "The five parts of the nephron"
         },
         {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Weigh daily at the same time; record intake and output; check BP.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          },
-          {
-           "text": "Check potassium (and sodium, magnesium) regularly.",
-           "ref": "RCVS p.26",
-           "n": 16
-          },
-          {
-           "text": "Give diuretics in the morning so the patient doesn't wake at night to urinate.",
-           "ref": "",
-           "basis": "practice",
-           "n": 17
-          },
-          {
-           "text": "On loop or thiazide: encourage potassium-rich food (banana, orange) unless told otherwise. On spironolactone: avoid potassium supplements.",
-           "ref": "",
-           "basis": "practice",
-           "n": 18
-          },
-          {
-           "text": "Give IV furosemide slowly; fast injection raises the risk of hearing damage.",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          }
-         ]
+         "type": "p",
+         "text": "Each diuretic acts on one part of the nephron. Knowing what each part does explains what each diuretic does.",
+         "ref": "CVS p.17"
         },
         {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "Loop diuretics block salt uptake where 25–30% of salt is reabsorbed, so they remove the most water.",
-           "ref": "RCVS p.9",
-           "n": 20
-          },
-          {
-           "text": "Thiazides act further down, where only about 5% is reabsorbed: moderate, but long-acting.",
-           "ref": "RCVS p.16",
-           "n": 21
-          },
-          {
-           "text": "Spironolactone blocks aldosterone, so the kidney keeps potassium instead of losing it.",
-           "ref": "CVS p.33",
-           "n": 22
-          }
-         ]
+         "type": "steps",
+         "items": [
+          "Proximal convoluted tubule: reabsorbs about 66% of the filtered sodium, 85% of the bicarbonate, 65% of the potassium, 60% of the water and almost all glucose and amino acids. Carbonic anhydrase inhibitors act here.",
+          "Descending loop of Henle: lets only water through, so the salt in the tubule becomes about three times more concentrated.",
+          "Thick ascending loop of Henle: does not let water through, but actively takes back about 25% of the filtered sodium through the Na+/K+/2Cl- cotransporter. Loop diuretics act here.",
+          "Distal convoluted tubule: takes back about 10% of the sodium chloride through the Na+/Cl- transporter. Thiazides act here.",
+          "Collecting tubule and duct: takes back only 2–5% of the sodium, but it is where aldosterone acts and where most potassium is secreted. Potassium-sparing diuretics act here. ADH (vasopressin) controls how much water passes back here, so it decides how concentrated the final urine is."
+         ],
+         "ref": "CVS p.19, 21, 26, 31"
         },
         {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Loop diuretics → calcium goes DOWN. Thiazides → calcium goes UP.",
-           "ref": "RCVS p.10, 18",
-           "n": 23
-          },
-          {
-           "text": "Diuretic that causes acidosis → acetazolamide or spironolactone. Loops and thiazides cause alkalosis.",
-           "ref": "RCVS p.26",
-           "n": 24
-          },
-          {
-           "text": "Low K⁺ from a diuretic makes digoxin toxic.",
-           "ref": "RCVS p.26",
-           "n": 25
-          }
-         ]
+         "type": "p",
+         "text": "In the collecting duct, aldosterone makes the body keep sodium and lose potassium. Without ADH the duct does not let water through and the urine is dilute; with ADH water is taken back and the urine is concentrated.",
+         "ref": "CVS p.32"
         },
         {
-         "type": "numbers",
-         "title": "Key numbers",
-         "lines": [
-          {
-           "text": "Oral furosemide: starts in about 30 minutes, lasts up to 6 hours.",
-           "ref": "CVS p.23",
-           "n": 26
-          },
-          {
-           "text": "Diuretics lower BP by about 10–15 mmHg.",
-           "ref": "CVS p.16",
-           "n": 27
-          }
-         ]
+         "type": "key",
+         "text": "Almost every change in potassium caused by a diuretic happens in the collecting duct. Diuretics that act before it (loop, thiazide) send more sodium there and make the body lose potassium.",
+         "ref": "CVS p.31"
+        },
+        {
+         "type": "p",
+         "text": "Caffeine is a weak diuretic: it weakly blocks adenosine receptors that help control sodium reabsorption in the proximal tubule.",
+         "ref": "CVS p.19"
         }
+       ]
+      },
+      {
+       "id": "cvs-cai-osmotic",
+       "title": "Carbonic anhydrase inhibitors and osmotic diuretics",
+       "path": [
+        "Renal & Cardiovascular",
+        "Diuretics"
        ],
        "links": [
-        "v2-choose-bp-drug",
-        "v2-hf-drugs",
-        "v2-digoxin"
+        "cvs-kidney-diuretics"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "h",
+         "text": "Carbonic anhydrase inhibitors"
+        },
+        {
+         "type": "p",
+         "text": "The drugs in this group are acetazolamide (the prototype), dorzolamide, brinzolamide, methazolamide and dichlorphenamide. They block the enzyme carbonic anhydrase in the kidney, the eye and the brain. In the proximal tubule this stops bicarbonate (NaHCO3) from being reabsorbed, which causes diuresis. They are weaker diuretics than the other groups.",
+         "ref": "RCVS p.7, CVS p.20"
+        },
+        {
+         "type": "p",
+         "text": "The ciliary body of the eye secretes bicarbonate into the aqueous humour. Blocking carbonic anhydrase in the eye reduces aqueous humour formation and lowers the pressure inside the eye.",
+         "ref": "RCVS p.7, CVS p.20"
+        },
+        {
+         "type": "p",
+         "text": "Uses: - Glaucoma (dorzolamide and brinzolamide; acetazolamide also) - Mountain sickness (acetazolamide) - Epilepsy linked to the menstrual cycle, called catamenial epilepsy (acetazolamide) - Familial periodic paralysis (dichlorphenamide)",
+         "ref": "RCVS p.7, CVS p.38"
+        },
+        {
+         "type": "p",
+         "text": "Adverse effects: - Metabolic acidosis (mild, with high chloride: hyperchloremic metabolic acidosis) - Potassium loss - Kidney stones",
+         "ref": "RCVS p.7, CVS p.20"
+        },
+        {
+         "type": "h",
+         "text": "Osmotic diuretics"
+        },
+        {
+         "type": "p",
+         "text": "Osmotic diuretics are mannitol, urea, glycerin and isosorbide. They dissolve in water, so they are filtered freely, but they do not dissolve in fat, so they are hardly reabsorbed. They act in the parts of the nephron that let water through and hold the water inside the tubule.",
+         "ref": "RCVS p.24"
+        },
+        {
+         "type": "p",
+         "text": "Glycerin and isosorbide work by mouth. Mannitol and urea do not work by mouth and are given IV.",
+         "ref": "RCVS p.24"
+        },
+        {
+         "type": "p",
+         "text": "Osmotic diuretics are used to reduce intracranial pressure (for example mannitol in acute brain injury) and to reduce intraocular pressure. A loop or an osmotic diuretic may also be used in acute renal failure.",
+         "ref": "RCVS p.24, CVS p.38"
+        }
+       ]
+      },
+      {
+       "id": "cvs-loop",
+       "title": "Loop diuretics (furosemide)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Diuretics"
+       ],
+       "links": [
+        "cvs-thiazides",
+        "cvs-diuretic-choice"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Loop diuretics are furosemide (frusemide), torsemide, bumetanide and ethacrynic acid. They are the strongest diuretics available (\"high-ceiling\" diuretics).",
+         "ref": "RCVS p.9, CVS p.22"
+        },
+        {
+         "type": "h",
+         "text": "How they work"
+        },
+        {
+         "type": "p",
+         "text": "They act in the thick ascending limb of the loop of Henle, where they block the Na+/K+/2Cl- cotransporter on the luminal side. This part of the nephron normally takes back 25–30% of the filtered salt, and the parts after it cannot make up for the extra sodium. This is why loop diuretics have the greatest effect of all diuretics.",
+         "ref": "RCVS p.9, CVS p.23"
+        },
+        {
+         "type": "p",
+         "text": "Blocking this cotransporter also stops calcium and magnesium from being reabsorbed, so the body loses Ca2+ and Mg2+ as well. Loop diuretics also increase the expression of COX-2 (prostaglandins), which is why NSAIDs weaken their effect.",
+         "ref": "RCVS p.9, 10, 26"
+        },
+        {
+         "type": "p",
+         "text": "After an oral dose, diuresis begins in about 30 minutes and lasts up to 6 hours. The drug reaches its site of action by being secreted into the tubule in the proximal tubule. Their effect on blood pressure comes mainly from reducing blood volume.",
+         "ref": "CVS p.23"
+        },
+        {
+         "type": "p",
+         "text": "Because the sodium loss lasts only a few hours, a single daily dose of furosemide is not enough to control blood pressure; it is given two or three times a day.",
+         "ref": "CVS p.39"
+        },
+        {
+         "type": "h",
+         "text": "Uses"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Acute pulmonary edema (the most important use)",
+          "Edema from heart failure, nephrotic syndrome or liver cirrhosis that does not respond to other drugs",
+          "Severe hypertension, especially with renal failure, heart failure or liver cirrhosis",
+          "Acute renal failure",
+          "Hypercalcaemia (given with saline infusion)"
+         ],
+         "ref": "RCVS p.12, CVS p.24, 38"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Low potassium, sodium, chloride and magnesium (hypokalaemia, hyponatraemia, hypochloraemia, hypomagnesaemia); low magnesium can lead to arrhythmia",
+          "Metabolic alkalosis",
+          "Dehydration, hypovolaemia and hypotension",
+          "Ototoxicity (hearing loss), especially when given with aminoglycosides",
+          "High blood sugar and high uric acid (gout)",
+          "Allergic (hypersensitivity) reactions"
+         ],
+         "ref": "RCVS p.12, 26, CVS p.25"
+        },
+        {
+         "type": "p",
+         "text": "A potassium-sparing diuretic is often added to balance the potassium loss and lower the risk of hypokalaemia.",
+         "ref": "RCVS p.12"
+        },
+        {
+         "type": "key",
+         "text": "Low potassium from a loop diuretic makes digoxin more toxic. Aminoglycosides add to the hearing and kidney damage.",
+         "ref": "RCVS p.26"
+        }
+       ]
+      },
+      {
+       "id": "cvs-thiazides",
+       "title": "Thiazide diuretics (hydrochlorothiazide)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Diuretics"
+       ],
+       "links": [
+        "cvs-loop",
+        "cvs-htn-choice"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Thiazide diuretics include chlorothiazide, hydrochlorothiazide (the prototype), bendroflumethiazide and methyclothiazide. Thiazide-like diuretics have a different structure but act the same way: chlorthalidone, indapamide and metolazone. All are equally effective except chlorothiazide, which is weaker; they differ only in potency.",
+         "ref": "RCVS p.13, 14, CVS p.27"
+        },
+        {
+         "type": "h",
+         "text": "How they work"
+        },
+        {
+         "type": "p",
+         "text": "They block the Na+/Cl- cotransporter on the luminal side of the distal convoluted tubule. Only about 5% of the filtered sodium is reabsorbed there, so thiazides are only moderately effective diuretics.",
+         "ref": "RCVS p.15, 16, CVS p.27"
+        },
+        {
+         "type": "p",
+         "text": "At first, thiazides lower blood pressure by reducing blood volume and cardiac output. With long use (6–8 weeks), blood volume returns to normal, but the blood pressure stays down because peripheral vascular resistance falls.",
+         "ref": "CVS p.27, 37"
+        },
+        {
+         "type": "p",
+         "text": "Other effects: they increase the loss of potassium and H+, lower calcium loss in the urine (they keep calcium in the body), reduce uric acid excretion and cause magnesium loss with long use.",
+         "ref": "RCVS p.16"
+        },
+        {
+         "type": "p",
+         "text": "They are given by mouth, are well absorbed and are metabolised in the liver. They act longer than loop diuretics, so one dose a day is enough.",
+         "ref": "CVS p.28, 39"
+        },
+        {
+         "type": "h",
+         "text": "Uses"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hypertension (they are the preferred diuretics for hypertension)",
+          "Edema from heart failure and other conditions (mild edema; loop diuretics are preferred for marked edema). They can be combined with a loop diuretic for \"sequential blockade\".",
+          "Kidney stones caused by too much calcium in the urine (idiopathic hypercalciuria)",
+          "Nephrogenic diabetes insipidus"
+         ],
+         "ref": "RCVS p.17, CVS p.29, 39"
+        },
+        {
+         "type": "p",
+         "text": "Because thiazides keep calcium in the body, they lower the risk of fractures in the elderly and suit women with osteoporosis.",
+         "ref": "CVS p.39"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Low potassium, sodium and magnesium; high calcium",
+          "High blood lipids (except indapamide)",
+          "High blood sugar, especially at doses of hydrochlorothiazide above 50 mg/day",
+          "High uric acid: thiazides are the diuretics most linked to gout",
+          "Allergic reactions (they are sulfonamide derivatives)",
+          "Erectile dysfunction"
+         ],
+         "ref": "RCVS p.18, 26"
+        },
+        {
+         "type": "p",
+         "text": "Contraindications or cautions: hepatic cirrhosis, borderline renal failure, heart failure, low potassium, alkalosis, high lipids and low sodium.",
+         "ref": "CVS p.30"
+        }
+       ]
+      },
+      {
+       "id": "cvs-k-sparing",
+       "title": "Potassium-sparing diuretics and ADH antagonists",
+       "path": [
+        "Renal & Cardiovascular",
+        "Diuretics"
+       ],
+       "links": [
+        "cvs-acei"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Potassium-sparing diuretics act in the late distal tubule and the collecting duct. There are two groups:",
+         "ref": "RCVS p.19, CVS p.33"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Aldosterone receptor antagonists: spironolactone and eplerenone. They compete with aldosterone for its receptor and stop aldosterone from acting. They work only when aldosterone is present, and work better when there is too much aldosterone.",
+          "Direct sodium channel blockers: amiloride and triamterene."
+         ],
+         "ref": "RCVS p.19, CVS p.33"
+        },
+        {
+         "type": "p",
+         "text": "Unlike other diuretics, they reduce the loss of potassium in the urine. Used alone they are weak diuretics.",
+         "ref": "CVS p.34, 35"
+        },
+        {
+         "type": "h",
+         "text": "Uses"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Primary hyperaldosteronism",
+          "Secondary hyperaldosteronism from heart failure, liver cirrhosis or nephrotic syndrome",
+          "Together with a thiazide or loop diuretic, to prevent potassium loss and add to the effect",
+          "Resistant hypertension (spironolactone)"
+         ],
+         "ref": "RCVS p.19, CVS p.34, 37"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hyperkalaemia, especially with kidney disease or with drugs that also raise potassium: ACE inhibitors, ARBs, β-blockers, NSAIDs or potassium supplements",
+          "Metabolic acidosis",
+          "Gynaecomastia, impotence and benign prostatic hyperplasia (spironolactone, because of its anti-androgen effect)",
+          "Stomach problems, including peptic ulcer"
+         ],
+         "ref": "RCVS p.19, 26, CVS p.35"
+        },
+        {
+         "type": "key",
+         "text": "Never combine a potassium-sparing diuretic with potassium supplements or an ACE inhibitor without checking potassium: the potassium can rise dangerously.",
+         "ref": "RCVS p.26, CVS p.35"
+        },
+        {
+         "type": "h",
+         "text": "ADH (vasopressin) receptor antagonists"
+        },
+        {
+         "type": "p",
+         "text": "ADH acts on three receptors: V1a (vasoconstriction), V1b (ACTH release) and V2 (keeping water in the kidney). The vasopressin antagonists, also called aquaretics, block ADH and cause loss of water only, without sodium.",
+         "ref": "RCVS p.21"
+        },
+        {
+         "type": "p",
+         "text": "They are used to treat hyponatraemia, because losing water raises the serum sodium. Tolvaptan, mozavaptan, satavaptan and lixivaptan block V2 receptors only; conivaptan blocks V2 and V1a.",
+         "ref": "RCVS p.23"
+        }
+       ]
+      },
+      {
+       "id": "cvs-diuretic-choice",
+       "title": "Choosing a diuretic, interactions and a case",
+       "path": [
+        "Renal & Cardiovascular",
+        "Diuretics"
+       ],
+       "links": [
+        "cvs-loop",
+        "cvs-thiazides",
+        "cvs-k-sparing"
+       ],
+       "blocks": [
+        {
+         "type": "h",
+         "text": "Which diuretic for which problem"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Mild edema (heart failure, nephrotic syndrome, cirrhosis): a thiazide",
+          "Marked edema: a loop diuretic; if resistant, a combination",
+          "Marked secondary hyperaldosteronism: spironolactone",
+          "Hypertension: a low-dose thiazide; a loop diuretic or spironolactone for resistant hypertension; loop diuretics also for severe hypertension and renal insufficiency",
+          "Acute renal failure: a loop or an osmotic diuretic",
+          "Hypercalcaemia: a loop diuretic with saline infusion",
+          "Hypercalciuria (calcium stones): a thiazide",
+          "Glaucoma: acetazolamide or dorzolamide",
+          "Acute brain injury: mannitol"
+         ],
+         "ref": "CVS p.36, 37, 38, 39"
+        },
+        {
+         "type": "h",
+         "text": "Interactions to know"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Thiazides and loop diuretics: low potassium makes digoxin more toxic; NSAIDs reduce the diuretic effect; corticosteroids make low potassium worse.",
+          "Loop diuretics with aminoglycosides: more ear and kidney damage.",
+          "Potassium-sparing diuretics with ACE inhibitors: high potassium; NSAIDs reduce the effect."
+         ],
+         "ref": "RCVS p.26"
+        },
+        {
+         "type": "h",
+         "text": "A case from your notes"
+        },
+        {
+         "type": "p",
+         "text": "A 65-year-old man with diabetes and chronic kidney disease (creatinine 2.2 mg/dL) had blood pressure 176/92 mm Hg and edema while on furosemide 80 mg twice a day. Hydrochlorothiazide 25 mg daily was added. Two weeks later he came with weakness, poor appetite and malaise; his blood pressure was 91/58 mm Hg, he had lost 15 kg and his creatinine was 10.8 mg/dL.",
+         "ref": "RCVS p.27"
+        },
+        {
+         "type": "p",
+         "text": "Adding a thiazide to a loop diuretic blocks two parts of the nephron at once (sequential blockade). The result was a very large loss of water and salt: the 15 kg weight loss was fluid, and the low blood volume and low blood pressure reduced blood flow to the kidneys and caused acute kidney injury. When this combination is used, the dose should be started low and the patient's weight, blood pressure, electrolytes and creatinine checked closely.",
+         "ref": "RCVS p.17, 27"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "The renin–angiotensin system",
+     "notes": [
+      {
+       "id": "cvs-raas",
+       "title": "The renin–angiotensin–aldosterone system (RAAS)",
+       "path": [
+        "Renal & Cardiovascular",
+        "The renin–angiotensin system"
+       ],
+       "links": [
+        "cvs-acei",
+        "cvs-arb"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "The RAAS is the body's main long-term control of blood pressure. It keeps the sodium balance, controls blood volume and controls blood pressure. Short-term changes in blood pressure are handled by the sympathetic and parasympathetic nerves (baroreflexes).",
+         "ref": "CVS p.5, 6, RCVS p.67"
+        },
+        {
+         "type": "h",
+         "text": "How it works"
+        },
+        {
+         "type": "p",
+         "text": "Renin is released from the granular (juxtaglomerular) cells of the kidney when blood pressure falls, when circulating volume falls or when the body is short of sodium. Renin turns angiotensinogen into angiotensin I. Angiotensin-converting enzyme (ACE) turns angiotensin I into angiotensin II.",
+         "ref": "CVS p.6, RCVS p.29"
+        },
+        {
+         "type": "p",
+         "text": "Angiotensin II raises blood pressure in three ways: - It constricts blood vessels directly, which raises peripheral resistance. - It activates the sympathetic nervous system, which raises cardiac output and resistance. - It makes the adrenal gland release aldosterone, which keeps sodium and water and raises blood volume.",
+         "ref": "RCVS p.89"
+        },
+        {
+         "type": "h",
+         "text": "What controls renin release"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The macula densa: the amount of sodium chloride reaching the distal tubule.",
+          "The baroreceptor in the kidney's arterioles: higher perfusion pressure lowers renin; lower pressure raises it.",
+          "β1 receptors on the juxtaglomerular cells: sympathetic stimulation raises renin. This is why β-blockers lower renin."
+         ],
+         "ref": "RCVS p.32, 34, CVS p.69"
+        },
+        {
+         "type": "p",
+         "text": "Angiotensin II also switches off its own production: it acts on AT1 receptors on the juxtaglomerular cells to reduce renin (short-loop feedback), and the higher blood pressure it causes also reduces renin (long-loop feedback).",
+         "ref": "RCVS p.35"
+        },
+        {
+         "type": "p",
+         "text": "Angiotensin II can also be made without ACE (\"ACE escape\"), by other enzymes such as chymase and cathepsin. ACE2 breaks angiotensin II down into angiotensin (1–7), which opposes angiotensin II. ACE2 is not blocked by ACE inhibitors.",
+         "ref": "RCVS p.30, 36"
+        },
+        {
+         "type": "h",
+         "text": "Drugs that act on the RAAS"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "β-blockers (reduce renin release)",
+          "Direct renin inhibitors: aliskiren",
+          "ACE inhibitors: captopril, enalapril, lisinopril",
+          "Angiotensin II receptor blockers (ARBs): losartan, valsartan",
+          "Aldosterone antagonists: spironolactone, eplerenone"
+         ],
+         "ref": "RCVS p.39, 72, 89"
+        }
+       ]
+      },
+      {
+       "id": "cvs-acei",
+       "title": "ACE inhibitors (captopril, enalapril)",
+       "path": [
+        "Renal & Cardiovascular",
+        "The renin–angiotensin system"
+       ],
+       "links": [
+        "cvs-arb",
+        "cvs-raas"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "ACE inhibitors include captopril, enalapril, lisinopril, benazepril, fosinopril, quinapril, ramipril, perindopril and trandolapril. Enalaprilat is the IV form, used in hypertensive emergencies.",
+         "ref": "RCVS p.47, 48, 91"
+        },
+        {
+         "type": "h",
+         "text": "How they work"
+        },
+        {
+         "type": "p",
+         "text": "They block ACE, so less angiotensin II is made and all its effects fall: the vessels relax and less aldosterone is released. ACE also breaks down bradykinin, so ACE inhibitors raise bradykinin, which widens vessels further and releases prostaglandins and nitric oxide. Bradykinin is also the cause of the dry cough and angioedema.",
+         "ref": "RCVS p.45, CVS p.71"
+        },
+        {
+         "type": "h",
+         "text": "The three types"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Captopril is not a prodrug. It acts fast but briefly (6–12 hours), is less potent, is absorbed less when taken with food, and can be given under the tongue in severe hypertension. Its fast, short action can cause postural hypotension.",
+          "Enalapril and most others are prodrugs, activated in the liver (enalapril becomes enalaprilat). They start slowly and last about 24 hours, so they are given once a day.",
+          "Lisinopril is not a prodrug, dissolves in water, is not metabolised by the liver and is excreted unchanged by the kidney. It can be given in liver disease."
+         ],
+         "ref": "RCVS p.47, 48, CVS p.70"
+        },
+        {
+         "type": "p",
+         "text": "Most ACE inhibitors (captopril, lisinopril, enalapril and others) are removed by the kidney, so the dose must be reduced in renal failure. Fosinopril, trandolapril and perindopril are removed by both liver and kidney.",
+         "ref": "RCVS p.47"
+        },
+        {
+         "type": "h",
+         "text": "Uses"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hypertension (a first-line drug); it also reduces left ventricular hypertrophy",
+          "Heart failure (improves symptoms and survival)",
+          "Myocardial infarction and ischaemic heart disease",
+          "Diabetic nephropathy and chronic kidney disease (reduce protein in the urine)",
+          "Scleroderma crisis"
+         ],
+         "ref": "RCVS p.49, 91, CVS p.72"
+        },
+        {
+         "type": "p",
+         "text": "They protect the kidney in two ways: they lower the pressure in the glomerular capillaries (by lowering blood pressure and widening the efferent arteriole), and they reduce the inflammation and scarring that angiotensin II causes in the kidney.",
+         "ref": "RCVS p.50, 51"
+        },
+        {
+         "type": "p",
+         "text": "Advantages: they reduce deaths from heart disease, protect the kidney (especially in diabetics), have no effect on glucose, lipids or uric acid, may improve insulin resistance, and do not change the heart rate.",
+         "ref": "CVS p.73"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hypotension after the first dose",
+          "Dry cough in 5–20% of patients, from bradykinin in the lungs; it goes within about 4 days of stopping, and switching to an ARB often helps",
+          "Hyperkalaemia, in kidney disease, diabetes, or with potassium-sparing diuretics, potassium supplements, β-blockers or NSAIDs",
+          "Acute renal failure in bilateral renal artery stenosis, stenosis of a single kidney's artery, heart failure or dehydration. A rise in creatinine of up to 30% in the first days is expected; it settles in 2–3 weeks.",
+          "Angioedema (0.1–0.5%): rapid swelling of the lips, tongue, throat or larynx, rare but can be fatal; more common in people of African origin",
+          "Harm to the fetus",
+          "Loss of taste, skin rash, neutropenia and protein in the urine (high-dose captopril)"
+         ],
+         "ref": "RCVS p.52, 53, 54, 55, CVS p.74, 75"
+        },
+        {
+         "type": "h",
+         "text": "Contraindications"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Pregnancy: harmful to the fetus at any time in pregnancy (fetal hypotension, anuria, renal failure, malformation or death)",
+          "Bilateral renal artery stenosis",
+          "Severe aortic stenosis",
+          "Renal insufficiency (contraindicated when serum creatinine is above 3.5 mg/dl)",
+          "High potassium",
+          "A past history of angioedema"
+         ],
+         "ref": "RCVS p.54, 91, CVS p.76"
+        },
+        {
+         "type": "h",
+         "text": "Interactions"
+        },
+        {
+         "type": "p",
+         "text": "Antacids reduce their absorption; NSAIDs (including aspirin) reduce their effect on blood pressure; potassium-sparing diuretics and potassium supplements make hyperkalaemia worse; ACE inhibitors can raise the digoxin level.",
+         "ref": "RCVS p.56"
+        },
+        {
+         "type": "key",
+         "text": "ACE inhibitor + new dry cough → bradykinin. ACE inhibitor + swollen lips or tongue → angioedema: stop the drug at once.",
+         "ref": "RCVS p.52, 55"
+        }
+       ]
+      },
+      {
+       "id": "cvs-arb",
+       "title": "ARBs (losartan) and the renin inhibitor aliskiren",
+       "path": [
+        "Renal & Cardiovascular",
+        "The renin–angiotensin system"
+       ],
+       "links": [
+        "cvs-acei"
+       ],
+       "blocks": [
+        {
+         "type": "h",
+         "text": "Angiotensin II receptor blockers (ARBs)"
+        },
+        {
+         "type": "p",
+         "text": "ARBs (\"sartans\") include losartan, valsartan, irbesartan, candesartan, olmesartan, telmisartan, eprosartan and azilsartan. Most are taken once a day.",
+         "ref": "RCVS p.57, CVS p.77"
+        },
+        {
+         "type": "p",
+         "text": "They block the AT1 receptor, which carries most of the harmful effects of angiotensin II. This relaxes the vessels and blocks aldosterone release, so more salt and water are lost. Because they block the receptor, they work however the angiotensin II was made, including by \"ACE escape\".",
+         "ref": "RCVS p.59, CVS p.78"
+        },
+        {
+         "type": "p",
+         "text": "Unlike ACE inhibitors, ARBs have no effect on bradykinin. This is why cough and angioedema are much less common with them. With AT1 blocked, more angiotensin II acts on AT2 receptors, which may protect the heart and vessels.",
+         "ref": "RCVS p.59, 60, 62, CVS p.77"
+        },
+        {
+         "type": "p",
+         "text": "Telmisartan also lowers triglycerides and improves insulin sensitivity. Telmisartan and losartan also reduce platelet aggregation.",
+         "ref": "RCVS p.60"
+        },
+        {
+         "type": "p",
+         "text": "Uses: - Hypertension: as effective as ACE inhibitors, with fewer side effects; a first-line drug - Chronic heart failure (valsartan, candesartan), mainly in patients who cannot take an ACE inhibitor - Diabetic nephropathy (irbesartan, losartan) and chronic renal failure - Stroke prevention (losartan)",
+         "ref": "RCVS p.61, 92, CVS p.107"
+        },
+        {
+         "type": "p",
+         "text": "Adverse effects are mainly hyperkalaemia and hypotension. Like ACE inhibitors, ARBs are contraindicated in pregnancy, bilateral renal artery stenosis, severe aortic stenosis and renal insufficiency.",
+         "ref": "RCVS p.62, 92"
+        },
+        {
+         "type": "h",
+         "text": "Direct renin inhibitor: aliskiren"
+        },
+        {
+         "type": "p",
+         "text": "Aliskiren is the only direct renin inhibitor in clinical use. It acts earlier in the system than ACE inhibitors or ARBs and lowers angiotensin I, angiotensin II and aldosterone. It is poorly absorbed (about 2.5%), fatty meals reduce its absorption further, and it lasts 20–45 hours.",
+         "ref": "RCVS p.41, 90"
+        },
+        {
+         "type": "p",
+         "text": "It is used for hypertension, sometimes in fixed combinations with valsartan, hydrochlorothiazide or amlodipine, but it has not been shown to be better than ACE inhibitors or ARBs. Common side effects are mild diarrhoea and stomach upset; rare serious ones are angioedema and kidney problems. It is contraindicated in pregnancy and renal insufficiency, and must not be combined with other RAAS inhibitors.",
+         "ref": "RCVS p.42, 90"
+        }
+       ]
       }
      ]
     },
@@ -4104,395 +4584,670 @@
      "title": "Hypertension",
      "notes": [
       {
-       "id": "v2-htn-basics",
-       "title": "Is this hypertension? Lifestyle first",
+       "id": "cvs-htn-basics",
+       "title": "What hypertension is and why it is treated",
        "path": [
         "Renal & Cardiovascular",
         "Hypertension"
        ],
-       "sections": [
-        {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient has a raised BP reading. Confirm it properly, then start lifestyle changes for everyone; add drugs if the target isn't reached.",
-           "ref": "CVS p.4, 79",
-           "n": 1
-          }
-         ]
-        },
-        {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Diagnose only after raised readings on two different days.",
-           "ref": "CVS p.4",
-           "n": 2
-          },
-          {
-           "text": "Lifestyle changes are for ALL hypertensive patients, and continue even after drugs start.",
-           "ref": "CVS p.79",
-           "n": 3
-          },
-          {
-           "text": "Lifestyle alone lowers BP by about 5–10 mmHg; enough for some mild cases.",
-           "ref": "CVS p.12",
-           "n": 4
-          }
-         ]
-        },
-        {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Salt under 6 g a day (one teaspoon); no added salt at the table.",
-           "ref": "CVS p.80, 82",
-           "n": 5
-          },
-          {
-           "text": "Lose weight to a BMI under 25; each kilogram lost lowers systolic BP by about 1–2 mmHg.",
-           "ref": "CVS p.80-81",
-           "n": 6
-          },
-          {
-           "text": "Brisk walking 30 minutes a day.",
-           "ref": "CVS p.80",
-           "n": 7
-          },
-          {
-           "text": "Alcohol: at most 2 drinks a day for men, 1 for women. Stop smoking.",
-           "ref": "CVS p.80",
-           "n": 8
-          },
-          {
-           "text": "DASH diet: fruit, vegetables, low-fat dairy, less saturated fat.",
-           "ref": "CVS p.80",
-           "n": 9
-          }
-         ]
-        },
-        {
-         "type": "notice",
-         "title": "What you notice → what it means",
-         "lines": [
-          {
-           "text": "Hidden salt: bread, processed meat, cheese, packet soups, tomato paste.",
-           "ref": "CVS p.82",
-           "n": 10
-          },
-          {
-           "text": "Secondary causes (10–15%): kidney disease, thyroid disease, aldosterone excess, pregnancy.",
-           "ref": "CVS p.8",
-           "n": 11
-          }
-         ]
-        },
-        {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Two cut-offs exist: ≥140/90 (WHO and Ethiopian national guideline) and ≥130/80 (2017 American guideline). Ethiopian exams generally use ≥140/90.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          },
-          {
-           "text": "One high reading in clinic is not yet hypertension.",
-           "ref": "CVS p.4",
-           "n": 13
-          }
-         ]
-        },
-        {
-         "type": "numbers",
-         "title": "Key numbers",
-         "lines": [
-          {
-           "text": "Treatment lowers stroke by 40–50% and heart attack by 16–30%.",
-           "ref": "CVS p.11",
-           "n": 14
-          },
-          {
-           "text": "Below 90/60 mmHg is hypotension.",
-           "ref": "CVS p.4",
-           "n": 15
-          }
-         ]
-        }
-       ],
        "links": [
-        "v2-choose-bp-drug",
-        "v2-bp-side-effects"
+        "cvs-htn-lifestyle",
+        "cvs-htn-choice"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Hypertension is blood pressure that stays high. It is diagnosed when the pressure is high on two visits on different days. Your two files use different cut-offs: the cardiovascular file uses ≥140/90 mm Hg, and the renal and cardiovascular file uses the newer cut-off of ≥130/80 mm Hg.",
+         "ref": "CVS p.4, RCVS p.64"
+        },
+        {
+         "type": "p",
+         "text": "The older classification (cardiovascular file): normal below 120/80; prehypertension 120–139 / 80–89; stage 1 140–159 / 90–99; stage 2 160/100 or more. A pressure below 90/60 is hypotension.",
+         "ref": "CVS p.4"
+        },
+        {
+         "type": "p",
+         "text": "The newer classification (renal and cardiovascular file): normal below 120 and 80; elevated 120–129 and below 80; stage 1 130–139 or 80–89; stage 2 140 or more, or 90 or more.",
+         "ref": "RCVS p.65"
+        },
+        {
+         "type": "h",
+         "text": "Types"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Primary (essential) hypertension, 85–90% of cases: no single cause. Treated with lifestyle changes and drugs.",
+          "Secondary hypertension, 10–15%: caused by another condition, such as renal artery disease, thyroid disease, primary hyperaldosteronism or pregnancy."
+         ],
+         "ref": "CVS p.8"
+        },
+        {
+         "type": "p",
+         "text": "In essential hypertension, the vessels may react too strongly (a hereditary defect), or the kidneys cannot remove enough sodium, so sodium and water are kept and the pressure rises. Age, family history, stress, salt intake, weight, alcohol and race all play a part; Black populations tend to retain salt.",
+         "ref": "CVS p.9, 10"
+        },
+        {
+         "type": "h",
+         "text": "How the body controls blood pressure"
+        },
+        {
+         "type": "p",
+         "text": "The baroreflex adjusts blood pressure from moment to moment: baroreceptors in the aortic arch and carotid sinus sense a fall in pressure and activate the sympathetic nervous system. The RAAS gives slower, longer-term control: low kidney perfusion releases renin, which constricts vessels and releases aldosterone.",
+         "ref": "RCVS p.67, CVS p.5"
+        },
+        {
+         "type": "p",
+         "text": "The main mechanisms behind hypertension are an overactive sympathetic system, an overactive RAAS, damaged vessel lining (less nitric oxide, more endothelin) and oxidative stress.",
+         "ref": "RCVS p.68"
+        },
+        {
+         "type": "h",
+         "text": "Why treat it"
+        },
+        {
+         "type": "p",
+         "text": "Untreated hypertension damages the vessels of the kidney, heart and brain. It leads to myocardial infarction, stroke, heart failure, renal failure and death. Treatment lowers strokes by 40–50% and heart attacks by 16–30%.",
+         "ref": "RCVS p.64, CVS p.11"
+        }
+       ]
       },
       {
-       "id": "v2-choose-bp-drug",
-       "title": "Choosing a BP drug for the patient in front of you",
+       "id": "cvs-htn-lifestyle",
+       "title": "Lifestyle treatment of hypertension",
        "path": [
         "Renal & Cardiovascular",
         "Hypertension"
        ],
-       "sections": [
-        {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A hypertensive patient with one extra detail: pregnancy, diabetes, a cough on treatment, asthma, an enlarged prostate, gout, Black ethnicity, or an emergency. That detail decides the drug.",
-           "ref": "CVS p.84-86",
-           "n": 1
-          }
-         ]
-        },
-        {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "No other disease (Ethiopia) → start amlodipine; add a thiazide; third, an ACE inhibitor.",
-           "ref": "CVS p.84-85",
-           "n": 2
-          },
-          {
-           "text": "Pregnant → methyldopa, modified-release nifedipine, or a β-blocker in the third trimester.",
-           "ref": "CVS p.86",
-           "n": 3
-          },
-          {
-           "text": "Pregnant, or could become pregnant without contraception → NEVER ACE inhibitors, ARBs or thiazides.",
-           "ref": "CVS p.86, RCVS p.91-92",
-           "n": 4
-          },
-          {
-           "text": "Severe hypertension in pregnancy → IV labetalol or IV hydralazine. Seizures in pre-eclampsia → magnesium sulfate.",
-           "ref": "CVS p.86",
-           "n": 5
-          },
-          {
-           "text": "Diabetes or kidney disease → ACE inhibitor; it protects the kidneys.",
-           "ref": "CVS p.73, RCVS p.49-50",
-           "n": 6
-          },
-          {
-           "text": "Dry cough on an ACE inhibitor → switch to an ARB (losartan).",
-           "ref": "RCVS p.52",
-           "n": 7
-          },
-          {
-           "text": "Young patient, fast heart rate, or angina → β-blocker.",
-           "ref": "CVS p.85",
-           "n": 8
-          },
-          {
-           "text": "Asthma or COPD → avoid non-selective β-blockers (propranolol).",
-           "ref": "CVS p.52",
-           "n": 9
-          },
-          {
-           "text": "Enlarged prostate (BPH) → α1-blocker (prazosin).",
-           "ref": "CVS p.41, 46",
-           "n": 10
-          },
-          {
-           "text": "Gout → avoid thiazides.",
-           "ref": "RCVS p.18",
-           "n": 11
-          },
-          {
-           "text": "Black patient → diuretic or CCB rather than ACE inhibitor or β-blocker.",
-           "ref": "CVS p.85",
-           "n": 12
-          },
-          {
-           "text": "Hypertensive emergency → IV sodium nitroprusside or labetalol.",
-           "ref": "CVS p.50, 59",
-           "n": 13
-          }
-         ]
-        },
-        {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "ACE inhibitors and ARBs harm the fetus: low BP, no urine, kidney failure, malformation or death.",
-           "ref": "CVS p.76",
-           "n": 14
-          },
-          {
-           "text": "Amlodipine works in all races, needs little lab monitoring, and is safe for women who may become pregnant.",
-           "ref": "CVS p.84",
-           "n": 15
-          },
-          {
-           "text": "ACE inhibitors cause cough because bradykinin builds up; ARBs don't affect bradykinin.",
-           "ref": "CVS p.71, RCVS p.60",
-           "n": 16
-          }
-         ]
-        },
-        {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "ACE inhibitor + spironolactone or potassium supplements → dangerous hyperkalemia.",
-           "ref": "RCVS p.53, 56",
-           "n": 17
-          },
-          {
-           "text": "Angioedema (swollen lips, tongue, throat) on an ACE inhibitor → stop it and never restart.",
-           "ref": "RCVS p.55, 91",
-           "n": 18
-          },
-          {
-           "text": "Aliskiren together with an ACE inhibitor or ARB → contraindicated.",
-           "ref": "RCVS p.42",
-           "n": 19
-          }
-         ]
-        }
-       ],
        "links": [
-        "v2-htn-basics",
-        "v2-bp-side-effects",
-        "v2-diuretics"
+        "cvs-htn-basics",
+        "cvs-htn-choice"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Treatment of hypertension has two parts: lifestyle changes for every patient, and drugs for patients who do not reach their target pressure with lifestyle changes alone. Lifestyle changes must continue when drugs are started.",
+         "ref": "CVS p.79"
+        },
+        {
+         "type": "p",
+         "text": "Lifestyle changes: - Weight loss: reach and keep a BMI below 25 kg/m² (lowers systolic pressure by about 1–2 mm Hg per kg lost) - Less salt: below 6 g of salt a day (lowers it by about 1–3 mm Hg) - A DASH-type diet: rich in fruit, vegetables and low-fat dairy, with less saturated and total fat - Less alcohol: no more than 2 drinks a day for men and 1 for women (about 1 mm Hg per drink less) - Regular aerobic exercise, for example brisk walking for 30 minutes a day (lowers it by 5–10 mm Hg) - Stopping smoking - Managing stress",
+         "ref": "CVS p.80, 81, RCVS p.69"
+        },
+        {
+         "type": "p",
+         "text": "On their own these changes lower the pressure by about 5–10 mm Hg, which can be enough for some mild cases.",
+         "ref": "CVS p.12"
+        },
+        {
+         "type": "h",
+         "text": "Salt"
+        },
+        {
+         "type": "p",
+         "text": "Salt should not be more than one teaspoon (6 g) a day. Do not add salt at the table. Processed foods often contain a lot of salt: bread, bacon, sausages, cheese, margarine, packet soups, tomato sauce and paste, and processed spices.",
+         "ref": "CVS p.82"
+        }
+       ]
       },
       {
-       "id": "v2-bp-side-effects",
-       "title": "A BP patient with a new complaint: which drug caused it?",
+       "id": "cvs-sympatholytics",
+       "title": "Central sympatholytics and α-blockers (clonidine, methyldopa, prazosin)",
        "path": [
         "Renal & Cardiovascular",
         "Hypertension"
        ],
-       "sections": [
+       "links": [
+        "cvs-beta-blockers",
+        "cvs-htn-choice"
+       ],
+       "blocks": [
         {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient on BP treatment comes back with a new symptom. Match the symptom to the drug, then decide what to do.",
-           "ref": "CVS p.66, 74",
-           "n": 1
-          }
-         ]
+         "type": "p",
+         "text": "Sympatholytics lower blood pressure by reducing the sympathetic drive to the heart and vessels. The body reacts by keeping sodium and expanding blood volume, which can weaken their effect, so they work best together with a diuretic.",
+         "ref": "CVS p.40"
         },
         {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Dry cough, loss of taste → ACE inhibitor (captopril, enalapril).",
-           "ref": "CVS p.74",
-           "n": 2
-          },
-          {
-           "text": "Swelling of lips, tongue or throat → ACE inhibitor angioedema: emergency; stop the drug.",
-           "ref": "RCVS p.55",
-           "n": 3
-          },
-          {
-           "text": "Ankle swelling, headache, flushing → amlodipine or nifedipine.",
-           "ref": "CVS p.66",
-           "n": 4
-          },
-          {
-           "text": "Constipation → verapamil.",
-           "ref": "CVS p.66",
-           "n": 5
-          },
-          {
-           "text": "Dizziness or fainting on standing after the FIRST dose → prazosin (or the first ACE inhibitor dose).",
-           "ref": "CVS p.46, 74",
-           "n": 6
-          },
-          {
-           "text": "Racing heart, sweating and very high BP after missing doses → clonidine rebound.",
-           "ref": "CVS p.44",
-           "n": 7
-          },
-          {
-           "text": "Sleepiness, low mood, dry mouth → methyldopa or clonidine.",
-           "ref": "CVS p.44-45",
-           "n": 8
-          },
-          {
-           "text": "Joint pain and rash like lupus → hydralazine.",
-           "ref": "RCVS p.78, CVS p.57",
-           "n": 9
-          },
-          {
-           "text": "Excess hair growth → minoxidil.",
-           "ref": "RCVS p.80",
-           "n": 10
-          },
-          {
-           "text": "Slow pulse, cold hands, wheeze, hidden hypoglycemia → β-blocker.",
-           "ref": "CVS p.51, 143",
-           "n": 11
-          },
-          {
-           "text": "Weakness and arrhythmia with high K⁺ → ACE inhibitor, ARB or spironolactone.",
-           "ref": "RCVS p.53, CVS p.35",
-           "n": 12
-          }
-         ]
+         "type": "h",
+         "text": "Centrally acting drugs"
         },
         {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Give the first dose of prazosin at bedtime; tell the patient to rise slowly.",
-           "ref": "CVS p.46",
-           "n": 13
-          },
-          {
-           "text": "Never stop clonidine or a β-blocker suddenly; taper over days.",
-           "ref": "CVS p.43, 143",
-           "n": 14
-          },
-          {
-           "text": "Check K⁺ and creatinine after starting an ACE inhibitor; a rise in creatinine up to 30% in the first days is expected.",
-           "ref": "RCVS p.54",
-           "n": 15
-          },
-          {
-           "text": "Nitroprusside: protect the infusion from light (it forms cyanide).",
-           "ref": "RCVS p.85",
-           "n": 16
-          }
-         ]
+         "type": "p",
+         "text": "Clonidine and methyldopa stimulate α2 receptors in the vasomotor centre of the brainstem. This reduces sympathetic outflow from the brain, so the heart rate, cardiac output and peripheral resistance fall. Drugs that act on the brain tend to cause sedation, depression and sleep problems, including nightmares.",
+         "ref": "RCVS p.73, CVS p.42"
         },
         {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Cough on an ACE inhibitor doesn't mean an infection; switch to an ARB.",
-           "ref": "RCVS p.52",
-           "n": 17
-          },
-          {
-           "text": "A diabetic on propranolol may not feel hypoglycemia; the β-blocker hides the warning signs.",
-           "ref": "CVS p.51",
-           "n": 18
-          }
-         ]
+         "type": "p",
+         "text": "Clonidine: - Uses: mild to moderate hypertension (a second-choice drug), withdrawal from opiates, alcohol and nicotine, menopausal flushing, prevention of migraine, and diagnosis of phaeochromocytoma - Adverse effects: dry mouth and sedation (common), dizziness, stomach upset, depression, sexual dysfunction - It must be stopped gradually over 2–4 days. Stopping suddenly causes rebound hypertension, even a hypertensive crisis, with nervousness, fast heart, headache and sweating, because the receptors have increased in number. - Avoid alcohol and other CNS depressants.",
+         "ref": "RCVS p.74, 75, CVS p.43, 44"
+        },
+        {
+         "type": "p",
+         "text": "Methyldopa is turned into α-methylnoradrenaline in the brain, which acts on α2 receptors. It is the preferred drug for hypertension in pregnancy, because its safety for the fetus is well established. Its effect is stronger when combined with a thiazide. The dose is 250–1000 mg by mouth twice a day, increased every 2 days as needed, to a maximum of 3 g a day.",
+         "ref": "RCVS p.76, 77, CVS p.41, 45"
+        },
+        {
+         "type": "p",
+         "text": "Methyldopa's adverse effects: sedation (most common, especially at the start), headache, fatigue, forgetfulness, depression, sleep disturbance, and rarely liver damage and haemolytic anaemia.",
+         "ref": "RCVS p.77, CVS p.41, 45"
+        },
+        {
+         "type": "h",
+         "text": "α1-blockers: prazosin, terazosin, doxazosin"
+        },
+        {
+         "type": "p",
+         "text": "They block α1 receptors in the arteries and veins, so the vessels relax and resistance falls. The heart rate stays the same or rises (reflex tachycardia). They are used for hypertension, especially in men with an enlarged prostate (BPH), because they also improve urine flow, and in patients with diabetes and high lipids, because they improve insulin sensitivity and the lipid profile.",
+         "ref": "CVS p.41, 46"
+        },
+        {
+         "type": "key",
+         "text": "The first dose of prazosin can cause severe postural hypotension: give the first dose at bedtime.",
+         "ref": "CVS p.46"
         }
+       ]
+      },
+      {
+       "id": "cvs-beta-blockers",
+       "title": "β-blockers (propranolol, atenolol, metoprolol)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Hypertension"
        ],
        "links": [
-        "v2-choose-bp-drug",
-        "v2-diuretics"
+        "cvs-angina-drugs",
+        "cvs-hf-drugs",
+        "cvs-antiarrhythmics"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "The heart has mostly β1 receptors (and some β2). β-blockers block them, so the heart beats more slowly and less forcefully and cardiac output falls. Blocking β1 receptors in the kidney also reduces renin release.",
+         "ref": "CVS p.47"
+        },
+        {
+         "type": "h",
+         "text": "Generations"
+        },
+        {
+         "type": "list",
+         "items": [
+          "First generation, non-selective (block β1 and β2): propranolol, nadolol, timolol",
+          "Second generation, cardioselective (mainly β1): atenolol, metoprolol, bisoprolol. This selectivity is lost at high doses.",
+          "Third generation, also widen vessels by blocking α receptors: labetalol and carvedilol. Labetalol is very effective in hypertensive emergencies; postural hypotension is common."
+         ],
+         "ref": "CVS p.48, 49, 50"
+        },
+        {
+         "type": "p",
+         "text": "Esmolol is given IV and acts very briefly.",
+         "ref": "CVS p.49"
+        },
+        {
+         "type": "h",
+         "text": "Uses"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hypertension, especially in young patients, high-renin hypertension, or hypertension with a fast heart or angina",
+          "Angina (stable, effort angina)",
+          "Myocardial infarction (they reduce deaths)",
+          "Arrhythmias",
+          "Chronic heart failure (carvedilol, metoprolol, bisoprolol only)"
+         ],
+         "ref": "CVS p.51, 52, 85"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Bradycardia and AV block",
+          "Reduced exercise capacity",
+          "Worsening of heart failure",
+          "Hypotension",
+          "Hypoglycaemia, and they hide its warning signs (fast heart, tremor)"
+         ],
+         "ref": "CVS p.51"
+        },
+        {
+         "type": "p",
+         "text": "Contraindications: asthma and COPD (non-selective β-blockers), and heart block above first degree. Use with caution in diabetes.",
+         "ref": "CVS p.52"
+        },
+        {
+         "type": "key",
+         "text": "Never stop a β-blocker suddenly: rebound can cause a myocardial infarction.",
+         "ref": "CVS p.143"
+        }
+       ]
+      },
+      {
+       "id": "cvs-vasodilators",
+       "title": "Vasodilators (hydralazine, minoxidil, nitroprusside)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Hypertension"
+       ],
+       "links": [
+        "cvs-ccb",
+        "cvs-hf-drugs"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Vasodilators relax vascular smooth muscle. Hydralazine, minoxidil and diazoxide widen the arterioles only; sodium nitroprusside widens both arterioles and veins.",
+         "ref": "CVS p.53, RCVS p.71"
+        },
+        {
+         "type": "p",
+         "text": "When a vasodilator lowers the pressure, the body reacts: the heart speeds up (reflex tachycardia) and the kidney keeps salt and water. This is why vasodilators are combined with a β-blocker and a diuretic.",
+         "ref": "CVS p.57, 61, RCVS p.80"
+        },
+        {
+         "type": "h",
+         "text": "Hydralazine"
+        },
+        {
+         "type": "p",
+         "text": "Hydralazine widens arterioles but not veins. Uses: moderate to severe hypertension (IV hydralazine is a drug of choice for severe hypertension in pregnancy), heart failure (together with nitrates) and mitral regurgitation. It is a second-choice drug.",
+         "ref": "RCVS p.78, CVS p.55, 56, 57"
+        },
+        {
+         "type": "p",
+         "text": "Adverse effects: headache, nausea, palpitations, sweating, flushing and nasal congestion; reflex tachycardia (give a β-blocker); salt and water retention (give a diuretic); a lupus-like syndrome at high doses; it can worsen myocardial ischaemia, so avoid it in ischaemic heart disease.",
+         "ref": "RCVS p.78, CVS p.57"
+        },
+        {
+         "type": "h",
+         "text": "Minoxidil"
+        },
+        {
+         "type": "p",
+         "text": "Minoxidil opens potassium channels in the arterioles, which relaxes them. It is used for moderate to severe hypertension (a third- or fourth-choice drug because of its many side effects) and, on the skin, for male baldness.",
+         "ref": "RCVS p.79, CVS p.60"
+        },
+        {
+         "type": "p",
+         "text": "Adverse effects: reflex tachycardia, hair growth (hypertrichosis), headache, sweating, and salt and water retention with edema. It must be given with a β-blocker and a loop diuretic.",
+         "ref": "RCVS p.80, CVS p.60"
+        },
+        {
+         "type": "h",
+         "text": "Sodium nitroprusside"
+        },
+        {
+         "type": "p",
+         "text": "Nitroprusside releases nitric oxide, which widens both arteries and veins, lowering preload and afterload. It acts immediately and lasts only about 2 minutes, so it is given by continuous IV infusion.",
+         "ref": "CVS p.58, RCVS p.85"
+        },
+        {
+         "type": "p",
+         "text": "Uses: hypertensive emergencies (hypertensive encephalopathy, severe hypertension) and severe acute heart failure. Safer drugs such as nitroglycerin are now often used instead.",
+         "ref": "CVS p.59"
+        },
+        {
+         "type": "key",
+         "text": "Nitroprusside breaks down in light and turns into cyanide: wrap the bottle in brown or black paper. Serious toxicity includes metabolic acidosis, arrhythmia and severe hypotension.",
+         "ref": "RCVS p.85, CVS p.59"
+        }
+       ]
+      },
+      {
+       "id": "cvs-ccb",
+       "title": "Calcium channel blockers (amlodipine, nifedipine, verapamil)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Hypertension"
+       ],
+       "links": [
+        "cvs-angina-drugs",
+        "cvs-htn-choice"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Calcium entering the cells makes heart and vascular smooth muscle contract. Calcium channel blockers (CCBs) block the L-type calcium channels, so less calcium enters; they do not change the blood calcium level.",
+         "ref": "CVS p.63, 131, 132"
+        },
+        {
+         "type": "h",
+         "text": "Two groups"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Dihydropyridines: amlodipine, nifedipine, nicardipine, felodipine. They act mainly on blood vessels. Uses: hypertension and peripheral vascular disease.",
+          "Non-dihydropyridines: verapamil and diltiazem. They act mainly on the heart (nodal tissue and muscle). Uses: supraventricular arrhythmia (including atrial fibrillation), angina and hypertension. Verapamil has the strongest effect on the heart; diltiazem is in between."
+         ],
+         "ref": "RCVS p.81, CVS p.62, 64, 65"
+        },
+        {
+         "type": "h",
+         "text": "Effects"
+        },
+        {
+         "type": "p",
+         "text": "They relax arteries, which lowers afterload (but they do not change preload). Verapamil and diltiazem also slow the heart and weaken its contraction, which reduces the heart's oxygen need. They relieve coronary spasm. They also increase kidney blood flow and reduce aldosterone.",
+         "ref": "RCVS p.82, CVS p.63, 135, 136"
+        },
+        {
+         "type": "h",
+         "text": "Uses"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hypertension: a first-line drug, as first drug or add-on; can be used in hypertensive emergency",
+          "All types of angina; the most effective prevention for variant (vasospastic) angina",
+          "Supraventricular arrhythmias (verapamil, diltiazem)"
+         ],
+         "ref": "RCVS p.82, 84, CVS p.136, 138"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "From vessel widening: dizziness, headache, flushing, hypotension and ankle edema (most with dihydropyridines)",
+          "Reflex tachycardia (dihydropyridines), which can worsen ischaemia",
+          "Constipation (verapamil)",
+          "Bradycardia, AV block and worsening heart failure (verapamil and diltiazem); take care when combining them with β-blockers"
+         ],
+         "ref": "CVS p.66, 137"
+        },
+        {
+         "type": "p",
+         "text": "Contraindications (especially verapamil and diltiazem): moderate to severe ventricular dysfunction, SA or AV conduction problems, and systolic pressure below 90 mm Hg.",
+         "ref": "CVS p.137"
+        }
+       ]
+      },
+      {
+       "id": "cvs-htn-choice",
+       "title": "Choosing the drug for hypertension",
+       "path": [
+        "Renal & Cardiovascular",
+        "Hypertension"
+       ],
+       "links": [
+        "cvs-acei",
+        "cvs-ccb",
+        "cvs-thiazides",
+        "cvs-beta-blockers"
+       ],
+       "blocks": [
+        {
+         "type": "h",
+         "text": "The drug classes (ABCD)"
+        },
+        {
+         "type": "list",
+         "items": [
+          "A: ACE inhibitors and ARBs",
+          "B: β-blockers",
+          "C: calcium channel blockers",
+          "D: thiazide or thiazide-like diuretics",
+          "Others, rarely used or old: methyldopa, prazosin, hydralazine"
+         ],
+         "ref": "CVS p.83"
+        },
+        {
+         "type": "h",
+         "text": "First-line drugs"
+        },
+        {
+         "type": "p",
+         "text": "For hypertension without other diseases, the first-line drugs are ACE inhibitors, ARBs, calcium channel blockers and thiazide diuretics.",
+         "ref": "RCVS p.93, CVS p.84"
+        },
+        {
+         "type": "p",
+         "text": "In Ethiopia, a long-acting dihydropyridine CCB such as amlodipine is the first-line drug for uncomplicated essential hypertension. It works in all races, needs less monitoring of electrolytes and kidney function, and is safe for women who may become pregnant.",
+         "ref": "CVS p.84"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Start amlodipine.",
+          "If the target is not reached, add a thiazide such as hydrochlorothiazide (cheap and effective in all races).",
+          "If a third drug is needed, add an ACE inhibitor."
+         ],
+         "ref": "CVS p.84, 85"
+        },
+        {
+         "type": "p",
+         "text": "β-blockers are preferred in young patients, in high-renin hypertension and in patients who also have a fast heart or angina. Black patients respond better to diuretics and CCBs than to β-blockers and ACE inhibitors.",
+         "ref": "CVS p.85"
+        },
+        {
+         "type": "p",
+         "text": "A single drug is best when it works: better adherence, lower cost and fewer side effects. Many patients need two or more drugs that act in different ways; low doses of several drugs give fewer side effects.",
+         "ref": "CVS p.11, 13"
+        },
+        {
+         "type": "h",
+         "text": "Hypertension in pregnancy"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Methyldopa is safe in pregnancy.",
+          "β-blockers are effective and safe in the third trimester.",
+          "Modified-release nifedipine is also used.",
+          "For a hypertensive crisis: IV labetalol or hydralazine.",
+          "Magnesium sulphate is the drug of choice to prevent seizures in pre-eclampsia and eclampsia."
+         ],
+         "ref": "CVS p.86"
+        },
+        {
+         "type": "key",
+         "text": "Pregnant women, and women who could become pregnant without reliable contraception, must not get ACE inhibitors, ARBs or thiazides. Use a calcium channel blocker.",
+         "ref": "CVS p.86"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Angina and ischaemic heart disease",
+     "notes": [
+      {
+       "id": "cvs-angina",
+       "title": "Angina pectoris and its types",
+       "path": [
+        "Renal & Cardiovascular",
+        "Angina and ischaemic heart disease"
+       ],
+       "links": [
+        "cvs-nitrates",
+        "cvs-angina-drugs"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Angina pectoris is not a disease but a symptom: severe chest pain caused by an imbalance between the oxygen the heart muscle needs and the oxygen it receives. It is the main symptom of ischaemic heart disease.",
+         "ref": "RCVS p.96, CVS p.112, 114"
+        },
+        {
+         "type": "p",
+         "text": "The pain is sudden, severe and pressing, felt behind the upper sternum, and often spreads to the left arm and shoulder or the side of the face.",
+         "ref": "CVS p.114"
+        },
+        {
+         "type": "p",
+         "text": "Ischaemia comes from a fixed narrowing of a coronary artery by atheroma, from spasm of the artery, or from a clot. It can be acute (myocardial infarction) or chronic (angina, silent ischaemia). If it is severe and lasts long, the heart muscle dies (infarction). Ischaemia with pain is better than silent ischaemia, because the pain is a warning.",
+         "ref": "RCVS p.96, CVS p.111, 112"
+        },
+        {
+         "type": "p",
+         "text": "The heart's oxygen need depends on the wall tension, the heart rate and the force of contraction. The oxygen supply depends on coronary blood flow and the blood's oxygen-carrying capacity. Treatment lowers the need, raises the supply, or both.",
+         "ref": "CVS p.116, RCVS p.96"
+        },
+        {
+         "type": "h",
+         "text": "The three types"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Stable (classic, effort) angina: predictable pain on exertion, caused by atherosclerosis. Brought on by exercise, eating, cold, stress or sex, and relieved by rest. Treated with nitrates, β-blockers, CCBs, statins and aspirin.",
+          "Variant (Prinzmetal, vasospastic) angina: caused by spasm of a coronary artery; the pain comes at rest and is not linked to exercise. It responds quickly to nitroglycerin and CCBs. β-blockers do not help.",
+          "Unstable angina: pain at rest, or attacks that become more frequent, longer and more severe, brought on by less and less effort. Caused by small platelet clots on a ruptured plaque. It is an acute coronary syndrome between stable angina and MI, and needs hospital admission."
+         ],
+         "ref": "RCVS p.97, 98, 100, CVS p.117, 118, 119, 140"
+        },
+        {
+         "type": "p",
+         "text": "In unstable angina the treatment is sublingual nitroglycerin, aspirin, an anticoagulant (heparin or enoxaparin) and oxygen if the oxygen saturation is low.",
+         "ref": "RCVS p.98"
+        }
+       ]
+      },
+      {
+       "id": "cvs-nitrates",
+       "title": "Nitrates (nitroglycerin, isosorbide dinitrate)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Angina and ischaemic heart disease"
+       ],
+       "links": [
+        "cvs-angina",
+        "cvs-angina-drugs"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Nitrates include glyceryl trinitrate (nitroglycerin, GTN, the prototype), isosorbide mononitrate and isosorbide dinitrate. They have been used for angina for over 100 years. Nitroglycerin is a liquid; the others are solids. All are very fat-soluble.",
+         "ref": "RCVS p.102, CVS p.123"
+        },
+        {
+         "type": "h",
+         "text": "How they work"
+        },
+        {
+         "type": "p",
+         "text": "Nitrates are turned into nitric oxide (NO), the same substance the vessel lining uses to relax vessels.",
+         "ref": "RCVS p.103, CVS p.124"
+        },
+        {
+         "type": "list",
+         "items": [
+          "They widen veins most: less blood returns to the heart (lower preload). This is the main effect.",
+          "They widen arteries: lower afterload.",
+          "They widen coronary arteries: more oxygen reaches the heart.",
+          "They reduce platelet aggregation.",
+          "They relax other smooth muscle (bronchi, gut, uterus)."
+         ],
+         "ref": "RCVS p.103, CVS p.125"
+        },
+        {
+         "type": "h",
+         "text": "How they are given"
+        },
+        {
+         "type": "p",
+         "text": "Taken by mouth, most of the drug is destroyed in the liver (first-pass effect). Under the tongue (sublingual), the drug avoids the liver: it starts in 2–3 minutes and lasts about 2 hours, so sublingual nitroglycerin treats an acute attack. Long-acting forms (oral, transdermal patch, ointment) are used to prevent attacks.",
+         "ref": "CVS p.126, RCVS p.104"
+        },
+        {
+         "type": "p",
+         "text": "Uses: treatment and prevention of all types of angina (stable, variant, unstable), and pulmonary hypertension.",
+         "ref": "RCVS p.104, CVS p.127"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Throbbing headache, flushing, dizziness and sweating; increase the dose slowly",
+          "Postural hypotension and fainting",
+          "Reflex tachycardia",
+          "Methaemoglobinaemia",
+          "Tolerance: with continuous use the effect fades"
+         ],
+         "ref": "RCVS p.104, CVS p.130"
+        },
+        {
+         "type": "p",
+         "text": "To prevent tolerance, the treatment must include a \"nitrate-free period\" every day, for example by removing the patch for some hours.",
+         "ref": "CVS p.129"
+        },
+        {
+         "type": "key",
+         "text": "Nitrates with sildenafil (or other PDE5 inhibitors) cause dangerous hypotension: this combination is strongly contraindicated. Stopping long-term nitrates suddenly can cause severe ischaemia, MI or death.",
+         "ref": "CVS p.130"
+        }
+       ]
+      },
+      {
+       "id": "cvs-angina-drugs",
+       "title": "β-blockers, CCBs, aspirin and statins in angina",
+       "path": [
+        "Renal & Cardiovascular",
+        "Angina and ischaemic heart disease"
+       ],
+       "links": [
+        "cvs-angina",
+        "cvs-beta-blockers",
+        "cvs-ccb",
+        "cvs-statins"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Anti-angina drugs work in two ways: they reduce the heart's oxygen need (nitrates, CCBs, β-blockers), or they increase oxygen supply by reversing coronary spasm (nitrates and CCBs).",
+         "ref": "RCVS p.101, CVS p.120, 121"
+        },
+        {
+         "type": "h",
+         "text": "β-blockers"
+        },
+        {
+         "type": "p",
+         "text": "β-blockers do not widen vessels, but they lower the heart rate, blood pressure and force of contraction, so the heart needs less oxygen at rest and on exercise. They are very useful in stable (effort) angina, reduce the progression of unstable angina to MI, and reduce deaths after MI. Cardioselective drugs (metoprolol, atenolol) are used. They do not help variant angina.",
+         "ref": "RCVS p.106, CVS p.139, 140, 141, 142"
+        },
+        {
+         "type": "h",
+         "text": "Calcium channel blockers"
+        },
+        {
+         "type": "p",
+         "text": "CCBs lower afterload and relax the coronary arteries; verapamil and diltiazem also slow the heart. They are used for stable angina and are the most effective prevention for variant angina.",
+         "ref": "RCVS p.105, CVS p.136, 138"
+        },
+        {
+         "type": "h",
+         "text": "Aspirin"
+        },
+        {
+         "type": "p",
+         "text": "Low-dose aspirin (80–325 mg) blocks thromboxane in platelets, which stops platelets from clumping. It is recommended for stable and unstable angina. In acute MI it reduces deaths by 23%; in unstable angina it halves MI and death. Higher doses increase bleeding.",
+         "ref": "CVS p.144, 145"
+        },
+        {
+         "type": "p",
+         "text": "Clopidogrel blocks the ADP receptor on platelets. It is started with a 300 mg loading dose and then 75 mg once a day; in unstable angina it is combined with aspirin.",
+         "ref": "CVS p.146"
+        },
+        {
+         "type": "h",
+         "text": "Statins"
+        },
+        {
+         "type": "p",
+         "text": "Statins lower cholesterol and are standard treatment for unstable angina, starting with a high dose (for example atorvastatin 80 mg a day). Lowering cholesterol strongly after an MI reduces deaths from heart disease by 42%.",
+         "ref": "CVS p.122, 147"
+        }
+       ]
       }
      ]
     },
@@ -4500,550 +5255,283 @@
      "title": "Heart failure",
      "notes": [
       {
-       "id": "v2-hf-drugs",
-       "title": "Heart failure: what each drug is for",
+       "id": "cvs-hf",
+       "title": "Heart failure: causes and what goes wrong",
        "path": [
         "Renal & Cardiovascular",
         "Heart failure"
        ],
-       "sections": [
-        {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient's heart can't pump enough: breathless, tired, swollen legs, crackles in the lungs, fast pulse. Some drugs relieve symptoms now; others help the patient live longer.",
-           "ref": "CVS p.88, 90",
-           "n": 1
-          }
-         ]
-        },
-        {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Fluid overload, swelling, breathlessness → diuretic (loop), the mainstay.",
-           "ref": "CVS p.103",
-           "n": 2
-          },
-          {
-           "text": "Long-term, to live longer → ACE inhibitor (ARB if not tolerated) + β-blocker (carvedilol, metoprolol, bisoprolol).",
-           "ref": "RCVS p.112-113, CVS p.105",
-           "n": 3
-          },
-          {
-           "text": "Weak heart with atrial fibrillation → digoxin (stronger, slower beat).",
-           "ref": "CVS p.98",
-           "n": 4
-          },
-          {
-           "text": "Acute severe heart failure in hospital → IV dobutamine (short term only).",
-           "ref": "RCVS p.120, CVS p.102",
-           "n": 5
-          },
-          {
-           "text": "Can't take an ACE inhibitor or β-blocker → hydralazine + isosorbide dinitrate.",
-           "ref": "RCVS p.121",
-           "n": 6
-          },
-          {
-           "text": "Marked aldosterone excess → add spironolactone.",
-           "ref": "CVS p.36",
-           "n": 7
-          }
-         ]
-        },
-        {
-         "type": "notice",
-         "title": "What you notice → what it means",
-         "lines": [
-          {
-           "text": "Tachycardia, exercise intolerance, breathlessness, swelling, big heart → heart failure.",
-           "ref": "CVS p.90",
-           "n": 8
-          },
-          {
-           "text": "Main causes: ischemic heart disease, hypertension, valve disease, cardiomyopathy.",
-           "ref": "CVS p.89",
-           "n": 9
-          }
-         ]
-        },
-        {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Daily weight; a gain of about 1–2 kg in a day or two means fluid is building up — report.",
-           "ref": "",
-           "basis": "practice",
-           "n": 10
-          },
-          {
-           "text": "Before starting an ACE inhibitor, lower the diuretic dose to avoid low BP.",
-           "ref": "CVS p.105",
-           "n": 11
-          },
-          {
-           "text": "Position upright (high Fowler's) when breathless; limit salt and fluid as ordered.",
-           "ref": "",
-           "basis": "practice",
-           "n": 12
-          }
-         ]
-        },
-        {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "The body's emergency responses (sympathetic system, RAAS, ADH) help at first but worsen the failing heart over time; ACE inhibitors and β-blockers block them.",
-           "ref": "RCVS p.109, CVS p.91",
-           "n": 13
-          }
-         ]
-        },
-        {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "β-blockers can worsen ACUTE heart failure but help CHRONIC heart failure.",
-           "ref": "CVS p.108",
-           "n": 14
-          },
-          {
-           "text": "Diuretics relieve symptoms but don't make the heart stronger.",
-           "ref": "CVS p.103",
-           "n": 15
-          },
-          {
-           "text": "Dobutamine is IV only, for a few days; tolerance after about 72 hours.",
-           "ref": "CVS p.102",
-           "n": 16
-          }
-         ]
-        }
-       ],
        "links": [
-        "v2-digoxin",
-        "v2-diuretics",
-        "v2-choose-bp-drug"
+        "cvs-hf-drugs",
+        "cvs-digoxin"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Heart failure is a progressive condition in which the heart cannot pump enough blood to meet the body's need for oxygen.",
+         "ref": "RCVS p.108, CVS p.88"
+        },
+        {
+         "type": "p",
+         "text": "It is caused by: - Systolic dysfunction (weak pumping, reduced ejection fraction): after myocardial infarction, dilated cardiomyopathy, ventricular hypertrophy - Diastolic dysfunction (the stiff ventricle does not fill well): a stiff ventricle, mitral or tricuspid stenosis, pericardial disease",
+         "ref": "RCVS p.108"
+        },
+        {
+         "type": "p",
+         "text": "Common underlying causes are atherosclerotic heart disease, myocardial infarction, hypertension, valve disease, dilated cardiomyopathy and congenital heart disease.",
+         "ref": "CVS p.89"
+        },
+        {
+         "type": "p",
+         "text": "The main signs and symptoms are fast heart rate, reduced exercise tolerance with quick muscle fatigue, shortness of breath, peripheral and pulmonary edema, and an enlarged heart.",
+         "ref": "CVS p.88, 90"
+        },
+        {
+         "type": "h",
+         "text": "What goes wrong"
+        },
+        {
+         "type": "p",
+         "text": "When cardiac output falls, the body tries to compensate, but over time these responses make the failure worse: - The sympathetic system speeds up the heart and constricts vessels, which raises afterload. - The RAAS keeps sodium and water. - More ADH is released, so more water is kept. - The heart muscle thickens and changes shape (remodelling).",
+         "ref": "RCVS p.109, CVS p.91, 92"
+        },
+        {
+         "type": "h",
+         "text": "The four things treatment corrects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "High preload → salt restriction, diuretics, venodilators",
+          "High afterload → arterial vasodilators",
+          "Weak contraction → inotropic drugs",
+          "Fast heart rate → β-blockers"
+         ],
+         "ref": "CVS p.93"
+        },
+        {
+         "type": "h",
+         "text": "Stages (ACC/AHA)"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Stage A: at high risk (hypertension, coronary disease, diabetes, obesity) but no heart damage",
+          "Stage B: structural heart disease (past MI, left ventricular hypertrophy) but no symptoms",
+          "Stage C: structural heart disease with symptoms (breathlessness, fatigue, poor exercise tolerance)",
+          "Stage D: refractory heart failure needing special treatment"
+         ],
+         "ref": "RCVS p.110"
+        }
+       ]
       },
       {
-       "id": "v2-digoxin",
-       "title": "Is this digoxin toxicity? What do you do?",
+       "id": "cvs-hf-drugs",
+       "title": "Drugs for heart failure",
        "path": [
         "Renal & Cardiovascular",
         "Heart failure"
        ],
-       "sections": [
-        {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "An older patient with heart failure or atrial fibrillation takes digoxin, usually with a diuretic such as furosemide. New symptoms, a slow pulse or a low potassium mean danger.",
-           "ref": "CVS p.98, RCVS p.117, 119",
-           "n": 1
-          }
-         ]
-        },
-        {
-         "type": "notice",
-         "title": "What you notice → what it means",
-         "lines": [
-          {
-           "text": "Nausea, vomiting, visual disturbance → digoxin toxicity.",
-           "ref": "CVS p.100, RCVS p.118",
-           "n": 2
-          },
-          {
-           "text": "New irregular rhythm or slow pulse → toxicity reaching the heart.",
-           "ref": "RCVS p.118-119",
-           "n": 3
-          },
-          {
-           "text": "Also on furosemide or a thiazide → expect LOW potassium.",
-           "ref": "RCVS p.119, 26",
-           "n": 4
-          },
-          {
-           "text": "Low K⁺ → a NORMAL dose becomes toxic. High Ca²⁺ does the same.",
-           "ref": "RCVS p.117",
-           "n": 5
-          },
-          {
-           "text": "Low magnesium also raises toxicity.",
-           "ref": "",
-           "basis": "practice",
-           "n": 6
-          },
-          {
-           "text": "Quinidine or verapamil added recently → digoxin level rises.",
-           "ref": "RCVS p.119, 143, 152",
-           "n": 7
-          },
-          {
-           "text": "Amiodarone also raises digoxin levels.",
-           "ref": "",
-           "basis": "practice",
-           "n": 8
-          }
-         ]
-        },
-        {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Before every dose, count the apical pulse for one full minute; hold the dose if below 60 in an adult and report.",
-           "ref": "",
-           "basis": "practice",
-           "n": 9
-          },
-          {
-           "text": "Signs of toxicity → hold digoxin (and the diuretic) and report.",
-           "ref": "RCVS p.119",
-           "n": 10
-          },
-          {
-           "text": "Check K⁺, Ca²⁺ and the digoxin level; correct the electrolytes.",
-           "ref": "CVS p.100",
-           "n": 11
-          },
-          {
-           "text": "Slow heart rate → atropine. Arrhythmia → lidocaine. Severe toxicity → digoxin immune Fab (Digibind).",
-           "ref": "RCVS p.119, CVS p.100",
-           "n": 12
-          }
-         ]
-        },
-        {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "Digoxin blocks the Na⁺/K⁺ pump → more calcium inside heart cells → stronger beat; it also slows the heart through the vagus nerve.",
-           "ref": "CVS p.97",
-           "n": 13
-          },
-          {
-           "text": "Digoxin binds the pump's potassium site; less K⁺ leaves more sites free for digoxin.",
-           "ref": "RCVS p.114, 117",
-           "n": 14
-          }
-         ]
-        },
-        {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "“The dose was too low”: the dose didn't change, the potassium dropped.",
-           "ref": "RCVS p.117",
-           "n": 15
-          },
-          {
-           "text": "“Give the scheduled dose” when the pulse is slow and vision has changed: never.",
-           "ref": "",
-           "basis": "practice",
-           "n": 16
-          },
-          {
-           "text": "“Increase the furosemide”: it lowers potassium further.",
-           "ref": "RCVS p.119",
-           "n": 17
-          }
-         ]
-        },
-        {
-         "type": "numbers",
-         "title": "Key numbers",
-         "lines": [
-          {
-           "text": "Usual dose: 0.125–0.5 mg by mouth daily.",
-           "ref": "RCVS p.117",
-           "n": 18
-          },
-          {
-           "text": "Hold if apical pulse < 60/min (adult).",
-           "ref": "",
-           "basis": "practice",
-           "n": 19
-          },
-          {
-           "text": "Therapeutic serum level: about 0.5–2 ng/ml.",
-           "ref": "",
-           "basis": "practice",
-           "n": 20
-          }
-         ]
-        }
-       ],
        "links": [
-        "v2-hf-drugs",
-        "v2-diuretics",
-        "v2-arrhythmia"
+        "cvs-digoxin",
+        "cvs-inotropes",
+        "cvs-acei"
        ],
-       "flags": []
-      }
-     ]
-    },
-    {
-     "title": "Angina & chest pain",
-     "notes": [
-      {
-       "id": "v2-chest-pain",
-       "title": "Chest pain: which angina, which drug, what first",
-       "path": [
-        "Renal & Cardiovascular",
-        "Angina & chest pain"
-       ],
-       "sections": [
+       "blocks": [
         {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient has chest pain: pressing pain behind the sternum, often spreading to the left arm, shoulder or jaw. When and how it comes tells you the type, and the type decides the drug.",
-           "ref": "CVS p.114, 117-119",
-           "n": 1
-          }
-         ]
+         "type": "p",
+         "text": "The drugs used in heart failure are diuretics, ACE inhibitors and ARBs, aldosterone antagonists, β-blockers, vasodilators and inotropic drugs (digoxin, β-agonists, PDE inhibitors).",
+         "ref": "CVS p.95"
         },
         {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Pain on exertion, cold, eating or emotion, relieved by rest → stable angina → β-blocker, nitrate, CCB, aspirin, statin.",
-           "ref": "CVS p.117, 142",
-           "n": 2
-          },
-          {
-           "text": "Pain at rest, often at night, from coronary spasm → variant (Prinzmetal) angina → CCB and nitrate; NOT a β-blocker.",
-           "ref": "CVS p.118, 140",
-           "n": 3
-          },
-          {
-           "text": "Pain more often, with less effort or at rest → unstable angina → hospital: sublingual nitroglycerin, aspirin, anticoagulant, oxygen if saturation is low.",
-           "ref": "CVS p.119, RCVS p.98",
-           "n": 4
-          },
-          {
-           "text": "Any acute attack → sublingual nitroglycerin.",
-           "ref": "CVS p.126-127",
-           "n": 5
-          }
-         ]
+         "type": "h",
+         "text": "Diuretics"
         },
         {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Stop activity; sit the patient down; give sublingual nitroglycerin as ordered.",
-           "ref": "",
-           "basis": "practice",
-           "n": 6
-          },
-          {
-           "text": "Nitroglycerin can be repeated every 5 minutes, up to 3 doses; if pain isn't better after the first dose, call for emergency help.",
-           "ref": "",
-           "basis": "practice",
-           "n": 7
-          },
-          {
-           "text": "Low-dose aspirin daily for stable and unstable angina, unless allergic or bleeding.",
-           "ref": "CVS p.144",
-           "n": 8
-          },
-          {
-           "text": "Check BP before nitrates; they can cause sudden hypotension.",
-           "ref": "CVS p.130",
-           "n": 9
-          }
-         ]
+         "type": "p",
+         "text": "Diuretics, especially loop diuretics, are first-line drugs and the mainstay of heart failure treatment. They do not make the heart contract more strongly; they lower venous pressure and preload, which reduces salt and water retention, edema and the size of the heart, so the heart pumps more efficiently.",
+         "ref": "CVS p.103"
         },
         {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "Angina = the heart muscle needs more oxygen than it gets. Drugs either lower demand (β-blockers, CCBs, nitrates) or improve supply (nitrates, CCBs).",
-           "ref": "CVS p.112, 120-121",
-           "n": 10
-          },
-          {
-           "text": "Unstable angina comes from small clots on a cracked plaque, so antiplatelets and anticoagulants are key.",
-           "ref": "CVS p.119",
-           "n": 11
-          }
-         ]
+         "type": "h",
+         "text": "ACE inhibitors and ARBs"
         },
         {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Variant angina + propranolol: wrong; β-blockers don't help spasm.",
-           "ref": "CVS p.140",
-           "n": 12
-          },
-          {
-           "text": "Never stop a β-blocker suddenly; it can trigger a heart attack.",
-           "ref": "CVS p.143",
-           "n": 13
-          },
-          {
-           "text": "Unstable angina is an emergency (acute coronary syndrome), not a clinic follow-up.",
-           "ref": "RCVS p.98",
-           "n": 14
-          }
-         ]
+         "type": "p",
+         "text": "ACE inhibitors were a major breakthrough: they lower afterload (less peripheral resistance) and preload (less aldosterone, so less salt and water), improve symptoms, slow the decline and reduce deaths. They are first-line drugs together with diuretics, and are also used after MI.",
+         "ref": "RCVS p.112, CVS p.104, 105, 106"
         },
         {
-         "type": "numbers",
-         "title": "Key numbers",
-         "lines": [
-          {
-           "text": "Aspirin for angina: 80–325 mg daily.",
-           "ref": "CVS p.144",
-           "n": 15
-          },
-          {
-           "text": "Clopidogrel: 300 mg loading dose, then 75 mg daily.",
-           "ref": "CVS p.146",
-           "n": 16
-          },
-          {
-           "text": "Sublingual nitroglycerin works in 2–3 minutes and lasts about 2 hours.",
-           "ref": "CVS p.126",
-           "n": 17
-          }
-         ]
+         "type": "p",
+         "text": "Fluid overload weakens the effect of ACE inhibitors, so the diuretic dose is set first. When an ACE inhibitor is started, the diuretic dose is reduced to prevent hypotension.",
+         "ref": "CVS p.105"
+        },
+        {
+         "type": "p",
+         "text": "ARBs work in heart failure but less well than ACE inhibitors; they are used in patients who cannot take an ACE inhibitor.",
+         "ref": "RCVS p.112, CVS p.107"
+        },
+        {
+         "type": "h",
+         "text": "β-blockers"
+        },
+        {
+         "type": "p",
+         "text": "Only carvedilol, metoprolol succinate (long-acting) and bisoprolol are shown to help in chronic heart failure. They reduce hospital admissions, slow the disease and improve survival, even though β-blockers can make acute heart failure worse. Carvedilol also blocks α1 receptors, so postural hypotension is more common.",
+         "ref": "RCVS p.113, CVS p.108"
+        },
+        {
+         "type": "h",
+         "text": "Vasodilators"
+        },
+        {
+         "type": "p",
+         "text": "If the patient cannot take ACE inhibitors or β-blockers, or needs more vasodilation, hydralazine with isosorbide dinitrate can be used. This combination improves symptoms and survival in Black patients already on standard treatment.",
+         "ref": "RCVS p.121, CVS p.56"
         }
-       ],
-       "links": [
-        "v2-nitrates",
-        "v2-lipids",
-        "v2-choose-bp-drug"
-       ],
-       "flags": []
+       ]
       },
       {
-       "id": "v2-nitrates",
-       "title": "Giving nitrates safely",
+       "id": "cvs-digoxin",
+       "title": "Digoxin",
        "path": [
         "Renal & Cardiovascular",
-        "Angina & chest pain"
-       ],
-       "sections": [
-        {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient uses nitroglycerin for angina, under the tongue for attacks or as tablets or patches for prevention. The nurse teaches correct use and watches for hypotension.",
-           "ref": "CVS p.126",
-           "n": 1
-          }
-         ]
-        },
-        {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Acute attack → sublingual nitroglycerin (not swallowed).",
-           "ref": "CVS p.126",
-           "n": 2
-          },
-          {
-           "text": "Prevention → long-acting tablets or patches, with a daily nitrate-free period.",
-           "ref": "CVS p.126, 129",
-           "n": 3
-          },
-          {
-           "text": "Taking sildenafil (Viagra) → nitrates contraindicated: dangerous hypotension.",
-           "ref": "CVS p.130",
-           "n": 4
-          }
-         ]
-        },
-        {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Teach: sit down before taking it; it can make you dizzy.",
-           "ref": "CVS p.130",
-           "n": 5
-          },
-          {
-           "text": "A throbbing headache is expected; it usually eases with time.",
-           "ref": "CVS p.130",
-           "n": 6
-          },
-          {
-           "text": "Keep tablets in their original dark glass bottle, away from heat and light.",
-           "ref": "",
-           "basis": "practice",
-           "n": 7
-          },
-          {
-           "text": "Remove the patch for some hours each day (often overnight) to prevent tolerance.",
-           "ref": "CVS p.129",
-           "n": 8
-          }
-         ]
-        },
-        {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "Nitrates become nitric oxide, which mainly widens veins → less blood returns to the heart → less work and less oxygen needed.",
-           "ref": "CVS p.124-125",
-           "n": 9
-          },
-          {
-           "text": "Swallowed nitrates are mostly destroyed by the liver (first-pass effect); under the tongue they skip it.",
-           "ref": "CVS p.126",
-           "n": 10
-          }
-         ]
-        },
-        {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Headache after nitroglycerin is NOT a reason to stop it.",
-           "ref": "CVS p.130",
-           "n": 11
-          },
-          {
-           "text": "Continuous patches without a break → tolerance, the drug stops working.",
-           "ref": "CVS p.129",
-           "n": 12
-          },
-          {
-           "text": "Stopping long-term nitrates suddenly can cause severe ischemia.",
-           "ref": "CVS p.130",
-           "n": 13
-          }
-         ]
-        }
+        "Heart failure"
        ],
        "links": [
-        "v2-chest-pain"
+        "cvs-hf-drugs",
+        "cvs-antiarrhythmics"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Digoxin is a cardiac glycoside, a drug that makes the failing heart contract more strongly (a positive inotrope). Digoxin and digitoxin are the cardiac glycosides used. They act the same way, but digitoxin is more fat-soluble and lasts longer.",
+         "ref": "CVS p.96, RCVS p.114"
+        },
+        {
+         "type": "h",
+         "text": "How it works"
+        },
+        {
+         "type": "p",
+         "text": "Digoxin binds to the sodium–potassium pump (Na+/K+-ATPase) of the heart muscle cell, at the place where potassium normally binds, and blocks it. Sodium builds up inside the cell, so the cell pushes out less calcium through the Na+/Ca2+ exchanger. The extra calcium inside makes each contraction stronger.",
+         "ref": "CVS p.97, RCVS p.114"
+        },
+        {
+         "type": "p",
+         "text": "Digoxin also acts through the vagus nerve, which slows the heart rate.",
+         "ref": "CVS p.97, RCVS p.116"
+        },
+        {
+         "type": "p",
+         "text": "A heart on digoxin can do more work with the same energy, or the same work with less energy. Its better pumping increases blood flow to the kidneys, which gives a mild diuretic effect.",
+         "ref": "RCVS p.116, 117"
+        },
+        {
+         "type": "h",
+         "text": "Uses and dose"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Congestive heart failure",
+          "Atrial fibrillation (it slows the AV node)"
+         ],
+         "ref": "CVS p.98"
+        },
+        {
+         "type": "p",
+         "text": "Dose: 0.125–0.5 mg by mouth a day, or 0.1–0.4 mg IV or IM.",
+         "ref": "RCVS p.117"
+        },
+        {
+         "type": "h",
+         "text": "Why it is dangerous"
+        },
+        {
+         "type": "p",
+         "text": "Digoxin has a narrow therapeutic index: the toxic dose is close to the useful dose. The serum level should be monitored; toxicity is likely above about 2–3 ng/ml.",
+         "ref": "CVS p.98, RCVS p.118"
+        },
+        {
+         "type": "p",
+         "text": "Low potassium makes digoxin stronger, so a normal dose can become toxic in a patient with hypokalaemia. Most diuretics lower potassium, so a patient on digoxin and a diuretic is at high risk. High calcium also adds to digoxin's effect and causes toxicity.",
+         "ref": "RCVS p.117, 119"
+        },
+        {
+         "type": "p",
+         "text": "Quinidine and verapamil raise the digoxin level (they push it off its binding sites in the tissues), and ACE inhibitors can too.",
+         "ref": "RCVS p.119, 143, 152, 56"
+        },
+        {
+         "type": "h",
+         "text": "Signs of toxicity"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Heart: arrhythmias, including ventricular arrhythmias that can kill",
+          "Stomach: nausea and vomiting (often the first signs)",
+          "Others: visual disturbances, skin rash, gynaecomastia, pain in the face and limbs, vertigo"
+         ],
+         "ref": "RCVS p.118, CVS p.100"
+        },
+        {
+         "type": "h",
+         "text": "Treatment of toxicity"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Stop digoxin.",
+          "Stop the diuretic, because most diuretics lower potassium.",
+          "Check serum potassium, calcium and the digoxin level, and correct the electrolytes; mild toxicity can be treated with potassium.",
+          "Treat a slow heart rate with atropine and arrhythmias with lidocaine.",
+          "Avoid quinidine and verapamil.",
+          "For severe toxicity, give the antidote: digoxin immune Fab (Digibind, DigiFab)."
+         ],
+         "ref": "RCVS p.119, CVS p.100"
+        },
+        {
+         "type": "p",
+         "text": "If the only signs are mild stomach or visual symptoms, reducing the dose may be enough.",
+         "ref": "CVS p.100"
+        },
+        {
+         "type": "key",
+         "text": "Patient on digoxin and furosemide with nausea, a slow or irregular pulse and low potassium → digoxin toxicity: hold digoxin, check potassium and the digoxin level.",
+         "ref": "RCVS p.117, 118, 119"
+        }
+       ]
+      },
+      {
+       "id": "cvs-inotropes",
+       "title": "Dobutamine and dopamine",
+       "path": [
+        "Renal & Cardiovascular",
+        "Heart failure"
+       ],
+       "links": [
+        "cvs-hf-drugs",
+        "cvs-digoxin"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Dobutamine and dopamine are β-adrenergic agonists. They raise cAMP in the heart cells, which lets more calcium in and makes the heart contract more strongly; they also widen vessels. Both are given by IV infusion, for short-term treatment of acute heart failure in hospital. Dobutamine is the most used inotrope after digoxin.",
+         "ref": "RCVS p.120"
+        },
+        {
+         "type": "p",
+         "text": "Dobutamine is a selective β1 agonist with a very short half-life (2.4 minutes), given by IV infusion for acute severe heart failure. Tolerance can develop after 72 hours, and it can speed AV conduction and worsen atrial tachycardia.",
+         "ref": "CVS p.102"
+        },
+        {
+         "type": "p",
+         "text": "Dopamine is given IV and acts briefly. Only low and moderate doses are used: these may help sodium and water loss in patients who do not respond to loop diuretics. High doses strongly constrict vessels. When the systolic pressure is above 90 mm Hg, nitroprusside can be added to lower preload and afterload, and IV furosemide to reduce edema.",
+         "ref": "CVS p.101"
+        }
+       ]
       }
      ]
     },
@@ -5051,324 +5539,357 @@
      "title": "Arrhythmias",
      "notes": [
       {
-       "id": "v2-arrhythmia",
-       "title": "Arrhythmia drugs: which one for which rhythm",
+       "id": "cvs-arrhythmia",
+       "title": "Arrhythmias: the normal rhythm and what goes wrong",
        "path": [
         "Renal & Cardiovascular",
         "Arrhythmias"
        ],
-       "sections": [
+       "links": [
+        "cvs-antiarrhythmics"
+       ],
+       "blocks": [
         {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient has a fast, slow or irregular heartbeat. The rhythm decides the drug, and some antiarrhythmics have side effects the nurse must watch for.",
-           "ref": "RCVS p.129, 141",
-           "n": 1
-          }
-         ]
+         "type": "p",
+         "text": "An arrhythmia is an abnormal rhythm of the heart. The normal rhythm has a rate of 60–100 beats a minute, starts in the SA node (sinus rhythm) and travels the normal pathway: SA node → atria → AV node → bundle of His and Purkinje fibres → ventricles. Conduction is moderate in the atria, very slow in the AV node and fast in the Purkinje system. Any change from this can cause an arrhythmia.",
+         "ref": "RCVS p.123"
         },
         {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "Sudden fast narrow rhythm (paroxysmal SVT) → adenosine IV, drug of choice.",
-           "ref": "RCVS p.153",
-           "n": 2
-          },
-          {
-           "text": "Atrial fibrillation → slow the rate with verapamil/diltiazem, a β-blocker or digoxin.",
-           "ref": "RCVS p.152, CVS p.98",
-           "n": 3
-          },
-          {
-           "text": "Ventricular arrhythmia after MI or heart surgery → lidocaine IV.",
-           "ref": "RCVS p.145",
-           "n": 4
-          },
-          {
-           "text": "Any arrhythmia when others fail → amiodarone.",
-           "ref": "RCVS p.150",
-           "n": 5
-          },
-          {
-           "text": "Torsades de pointes → magnesium sulfate.",
-           "ref": "RCVS p.154",
-           "n": 6
-          },
-          {
-           "text": "Slow heart rate (e.g. digoxin toxicity) → atropine.",
-           "ref": "RCVS p.119",
-           "n": 7
-          }
-         ]
+         "type": "h",
+         "text": "Types"
         },
         {
-         "type": "notice",
-         "title": "What you notice → what it means",
-         "lines": [
-          {
-           "text": "Cough and breathlessness on amiodarone → lung fibrosis.",
-           "ref": "RCVS p.150",
-           "n": 8
-          },
-          {
-           "text": "Blue-gray skin, sunburn easily, eye deposits, thyroid problems on amiodarone → amiodarone toxicity.",
-           "ref": "RCVS p.150",
-           "n": 9
-          },
-          {
-           "text": "Ringing ears, blurred vision, GI upset on quinidine → cinchonism.",
-           "ref": "RCVS p.143",
-           "n": 10
-          },
-          {
-           "text": "Confusion or seizures on lidocaine → CNS toxicity.",
-           "ref": "RCVS p.145",
-           "n": 11
-          },
-          {
-           "text": "Lupus-like rash and joint pain on procainamide → slow acetylator reaction.",
-           "ref": "RCVS p.143",
-           "n": 12
-          }
-         ]
+         "type": "list",
+         "items": [
+          "Fast rhythms (tachyarrhythmias): simple tachycardia 100–150 a minute; paroxysmal tachycardia 150–250; flutter 250–350; fibrillation above 350",
+          "Slow rhythms (bradyarrhythmias): sinus bradycardia; nodal bradycardia or heart block"
+         ],
+         "ref": "RCVS p.129"
         },
         {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Adenosine: rapid IV push followed by a saline flush; warn the patient about brief flushing and breathlessness.",
-           "ref": "RCVS p.153",
-           "n": 13
-          },
-          {
-           "text": "Before and during amiodarone, check thyroid, liver and lung function.",
-           "ref": "",
-           "basis": "practice",
-           "n": 14
-          },
-          {
-           "text": "Monitor ECG and pulse when giving antiarrhythmics.",
-           "ref": "",
-           "basis": "practice",
-           "n": 15
-          }
-         ]
+         "type": "h",
+         "text": "Mechanisms"
         },
         {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "Class I block sodium, II are β-blockers, III block potassium (amiodarone), IV block calcium (verapamil).",
-           "ref": "RCVS p.141",
-           "n": 16
-          },
-          {
-           "text": "Adenosine lasts under 10 seconds, so it must be given fast.",
-           "ref": "RCVS p.153",
-           "n": 17
-          }
-         ]
+         "type": "list",
+         "items": [
+          "Abnormal impulse formation: the normal pacemaker becomes too slow or too fast, or \"triggered\" beats arise from afterdepolarisations (extra depolarisations during or after repolarisation).",
+          "Abnormal conduction: block (for example AV block), or re-entry, where the impulse keeps circling and re-exciting the heart. In Wolff–Parkinson–White syndrome, an extra pathway between atria and ventricles (the bundle of Kent) forms such a circuit."
+         ],
+         "ref": "RCVS p.130, 132"
         },
         {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Verapamil + β-blocker or digoxin → risk of AV block.",
-           "ref": "RCVS p.152",
-           "n": 18
-          },
-          {
-           "text": "Lidocaine isn't given by mouth: destroyed by the liver (first pass).",
-           "ref": "RCVS p.145",
-           "n": 19
-          },
-          {
-           "text": "Low potassium itself can cause arrhythmias.",
-           "ref": "RCVS p.136",
-           "n": 20
-          },
-          {
-           "text": "Theophylline blocks adenosine's effect.",
-           "ref": "RCVS p.153",
-           "n": 21
-          }
-         ]
+         "type": "p",
+         "text": "Causes include electrolyte and pH imbalance (especially low potassium), mechanical injury, nerve causes, drugs (especially digoxin) and ischaemia.",
+         "ref": "RCVS p.136"
         },
         {
-         "type": "numbers",
-         "title": "Key numbers",
-         "lines": [
-          {
-           "text": "Normal heart rate 60–100. Flutter 250–350; fibrillation over 350.",
-           "ref": "RCVS p.123, 129",
-           "n": 22
-          },
-          {
-           "text": "Amiodarone half-life: over 80 days.",
-           "ref": "RCVS p.150",
-           "n": 23
-          }
-         ]
+         "type": "h",
+         "text": "How drugs correct them"
+        },
+        {
+         "type": "list",
+         "items": [
+          "For abnormal automaticity: slow the pacemaker (sodium channel blockers, CCBs, β-blockers), raise the threshold (sodium channel blockers, CCBs), use vagal stimulation or adenosine, or lengthen the action potential (potassium channel blockers).",
+          "For triggered beats: CCBs and sodium channel blockers; magnesium, isoproterenol or pacing.",
+          "For re-entry: lengthen the refractory period (sodium or potassium channel blockers; CCBs in nodal tissue). In WPW: block the extra pathway (sodium channel blockers) or slow the AV node (CCBs, β-blockers, adenosine, digoxin)."
+         ],
+         "ref": "RCVS p.137, 139, 140"
         }
+       ]
+      },
+      {
+       "id": "cvs-antiarrhythmics",
+       "title": "Antiarrhythmic drugs (classes I–IV)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Arrhythmias"
        ],
        "links": [
-        "v2-digoxin",
-        "v2-chest-pain"
+        "cvs-arrhythmia",
+        "cvs-digoxin"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Antiarrhythmic drugs are grouped in four classes, plus some others: - Class I, sodium channel blockers: quinidine, procainamide, lidocaine, mexiletine, phenytoin, flecainide - Class II, β-blockers: propranolol, metoprolol, esmolol - Class III, potassium channel blockers: amiodarone, sotalol, ibutilide - Class IV, calcium channel blockers: verapamil, diltiazem - Others: adenosine, magnesium sulphate, digoxin, potassium",
+         "ref": "RCVS p.141"
+        },
+        {
+         "type": "h",
+         "text": "Class IA: quinidine and procainamide"
+        },
+        {
+         "type": "p",
+         "text": "They block fast sodium channels and also potassium channels, so the action potential and the refractory period get longer. Quinidine also blocks muscarinic receptors (which can speed the heart and AV conduction) and α receptors (vasodilation). It works by mouth and is used for many arrhythmias; in atrial fibrillation, the patient is first given digoxin to slow AV conduction.",
+         "ref": "RCVS p.142"
+        },
+        {
+         "type": "p",
+         "text": "Quinidine's adverse effects: cinchonism (stomach upset, tinnitus, visual problems, CNS excitation), hypotension, and a long QT interval with fainting (torsades de pointes). High potassium increases its effect. It pushes digoxin off its tissue binding sites and makes digoxin more toxic.",
+         "ref": "RCVS p.143"
+        },
+        {
+         "type": "p",
+         "text": "Procainamide has less anti-muscarinic effect. Its adverse effects are a lupus-like syndrome (more in slow acetylators), blood problems (low platelets, agranulocytosis) and torsades.",
+         "ref": "RCVS p.143"
+        },
+        {
+         "type": "h",
+         "text": "Class IB: lidocaine"
+        },
+        {
+         "type": "p",
+         "text": "Class IB drugs block sodium channels mainly in damaged (partly depolarised) tissue, so they act most in ischaemic heart muscle. They shorten the action potential.",
+         "ref": "RCVS p.145"
+        },
+        {
+         "type": "p",
+         "text": "Lidocaine is used after myocardial infarction, in heart surgery and in digoxin toxicity. It is given IV because of a large first-pass effect. Its main toxicity is on the CNS (seizures); it is the least toxic to the heart of these drugs. Mexiletine and tocainide are similar but taken by mouth.",
+         "ref": "RCVS p.145, CVS p.100"
+        },
+        {
+         "type": "h",
+         "text": "Class IC: flecainide"
+        },
+        {
+         "type": "p",
+         "text": "Flecainide blocks sodium channels, especially in the His–Purkinje system. Its use is limited because it can cause arrhythmias itself and increased sudden death after MI.",
+         "ref": "RCVS p.147"
+        },
+        {
+         "type": "h",
+         "text": "Class II: β-blockers"
+        },
+        {
+         "type": "p",
+         "text": "β-blockers slow the SA and AV nodes. They are used to prevent arrhythmias after MI and for supraventricular tachycardias; IV esmolol is used for acute supraventricular tachycardia.",
+         "ref": "RCVS p.149"
+        },
+        {
+         "type": "h",
+         "text": "Class III: amiodarone and sotalol"
+        },
+        {
+         "type": "p",
+         "text": "These drugs block potassium channels and lengthen repolarisation, the action potential and the refractory period.",
+         "ref": "RCVS p.150"
+        },
+        {
+         "type": "p",
+         "text": "Amiodarone acts like all four classes and is used for almost any arrhythmia. It binds strongly to tissues and has a very long half-life (over 80 days).",
+         "ref": "RCVS p.150"
+        },
+        {
+         "type": "p",
+         "text": "Amiodarone's adverse effects: - Pulmonary fibrosis - Blue-grey skin colour and sensitivity to sunlight - Deposits in the cornea - Liver damage - Thyroid problems (under- or overactive)",
+         "ref": "RCVS p.150"
+        },
+        {
+         "type": "p",
+         "text": "Sotalol blocks potassium channels and β1 receptors and is used for life-threatening ventricular arrhythmias.",
+         "ref": "RCVS p.151"
+        },
+        {
+         "type": "h",
+         "text": "Class IV: verapamil and diltiazem"
+        },
+        {
+         "type": "p",
+         "text": "They block the slow calcium channels of the SA and AV nodes and are used for supraventricular tachycardias. Adverse effects: constipation (verapamil), dizziness, flushing, hypotension and AV block. With β-blockers or digoxin they add to AV block, and verapamil raises the digoxin level.",
+         "ref": "RCVS p.152"
+        },
+        {
+         "type": "h",
+         "text": "Others"
+        },
+        {
+         "type": "p",
+         "text": "Adenosine slows the SA and AV nodes. It is the drug of choice for paroxysmal supraventricular tachycardia. It is given IV and lasts less than 10 seconds. Side effects: flushing, sedation, breathlessness. Theophylline blocks its effect.",
+         "ref": "RCVS p.153"
+        },
+        {
+         "type": "p",
+         "text": "Magnesium is used for torsades de pointes. Drugs that can cause torsades include class IA and class III drugs, some antipsychotics (thioridazine) and tricyclic antidepressants.",
+         "ref": "RCVS p.154"
+        }
+       ]
       }
      ]
     },
     {
-     "title": "Lipid lowering",
+     "title": "Lipids",
      "notes": [
       {
-       "id": "v2-lipids",
-       "title": "Statins and other lipid drugs: safe use",
+       "id": "cvs-lipids",
+       "title": "Blood lipids and dyslipidaemia",
        "path": [
         "Renal & Cardiovascular",
-        "Lipid lowering"
-       ],
-       "sections": [
-        {
-         "type": "scene",
-         "title": "The situation",
-         "lines": [
-          {
-           "text": "A patient with high LDL cholesterol, angina or a past heart attack takes a statin. The nurse watches for muscle and liver damage.",
-           "ref": "CVS p.147, 156",
-           "n": 1
-          }
-         ]
-        },
-        {
-         "type": "rules",
-         "title": "Decision rules",
-         "lines": [
-          {
-           "text": "High LDL, after MI, unstable angina → statin (atorvastatin, simvastatin, rosuvastatin), first line.",
-           "ref": "CVS p.147, 156",
-           "n": 2
-          },
-          {
-           "text": "Mainly high triglycerides → fibrate (gemfibrozil, fenofibrate) or omega-3.",
-           "ref": "RCVS p.167-168",
-           "n": 3
-          },
-          {
-           "text": "Can't tolerate a statin → ezetimibe, bile acid binders, niacin.",
-           "ref": "RCVS p.163, 165-166",
-           "n": 4
-          },
-          {
-           "text": "Pregnant or breastfeeding → no statins.",
-           "ref": "CVS p.159",
-           "n": 5
-          }
-         ]
-        },
-        {
-         "type": "notice",
-         "title": "What you notice → what it means",
-         "lines": [
-          {
-           "text": "Muscle pain, weakness, dark urine on a statin → myopathy or rhabdomyolysis; check CK.",
-           "ref": "RCVS p.163",
-           "n": 6
-          },
-          {
-           "text": "Jaundice, raised liver enzymes → statin liver toxicity.",
-           "ref": "RCVS p.163",
-           "n": 7
-          },
-          {
-           "text": "Flushing and itching on niacin → expected; aspirin beforehand helps.",
-           "ref": "RCVS p.166",
-           "n": 8
-          },
-          {
-           "text": "Gallstones on a fibrate.",
-           "ref": "RCVS p.167",
-           "n": 9
-          }
-         ]
-        },
-        {
-         "type": "actions",
-         "title": "What the nurse does",
-         "lines": [
-          {
-           "text": "Report muscle pain or dark urine at once.",
-           "ref": "RCVS p.163",
-           "n": 10
-          },
-          {
-           "text": "Check liver tests and CK as ordered.",
-           "ref": "RCVS p.163",
-           "n": 11
-          },
-          {
-           "text": "Give bile acid binders apart from other oral drugs (they block warfarin, digoxin, thiazides).",
-           "ref": "RCVS p.165",
-           "n": 12
-          }
-         ]
-        },
-        {
-         "type": "why",
-         "title": "Why (just enough to reason)",
-         "lines": [
-          {
-           "text": "Statins block HMG-CoA reductase, so the liver makes less cholesterol and pulls more LDL out of the blood.",
-           "ref": "RCVS p.162, CVS p.157",
-           "n": 13
-          }
-         ]
-        },
-        {
-         "type": "traps",
-         "title": "Common traps",
-         "lines": [
-          {
-           "text": "Statin + gemfibrozil → higher risk of rhabdomyolysis.",
-           "ref": "RCVS p.163",
-           "n": 14
-          },
-          {
-           "text": "Bile acid binders raise triglycerides; avoid when triglycerides are high.",
-           "ref": "RCVS p.165",
-           "n": 15
-          }
-         ]
-        },
-        {
-         "type": "numbers",
-         "title": "Key numbers",
-         "lines": [
-          {
-           "text": "Statins lower LDL by up to 60%.",
-           "ref": "CVS p.157",
-           "n": 16
-          },
-          {
-           "text": "After MI, aggressive cholesterol lowering cuts cardiovascular death by about 42%.",
-           "ref": "CVS p.147",
-           "n": 17
-          }
-         ]
-        }
+        "Lipids"
        ],
        "links": [
-        "v2-chest-pain"
+        "cvs-statins",
+        "cvs-lipid-drugs"
        ],
-       "flags": []
+       "blocks": [
+        {
+         "type": "p",
+         "text": "The blood lipids are free fatty acids, triglycerides, phospholipids and cholesterol. Lipids do not dissolve in blood, so they are carried with proteins as lipoproteins: chylomicrons, very-low-density (VLDL), intermediate-density (IDL), low-density (LDL) and high-density lipoproteins (HDL). Free fatty acids are carried on albumin.",
+         "ref": "CVS p.150, 151"
+        },
+        {
+         "type": "p",
+         "text": "Dyslipidaemia means high total cholesterol, high LDL cholesterol or high triglycerides, low HDL cholesterol, or a mix of these. It is a main cause of atherosclerosis and its diseases: coronary heart disease, stroke and peripheral vascular disease.",
+         "ref": "CVS p.153, RCVS p.156"
+        },
+        {
+         "type": "p",
+         "text": "Lipids are lowered to reduce the risk of coronary heart disease (high LDL drives atherosclerosis; low HDL also raises the risk) and of pancreatitis (very high triglycerides).",
+         "ref": "CVS p.152"
+        },
+        {
+         "type": "p",
+         "text": "The drug groups are statins (HMG-CoA reductase inhibitors), fibrates, bile acid sequestrants (resins), nicotinic acid (niacin), ezetimibe, PCSK9 inhibitors, omega-3 fatty acids, lomitapide and mipomersen.",
+         "ref": "RCVS p.160, CVS p.154"
+        }
+       ]
+      },
+      {
+       "id": "cvs-statins",
+       "title": "Statins (atorvastatin, simvastatin)",
+       "path": [
+        "Renal & Cardiovascular",
+        "Lipids"
+       ],
+       "links": [
+        "cvs-lipids",
+        "cvs-lipid-drugs"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Statins include lovastatin, simvastatin, pravastatin, fluvastatin, atorvastatin and rosuvastatin. They are the most effective drugs for lowering LDL cholesterol and are the first-line treatment.",
+         "ref": "CVS p.155, 156"
+        },
+        {
+         "type": "h",
+         "text": "How they work"
+        },
+        {
+         "type": "p",
+         "text": "They block HMG-CoA reductase, the key enzyme for making cholesterol in the liver. With less cholesterol inside, the liver cells make more LDL receptors and take more LDL out of the blood, so blood LDL falls. They also lower triglycerides a little and raise HDL a little.",
+         "ref": "RCVS p.162, CVS p.157"
+        },
+        {
+         "type": "p",
+         "text": "They lower total cholesterol by 30–50% and LDL by up to 60% (rosuvastatin). At their highest doses, atorvastatin and rosuvastatin are \"high-intensity\" statins that lower LDL by 50% or more.",
+         "ref": "CVS p.157, RCVS p.162"
+        },
+        {
+         "type": "p",
+         "text": "All are given by mouth. Lovastatin and simvastatin are prodrugs. They are largely removed by the liver on first pass, so little reaches the blood; most are over 95% protein-bound and are excreted in the faeces.",
+         "ref": "CVS p.158"
+        },
+        {
+         "type": "h",
+         "text": "Adverse effects"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Mild stomach upset, headache, rash",
+          "Muscle pain and myopathy (check creatine kinase), and rarely rhabdomyolysis",
+          "Liver damage (check liver function tests)"
+         ],
+         "ref": "RCVS p.163, CVS p.159"
+        },
+        {
+         "type": "p",
+         "text": "Gemfibrozil and drugs that block cytochrome P450 increase the risk of muscle damage. Statins are contraindicated in pregnancy and breastfeeding.",
+         "ref": "RCVS p.163, CVS p.159"
+        },
+        {
+         "type": "p",
+         "text": "Statins work in all types of high lipids, but less well in homozygous familial hypercholesterolaemia, because these patients have no LDL receptors. Non-statin drugs have not been shown to improve outcomes when added to a statin; they are mostly used in patients who cannot take a statin.",
+         "ref": "CVS p.159, RCVS p.163"
+        },
+        {
+         "type": "key",
+         "text": "Patient on a statin with muscle pain or weakness → check creatine kinase: it may be myopathy or rhabdomyolysis.",
+         "ref": "RCVS p.163"
+        }
+       ]
+      },
+      {
+       "id": "cvs-lipid-drugs",
+       "title": "Other lipid-lowering drugs",
+       "path": [
+        "Renal & Cardiovascular",
+        "Lipids"
+       ],
+       "links": [
+        "cvs-statins"
+       ],
+       "blocks": [
+        {
+         "type": "h",
+         "text": "Bile acid sequestrants: cholestyramine, colestipol"
+        },
+        {
+         "type": "p",
+         "text": "They bind bile salts in the gut, so the liver uses more cholesterol to make new bile salts; liver cholesterol falls, LDL receptors increase and blood LDL falls. Side effects: higher VLDL and triglycerides, stomach upset, poor absorption of fat-soluble vitamins, high blood sugar. They bind other oral drugs (warfarin, thiazides, digoxin). They must not be used when triglycerides are high.",
+         "ref": "RCVS p.165"
+        },
+        {
+         "type": "h",
+         "text": "Nicotinic acid (niacin, vitamin B3)"
+        },
+        {
+         "type": "p",
+         "text": "Niacin reduces VLDL production, which lowers VLDL and LDL and raises HDL. Side effects: flushing, itching and burning pain (aspirin helps), liver damage and high blood sugar.",
+         "ref": "RCVS p.166"
+        },
+        {
+         "type": "h",
+         "text": "Ezetimibe"
+        },
+        {
+         "type": "p",
+         "text": "Ezetimibe stops cholesterol from being absorbed in the gut, which lowers LDL. Its side effect is stomach upset.",
+         "ref": "RCVS p.166"
+        },
+        {
+         "type": "h",
+         "text": "Fibrates: gemfibrozil, fenofibrate"
+        },
+        {
+         "type": "p",
+         "text": "Fibrates act on PPARα and increase lipoprotein lipase, which lowers VLDL and IDL a lot, lowers LDL a little and raises HDL. They are used for high triglycerides. Side effects: gallstones and myositis.",
+         "ref": "RCVS p.167"
+        },
+        {
+         "type": "h",
+         "text": "Omega-3 fatty acids (fish oil)"
+        },
+        {
+         "type": "p",
+         "text": "They lower VLDL triglycerides and are added to diet for severe hypertriglyceridaemia, 3–4 g a day with food. Side effects: joint pain, nausea, fishy burps and higher LDL. They can prolong bleeding, so patients on anticoagulants should be watched.",
+         "ref": "RCVS p.168"
+        },
+        {
+         "type": "h",
+         "text": "Newer drugs"
+        },
+        {
+         "type": "list",
+         "items": [
+          "PCSK9 inhibitors (alirocumab, evolocumab, inclisiran) stop the breakdown of LDL receptors, so more LDL is removed; they lower LDL by up to 70% alone, or 60% on top of a statin.",
+          "Lomitapide blocks MTP, which is needed to make VLDL; it lowers LDL by up to 50% and is used with a statin.",
+          "Mipomersen blocks the production of apolipoprotein B-100."
+         ],
+         "ref": "RCVS p.169, 170"
+        }
+       ]
       }
      ]
     }
@@ -7187,7 +7708,7 @@
   {
    "id": "v2-diuretics-q1",
    "unit": "cvs",
-   "note": "v2-diuretics",
+   "note": "cvs-loop",
    "stem": "A 60-year-old man is admitted with acute pulmonary edema: severe breathlessness and crackles in both lungs. Which drug will the nurse expect to give first?",
    "options": [
     {
@@ -7215,7 +7736,7 @@
   {
    "id": "v2-diuretics-q2",
    "unit": "cvs",
-   "note": "v2-diuretics",
+   "note": "cvs-loop",
    "stem": "A patient on furosemide for 2 weeks has muscle cramps, weakness and an irregular pulse. Which result does the nurse expect?",
    "options": [
     {
@@ -7243,7 +7764,7 @@
   {
    "id": "v2-htn-basics-q1",
    "unit": "cvs",
-   "note": "v2-htn-basics",
+   "note": "cvs-htn-basics",
    "stem": "A 45-year-old man has a BP of 150/95 mmHg at a routine visit. He has no symptoms and no previous readings. What is the most appropriate next step?",
    "options": [
     {
@@ -7271,7 +7792,7 @@
   {
    "id": "v2-choose-bp-drug-q1",
    "unit": "cvs",
-   "note": "v2-choose-bp-drug",
+   "note": "cvs-htn-choice",
    "stem": "A 32-year-old woman at 24 weeks of pregnancy has BP 150/100 mmHg. She has taken lisinopril since before the pregnancy. What is the most appropriate change?",
    "options": [
     {
@@ -7299,7 +7820,7 @@
   {
    "id": "v2-choose-bp-drug-q2",
    "unit": "cvs",
-   "note": "v2-choose-bp-drug",
+   "note": "cvs-acei",
    "stem": "A 56-year-old man with diabetes and hypertension has had a dry, tickly cough for a month since starting enalapril. What is the most appropriate action?",
    "options": [
     {
@@ -7327,7 +7848,7 @@
   {
    "id": "v2-bp-side-effects-q1",
    "unit": "cvs",
-   "note": "v2-bp-side-effects",
+   "note": "cvs-ccb",
    "stem": "A 50-year-old woman started amlodipine 3 weeks ago. She now has swelling of both ankles but no breathlessness. What is the most likely cause?",
    "options": [
     {
@@ -7355,7 +7876,7 @@
   {
    "id": "v2-bp-side-effects-q2",
    "unit": "cvs",
-   "note": "v2-bp-side-effects",
+   "note": "cvs-sympatholytics",
    "stem": "A man on clonidine forgot his tablets for two days. He now has a headache, sweating, palpitations and BP 200/120. What happened?",
    "options": [
     {
@@ -7383,7 +7904,7 @@
   {
    "id": "v2-hf-drugs-q1",
    "unit": "cvs",
-   "note": "v2-hf-drugs",
+   "note": "cvs-hf-drugs",
    "stem": "A 65-year-old woman with chronic heart failure asks which of her drugs will help her live longer. Which pair is correct?",
    "options": [
     {
@@ -7411,7 +7932,7 @@
   {
    "id": "v2-digoxin-q1",
    "unit": "cvs",
-   "note": "v2-digoxin",
+   "note": "cvs-digoxin",
    "stem": "A 70-year-old man with heart failure takes digoxin and furosemide. He reports nausea and yellow halos. Pulse 54/min, irregular. K⁺ 2.8 mEq/L. What is the nurse's most appropriate action?",
    "options": [
     {
@@ -7439,7 +7960,7 @@
   {
    "id": "v2-chest-pain-q1",
    "unit": "cvs",
-   "note": "v2-chest-pain",
+   "note": "cvs-angina",
    "stem": "A 48-year-old woman has chest pain that wakes her at night, at rest. ECG during pain shows changes that return to normal. Exercise testing is normal. Which drug is most appropriate for prevention?",
    "options": [
     {
@@ -7467,7 +7988,7 @@
   {
    "id": "v2-chest-pain-q2",
    "unit": "cvs",
-   "note": "v2-chest-pain",
+   "note": "cvs-angina",
    "stem": "A 62-year-old man with known stable angina says his chest pain now comes several times a day, even when sitting. What is the most appropriate action?",
    "options": [
     {
@@ -7495,7 +8016,7 @@
   {
    "id": "v2-nitrates-q1",
    "unit": "cvs",
-   "note": "v2-nitrates",
+   "note": "cvs-nitrates",
    "stem": "A man using nitroglycerin patches for angina asks whether he can take sildenafil for erectile problems. What is the nurse's best response?",
    "options": [
     {
@@ -7523,7 +8044,7 @@
   {
    "id": "v2-arrhythmia-q1",
    "unit": "cvs",
-   "note": "v2-arrhythmia",
+   "note": "cvs-antiarrhythmics",
    "stem": "A 30-year-old woman has sudden palpitations. Pulse 190/min, regular, narrow-complex tachycardia; BP is stable. Vagal maneuvers failed. Which drug is the nurse most likely to prepare?",
    "options": [
     {
@@ -7551,7 +8072,7 @@
   {
    "id": "v2-arrhythmia-q2",
    "unit": "cvs",
-   "note": "v2-arrhythmia",
+   "note": "cvs-antiarrhythmics",
    "stem": "A man on long-term amiodarone develops a dry cough and increasing breathlessness. What should the nurse suspect?",
    "options": [
     {
@@ -7579,7 +8100,7 @@
   {
    "id": "v2-lipids-q1",
    "unit": "cvs",
-   "note": "v2-lipids",
+   "note": "cvs-statins",
    "stem": "A 58-year-old man started atorvastatin and gemfibrozil 2 weeks ago. He now has severe muscle pain and dark brown urine. What is the priority?",
    "options": [
     {

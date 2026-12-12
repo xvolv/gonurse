@@ -17,6 +17,17 @@ String notesJson(String id, {required int version, required String name}) {
   return jsonEncode({...json, 'version': version, 'course': name});
 }
 
+/// Note count of the real bundled Pharmacology file.
+final pharmacologyNotes = [
+  for (final u
+      in (jsonDecode(
+                File('../content/pharmacology_notes.json').readAsStringSync(),
+              )
+              as Map)['units']
+          as List)
+    for (final t in u['topics'] as List) ...t['notes'] as List,
+].length;
+
 void main() {
   late Directory dir;
   late Box box;
@@ -77,7 +88,7 @@ void main() {
     expect(await r.courseIds(), ['pharmacology']);
     final course = (await r.load('pharmacology'))!;
     expect(course.course, 'Bundled');
-    expect(course.noteCount, 51);
+    expect(course.noteCount, pharmacologyNotes);
     await expectLater(r.sync(), throwsA(isA<SocketException>()));
   });
 
@@ -151,7 +162,7 @@ void main() {
       client: offline,
     );
     expect(await r.courseIds(), ['pharmacology', 'medsurg', 'obgyn']);
-    expect((await r.load('pharmacology'))!.noteCount, 51);
+    expect((await r.load('pharmacology'))!.noteCount, pharmacologyNotes);
     expect((await r.load('medsurg'))!.course, 'Medical-Surgical Nursing');
     expect((await r.load('obgyn'))!.course, 'Obstetrics & Gynecology Nursing');
   });
