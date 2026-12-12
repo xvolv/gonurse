@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gonurse/data/providers.dart';
+import 'package:gonurse/features/ask/ask_action.dart';
 import 'package:gonurse/features/news/news.dart';
 import 'package:gonurse/main.dart';
 import 'package:hive/hive.dart';
@@ -58,7 +59,10 @@ void main() {
   test(
     'offline: the bundled news; online: the latest, kept for later',
     () async {
-      expect((await repo(offline).load()).first.title, 'Welcome to GoNurse');
+      expect(
+        (await repo(offline).load()).first.title,
+        'University Exit Exam Registration',
+      );
       await expectLater(repo(offline).refresh(), throwsA(anything));
 
       final fresh = newsJson([
@@ -80,16 +84,41 @@ void main() {
     expect((await repo(offline).load()).single.title, 'Kept');
   });
 
-  testWidgets('home shows the latest news as NEW until the news is opened', (
+  test('a full item: tag, status, needs, notice; links need an address', () {
+    final item = parseNews(bundled).first;
+    expect(item.tag, isNotEmpty);
+    expect(item.status!.isClosed, isTrue);
+    expect(item.status!.badge, 'CLOSED');
+    expect(item.needs, hasLength(2));
+    expect(item.notice!.title, 'For first-time exam takers only');
+    expect(item.links, isEmpty, reason: 'no addresses filled in yet');
+  });
+
+  testWidgets('home: news below Study Notes and Exam Practice, in full', (
     tester,
   ) async {
-    tester.view.physicalSize = const Size(800, 1800);
+    tester.view.physicalSize = const Size(800, 2400);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
-    final json = newsJson([
-      ('a', '2027-01-02', 'Older'),
-      ('b', '2027-02-10', 'Exam date announced'),
-    ]);
+    final json = jsonEncode({
+      'items': [
+        {'id': 'a', 'date': '2027-01-02', 'title': 'Older'},
+        {
+          'id': 'b',
+          'date': '2027-02-10',
+          'tag': 'Re-sit',
+          'title': 'Re-sit registration',
+          'body': 'Open for two weeks.',
+          'status': {'state': 'open', 'title': 'Registration is open'},
+          'needs': ['Your Fayda ID'],
+          'notice': {'title': 'Re-sit only'},
+          'links': [
+            {'label': 'Register', 'url': 'https://example.org/register'},
+          ],
+        },
+      ],
+    });
+    final opened = <Uri>[];
     await tester.pumpWidget(
       ProviderScope(
         overrides: [
@@ -104,31 +133,47 @@ void main() {
               client: serving(json),
             ),
           ),
+          urlOpenerProvider.overrideWithValue((uri) async {
+            opened.add(uri);
+            return true;
+          }),
         ],
         child: const GoNurseApp(),
       ),
     );
     await tester.pumpAndSettle();
 
-    final card = find.byKey(const ValueKey('home-news'));
+    // Below the two main blocks.
+    final news = find.byKey(const ValueKey('news-b'));
     expect(
-      find.descendant(of: card, matching: find.text('Exam date announced')),
-      findsOneWidget,
+      tester.getTopLeft(news).dy,
+      greaterThan(
+        tester.getBottomLeft(find.byKey(const ValueKey('home-exam'))).dy,
+      ),
     );
-    expect(
-      find.descendant(of: card, matching: find.text('NEW')),
-      findsOneWidget,
-    );
+    for (final text in [
+      'RE-SIT',
+      'Re-sit registration',
+      'Open for two weeks.',
+      'Registration is open',
+      'OPEN',
+      'Your Fayda ID',
+      'Re-sit only',
+    ]) {
+      expect(
+        find.descendant(of: news, matching: find.text(text)),
+        findsOneWidget,
+        reason: text,
+      );
+    }
+    expect(find.text('NEW'), findsNothing);
 
-    await tester.tap(card);
-    await tester.pumpAndSettle();
-    expect(find.text('Exam date announced'), findsOneWidget);
-    expect(find.text('Body of Older.'), findsOneWidget);
-    expect(find.text('10 FEB 2027'), findsOneWidget);
-    expect(find.text('NEW'), findsNWidgets(2));
+    await tester.tap(find.text('Register'));
+    expect(opened, [Uri.parse('https://example.org/register')]);
 
-    await tester.pageBack();
+    await tester.tap(find.byKey(const ValueKey('all-news')));
     await tester.pumpAndSettle();
-    expect(find.descendant(of: card, matching: find.text('NEW')), findsNothing);
+    expect(find.text('Older'), findsOneWidget);
+    expect(find.text('Re-sit registration'), findsOneWidget);
   });
 }

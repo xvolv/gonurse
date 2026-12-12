@@ -1,10 +1,28 @@
 {
   "items": [
     {
-      "id": "2026-12-welcome",
-      "date": "2026-12-12",
-      "title": "Welcome to GoNurse",
-      "body": "GoNurse helps you prepare for the nursing exit exam.\n\nStudy Notes: read your courses unit by unit. Long-press a paragraph to open the page in your own course file. Double-tap lines to ask ChatGPT to explain them in Amharic.\n\nExam Practice: answer questions course by course or unit by unit, and see why each answer is right or wrong.\n\nNews about the exit exam and new notes will appear here."
+      "id": "2026-12-exit-exam-registration",
+      "date": "2026-12-11",
+      "tag": "2019 Mid-year registration",
+      "title": "University Exit Exam Registration",
+      "body": "Registration is online: register in a few minutes, choose your exam center, and follow your approval from anywhere.",
+      "status": {
+        "state": "closed",
+        "title": "Registration is closed",
+        "detail": "Closed on 11 Dec 2026, 3:10 PM. Already applied? Track your application on the registration site."
+      },
+      "needs": [
+        "Your Fayda ID and the phone number linked to it",
+        "Your academic details, as they appear in your university records"
+      ],
+      "notice": {
+        "title": "For first-time exam takers only",
+        "body": "If you have taken the exit exam before, do not register here. Register on the re-sit registration page instead."
+      },
+      "links": [
+        {"label": "Track my application", "url": ""},
+        {"label": "Telegram channel", "url": ""}
+      ]
     }
   ]
 }

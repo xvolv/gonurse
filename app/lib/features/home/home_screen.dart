@@ -11,7 +11,7 @@ import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
 import '../settings/settings_screen.dart';
 
-/// The start page: News, Continue reading, Study Notes and Exam Practice.
+/// The start page: Continue reading, Study Notes, Exam Practice, then News.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -40,7 +40,6 @@ class HomeScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    const _NewsCard(),
                     _ContinueReading(list),
                     const SizedBox(height: 6),
                     IntrinsicHeight(
@@ -77,6 +76,8 @@ class HomeScreen extends ConsumerWidget {
                         ],
                       ),
                     ),
+                    const SizedBox(height: 8),
+                    const _LatestNews(),
                   ],
                 ),
               ),
@@ -142,32 +143,36 @@ class _Header extends StatelessWidget {
   }
 }
 
-/// The latest news item, marked NEW until she opens the news page.
-class _NewsCard extends ConsumerWidget {
-  const _NewsCard();
+/// The latest news, in full, with a link to all news.
+class _LatestNews extends ConsumerWidget {
+  const _LatestNews();
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final items = ref.watch(newsProvider).valueOrNull ?? const [];
-    final box = ref.watch(uiBoxProvider);
-    return ValueListenableBuilder(
-      valueListenable: box.listenable(keys: [NewsSeen.key]),
-      builder: (context, box, _) {
-        final latest = items.firstOrNull;
-        return ListCard(
-          key: const ValueKey('home-news'),
-          icon: Icons.campaign_rounded,
-          accent: Theme.of(context).colorScheme.secondary,
-          title: 'News',
-          subtitle: latest?.title ?? 'Exit exam news and app updates',
-          trailing: latest != null && NewsSeen.isNew(box, latest)
-              ? const NewTag()
-              : null,
-          onTap: () => Navigator.of(
-            context,
-          ).push(MaterialPageRoute(builder: (_) => const NewsScreen())),
-        );
-      },
+    if (items.isEmpty) return const SizedBox.shrink();
+    final colors = Theme.of(context).colorScheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Row(
+          children: [
+            const Expanded(child: SectionLabel('News')),
+            if (items.length > 1)
+              TextButton(
+                key: const ValueKey('all-news'),
+                onPressed: () => Navigator.of(
+                  context,
+                ).push(MaterialPageRoute(builder: (_) => const NewsScreen())),
+                child: Text(
+                  'All news (${items.length})',
+                  style: TextStyle(color: colors.primary),
+                ),
+              ),
+          ],
+        ),
+        NewsCard(items.first),
+      ],
     );
   }
 }

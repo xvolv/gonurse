@@ -7,25 +7,111 @@ import 'package:http/http.dart' as http;
 
 import '../../config.dart';
 
-/// One news item from `news.json`.
+/// One news item from `news.json`. Only [id], [date] and [title] are
+/// required; the other parts show when present.
 class NewsItem {
   final String id;
   final DateTime date;
+
+  /// A short label above the title, e.g. `2019 MID-YEAR REGISTRATION`.
+  final String tag;
   final String title;
   final String body;
+
+  /// Where things stand, e.g. "Registration is closed".
+  final NewsStatus? status;
+
+  /// "What you need": a short checklist.
+  final List<String> needs;
+
+  /// An important note, e.g. who this is for.
+  final NewsNotice? notice;
+
+  /// Buttons that open a web page or Telegram.
+  final List<NewsLink> links;
 
   const NewsItem({
     required this.id,
     required this.date,
     required this.title,
-    required this.body,
+    this.tag = '',
+    this.body = '',
+    this.status,
+    this.needs = const [],
+    this.notice,
+    this.links = const [],
   });
 
   factory NewsItem.fromJson(Map<String, dynamic> json) => NewsItem(
     id: json['id'] as String,
     date: DateTime.parse(json['date'] as String),
+    tag: json['tag'] as String? ?? '',
     title: json['title'] as String,
     body: json['body'] as String? ?? '',
+    status: json['status'] == null
+        ? null
+        : NewsStatus.fromJson(json['status'] as Map<String, dynamic>),
+    needs: [for (final n in json['needs'] as List? ?? const []) n as String],
+    notice: json['notice'] == null
+        ? null
+        : NewsNotice.fromJson(json['notice'] as Map<String, dynamic>),
+    links: [
+      for (final l in json['links'] as List? ?? const [])
+        NewsLink.fromJson(l as Map<String, dynamic>),
+      // Links without an address are left out.
+    ].where((l) => l.url.isNotEmpty).toList(),
+  );
+}
+
+class NewsStatus {
+  /// `open`, `closed` or `soon`: sets the colour and the badge.
+  final String state;
+  final String title;
+  final String detail;
+
+  const NewsStatus({
+    required this.state,
+    required this.title,
+    this.detail = '',
+  });
+
+  factory NewsStatus.fromJson(Map<String, dynamic> json) => NewsStatus(
+    state: json['state'] as String? ?? 'open',
+    title: json['title'] as String,
+    detail: json['detail'] as String? ?? '',
+  );
+
+  bool get isClosed => state == 'closed';
+  bool get isOpen => state == 'open';
+
+  String get badge => switch (state) {
+    'closed' => 'CLOSED',
+    'soon' => 'SOON',
+    _ => 'OPEN',
+  };
+}
+
+class NewsNotice {
+  final String title;
+  final String body;
+
+  const NewsNotice({required this.title, this.body = ''});
+
+  factory NewsNotice.fromJson(Map<String, dynamic> json) => NewsNotice(
+    title: json['title'] as String,
+    body: json['body'] as String? ?? '',
+  );
+}
+
+class NewsLink {
+  final String label;
+  final String url;
+
+  const NewsLink({required this.label, required this.url});
+
+  factory NewsLink.fromJson(Map<String, dynamic> json) => NewsLink(
+    label: json['label'] as String,
+    url: json['url'] as String? ?? '',
   );
 }
 
@@ -102,20 +188,5 @@ class NewsNotifier extends AsyncNotifier<List<NewsItem>> {
     try {
       state = AsyncData(await repo.refresh());
     } catch (_) {}
-  }
-}
-
-/// The newest item she has opened the news page after, to mark new items.
-class NewsSeen {
-  static const key = 'news_seen';
-
-  static bool isNew(Box box, NewsItem item) {
-    final seen = box.get(key) as String?;
-    return seen == null || DateTime.parse(seen).isBefore(item.date);
-  }
-
-  static void markAll(Box box, List<NewsItem> items) {
-    if (items.isEmpty) return;
-    box.put(key, items.first.date.toIso8601String());
   }
 }
