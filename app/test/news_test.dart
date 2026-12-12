@@ -8,6 +8,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/features/ask/ask_action.dart';
 import 'package:gonurse/features/news/news.dart';
+import 'package:gonurse/features/news/news_screen.dart';
 import 'package:gonurse/main.dart';
 import 'package:hive/hive.dart';
 import 'package:http/http.dart' as http;
@@ -54,6 +55,35 @@ void main() {
     for (final i in items) {
       expect(i.title, isNotEmpty);
     }
+  });
+
+  test('every news picture is bundled', () {
+    for (final i in parseNews(bundled).where((i) => i.image.isNotEmpty)) {
+      expect(
+        File('../content/${i.image}').existsSync(),
+        isTrue,
+        reason: i.image,
+      );
+    }
+  });
+
+  testWidgets('the news picture opens full screen', (tester) async {
+    final item = parseNews(bundled).firstWhere((i) => i.image.isNotEmpty);
+    await tester.pumpWidget(
+      ProviderScope(
+        child: MaterialApp(
+          home: Scaffold(body: ListView(children: [NewsCard(item)])),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.byType(Image), findsOneWidget);
+    // Pictures do not finish decoding in widget tests, so tap in code.
+    tester
+        .widget<GestureDetector>(find.byKey(ValueKey('news-image-${item.id}')))
+        .onTap!();
+    await tester.pumpAndSettle();
+    expect(find.byType(InteractiveViewer), findsOneWidget);
   });
 
   test(

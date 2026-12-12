@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../config.dart';
 import '../../widgets/brand.dart';
 import '../ask/ask_action.dart';
 import 'news.dart';
@@ -58,9 +59,11 @@ class NewsScreen extends ConsumerWidget {
 const _night = Color(0xFF2B1A14);
 const _gold = Color(0xFFE8B04A);
 
-/// One news item, laid out like the exit-exam registration page:
-/// a dark panel with label, title, summary, notice and actions, then a
-/// light panel with "What you need" and the status. Flat and square.
+/// One news item, laid out like the exit-exam registration page.
+///
+/// With a picture: the picture on top (tap to enlarge), then everything
+/// on one light panel. Without one: a dark headline panel, then a light
+/// panel with "What you need" and the status. Flat and square.
 class NewsCard extends ConsumerWidget {
   const NewsCard(this.item, {super.key});
 
@@ -70,8 +73,69 @@ class NewsCard extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final colors = Theme.of(context).colorScheme;
     final status = item.status;
-    final actions = item.links.take(1).toList();
-    final help = item.links.skip(1).toList();
+    final hasImage = item.image.isNotEmpty;
+    final lightPanel = BoxDecoration(
+      color: Theme.of(context).cardTheme.color ?? colors.surface,
+      border: Border.all(color: colors.outlineVariant),
+    );
+    final details = [
+      if (item.needs.isNotEmpty) ...[
+        const SizedBox(height: 18),
+        Row(
+          children: [
+            Icon(Icons.schedule, size: 22, color: colors.onSurface),
+            const SizedBox(width: 10),
+            const Text(
+              'What you need',
+              style: TextStyle(fontSize: 19, fontWeight: FontWeight.w800),
+            ),
+          ],
+        ),
+        const SizedBox(height: 12),
+        for (final need in item.needs)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Container(
+                  width: 20,
+                  height: 20,
+                  margin: const EdgeInsets.only(top: 2),
+                  color: _green,
+                  child: const Icon(Icons.check, size: 16, color: Colors.white),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Text(
+                    need,
+                    style: const TextStyle(fontSize: 16, height: 1.4),
+                  ),
+                ),
+              ],
+            ),
+          ),
+      ],
+      if (status != null) ...[const SizedBox(height: 10), _Status(status)],
+    ];
+
+    if (hasImage) {
+      return Column(
+        key: ValueKey('news-${item.id}'),
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          _NewsImage(item),
+          Container(
+            decoration: lightPanel,
+            padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [_Headline(item, onDark: false), ...details],
+            ),
+          ),
+        ],
+      );
+    }
     return Column(
       key: ValueKey('news-${item.id}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -79,184 +143,186 @@ class NewsCard extends ConsumerWidget {
         Container(
           color: _night,
           padding: const EdgeInsets.fromLTRB(20, 20, 20, 22),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Wrap(
-                spacing: 12,
-                runSpacing: 8,
-                crossAxisAlignment: WrapCrossAlignment.center,
-                children: [
-                  if (item.tag.isNotEmpty)
-                    Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 10,
-                        vertical: 5,
-                      ),
-                      color: _gold.withValues(alpha: 0.18),
-                      child: Text(
-                        item.tag.toUpperCase(),
-                        style: const TextStyle(
-                          fontSize: 12,
-                          fontWeight: FontWeight.w800,
-                          letterSpacing: 0.6,
-                          color: _gold,
-                        ),
-                      ),
-                    ),
-                  Text(
-                    formatDate(item.date),
-                    style: const TextStyle(fontSize: 13, color: Colors.white60),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 14),
-              Text(
-                item.title,
-                style: const TextStyle(
-                  fontSize: 26,
-                  fontWeight: FontWeight.w900,
-                  height: 1.15,
-                  color: Colors.white,
-                ),
-              ),
-              if (item.body.isNotEmpty) ...[
-                const SizedBox(height: 10),
-                Text(
-                  item.body,
-                  style: const TextStyle(
-                    fontSize: 16,
-                    height: 1.5,
-                    color: Colors.white70,
-                  ),
-                ),
-              ],
-              if (item.notice case final notice?) ...[
-                const SizedBox(height: 18),
-                _Notice(notice),
-              ],
-              if (status != null || actions.isNotEmpty) ...[
-                const SizedBox(height: 18),
-                Wrap(
-                  spacing: 10,
-                  runSpacing: 10,
-                  children: [
-                    if (status != null && status.isClosed)
-                      FilledButton.icon(
-                        onPressed: null,
-                        style: FilledButton.styleFrom(
-                          disabledBackgroundColor: Colors.white12,
-                          disabledForegroundColor: Colors.white54,
-                        ),
-                        icon: const Icon(Icons.lock_outline, size: 18),
-                        label: Text(status.title),
-                      ),
-                    for (final link in actions)
-                      OutlinedButton.icon(
-                        onPressed: () => _open(ref, link),
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: Colors.white,
-                          side: const BorderSide(color: Colors.white60),
-                        ),
-                        icon: const Icon(Icons.search, size: 18),
-                        label: Text(link.label),
-                      ),
-                  ],
-                ),
-              ],
-              if (help.isNotEmpty) ...[
-                const SizedBox(height: 14),
-                Wrap(
-                  spacing: 4,
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  children: [
-                    const Text(
-                      'Need help?',
-                      style: TextStyle(fontSize: 14, color: Colors.white60),
-                    ),
-                    for (final link in help)
-                      TextButton.icon(
-                        onPressed: () => _open(ref, link),
-                        style: TextButton.styleFrom(
-                          foregroundColor: Colors.white,
-                        ),
-                        icon: Icon(
-                          _helpIcon(link.label),
-                          color: _gold,
-                          size: 18,
-                        ),
-                        label: Text(link.label),
-                      ),
-                  ],
-                ),
-              ],
-            ],
-          ),
+          child: _Headline(item, onDark: true),
         ),
-        if (item.needs.isNotEmpty || status != null)
+        if (details.isNotEmpty)
           Container(
-            decoration: BoxDecoration(
-              color: Theme.of(context).cardTheme.color ?? colors.surface,
-              border: Border(
-                left: BorderSide(color: colors.outlineVariant),
-                right: BorderSide(color: colors.outlineVariant),
-                bottom: BorderSide(color: colors.outlineVariant),
-              ),
-            ),
-            padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
+            decoration: lightPanel,
+            padding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                if (item.needs.isNotEmpty) ...[
-                  Row(
-                    children: [
-                      Icon(Icons.schedule, size: 22, color: colors.onSurface),
-                      const SizedBox(width: 10),
-                      const Text(
-                        'What you need',
-                        style: TextStyle(
-                          fontSize: 19,
-                          fontWeight: FontWeight.w800,
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
-                  for (final need in item.needs)
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 10),
-                      child: Row(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Container(
-                            width: 20,
-                            height: 20,
-                            margin: const EdgeInsets.only(top: 2),
-                            color: _green,
-                            child: const Icon(
-                              Icons.check,
-                              size: 16,
-                              color: Colors.white,
-                            ),
-                          ),
-                          const SizedBox(width: 12),
-                          Expanded(
-                            child: Text(
-                              need,
-                              style: const TextStyle(fontSize: 16, height: 1.4),
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                ],
-                if (status != null) ...[
-                  if (item.needs.isNotEmpty) const SizedBox(height: 8),
-                  _Status(status),
-                ],
-              ],
+              children: details,
             ),
           ),
+      ],
+    );
+  }
+}
+
+/// The news picture: the bundled copy, else the one in the content repo.
+/// Tap to see it full screen and zoom in.
+class _NewsImage extends StatelessWidget {
+  const _NewsImage(this.item);
+
+  final NewsItem item;
+
+  Widget _picture({BoxFit fit = BoxFit.fitWidth}) => Image.asset(
+    '$bundledContentDir${item.image}',
+    fit: fit,
+    errorBuilder: (_, _, _) => Image.network(
+      '$contentBaseUrl${item.image}',
+      fit: fit,
+      errorBuilder: (_, _, _) => const SizedBox.shrink(),
+    ),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    return Semantics(
+      button: true,
+      label: 'Enlarge picture',
+      child: GestureDetector(
+        key: ValueKey('news-image-${item.id}'),
+        onTap: () => Navigator.of(context).push(
+          MaterialPageRoute(
+            builder: (_) => Scaffold(
+              backgroundColor: Colors.black,
+              appBar: AppBar(
+                backgroundColor: Colors.black,
+                foregroundColor: Colors.white,
+                title: Text(item.title),
+              ),
+              body: InteractiveViewer(
+                maxScale: 5,
+                child: Center(child: _picture(fit: BoxFit.contain)),
+              ),
+            ),
+          ),
+        ),
+        child: _picture(),
+      ),
+    );
+  }
+}
+
+/// Label, date, title, summary, notice and buttons.
+class _Headline extends ConsumerWidget {
+  const _Headline(this.item, {required this.onDark});
+
+  final NewsItem item;
+  final bool onDark;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final colors = Theme.of(context).colorScheme;
+    final text = onDark ? Colors.white : colors.onSurface;
+    final soft = onDark ? Colors.white70 : colors.onSurfaceVariant;
+    final gold = onDark ? _gold : colors.secondary;
+    final status = item.status;
+    final actions = item.links.take(1).toList();
+    final help = item.links.skip(1).toList();
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Wrap(
+          spacing: 12,
+          runSpacing: 8,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: [
+            if (item.tag.isNotEmpty)
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 5,
+                ),
+                color: gold.withValues(alpha: 0.18),
+                child: Text(
+                  item.tag.toUpperCase(),
+                  style: TextStyle(
+                    fontSize: 12,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: 0.6,
+                    color: onDark ? _gold : colors.secondary,
+                  ),
+                ),
+              ),
+            Text(
+              formatDate(item.date),
+              style: TextStyle(fontSize: 13, color: soft),
+            ),
+          ],
+        ),
+        const SizedBox(height: 14),
+        Text(
+          item.title,
+          style: TextStyle(
+            fontSize: onDark ? 26 : 23,
+            fontWeight: FontWeight.w900,
+            height: 1.15,
+            color: text,
+          ),
+        ),
+        if (item.body.isNotEmpty) ...[
+          const SizedBox(height: 10),
+          Text(
+            item.body,
+            style: TextStyle(fontSize: 16, height: 1.5, color: soft),
+          ),
+        ],
+        if (item.notice case final notice?) ...[
+          const SizedBox(height: 18),
+          _Notice(notice, onDark: onDark),
+        ],
+        if ((status != null && status.isClosed) || actions.isNotEmpty) ...[
+          const SizedBox(height: 18),
+          Wrap(
+            spacing: 10,
+            runSpacing: 10,
+            children: [
+              if (status != null && status.isClosed)
+                FilledButton.icon(
+                  onPressed: null,
+                  style: onDark
+                      ? FilledButton.styleFrom(
+                          disabledBackgroundColor: Colors.white12,
+                          disabledForegroundColor: Colors.white54,
+                        )
+                      : null,
+                  icon: const Icon(Icons.lock_outline, size: 18),
+                  label: Text(status.title),
+                ),
+              for (final link in actions)
+                OutlinedButton.icon(
+                  onPressed: () => _open(ref, link),
+                  style: onDark
+                      ? OutlinedButton.styleFrom(
+                          foregroundColor: Colors.white,
+                          side: const BorderSide(color: Colors.white60),
+                        )
+                      : null,
+                  icon: const Icon(Icons.search, size: 18),
+                  label: Text(link.label),
+                ),
+            ],
+          ),
+        ],
+        if (help.isNotEmpty) ...[
+          const SizedBox(height: 14),
+          Wrap(
+            spacing: 4,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              Text('Need help?', style: TextStyle(fontSize: 14, color: soft)),
+              for (final link in help)
+                TextButton.icon(
+                  onPressed: () => _open(ref, link),
+                  style: TextButton.styleFrom(foregroundColor: text),
+                  icon: Icon(_helpIcon(link.label), color: gold, size: 18),
+                  label: Text(link.label),
+                ),
+            ],
+          ),
+        ],
       ],
     );
   }
@@ -272,23 +338,28 @@ IconData _helpIcon(String label) {
 /// "For first-time exam takers only": a gold bar on the left, as on the
 /// registration page.
 class _Notice extends StatelessWidget {
-  const _Notice(this.notice);
+  const _Notice(this.notice, {required this.onDark});
 
   final NewsNotice notice;
+  final bool onDark;
 
   @override
   Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final gold = onDark ? _gold : colors.secondary;
     return Container(
       width: double.infinity,
       decoration: BoxDecoration(
-        color: Colors.white.withValues(alpha: 0.07),
-        border: const Border(left: BorderSide(color: _gold, width: 4)),
+        color: onDark
+            ? Colors.white.withValues(alpha: 0.07)
+            : colors.secondaryContainer.withValues(alpha: 0.6),
+        border: Border(left: BorderSide(color: gold, width: 4)),
       ),
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Icon(Icons.info, color: _gold, size: 22),
+          Icon(Icons.info, color: gold, size: 22),
           const SizedBox(width: 12),
           Expanded(
             child: Column(
@@ -296,20 +367,20 @@ class _Notice extends StatelessWidget {
               children: [
                 Text(
                   notice.title,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontSize: 16,
                     fontWeight: FontWeight.w700,
-                    color: Colors.white,
+                    color: onDark ? Colors.white : colors.onSurface,
                   ),
                 ),
                 if (notice.body.isNotEmpty) ...[
                   const SizedBox(height: 4),
                   Text(
                     notice.body,
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 15,
                       height: 1.45,
-                      color: Colors.white70,
+                      color: onDark ? Colors.white70 : colors.onSurface,
                     ),
                   ),
                 ],

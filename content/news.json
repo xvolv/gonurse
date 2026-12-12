@@ -1,28 +1,35 @@
 {
-  "items": [
+ "items": [
+  {
+   "id": "2026-12-exit-exam-registration",
+   "date": "2026-12-11",
+   "tag": "2019 Mid-year registration",
+   "title": "University Exit Exam Registration",
+   "body": "Registration is online: register in a few minutes, choose your exam center, and follow your approval from anywhere.",
+   "status": {
+    "state": "closed",
+    "title": "Registration is closed",
+    "detail": "Closed on 11 Dec 2026, 3:10 PM. Already applied? Track your application on the registration site."
+   },
+   "needs": [
+    "Your Fayda ID and the phone number linked to it",
+    "Your academic details, as they appear in your university records"
+   ],
+   "notice": {
+    "title": "For first-time exam takers only",
+    "body": "If you have taken the exit exam before, do not register here. Register on the re-sit registration page instead."
+   },
+   "links": [
     {
-      "id": "2026-12-exit-exam-registration",
-      "date": "2026-12-11",
-      "tag": "2019 Mid-year registration",
-      "title": "University Exit Exam Registration",
-      "body": "Registration is online: register in a few minutes, choose your exam center, and follow your approval from anywhere.",
-      "status": {
-        "state": "closed",
-        "title": "Registration is closed",
-        "detail": "Closed on 11 Dec 2026, 3:10 PM. Already applied? Track your application on the registration site."
-      },
-      "needs": [
-        "Your Fayda ID and the phone number linked to it",
-        "Your academic details, as they appear in your university records"
-      ],
-      "notice": {
-        "title": "For first-time exam takers only",
-        "body": "If you have taken the exit exam before, do not register here. Register on the re-sit registration page instead."
-      },
-      "links": [
-        {"label": "Track my application", "url": ""},
-        {"label": "Telegram channel", "url": ""}
-      ]
+     "label": "Track my application",
+     "url": ""
+    },
+    {
+     "label": "Telegram channel",
+     "url": ""
     }
-  ]
+   ],
+   "image": "news/exit-exam-registration.png"
+  }
+ ]
 }

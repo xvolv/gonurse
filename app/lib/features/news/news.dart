@@ -18,6 +18,11 @@ class NewsItem {
   final String title;
   final String body;
 
+  /// A picture shown at the top, as a path inside the content folder,
+  /// e.g. `news/exit-exam-registration.png`. The bundled copy is used when
+  /// there is one; otherwise it is loaded from the content repo.
+  final String image;
+
   /// Where things stand, e.g. "Registration is closed".
   final NewsStatus? status;
 
@@ -36,6 +41,7 @@ class NewsItem {
     required this.title,
     this.tag = '',
     this.body = '',
+    this.image = '',
     this.status,
     this.needs = const [],
     this.notice,
@@ -48,6 +54,7 @@ class NewsItem {
     tag: json['tag'] as String? ?? '',
     title: json['title'] as String,
     body: json['body'] as String? ?? '',
+    image: json['image'] as String? ?? '',
     status: json['status'] == null
         ? null
         : NewsStatus.fromJson(json['status'] as Map<String, dynamic>),

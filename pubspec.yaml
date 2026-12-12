@@ -12,4 +12,6 @@ flutter:
   assets:
     # version.json (its keys are the bundled courses) and <course>_notes.json
     - content/
+    # Pictures for news.json items
+    - content/news/
     - files/
