@@ -109,16 +109,21 @@ void main() {
     expect(uiBox.get('dark_theme'), true);
   });
 
-  testWidgets('AI for explanations: ChatGPT by default, DeepSeek saved', (
-    tester,
-  ) async {
-    final container = await openSettings(tester);
-    expect(container.read(aiTargetProvider), AiTarget.chatGpt);
-    await tester.tap(find.text('DeepSeek'));
-    await tester.pumpAndSettle();
-    expect(container.read(aiTargetProvider), AiTarget.deepSeek);
-    expect(uiBox.get('ai_target'), 'deepSeek');
-  });
+  testWidgets(
+    'AI for explanations: ChatGPT by default, DeepSeek or Gemini saved',
+    (tester) async {
+      final container = await openSettings(tester);
+      expect(container.read(aiTargetProvider), AiTarget.chatGpt);
+      await tester.tap(find.text('DeepSeek'));
+      await tester.pumpAndSettle();
+      expect(container.read(aiTargetProvider), AiTarget.deepSeek);
+      expect(uiBox.get('ai_target'), 'deepSeek');
+      await tester.tap(find.text('Gemini'));
+      await tester.pumpAndSettle();
+      expect(container.read(aiTargetProvider), AiTarget.gemini);
+      expect(uiBox.get('ai_target'), 'gemini');
+    },
+  );
 
   testWidgets('edit a prompt template, then reset it', (tester) async {
     final container = await openSettings(tester);

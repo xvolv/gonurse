@@ -20,7 +20,10 @@ enum AiTarget {
     'DeepSeek',
     deepSeekUrl,
     copiedToast: 'ተቀድቷል። DeepSeek ላይ Paste አድርገሽ ላኪ',
-  );
+  ),
+
+  /// Gemini has no official way to pre-fill, so the prompt is copied.
+  gemini('Gemini', geminiUrl, copiedToast: 'ተቀድቷል። Gemini ላይ Paste አድርገሽ ላኪ');
 
   const AiTarget(
     this.label,

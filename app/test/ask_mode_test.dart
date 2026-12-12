@@ -352,6 +352,16 @@ void main() {
       expect(find.text(AiTarget.deepSeek.copiedToast), findsOneWidget);
     });
 
+    testWidgets('with Gemini chosen: copy and open Gemini', (tester) async {
+      await pumpReader(tester, ai: AiTarget.gemini);
+      await doubleTap(tester, 1);
+      await tester.tap(find.byType(AskAiButton));
+      await tester.pump();
+      expect(clipboard, contains(line(1).text));
+      expect(opened, [Uri.parse(geminiUrl)]);
+      expect(find.text(AiTarget.gemini.copiedToast), findsOneWidget);
+    });
+
     testWidgets('swiping to another note clears the selection', (tester) async {
       await pumpReader(tester);
       await doubleTap(tester, 1);
@@ -504,6 +514,11 @@ void main() {
       final prompt = 'x' * AiTarget.maxPrefillUrlLength;
       expect(AiTarget.chatGpt.uriFor(prompt), Uri.parse(chatGptUrl));
       expect(AiTarget.chatGpt.prefills(prompt), isFalse);
+    });
+
+    test('Gemini never pre-fills', () {
+      expect(AiTarget.gemini.uriFor('hello'), Uri.parse(geminiUrl));
+      expect(AiTarget.gemini.prefills('hello'), isFalse);
     });
 
     test('DeepSeek never pre-fills', () {

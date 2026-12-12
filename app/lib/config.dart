@@ -13,6 +13,7 @@ const bundledContentDir = 'packages/gonurse_files/content/';
 /// Chat sites for Ask AI (see `features/ask/ai_target.dart`).
 const chatGptUrl = 'https://chatgpt.com/';
 const deepSeekUrl = 'https://chat.deepseek.com/';
+const geminiUrl = 'https://gemini.google.com/app';
 
 /// Source PDFs are bundled from the repo's `files/` folder (see ../pubspec.yaml).
 const sourceFilesAssetDir = 'packages/gonurse_files/files/';
