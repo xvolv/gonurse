@@ -54,8 +54,13 @@ class NewsScreen extends ConsumerWidget {
   }
 }
 
-/// One news item: label, title, summary, status, checklist, notice and
-/// links. Flat and square.
+/// The deep panel behind the headline, like the registration page.
+const _night = Color(0xFF2B1A14);
+const _gold = Color(0xFFE8B04A);
+
+/// One news item, laid out like the exit-exam registration page:
+/// a dark panel with label, title, summary, notice and actions, then a
+/// light panel with "What you need" and the status. Flat and square.
 class NewsCard extends ConsumerWidget {
   const NewsCard(this.item, {super.key});
 
@@ -64,155 +69,253 @@ class NewsCard extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final colors = Theme.of(context).colorScheme;
-    final dark = Theme.of(context).brightness == Brightness.dark;
-    return Container(
+    final status = item.status;
+    final actions = item.links.take(1).toList();
+    final help = item.links.skip(1).toList();
+    return Column(
       key: ValueKey('news-${item.id}'),
-      decoration: BoxDecoration(
-        color: Theme.of(context).cardTheme.color,
-        border: Border.all(color: colors.outlineVariant),
-      ),
-      padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Wrap(
-            spacing: 10,
-            runSpacing: 6,
-            crossAxisAlignment: WrapCrossAlignment.center,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          color: _night,
+          padding: const EdgeInsets.fromLTRB(20, 20, 20, 22),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              if (item.tag.isNotEmpty)
-                Container(
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 8,
-                    vertical: 4,
-                  ),
-                  color: colors.secondary,
-                  child: Text(
-                    item.tag.toUpperCase(),
-                    style: TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: 0.8,
-                      color: colors.onSecondary,
-                    ),
-                  ),
-                ),
-              Text(
-                formatDate(item.date),
-                style: TextStyle(fontSize: 13, color: colors.onSurfaceVariant),
-              ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          Text(
-            item.title,
-            style: const TextStyle(
-              fontSize: 22,
-              fontWeight: FontWeight.w800,
-              height: 1.2,
-            ),
-          ),
-          if (item.body.isNotEmpty) ...[
-            const SizedBox(height: 8),
-            Text(item.body, style: const TextStyle(fontSize: 16, height: 1.5)),
-          ],
-          if (item.status case final status?) ...[
-            const SizedBox(height: 16),
-            _Status(status),
-          ],
-          if (item.needs.isNotEmpty) ...[
-            const SizedBox(height: 18),
-            const Text(
-              'What you need',
-              style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
-            ),
-            const SizedBox(height: 8),
-            for (final need in item.needs)
-              Padding(
-                padding: const EdgeInsets.only(bottom: 8),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      width: 20,
-                      height: 20,
-                      margin: const EdgeInsets.only(top: 2),
-                      color: _green,
-                      child: const Icon(
-                        Icons.check,
-                        size: 16,
-                        color: Colors.white,
-                      ),
-                    ),
-                    const SizedBox(width: 10),
-                    Expanded(
-                      child: Text(
-                        need,
-                        style: const TextStyle(fontSize: 16, height: 1.4),
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-          ],
-          if (item.notice case final notice?) ...[
-            const SizedBox(height: 12),
-            Container(
-              width: double.infinity,
-              color: dark
-                  ? colors.secondaryContainer
-                  : colors.secondaryContainer.withValues(alpha: 0.7),
-              padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
+              Wrap(
+                spacing: 12,
+                runSpacing: 8,
+                crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
-                  Icon(Icons.info, color: colors.secondary, size: 22),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          notice.title,
-                          style: const TextStyle(
-                            fontSize: 16,
-                            fontWeight: FontWeight.w700,
-                          ),
+                  if (item.tag.isNotEmpty)
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: 10,
+                        vertical: 5,
+                      ),
+                      color: _gold.withValues(alpha: 0.18),
+                      child: Text(
+                        item.tag.toUpperCase(),
+                        style: const TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                          letterSpacing: 0.6,
+                          color: _gold,
                         ),
-                        if (notice.body.isNotEmpty) ...[
-                          const SizedBox(height: 4),
-                          Text(
-                            notice.body,
-                            style: const TextStyle(fontSize: 15, height: 1.45),
-                          ),
-                        ],
-                      ],
+                      ),
                     ),
+                  Text(
+                    formatDate(item.date),
+                    style: const TextStyle(fontSize: 13, color: Colors.white60),
                   ),
                 ],
               ),
-            ),
-          ],
-          if (item.links.isNotEmpty) ...[
-            const SizedBox(height: 16),
-            Wrap(
-              spacing: 10,
-              runSpacing: 10,
-              children: [
-                for (final (i, link) in item.links.indexed)
-                  if (i == 0)
-                    FilledButton(
-                      onPressed: () => _open(ref, link),
-                      child: Text(link.label),
-                    )
-                  else
-                    OutlinedButton(
-                      onPressed: () => _open(ref, link),
-                      child: Text(link.label),
+              const SizedBox(height: 14),
+              Text(
+                item.title,
+                style: const TextStyle(
+                  fontSize: 26,
+                  fontWeight: FontWeight.w900,
+                  height: 1.15,
+                  color: Colors.white,
+                ),
+              ),
+              if (item.body.isNotEmpty) ...[
+                const SizedBox(height: 10),
+                Text(
+                  item.body,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    height: 1.5,
+                    color: Colors.white70,
+                  ),
+                ),
+              ],
+              if (item.notice case final notice?) ...[
+                const SizedBox(height: 18),
+                _Notice(notice),
+              ],
+              if (status != null || actions.isNotEmpty) ...[
+                const SizedBox(height: 18),
+                Wrap(
+                  spacing: 10,
+                  runSpacing: 10,
+                  children: [
+                    if (status != null && status.isClosed)
+                      FilledButton.icon(
+                        onPressed: null,
+                        style: FilledButton.styleFrom(
+                          disabledBackgroundColor: Colors.white12,
+                          disabledForegroundColor: Colors.white54,
+                        ),
+                        icon: const Icon(Icons.lock_outline, size: 18),
+                        label: Text(status.title),
+                      ),
+                    for (final link in actions)
+                      OutlinedButton.icon(
+                        onPressed: () => _open(ref, link),
+                        style: OutlinedButton.styleFrom(
+                          foregroundColor: Colors.white,
+                          side: const BorderSide(color: Colors.white60),
+                        ),
+                        icon: const Icon(Icons.search, size: 18),
+                        label: Text(link.label),
+                      ),
+                  ],
+                ),
+              ],
+              if (help.isNotEmpty) ...[
+                const SizedBox(height: 14),
+                Wrap(
+                  spacing: 4,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: [
+                    const Text(
+                      'Need help?',
+                      style: TextStyle(fontSize: 14, color: Colors.white60),
                     ),
+                    for (final link in help)
+                      TextButton.icon(
+                        onPressed: () => _open(ref, link),
+                        style: TextButton.styleFrom(
+                          foregroundColor: Colors.white,
+                        ),
+                        icon: Icon(
+                          _helpIcon(link.label),
+                          color: _gold,
+                          size: 18,
+                        ),
+                        label: Text(link.label),
+                      ),
+                  ],
+                ),
+              ],
+            ],
+          ),
+        ),
+        if (item.needs.isNotEmpty || status != null)
+          Container(
+            decoration: BoxDecoration(
+              color: Theme.of(context).cardTheme.color ?? colors.surface,
+              border: Border(
+                left: BorderSide(color: colors.outlineVariant),
+                right: BorderSide(color: colors.outlineVariant),
+                bottom: BorderSide(color: colors.outlineVariant),
+              ),
+            ),
+            padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (item.needs.isNotEmpty) ...[
+                  Row(
+                    children: [
+                      Icon(Icons.schedule, size: 22, color: colors.onSurface),
+                      const SizedBox(width: 10),
+                      const Text(
+                        'What you need',
+                        style: TextStyle(
+                          fontSize: 19,
+                          fontWeight: FontWeight.w800,
+                        ),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: 12),
+                  for (final need in item.needs)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 10),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Container(
+                            width: 20,
+                            height: 20,
+                            margin: const EdgeInsets.only(top: 2),
+                            color: _green,
+                            child: const Icon(
+                              Icons.check,
+                              size: 16,
+                              color: Colors.white,
+                            ),
+                          ),
+                          const SizedBox(width: 12),
+                          Expanded(
+                            child: Text(
+                              need,
+                              style: const TextStyle(fontSize: 16, height: 1.4),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                ],
+                if (status != null) ...[
+                  if (item.needs.isNotEmpty) const SizedBox(height: 8),
+                  _Status(status),
+                ],
               ],
             ),
-          ],
+          ),
+      ],
+    );
+  }
+}
+
+IconData _helpIcon(String label) {
+  final l = label.toLowerCase();
+  if (l.contains('telegram')) return Icons.send;
+  if (l.contains('video')) return Icons.play_circle;
+  return Icons.open_in_new;
+}
+
+/// "For first-time exam takers only": a gold bar on the left, as on the
+/// registration page.
+class _Notice extends StatelessWidget {
+  const _Notice(this.notice);
+
+  final NewsNotice notice;
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: double.infinity,
+      decoration: BoxDecoration(
+        color: Colors.white.withValues(alpha: 0.07),
+        border: const Border(left: BorderSide(color: _gold, width: 4)),
+      ),
+      padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Icon(Icons.info, color: _gold, size: 22),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  notice.title,
+                  style: const TextStyle(
+                    fontSize: 16,
+                    fontWeight: FontWeight.w700,
+                    color: Colors.white,
+                  ),
+                ),
+                if (notice.body.isNotEmpty) ...[
+                  const SizedBox(height: 4),
+                  Text(
+                    notice.body,
+                    style: const TextStyle(
+                      fontSize: 15,
+                      height: 1.45,
+                      color: Colors.white70,
+                    ),
+                  ),
+                ],
+              ],
+            ),
+          ),
         ],
       ),
     );
@@ -238,21 +341,24 @@ class _Status extends StatelessWidget {
         : colors.secondary;
     return Container(
       width: double.infinity,
-      color: color.withValues(alpha: 0.09),
-      padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+      decoration: BoxDecoration(
+        color: color.withValues(alpha: 0.08),
+        border: Border.all(color: color.withValues(alpha: 0.35)),
+      ),
+      padding: const EdgeInsets.fromLTRB(14, 14, 12, 14),
       child: Row(
         children: [
           Container(
-            width: 40,
-            height: 40,
-            color: color,
+            width: 44,
+            height: 44,
+            color: Theme.of(context).colorScheme.surface,
             child: Icon(
               status.isClosed
                   ? Icons.event_busy
                   : status.isOpen
                   ? Icons.event_available
                   : Icons.schedule,
-              color: Colors.white,
+              color: color,
             ),
           ),
           const SizedBox(width: 12),
