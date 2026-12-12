@@ -15,7 +15,7 @@ import 'note_page.dart';
 
 /// Where she was reading, saved so the app reopens there.
 class LastPosition {
-  static const _key = 'last_note';
+  static const key = 'last_note';
 
   final String courseId;
   final String noteId;
@@ -24,7 +24,7 @@ class LastPosition {
   const LastPosition(this.courseId, this.noteId, this.offset);
 
   static LastPosition? read(Box box) {
-    final m = box.get(_key) as Map?;
+    final m = box.get(key) as Map?;
     if (m == null) return null;
     return LastPosition(
       m['course'] as String,
@@ -34,7 +34,7 @@ class LastPosition {
   }
 
   void save(Box box) =>
-      box.put(_key, {'course': courseId, 'note': noteId, 'offset': offset});
+      box.put(key, {'course': courseId, 'note': noteId, 'offset': offset});
 }
 
 /// Notes one per page. Swiping moves through the whole course in order, so

@@ -8,6 +8,7 @@ import 'data/content_repository.dart';
 import 'data/providers.dart';
 import 'data/settings.dart';
 import 'features/home/home_screen.dart';
+import 'theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -33,19 +34,13 @@ Future<void> main() async {
 class GoNurseApp extends ConsumerWidget {
   const GoNurseApp({super.key});
 
-  static const _seed = Color(0xFF2E7D6B);
-
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     return MaterialApp(
       title: 'GoNurse',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorSchemeSeed: _seed, useMaterial3: true),
-      darkTheme: ThemeData(
-        colorSchemeSeed: _seed,
-        brightness: Brightness.dark,
-        useMaterial3: true,
-      ),
+      theme: buildTheme(Brightness.light),
+      darkTheme: buildTheme(Brightness.dark),
       themeMode: ref.watch(darkThemeProvider)
           ? ThemeMode.dark
           : ThemeMode.light,

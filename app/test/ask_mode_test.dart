@@ -248,15 +248,6 @@ void main() {
       expect(isSelected(tester, 2), isFalse);
     });
 
-    testWidgets('practice-question lines can be selected too', (tester) async {
-      await pumpReader(tester);
-      final option = digoxin.lines.firstWhere(
-        (l) => l.text.startsWith('a. ') && l.isPractice,
-      );
-      await doubleTap(tester, option.n);
-      expect(isSelected(tester, option.n), isTrue);
-    });
-
     testWidgets('the AI button is greyed out until lines are selected, '
         'then shows how many; × clears', (tester) async {
       await pumpReader(tester);

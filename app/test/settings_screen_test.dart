@@ -72,26 +72,10 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  group('home', () {
-    testWidgets('lists every course with its note counts', (tester) async {
-      await openApp(tester);
-      expect(find.text('Pharmacology'), findsOneWidget);
-      expect(find.text('51 notes · 8 units'), findsOneWidget);
-      expect(find.text('Medical-Surgical Nursing'), findsOneWidget);
-      expect(find.text('47 notes · 6 units'), findsOneWidget);
-      expect(find.text('Obstetrics & Gynecology Nursing'), findsOneWidget);
-      expect(find.text('47 notes · 7 units'), findsOneWidget);
-    });
-
-    testWidgets("tapping a course opens that course's map", (tester) async {
-      await openApp(tester);
-      await tester.tap(find.text('Medical-Surgical Nursing'));
-      await tester.pumpAndSettle();
-      for (final unit in courses['medsurg']!.units) {
-        expect(find.text(unit.title), findsOneWidget);
-      }
-      expect(find.text('General Pharmacology'), findsNothing);
-    });
+  testWidgets('home: Read and Take exam', (tester) async {
+    await openApp(tester);
+    expect(find.text('Read'), findsOneWidget);
+    expect(find.text('Take exam'), findsOneWidget);
   });
 
   Future<ProviderContainer> openSettings(WidgetTester tester) async {

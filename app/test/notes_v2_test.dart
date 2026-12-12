@@ -64,7 +64,7 @@ void main() {
         tearDown(() => uiBox.close());
 
         for (final note in course.allNotes) {
-          testWidgets('${note.id}: sections, practice boxes, no refs', (
+          testWidgets('${note.id}: sections, no questions, no refs', (
             tester,
           ) async {
             // Tall enough that the whole note is built.
@@ -84,32 +84,24 @@ void main() {
             );
             await tester.pumpAndSettle();
 
-            for (final section in note.sections) {
+            final reading = note.sections.where((s) => s.type != 'worked');
+            for (final section in reading) {
               expect(
                 find.text(sectionTitle(section).toUpperCase()),
                 findsWidgets,
                 reason: section.type,
               );
             }
-            for (final line in note.lines) {
+            for (final line in reading.expand((s) => s.lines)) {
               expect(find.text(line.text), findsOneWidget);
             }
 
-            // Each practice question sits in its own tinted box.
-            final worked = note.sections
-                .where((s) => s.type == 'worked')
-                .toList();
-            final boxes = find.byWidgetPredicate(
-              (w) =>
-                  w.key is ValueKey<String> &&
-                  (w.key! as ValueKey<String>).value.startsWith('worked-box-'),
-            );
-            expect(boxes, findsNWidgets(worked.length));
-            for (final line in worked.expand((s) => s.lines)) {
-              expect(
-                find.descendant(of: boxes, matching: find.text(line.text)),
-                findsOneWidget,
-              );
+            // Practice questions are in Take exam, not in the reading.
+            for (final line
+                in note.sections
+                    .where((s) => s.type == 'worked')
+                    .expand((s) => s.lines)) {
+              expect(find.text(line.text), findsNothing);
             }
 
             // Only text, titles and numbers: no refs or practice tags.

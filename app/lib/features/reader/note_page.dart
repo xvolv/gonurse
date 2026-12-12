@@ -100,7 +100,9 @@ class _NotePageState extends ConsumerState<NotePage> {
         ),
         // Refs, practice tags and flags stay in the data but are not shown:
         // the page is only text. Long-press a line to open it in her notes.
-        for (final section in note.sections) _section(section, body),
+        // Practice questions are in Take exam, not in the reading.
+        for (final section in note.sections)
+          if (section.type != 'worked') _section(section, body),
         if (related.isNotEmpty) ...[
           const _Label('Related'),
           Wrap(
