@@ -28,6 +28,7 @@ enum AiTarget {
     'Gemini',
     geminiUrl,
     prefillParam: 'query',
+    webOnly: true,
     // "Opened in Gemini. Press send."
     openedToast: 'Gemini ላይ ተከፍቷል። Send ተጫኚ',
     copiedToast: 'ተቀድቷል። Gemini ላይ Paste አድርገሽ ላኪ',
@@ -37,6 +38,7 @@ enum AiTarget {
     this.label,
     this.url, {
     this.prefillParam,
+    this.webOnly = false,
     this.openedToast,
     required this.copiedToast,
   });
@@ -46,6 +48,10 @@ enum AiTarget {
 
   /// Query parameter that pre-fills the prompt, if the site supports one.
   final String? prefillParam;
+
+  /// Open the web page in a browser tab, never the site's own app (its app
+  /// ignores the pre-filled prompt).
+  final bool webOnly;
 
   /// Toast when the site opens with the prompt filled in.
   final String? openedToast;

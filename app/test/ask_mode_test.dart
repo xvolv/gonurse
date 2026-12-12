@@ -191,6 +191,10 @@ void main() {
               opened.add(uri);
               return true;
             }),
+            browserOpenerProvider.overrideWithValue((uri) async {
+              opened.add(uri);
+              return true;
+            }),
           ],
           child: const MaterialApp(
             home: ReaderScreen(courseId: 'pharmacology', noteId: 'cvs-digoxin'),
