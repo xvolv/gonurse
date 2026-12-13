@@ -4,13 +4,11 @@ import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
-import '../courses/course_list_screen.dart';
 import '../exam/question.dart';
-import '../my_pdfs/my_pdfs_screen.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
-import '../settings/settings_screen.dart';
+import '../shell/app_shell.dart';
 
 /// The start page, in the same light list style as the study notes:
 /// a red bar, then sections with a brown heading and white rows.
@@ -30,19 +28,6 @@ class HomeScreen extends ConsumerWidget {
             const Text('GoNurse'),
           ],
         ),
-        actions: [
-          IconButton(
-            key: const ValueKey('my-pdfs'),
-            tooltip: 'My PDFs',
-            icon: const Icon(Icons.picture_as_pdf_outlined),
-            onPressed: () => _open(context, const MyPdfsScreen()),
-          ),
-          IconButton(
-            tooltip: 'Settings',
-            icon: const Icon(Icons.settings_outlined),
-            onPressed: () => _open(context, const SettingsScreen()),
-          ),
-        ],
       ),
       body: courses.when(
         loading: () => const Center(child: CircularProgressIndicator()),
@@ -79,10 +64,7 @@ class HomeScreen extends ConsumerWidget {
                           subtitle:
                               '${count(list.length, 'course')} · '
                               '${count(notes, 'note')}',
-                          onTap: () => _open(
-                            context,
-                            const CourseListScreen(mode: StudyMode.read),
-                          ),
+                          onTap: () => AppShell.select(context, AppTab.library),
                         ),
                         ListRow(
                           key: const ValueKey('home-exam'),
@@ -91,10 +73,8 @@ class HomeScreen extends ConsumerWidget {
                           subtitle:
                               '${count(questions, 'question')} '
                               'with explained answers',
-                          onTap: () => _open(
-                            context,
-                            const CourseListScreen(mode: StudyMode.exam),
-                          ),
+                          onTap: () =>
+                              AppShell.select(context, AppTab.practice),
                         ),
                       ],
                     ),
@@ -108,9 +88,6 @@ class HomeScreen extends ConsumerWidget {
       ),
     );
   }
-
-  static void _open(BuildContext context, Widget screen) =>
-      Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
 }
 
 /// The latest news, in full, with a link to all news.

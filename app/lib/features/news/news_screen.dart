@@ -23,7 +23,7 @@ class NewsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final items = ref.watch(newsProvider).valueOrNull ?? const [];
     return Scaffold(
-      appBar: AppBar(title: const Text('News'), actions: const [HomeButton()]),
+      appBar: AppBar(title: const Text('News')),
       body: RefreshIndicator(
         onRefresh: () => ref.read(newsProvider.notifier).refresh(),
         child: ListView(
@@ -182,7 +182,6 @@ class _NewsImage extends StatelessWidget {
                 backgroundColor: Colors.black,
                 foregroundColor: Colors.white,
                 title: Text(item.title),
-                actions: const [HomeButton()],
               ),
               body: InteractiveViewer(
                 maxScale: 5,

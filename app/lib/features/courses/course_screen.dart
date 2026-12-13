@@ -34,7 +34,7 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
     }
     final query = _search.text.trim();
     return Scaffold(
-      appBar: AppBar(title: Text(course.course), actions: const [HomeButton()]),
+      appBar: AppBar(title: Text(course.course)),
       body: PageWidth(
         child: Column(
           children: [

@@ -6,11 +6,13 @@ import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../exam/exam_setup_screen.dart';
 import '../exam/question.dart';
+import '../my_pdfs/my_pdfs_screen.dart';
 import 'course_screen.dart';
 
 enum StudyMode { read, exam }
 
-/// The courses, for reading or for an exam.
+/// The Library tab (courses to read, and her own PDFs) or the Practice
+/// tab (courses to practise).
 class CourseListScreen extends ConsumerWidget {
   const CourseListScreen({super.key, required this.mode});
 
@@ -23,9 +25,8 @@ class CourseListScreen extends ConsumerWidget {
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
-        title: Text(read ? 'Study Notes' : 'Exam Practice'),
+        title: Text(read ? 'Library' : 'Practice'),
         backgroundColor: read ? null : colors.secondary,
-        actions: const [HomeButton()],
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
@@ -34,7 +35,20 @@ class CourseListScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                SectionLabel('Courses'),
+                if (read) ...[
+                  const SectionLabel('My files'),
+                  ListCard(
+                    key: const ValueKey('my-pdfs'),
+                    icon: Icons.picture_as_pdf_outlined,
+                    accent: colors.secondary,
+                    title: 'My PDFs',
+                    subtitle: 'Course files you added',
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute(builder: (_) => const MyPdfsScreen()),
+                    ),
+                  ),
+                ],
+                const SectionLabel('Courses'),
                 for (final c in courses)
                   if (!read && ref.watch(questionsProvider(c.id)).isEmpty)
                     ListCard(

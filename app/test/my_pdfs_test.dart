@@ -5,7 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gonurse/data/providers.dart';
-import 'package:gonurse/features/home/home_screen.dart';
+import 'package:gonurse/features/courses/course_list_screen.dart';
 import 'package:gonurse/features/my_pdfs/my_pdfs.dart';
 import 'package:gonurse/features/pdf/pdf_screen.dart';
 import 'package:hive/hive.dart';
@@ -62,7 +62,7 @@ void main() {
           myPdfDirProvider.overrideWith((ref) async => dir),
           pdfViewBuilderProvider.overrideWithValue(fakePdfView),
         ],
-        child: const MaterialApp(home: HomeScreen()),
+        child: const MaterialApp(home: CourseListScreen(mode: StudyMode.read)),
       ),
     );
     await tester.pumpAndSettle();
@@ -89,7 +89,7 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  testWidgets('top bar → My PDFs: add, read where she stopped, rename, '
+  testWidgets('Library → My PDFs: add, read where she stopped, rename, '
       'delete', (tester) async {
     await openApp(tester);
     await tap(tester, find.byKey(const ValueKey('my-pdfs')));

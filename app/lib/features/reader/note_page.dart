@@ -5,6 +5,7 @@ import '../../data/ref_parser.dart';
 import '../../data/settings.dart';
 import '../../models/course.dart';
 import '../pdf/open_source.dart';
+import 'marks.dart';
 
 /// One note to read: breadcrumb, title, then its blocks (headings,
 /// paragraphs, lists, steps, Remember), related notes and the next note.
@@ -23,6 +24,9 @@ class NotePage extends ConsumerStatefulWidget {
     this.initialOffset = 0,
     this.selectedLines = const {},
     this.highlightedLines = const {},
+    this.marks = const [],
+    this.onMarks,
+    this.pen,
   });
 
   final Course course;
@@ -38,6 +42,13 @@ class NotePage extends ConsumerStatefulWidget {
 
   /// Blocks briefly highlighted after she comes back from the AI.
   final Set<int> highlightedLines;
+
+  /// Her pen marks on this note, drawn over the text.
+  final List<Stroke> marks;
+  final ValueChanged<List<Stroke>>? onMarks;
+
+  /// Set while she is marking: the page then stops scrolling by one finger.
+  final MarkPen? pen;
 
   @override
   ConsumerState<NotePage> createState() => _NotePageState();
@@ -74,56 +85,78 @@ class _NotePageState extends ConsumerState<NotePage> {
           constraints: const BoxConstraints(maxWidth: 720),
           child: ListView(
             controller: _scroll,
+            physics: widget.pen == null
+                ? null
+                : const NeverScrollableScrollPhysics(),
             padding: const EdgeInsets.fromLTRB(20, 20, 20, 48),
             children: [
-              Text(
-                note.path.join('  ·  ').toUpperCase(),
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w700,
-                  letterSpacing: 0.9,
-                  color: colors.secondary,
-                ),
-              ),
-              const SizedBox(height: 10),
-              Text(
-                note.title,
-                style: TextStyle(
-                  fontSize: body * 1.5,
-                  fontWeight: FontWeight.w800,
-                  height: 1.2,
-                ),
-              ),
-              const SizedBox(height: 8),
-              for (final block in note.blocks)
-                _BlockView(
-                  block: block,
-                  body: body,
-                  selected: widget.selectedLines.contains(block.n),
-                  highlighted: widget.highlightedLines.contains(block.n),
-                  onDoubleTap: block.isHeading
-                      ? null
-                      : () => widget.onToggleLine(block.n),
-                  sourceKeys: course.sources.keys,
-                  onRefs: (refs) => openRefs(context, course, refs),
-                ),
-              if (related.isNotEmpty) ...[
-                const _Label('Related notes'),
-                for (final r in related)
-                  _NoteLink(
-                    label: r.title,
-                    onTap: () => widget.onOpenNote(r.id),
+              Stack(
+                children: [
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Text(
+                        note.path.join('  ·  ').toUpperCase(),
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w700,
+                          letterSpacing: 0.9,
+                          color: colors.secondary,
+                        ),
+                      ),
+                      const SizedBox(height: 10),
+                      Text(
+                        note.title,
+                        style: TextStyle(
+                          fontSize: body * 1.5,
+                          fontWeight: FontWeight.w800,
+                          height: 1.2,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      for (final block in note.blocks)
+                        _BlockView(
+                          block: block,
+                          body: body,
+                          selected: widget.selectedLines.contains(block.n),
+                          highlighted: widget.highlightedLines.contains(
+                            block.n,
+                          ),
+                          onDoubleTap: block.isHeading
+                              ? null
+                              : () => widget.onToggleLine(block.n),
+                          sourceKeys: course.sources.keys,
+                          onRefs: (refs) => openRefs(context, course, refs),
+                        ),
+                      if (related.isNotEmpty) ...[
+                        const _Label('Related notes'),
+                        for (final r in related)
+                          _NoteLink(
+                            label: r.title,
+                            onTap: () => widget.onOpenNote(r.id),
+                          ),
+                      ],
+                      if (next != null) ...[
+                        const _Label('Next'),
+                        _NoteLink(
+                          key: const ValueKey('next-note'),
+                          label: next.title,
+                          filled: true,
+                          onTap: () => widget.onOpenNote(next.id),
+                        ),
+                      ],
+                    ],
                   ),
-              ],
-              if (next != null) ...[
-                const _Label('Next'),
-                _NoteLink(
-                  key: const ValueKey('next-note'),
-                  label: next.title,
-                  filled: true,
-                  onTap: () => widget.onOpenNote(next.id),
-                ),
-              ],
+                  Positioned.fill(
+                    child: MarkLayer(
+                      strokes: widget.marks,
+                      pen: widget.pen,
+                      scroll: _scroll,
+                      onChanged: (m) => widget.onMarks?.call(m),
+                    ),
+                  ),
+                ],
+              ),
             ],
           ),
         ),

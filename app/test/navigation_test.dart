@@ -61,10 +61,10 @@ void main() {
       tester,
     ) async {
       await openApp(tester);
-      for (final button in ['home-study', 'home-exam']) {
-        await tap(tester, find.byKey(ValueKey(button)));
+      for (final tab in ['tab-library', 'tab-practice']) {
+        await tap(tester, find.byKey(ValueKey(tab)));
         for (final MapEntry(key: id, value: name) in plannedCourses.entries) {
-          final card = find.byKey(ValueKey('course-$id'), skipOffstage: false);
+          final card = find.byKey(ValueKey('course-$id'));
           expect(card, findsOneWidget, reason: name);
           expect(
             find.descendant(of: card, matching: find.text(name)),
@@ -78,15 +78,12 @@ void main() {
         }
         expect(
           find.text(
-            button == 'home-study'
+            tab == 'tab-library'
                 ? 'Notes coming soon'
                 : 'Questions coming soon',
-            skipOffstage: false,
           ),
           findsNWidgets(plannedCourses.length),
         );
-        await tester.pageBack();
-        await tester.pumpAndSettle();
       }
     });
 
@@ -157,7 +154,7 @@ void main() {
       await openApp(tester);
       await tap(tester, find.byKey(const ValueKey('home-exam')));
       expect(find.text('${course.questions.length} questions'), findsOneWidget);
-      expect(find.text('Exam Practice'), findsOneWidget);
+      expect(find.widgetWithText(AppBar, 'Practice'), findsOneWidget);
       await tap(tester, find.byKey(const ValueKey('course-pharmacology')));
       await tap(tester, find.byKey(const ValueKey('exam-cvs')));
       expect(find.text(unit.title), findsOneWidget);

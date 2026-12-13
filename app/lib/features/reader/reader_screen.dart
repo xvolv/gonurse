@@ -4,15 +4,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive/hive.dart';
 
+import '../../data/activity.dart';
 import '../../data/providers.dart';
 import '../../models/course.dart';
 import '../ask/ai_target.dart';
 import '../ask/ask_action.dart';
 import '../ask/ask_button.dart';
 import '../ask/prompt_templates.dart';
-import '../settings/settings_button.dart';
+import 'marks.dart';
 import 'note_page.dart';
-import '../../widgets/brand.dart';
 
 /// Where she was reading, saved so the app reopens there.
 class LastPosition {
@@ -73,6 +73,15 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   late final AppLifecycleListener _lifecycle;
 
+  /// The floating pen: null while reading, set while marking.
+  MarkPen? _pen;
+
+  /// The last tool and colour, so the pen reopens the way she left it.
+  MarkPen _lastPen = MarkPen(MarkTool.pen, markColors.first);
+
+  /// Marks per note ID, read from the box the first time a note shows.
+  final _marks = <String, List<Stroke>>{};
+
   @override
   void initState() {
     super.initState();
@@ -81,6 +90,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     _index = i < 0 ? 0 : i;
     _pages = PageController(initialPage: _index);
     _save(widget.noteId, widget.initialOffset);
+    ReadingHistory.add(ref.read(uiBoxProvider), widget.courseId, widget.noteId);
     _lifecycle = AppLifecycleListener(onResume: _showPendingHighlight);
     // Also covers the app being closed while she was in the AI app.
     WidgetsBinding.instance.addPostFrameCallback(
@@ -118,9 +128,44 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     });
   }
 
-  void _toggle(int n) => setState(
-    () => _selected.contains(n) ? _selected.remove(n) : _selected.add(n),
+  List<Stroke> _marksOf(String noteId) => _marks[noteId] ??= MarksStore.read(
+    ref.read(uiBoxProvider),
+    widget.courseId,
+    noteId,
   );
+
+  void _setMarks(String noteId, List<Stroke> strokes) {
+    setState(() => _marks[noteId] = strokes);
+    MarksStore.write(ref.read(uiBoxProvider), widget.courseId, noteId, strokes);
+  }
+
+  Future<void> _clearMarks(String noteId) async {
+    final sure = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Clear marks?'),
+        content: const Text('All your marks on this note will be removed.'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const Text('Cancel'),
+          ),
+          FilledButton(
+            key: const ValueKey('mark-clear-yes'),
+            onPressed: () => Navigator.pop(context, true),
+            child: const Text('Clear'),
+          ),
+        ],
+      ),
+    );
+    if (sure ?? false) _setMarks(noteId, const []);
+  }
+
+  void _toggle(int n) {
+    setState(
+      () => _selected.contains(n) ? _selected.remove(n) : _selected.add(n),
+    );
+  }
 
   /// Sends the selected lines (in note order) to the AI with [mode].
   void _send(Note note, AskMode mode) {
@@ -169,7 +214,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
             label: ref.watch(aiTargetProvider).label,
             onSend: (mode) => _send(current, mode),
           ),
-          const SettingsButton(),
           Padding(
             padding: const EdgeInsets.only(right: 20, left: 4),
             child: Center(
@@ -179,11 +223,47 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
               ),
             ),
           ),
-          const HomeButton(),
         ],
       ),
+      floatingActionButton: _pen != null
+          ? null
+          : FloatingActionButton(
+              key: const ValueKey('mark-pen'),
+              tooltip: 'Mark this note',
+              shape: const RoundedRectangleBorder(),
+              onPressed: () => setState(() {
+                _selected.clear();
+                _pen = _lastPen;
+              }),
+              child: const Icon(Icons.draw),
+            ),
+      bottomNavigationBar: _pen == null
+          ? null
+          : SafeArea(
+              child: Padding(
+                padding: const EdgeInsets.fromLTRB(8, 0, 8, 8),
+                child: Center(
+                  heightFactor: 1,
+                  child: FittedBox(
+                    child: MarkToolbar(
+                      pen: _pen!,
+                      onPen: (p) => setState(() => _pen = _lastPen = p),
+                      canUndo: _marksOf(current.id).isNotEmpty,
+                      onUndo: () {
+                        final m = _marksOf(current.id);
+                        _setMarks(current.id, m.sublist(0, m.length - 1));
+                      },
+                      onClear: () => _clearMarks(current.id),
+                      onDone: () => setState(() => _pen = null),
+                    ),
+                  ),
+                ),
+              ),
+            ),
       body: PageView.builder(
         controller: _pages,
+        // While marking, one finger draws instead of turning the page.
+        physics: _pen == null ? null : const NeverScrollableScrollPhysics(),
         itemCount: notes.length,
         onPageChanged: (i) {
           // The selection belongs to one note.
@@ -192,6 +272,11 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
             _selected.clear();
           });
           _save(notes[i].id, 0);
+          ReadingHistory.add(
+            ref.read(uiBoxProvider),
+            widget.courseId,
+            notes[i].id,
+          );
         },
         itemBuilder: (context, i) => NotePage(
           key: ValueKey(notes[i].id),
@@ -211,6 +296,9 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
           highlightedLines: _highlight?.noteId == notes[i].id
               ? _highlight!.lines
               : const {},
+          marks: _marksOf(notes[i].id),
+          onMarks: (m) => _setMarks(notes[i].id, m),
+          pen: i == _index ? _pen : null,
         ),
       ),
     );

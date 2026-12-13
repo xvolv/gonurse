@@ -36,7 +36,6 @@ class ExamSetupScreen extends ConsumerWidget {
       appBar: AppBar(
         title: Text(course.course),
         backgroundColor: colors.secondary,
-        actions: const [HomeButton()],
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),

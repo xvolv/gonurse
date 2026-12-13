@@ -59,6 +59,37 @@ ThemeData buildTheme(Brightness brightness) {
         color: onBar,
       ),
     ),
+    navigationBarTheme: NavigationBarThemeData(
+      backgroundColor: cardColor,
+      surfaceTintColor: Colors.transparent,
+      elevation: 0,
+      height: 68,
+      indicatorShape: sharp,
+      indicatorColor: colors.primaryContainer,
+      labelTextStyle: WidgetStateProperty.resolveWith(
+        (states) => TextStyle(
+          fontSize: 12,
+          fontWeight: states.contains(WidgetState.selected)
+              ? FontWeight.w700
+              : FontWeight.w500,
+          color: states.contains(WidgetState.selected)
+              ? colors.primary
+              : colors.onSurfaceVariant,
+        ),
+      ),
+      iconTheme: WidgetStateProperty.resolveWith(
+        (states) => IconThemeData(
+          color: states.contains(WidgetState.selected)
+              ? colors.primary
+              : colors.onSurfaceVariant,
+        ),
+      ),
+    ),
+    floatingActionButtonTheme: FloatingActionButtonThemeData(
+      shape: sharp,
+      backgroundColor: colors.primary,
+      foregroundColor: colors.onPrimary,
+    ),
     cardTheme: CardThemeData(
       elevation: 0,
       color: cardColor,

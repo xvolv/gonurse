@@ -21,7 +21,7 @@ class UnitScreen extends ConsumerWidget {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
     return Scaffold(
-      appBar: AppBar(title: Text(unit.title), actions: const [HomeButton()]),
+      appBar: AppBar(title: Text(unit.title)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
         children: [

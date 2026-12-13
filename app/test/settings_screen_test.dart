@@ -77,11 +77,13 @@ void main() {
     expect(find.text('Exam Practice'), findsOneWidget);
   });
 
+  final summary = find.byKey(const ValueKey('study-summary'));
+
   Future<ProviderContainer> openSettings(WidgetTester tester) async {
     await openApp(tester);
-    await tester.tap(find.byTooltip('Settings'));
+    await tester.tap(find.byKey(const ValueKey('tab-profile')));
     await tester.pumpAndSettle();
-    return ProviderScope.containerOf(tester.element(find.text('Settings')));
+    return ProviderScope.containerOf(tester.element(summary));
   }
 
   testWidgets('dark theme switches the whole app and is saved', (tester) async {
@@ -153,9 +155,7 @@ void main() {
     );
 
     repo.syncOutcome = <String>[];
-    ScaffoldMessenger.of(
-      tester.element(find.text('Settings')),
-    ).clearSnackBars();
+    ScaffoldMessenger.of(tester.element(summary)).clearSnackBars();
     await tester.tap(find.text('Check for updated notes'));
     await tester.pumpAndSettle();
     expect(find.text('Your notes are up to date.'), findsOneWidget);

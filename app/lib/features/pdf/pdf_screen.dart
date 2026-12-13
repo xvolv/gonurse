@@ -4,7 +4,6 @@ import 'package:pdfrx/pdfrx.dart';
 
 import '../../config.dart';
 import '../../models/course.dart';
-import '../../widgets/brand.dart';
 
 /// Builds the PDF view of a bundled [asset] or a [file] on the phone (one
 /// of the two). A provider so widget tests (which have no PDFium) can
@@ -91,7 +90,6 @@ class _PdfScreenState extends ConsumerState<PdfScreen> {
             ),
           ],
         ),
-        actions: const [HomeButton()],
       ),
       body: ref.watch(pdfViewBuilderProvider)(
         asset: '$sourceFilesAssetDir${source.pdfFile}',
