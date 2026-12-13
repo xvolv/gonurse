@@ -51,7 +51,7 @@ class NotePage extends ConsumerStatefulWidget {
   /// Set while she is marking: the page then stops scrolling by one finger.
   final MarkPen? pen;
 
-  /// Shown at the right, just under the last selected line (the AI
+  /// Shown at the right, just above the last selected line (the AI
   /// logos).
   final Widget? selectionActions;
 
@@ -124,6 +124,15 @@ class _NotePageState extends ConsumerState<NotePage> {
                       ),
                       const SizedBox(height: 8),
                       for (final block in note.blocks) ...[
+                        if (block == lastSelected &&
+                            widget.selectionActions != null)
+                          Padding(
+                            padding: const EdgeInsets.only(top: 6, bottom: 2),
+                            child: Align(
+                              alignment: Alignment.centerRight,
+                              child: widget.selectionActions,
+                            ),
+                          ),
                         _BlockView(
                           block: block,
                           body: body,
@@ -137,15 +146,6 @@ class _NotePageState extends ConsumerState<NotePage> {
                           sourceKeys: course.sources.keys,
                           onRefs: (refs) => openRefs(context, course, refs),
                         ),
-                        if (block == lastSelected &&
-                            widget.selectionActions != null)
-                          Padding(
-                            padding: const EdgeInsets.only(top: 6, bottom: 6),
-                            child: Align(
-                              alignment: Alignment.centerRight,
-                              child: widget.selectionActions,
-                            ),
-                          ),
                       ],
                       if (related.isNotEmpty) ...[
                         const _Label('Related notes'),
