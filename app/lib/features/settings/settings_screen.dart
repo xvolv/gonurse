@@ -6,6 +6,7 @@ import '../../data/providers.dart';
 import '../../data/settings.dart';
 import '../ask/ai_target.dart';
 import '../ask/prompt_templates.dart';
+import '../../widgets/brand.dart';
 import 'template_editor_screen.dart';
 
 class SettingsScreen extends ConsumerStatefulWidget {
@@ -36,78 +37,166 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
   @override
   Widget build(BuildContext context) {
     final templates = ref.watch(promptTemplatesProvider);
-    final muted = Theme.of(context).colorScheme.onSurfaceVariant;
+    final target = ref.watch(aiTargetProvider);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Settings')),
-      body: Center(
-        child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 720),
-          child: ListView(
-            padding: const EdgeInsets.only(bottom: 32),
-            children: [
-              const _Header('Appearance'),
-              _ThemeRow(),
-
-              const _Header('Ask AI'),
-              _Padded(
-                label: 'AI for explanations',
-                child: SegmentedButton<AiTarget>(
-                  segments: [
-                    for (final t in AiTarget.values)
-                      ButtonSegment(value: t, label: Text(t.label)),
-                  ],
-                  selected: {ref.watch(aiTargetProvider)},
-                  showSelectedIcon: false,
-                  onSelectionChanged: (s) =>
-                      ref.read(aiTargetProvider.notifier).set(s.single),
-                ),
-              ),
-              for (final mode in AskMode.values)
-                ListTile(
-                  contentPadding: const EdgeInsets.symmetric(horizontal: 20),
-                  minTileHeight: 56,
-                  leading: const Icon(Icons.edit_note),
-                  title: Text('Prompt: ${mode.label}'),
-                  subtitle: Text(
-                    templates[mode] == mode.defaultTemplate
-                        ? 'Default'
-                        : 'Edited',
-                  ),
-                  trailing: const Icon(Icons.chevron_right),
-                  onTap: () => Navigator.of(context).push(
-                    MaterialPageRoute(
-                      builder: (_) => TemplateEditorScreen(mode: mode),
+      appBar: AppBar(
+        title: const Text('Settings'),
+        actions: [
+          // Check for updated notes, in the corner.
+          IconButton(
+            key: const ValueKey('check-updates'),
+            tooltip: 'Check for updates',
+            onPressed: _checking ? null : _checkForUpdates,
+            icon: _checking
+                ? const SizedBox.square(
+                    dimension: 20,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: Colors.white,
                     ),
-                  ),
+                  )
+                : const Icon(Icons.sync),
+          ),
+          const SizedBox(width: 4),
+        ],
+      ),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+        children: [
+          PageWidth(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const SectionLabel('Appearance'),
+                _Section(children: [_ThemeRow()]),
+
+                const SectionLabel('Ask AI'),
+                _Section(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.all(12),
+                      child: Row(
+                        children: [
+                          for (final t in AiTarget.values) ...[
+                            if (t != AiTarget.values.first)
+                              const SizedBox(width: 12),
+                            Expanded(
+                              child: _AiChoice(
+                                target: t,
+                                selected: t == target,
+                                onTap: () =>
+                                    ref.read(aiTargetProvider.notifier).set(t),
+                              ),
+                            ),
+                          ],
+                        ],
+                      ),
+                    ),
+                  ],
                 ),
 
-              const _Header('Notes'),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
-                child: Align(
-                  alignment: Alignment.centerLeft,
-                  child: FilledButton.tonalIcon(
-                    onPressed: _checking ? null : _checkForUpdates,
-                    icon: _checking
-                        ? const SizedBox.square(
-                            dimension: 18,
-                            child: CircularProgressIndicator(strokeWidth: 2),
-                          )
-                        : const Icon(Icons.sync),
-                    label: const Text('Check for updated notes'),
+                const SectionLabel('Prompts'),
+                _Section(
+                  children: [
+                    for (final mode in AskMode.values)
+                      ListTile(
+                        contentPadding: const EdgeInsets.fromLTRB(16, 0, 12, 0),
+                        minTileHeight: 56,
+                        leading: const Icon(Icons.edit_note),
+                        title: Text(mode.label),
+                        subtitle: Text(
+                          templates[mode] == mode.defaultTemplate
+                              ? 'Default'
+                              : 'Edited',
+                        ),
+                        trailing: const Icon(Icons.chevron_right),
+                        onTap: () => Navigator.of(context).push(
+                          MaterialPageRoute(
+                            builder: (_) => TemplateEditorScreen(mode: mode),
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+/// One settings group: a flat white box with thin lines between rows.
+class _Section extends StatelessWidget {
+  const _Section({required this.children});
+
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => ListGroup(children: children);
+}
+
+/// The ChatGPT or DeepSeek logo, tap to choose it. The chosen one has a
+/// red frame and a tick.
+class _AiChoice extends StatelessWidget {
+  const _AiChoice({
+    required this.target,
+    required this.selected,
+    required this.onTap,
+  });
+
+  final AiTarget target;
+  final bool selected;
+  final VoidCallback onTap;
+
+  static String _icon(AiTarget t) => switch (t) {
+    AiTarget.chatGpt => 'assets/ai/chatgpt.png',
+    AiTarget.deepSeek => 'assets/ai/deepseek.png',
+  };
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: target.label,
+      excludeSemantics: true,
+      child: Tooltip(
+        message: target.label,
+        child: Material(
+          color: selected ? colors.primaryContainer : Colors.transparent,
+          shape: RoundedRectangleBorder(
+            side: BorderSide(
+              color: selected ? colors.primary : colors.outlineVariant,
+              width: selected ? 2 : 1,
+            ),
+          ),
+          child: InkWell(
+            key: ValueKey('ai-${target.name}'),
+            onTap: onTap,
+            child: SizedBox(
+              height: 84,
+              child: Stack(
+                children: [
+                  Center(
+                    child: Image.asset(_icon(target), width: 48, height: 48),
                   ),
-                ),
+                  if (selected)
+                    Positioned(
+                      top: 6,
+                      right: 6,
+                      child: Icon(
+                        Icons.check_circle,
+                        size: 20,
+                        color: colors.primary,
+                      ),
+                    ),
+                ],
               ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
-                child: Text(
-                  'Notes also update by themselves when the app starts '
-                  'with internet.',
-                  style: TextStyle(fontSize: 13, color: muted),
-                ),
-              ),
-            ],
+            ),
           ),
         ),
       ),
@@ -122,7 +211,7 @@ class _ThemeRow extends ConsumerWidget {
     final dark = ref.watch(darkThemeProvider);
     void toggle() => ref.read(darkThemeProvider.notifier).set(!dark);
     return ListTile(
-      contentPadding: const EdgeInsets.fromLTRB(20, 0, 12, 0),
+      contentPadding: const EdgeInsets.fromLTRB(16, 0, 12, 0),
       minTileHeight: 60,
       title: const Text('Theme', style: TextStyle(fontSize: 16)),
       subtitle: Text(dark ? 'Dark' : 'Light'),
@@ -136,45 +225,4 @@ class _ThemeRow extends ConsumerWidget {
       ),
     );
   }
-}
-
-class _Header extends StatelessWidget {
-  const _Header(this.text);
-
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(20, 28, 20, 8),
-    child: Text(
-      text.toUpperCase(),
-      style: TextStyle(
-        fontSize: 13,
-        fontWeight: FontWeight.w700,
-        letterSpacing: 1.1,
-        color: Theme.of(context).colorScheme.primary,
-      ),
-    ),
-  );
-}
-
-/// A label with a control under it.
-class _Padded extends StatelessWidget {
-  const _Padded({required this.label, required this.child});
-
-  final String label;
-  final Widget child;
-
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(20, 8, 20, 8),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Text(label, style: const TextStyle(fontSize: 16)),
-        const SizedBox(height: 10),
-        child,
-      ],
-    ),
-  );
 }
