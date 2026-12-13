@@ -4,6 +4,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
+import '../../widgets/ecg_line.dart';
 import '../../widgets/floating_top_bar.dart';
 import '../exam/question.dart';
 import '../news/news.dart';
@@ -22,17 +23,25 @@ class HomeScreen extends ConsumerWidget {
     final courses = ref.watch(coursesProvider);
     return Scaffold(
       appBar: FloatingTopBar(
-        title: Align(
-          alignment: Alignment.centerLeft,
-          child: ClipOval(
-            child: Image.asset(
-              'assets/logo.png',
-              width: 40,
-              height: 40,
-              fit: BoxFit.cover,
-              semanticLabel: 'GoNurse',
+        title: Row(
+          children: [
+            ClipOval(
+              child: Image.asset(
+                'assets/logo.png',
+                width: 40,
+                height: 40,
+                fit: BoxFit.cover,
+                semanticLabel: 'GoNurse',
+              ),
             ),
-          ),
+            // A white heartbeat line between the logo and Profile.
+            Expanded(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 14),
+                child: EcgLine(color: Colors.white.withValues(alpha: 0.85)),
+              ),
+            ),
+          ],
         ),
         actions: const [ProfileButton()],
       ),
