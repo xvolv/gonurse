@@ -14,45 +14,6 @@ String formatDate(DateTime d) => '${d.day} ${_months[d.month - 1]} ${d.year}';
 
 const _green = Color(0xFF2E7D32);
 
-/// All news, newest first, as a compact list.
-class NewsScreen extends ConsumerWidget {
-  const NewsScreen({super.key});
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final items = ref.watch(newsProvider).valueOrNull ?? const [];
-    return Scaffold(
-      appBar: AppBar(title: const Text('News')),
-      body: RefreshIndicator(
-        onRefresh: () => ref.read(newsProvider.notifier).refresh(),
-        child: ListView(
-          padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-          children: [
-            if (items.isEmpty)
-              Padding(
-                padding: const EdgeInsets.all(32),
-                child: Text(
-                  'No news yet.',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 16,
-                    color: Theme.of(context).colorScheme.onSurfaceVariant,
-                  ),
-                ),
-              )
-            else
-              PageWidth(
-                child: ListGroup(
-                  children: [for (final item in items) NewsRow(item)],
-                ),
-              ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
 /// One news item in a list: label and date, then the title. Tap to read.
 class NewsRow extends StatelessWidget {
   const NewsRow(this.item, {super.key});

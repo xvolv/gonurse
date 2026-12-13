@@ -92,55 +92,70 @@ class HomeScreen extends ConsumerWidget {
   }
 }
 
-/// The newest news as short rows under a "Latest news" heading; tap one
-/// to read it. "All news" when there are more.
+/// All news as short rows under a "Latest news" heading; tap one to read
+/// it. The arrow on the heading closes the list to just the heading and
+/// opens it again; her choice is kept.
 class _LatestNews extends ConsumerWidget {
   const _LatestNews();
 
-  static const shown = 5;
+  static const _closedKey = 'news_closed';
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final items = ref.watch(newsProvider).valueOrNull ?? const [];
     if (items.isEmpty) return const SizedBox.shrink();
     final colors = Theme.of(context).colorScheme;
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Padding(
-          padding: const EdgeInsets.only(top: 24, bottom: 8),
-          child: Row(
-            children: [
-              Icon(Icons.campaign_outlined, color: colors.primary, size: 22),
-              const SizedBox(width: 8),
-              Expanded(
-                child: Text(
-                  'Latest news',
-                  style: TextStyle(
-                    fontSize: 18,
-                    fontWeight: FontWeight.w800,
-                    color: colors.onSurface,
-                  ),
+    final box = ref.watch(uiBoxProvider);
+    return ValueListenableBuilder(
+      valueListenable: box.listenable(keys: [_closedKey]),
+      builder: (context, box, _) {
+        final closed = box.get(_closedKey, defaultValue: false) as bool;
+        void toggle() => box.put(_closedKey, !closed);
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(top: 24, bottom: 8),
+              child: InkWell(
+                onTap: toggle,
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.campaign_outlined,
+                      color: colors.primary,
+                      size: 22,
+                    ),
+                    const SizedBox(width: 8),
+                    Expanded(
+                      child: Text(
+                        closed
+                            ? 'Latest news (${items.length})'
+                            : 'Latest news',
+                        style: TextStyle(
+                          fontSize: 18,
+                          fontWeight: FontWeight.w800,
+                          color: colors.onSurface,
+                        ),
+                      ),
+                    ),
+                    IconButton(
+                      key: const ValueKey('news-toggle'),
+                      tooltip: closed ? 'Open news' : 'Close news',
+                      icon: Icon(
+                        closed ? Icons.expand_more : Icons.expand_less,
+                        color: colors.primary,
+                      ),
+                      onPressed: toggle,
+                    ),
+                  ],
                 ),
               ),
-              if (items.length > shown)
-                TextButton(
-                  key: const ValueKey('all-news'),
-                  onPressed: () => Navigator.of(
-                    context,
-                  ).push(MaterialPageRoute(builder: (_) => const NewsScreen())),
-                  child: Text(
-                    'All news',
-                    style: TextStyle(color: colors.primary),
-                  ),
-                ),
-            ],
-          ),
-        ),
-        ListGroup(
-          children: [for (final item in items.take(shown)) NewsRow(item)],
-        ),
-      ],
+            ),
+            if (!closed)
+              ListGroup(children: [for (final item in items) NewsRow(item)]),
+          ],
+        );
+      },
     );
   }
 }

@@ -187,11 +187,6 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('Open for two weeks.'), findsNothing);
-    expect(
-      find.byKey(const ValueKey('all-news')),
-      findsNothing,
-      reason: 'only 2 items',
-    );
 
     await tester.tap(news);
     await tester.pumpAndSettle();
@@ -215,7 +210,8 @@ void main() {
     expect(opened, [Uri.parse('https://example.org/register')]);
   });
 
-  testWidgets('more than five: All news lists them all', (tester) async {
+  testWidgets('every item is listed; the arrow closes and opens the list, and '
+      'that is kept', (tester) async {
     tester.view.physicalSize = const Size(800, 2400);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
@@ -244,12 +240,20 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.text('News 7'), findsOneWidget);
-    expect(find.text('News 2'), findsNothing);
-    await tester.tap(find.byKey(const ValueKey('all-news')));
-    await tester.pumpAndSettle();
     for (var i = 1; i <= 7; i++) {
       expect(find.text('News $i'), findsOneWidget);
     }
+    expect(find.text('All news'), findsNothing);
+
+    await tester.tap(find.byKey(const ValueKey('news-toggle')));
+    await tester.pumpAndSettle();
+    expect(find.text('News 7'), findsNothing);
+    expect(find.text('Latest news (7)'), findsOneWidget);
+    expect(uiBox.get('news_closed'), isTrue);
+
+    await tester.tap(find.byKey(const ValueKey('news-toggle')));
+    await tester.pumpAndSettle();
+    expect(find.text('News 7'), findsOneWidget);
+    expect(uiBox.get('news_closed'), isFalse);
   });
 }
