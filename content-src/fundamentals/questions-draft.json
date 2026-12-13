@@ -1,0 +1,354 @@
+[
+ {
+  "note": "fn-assessment-diagnosis",
+  "unit": "fn-process",
+  "lines": [
+   "A patient tells the nurse, \"My incision hurts, it is 7 out of 10.\" How is this data classified?",
+   "a. Objective data ✗: objective data is measured or observed by the nurse.",
+   "b. Subjective data ✓: it is what the patient reports and feels.",
+   "c. Secondary data ✗: the patient is the primary source.",
+   "d. A nursing diagnosis ✗: it is assessment data, not a diagnosis."
+  ]
+ },
+ {
+  "note": "fn-goals-priority",
+  "unit": "fn-process",
+  "lines": [
+   "Which patient should the nurse see first?",
+   "a. Patient with pain 6/10 after surgery ✗: important, but not life-threatening.",
+   "b. Patient waiting for discharge teaching ✗: stable; can wait.",
+   "c. Patient with noisy high-pitched breathing (stridor) ✓: airway obstruction is the top priority (A of ABC).",
+   "d. Patient whose urine bag is full ✗: routine task."
+  ]
+ },
+ {
+  "note": "fn-documentation",
+  "unit": "fn-process",
+  "lines": [
+   "A nurse realizes she charted the wrong pulse rate. What is the correct action?",
+   "a. Erase it and write the correct value ✗: erasing is illegal tampering with records.",
+   "b. Cover it with correction fluid ✗: records must never be obliterated.",
+   "c. Tear out the page and rewrite ✗: removing pages is falsifying the record.",
+   "d. Draw a single line through it, write 'error', initial, and add the correct entry ✓: keeps the original readable and legal."
+  ]
+ },
+ {
+  "note": "fn-admission-discharge",
+  "unit": "fn-process",
+  "lines": [
+   "A competent adult patient insists on going home against medical advice. What should the nurse do first?",
+   "a. Lock the ward door ✗: restraining a competent adult is false imprisonment.",
+   "b. Inform the physician and explain the risks to the patient ✓: the patient has the right to leave but must be informed; then signs the form.",
+   "c. Give a sedative ✗: chemical restraint without consent is illegal.",
+   "d. Let the patient go without documenting ✗: the event must be documented and the form signed."
+  ]
+ },
+ {
+  "note": "fn-vital-ranges",
+  "unit": "fn-vitals",
+  "lines": [
+   "A healthy newborn has pulse 140/min and RR 48/min. What should the nurse tell the mother?",
+   "a. These values are normal for a newborn ✓: newborn pulse 120–160 and RR 30–60 are normal.",
+   "b. The baby has tachycardia and needs oxygen ✗: 140 is normal for a newborn.",
+   "c. The baby has tachypnea and needs a chest X-ray ✗: 48 is within newborn range.",
+   "d. The values should be like an adult's ✗: newborn rates are normally higher."
+  ]
+ },
+ {
+  "note": "fn-vital-technique",
+  "unit": "fn-vitals",
+  "lines": [
+   "A nurse uses a cuff that is too small for an obese patient's arm. What is the result?",
+   "a. BP reading will be falsely low ✗: a too-large cuff gives a low reading.",
+   "b. BP reading will be accurate ✗: cuff size affects accuracy.",
+   "c. BP reading will be falsely high ✓: a narrow cuff needs more pressure to compress the artery.",
+   "d. Pulse will be falsely low ✗: cuff size does not change pulse count."
+  ]
+ },
+ {
+  "note": "fn-pain",
+  "unit": "fn-vitals",
+  "lines": [
+   "A patient laughing with visitors says his pain is 8/10. What should the nurse do?",
+   "a. Ignore the rating because he looks comfortable ✗: behaviour does not disprove self-reported pain.",
+   "b. Give a placebo to test the pain ✗: deceptive and unethical.",
+   "c. Wait until his vital signs change ✗: vital signs may stay normal with pain.",
+   "d. Accept the rating and manage the pain as ordered ✓: self-report is the most reliable indicator of pain."
+  ]
+ },
+ {
+  "note": "fn-chain-hand-hygiene",
+  "unit": "fn-ip",
+  "lines": [
+   "The nurse has just touched the patient's bed and furniture but not the patient. What should she do?",
+   "a. Nothing, because she did not touch the patient ✗: moment 5: after touching patient surroundings.",
+   "b. Wear gloves for the next patient without cleaning hands ✗: gloves do not replace hand hygiene.",
+   "c. Perform hand hygiene ✓: the surroundings carry the patient's organisms.",
+   "d. Wash hands only at the end of the shift ✗: hand hygiene is needed at each moment."
+  ]
+ },
+ {
+  "note": "fn-precautions-ppe",
+  "unit": "fn-ip",
+  "lines": [
+   "A nurse is caring for a patient with measles. Which protective item is required?",
+   "a. Surgical mask only ✗: measles is airborne; a surgical mask is for droplets.",
+   "b. Gloves only ✗: measles spreads through air, not just touch.",
+   "c. Sterile gown and gloves ✗: sterile items are not needed for isolation.",
+   "d. N95 respirator ✓: airborne precautions require a fitted N95."
+  ]
+ },
+ {
+  "note": "fn-sterile-field",
+  "unit": "fn-ip",
+  "lines": [
+   "During a sterile catheter insertion, the nurse's sterile glove touches the patient's thigh. What should she do?",
+   "a. Continue, since the thigh is clean ✗: skin is not sterile; the glove is now contaminated.",
+   "b. Wipe the glove with alcohol ✗: this does not make it sterile.",
+   "c. Change the sterile gloves ✓: a contaminated glove must be replaced.",
+   "d. Finish quickly to reduce exposure ✗: speed does not prevent infection."
+  ]
+ },
+ {
+  "note": "fn-instrument-processing",
+  "unit": "fn-ip",
+  "lines": [
+   "What is the first step in processing used instruments?",
+   "a. Soak in 0.5% chlorine solution for 10 minutes ✓: decontamination protects staff and starts killing organisms.",
+   "b. Boil for 20 minutes ✗: HLD comes after cleaning.",
+   "c. Autoclave immediately ✗: dirty instruments cannot be reliably sterilized.",
+   "d. Store in a dry container ✗: storage is the last step."
+  ]
+ },
+ {
+  "note": "fn-needlestick-waste",
+  "unit": "fn-ip",
+  "lines": [
+   "A nurse sustains a needle-stick injury from a used needle. What should she do first?",
+   "a. Squeeze the wound hard to remove blood ✗: squeezing can push virus deeper and damage tissue.",
+   "b. Wash the site with soap and running water ✓: immediate washing is the first step.",
+   "c. Wait for the source patient's test result before doing anything ✗: first aid must be immediate; PEP must not be delayed.",
+   "d. Apply bleach to the wound ✗: harsh chemicals damage skin and are not recommended."
+  ]
+ },
+ {
+  "note": "fn-med-rights",
+  "unit": "fn-meds",
+  "lines": [
+   "A patient says the tablet the nurse brings looks different from his usual one. What should the nurse do?",
+   "a. Reassure him and give the tablet ✗: the patient may be right; this risks an error.",
+   "b. Withhold it and recheck the order and drug ✓: a patient's question is a safety alarm.",
+   "c. Document that the patient refused ✗: he has not refused; he raised a concern.",
+   "d. Crush it in food so he takes it ✗: deceptive and ignores the concern."
+  ]
+ },
+ {
+  "note": "fn-injections",
+  "unit": "fn-meds",
+  "lines": [
+   "A nurse will give an IM injection to a 4-month-old infant. Which site is preferred?",
+   "a. Dorsogluteal ✗: risk of sciatic nerve injury; muscle not developed.",
+   "b. Deltoid ✗: too small in infants.",
+   "c. Vastus lateralis ✓: largest, well-developed muscle in infants.",
+   "d. Abdomen ✗: used for subcutaneous, not IM, injections."
+  ]
+ },
+ {
+  "note": "fn-insulin-mixing",
+  "unit": "fn-meds",
+  "lines": [
+   "When mixing regular and NPH insulin in one syringe, which insulin is withdrawn first?",
+   "a. Regular insulin (clear) ✓: clear before cloudy prevents contaminating the regular vial with NPH.",
+   "b. NPH insulin (cloudy) ✗: would contaminate the clear vial.",
+   "c. Either, the order does not matter ✗: the order matters.",
+   "d. They must never be mixed ✗: regular and NPH may be mixed."
+  ]
+ },
+ {
+  "note": "fn-dose-calculation",
+  "unit": "fn-meds",
+  "lines": [
+   "Ordered: gentamicin 60 mg IM. Available: 80 mg in 2 mL. How many mL should the nurse give?",
+   "a. 0.75 mL ✗: this is 60 ÷ 80 without multiplying by 2 mL.",
+   "b. 1.5 mL ✓: (60 ÷ 80) × 2 = 1.5 mL.",
+   "c. 2.7 mL ✗: wrong arithmetic.",
+   "d. 3 mL ✗: this would be 120 mg."
+  ]
+ },
+ {
+  "note": "fn-drip-rate",
+  "unit": "fn-meds",
+  "lines": [
+   "Ordered: 1500 mL over 12 hours with a drop factor of 20 drops/mL. What is the rate?",
+   "a. 21 drops/min ✗: uses a drop factor of 10.",
+   "b. 31 drops/min ✗: uses a drop factor of 15.",
+   "c. 63 drops/min ✗: uses 8 hours instead of 12.",
+   "d. 42 drops/min ✓: (1500 × 20) ÷ 720 min = 41.7 → 42."
+  ]
+ },
+ {
+  "note": "fn-iv-fluids",
+  "unit": "fn-meds",
+  "lines": [
+   "A patient in hypovolemic shock from vomiting needs IV fluid. Which fluid is most appropriate initially?",
+   "a. 0.45% NaCl ✗: hypotonic; moves into cells, poor volume expansion.",
+   "b. Normal saline 0.9% ✓: isotonic; stays in vessels and restores volume.",
+   "c. D5W alone ✗: becomes hypotonic in the body.",
+   "d. 3% NaCl ✗: hypertonic; not for routine volume replacement."
+  ]
+ },
+ {
+  "note": "fn-iv-complications",
+  "unit": "fn-meds",
+  "lines": [
+   "A patient receiving IV fluids suddenly develops dyspnea, crackles and distended neck veins. What should the nurse do first?",
+   "a. Increase the infusion rate ✗: would worsen overload.",
+   "b. Lay the patient flat ✗: makes breathing worse.",
+   "c. Slow the infusion and raise the head of the bed ✓: these are signs of fluid overload.",
+   "d. Apply a warm compress to the IV site ✗: treats phlebitis, not overload."
+  ]
+ },
+ {
+  "note": "fn-blood-transfusion",
+  "unit": "fn-meds",
+  "lines": [
+   "A patient receiving blood develops chills, fever and low back pain. What is the nurse's first action?",
+   "a. Stop the transfusion ✓: stopping limits the amount of incompatible blood received.",
+   "b. Slow the transfusion rate ✗: any amount of incompatible blood is harmful.",
+   "c. Give paracetamol and continue ✗: masks a dangerous reaction.",
+   "d. Remove the IV cannula ✗: IV access is needed; keep vein open with saline."
+  ]
+ },
+ {
+  "note": "fn-oxygen",
+  "unit": "fn-care",
+  "lines": [
+   "A COPD patient needs oxygen. Which device gives the most precise oxygen concentration?",
+   "a. Non-rebreather mask ✗: delivers high, imprecise concentration.",
+   "b. Simple face mask ✗: concentration varies with breathing.",
+   "c. Nasal cannula at 6 L/min ✗: concentration varies; may be too high.",
+   "d. Venturi mask ✓: delivers a fixed, exact percentage."
+  ]
+ },
+ {
+  "note": "fn-pressure-ulcers",
+  "unit": "fn-care",
+  "lines": [
+   "A patient has an intact red area on the sacrum that does not blanch. What stage is this?",
+   "a. Stage 1 ✓: intact skin with non-blanchable redness.",
+   "b. Stage 2 ✗: stage 2 has skin loss or blister.",
+   "c. Stage 3 ✗: stage 3 is full-thickness loss.",
+   "d. Unstageable ✗: the base is visible and skin is intact."
+  ]
+ },
+ {
+  "note": "fn-positioning",
+  "unit": "fn-care",
+  "lines": [
+   "A nurse is about to give a cleansing enema. Which position should the patient be in?",
+   "a. Prone ✗: not used for enema.",
+   "b. Left Sims' ✓: follows the natural curve of the rectum and sigmoid colon.",
+   "c. High Fowler's ✗: fluid would not flow into the colon well.",
+   "d. Right lateral ✗: works against the curve of the colon; fluid flows poorly."
+  ]
+ },
+ {
+  "note": "fn-body-mechanics",
+  "unit": "fn-care",
+  "lines": [
+   "A patient with right-sided hemiplegia is transferred from bed to chair. Where should the nurse place the chair?",
+   "a. On the right side ✗: the weak side cannot bear weight.",
+   "b. At the foot of the bed, far away ✗: makes the transfer longer and unsafe.",
+   "c. On the left side ✓: the patient pivots on the strong left leg.",
+   "d. It does not matter ✗: chair placement affects safety."
+  ]
+ },
+ {
+  "note": "fn-catheterization",
+  "unit": "fn-care",
+  "lines": [
+   "During female catheterization, the catheter enters the vagina. What should the nurse do?",
+   "a. Remove it and reinsert the same catheter into the urethra ✗: it is now contaminated.",
+   "b. Leave it in the vagina and insert a new sterile catheter into the urethra ✓: keeps a landmark and maintains sterility.",
+   "c. Clean it with antiseptic and reinsert ✗: antiseptic does not make it sterile.",
+   "d. Inflate the balloon anyway ✗: it is not in the bladder."
+  ]
+ },
+ {
+  "note": "fn-enema",
+  "unit": "fn-care",
+  "lines": [
+   "During an enema, the patient complains of abdominal cramping. What should the nurse do?",
+   "a. Raise the container higher ✗: increases flow and cramping.",
+   "b. Remove the tube and stop the procedure permanently ✗: brief pause usually relieves cramping.",
+   "c. Lower the container or stop the flow briefly ✓: slower flow lets the bowel adjust.",
+   "d. Ask the patient to bear down ✗: would expel the solution."
+  ]
+ },
+ {
+  "note": "fn-ng-tube",
+  "unit": "fn-care",
+  "lines": [
+   "During NG tube insertion, the patient coughs violently and becomes cyanotic. What should the nurse do?",
+   "a. Withdraw the tube immediately ✓: these signs mean airway placement.",
+   "b. Continue advancing quickly ✗: the tube may be in the trachea.",
+   "c. Inject air to check placement ✗: dangerous if the tube is in the lung.",
+   "d. Lay the patient flat ✗: increases aspiration risk."
+  ]
+ },
+ {
+  "note": "fn-wound-care",
+  "unit": "fn-care",
+  "lines": [
+   "A patient's abdominal wound opens and bowel loops are visible. What is the nurse's first action?",
+   "a. Push the bowel back into the abdomen ✗: causes injury and infection.",
+   "b. Apply a dry gauze dressing ✗: dry gauze sticks to and damages the bowel.",
+   "c. Place the patient prone ✗: puts pressure on the organs.",
+   "d. Cover with sterile saline-moistened dressing ✓: keeps organs moist and protected until surgery."
+  ]
+ },
+ {
+  "note": "fn-hot-cold",
+  "unit": "fn-care",
+  "lines": [
+   "A patient sprained his ankle 1 hour ago. Which application is appropriate?",
+   "a. Cold pack for about 20 minutes ✓: cold reduces swelling and pain in acute injury.",
+   "b. Hot water bottle ✗: heat increases swelling in acute injury.",
+   "c. Alternating hot and cold every 5 minutes ✗: not standard care.",
+   "d. Heat lamp for 1 hour ✗: heat and long duration both harmful now."
+  ]
+ },
+ {
+  "note": "fn-specimens",
+  "unit": "fn-care",
+  "lines": [
+   "A nurse starts a 24-hour urine collection at 07:00. What should she do with the first urine voided at 07:00?",
+   "a. Send it to the lab separately ✗: it is not part of the timed collection.",
+   "b. Add it to the container ✗: this urine was made before the timed period.",
+   "c. Refrigerate it separately ✗: not needed.",
+   "d. Discard it and start timing ✓: the bladder is emptied so collection starts with an empty bladder."
+  ]
+ },
+ {
+  "note": "fn-electrolytes",
+  "unit": "fn-end",
+  "lines": [
+   "A nurse is to give potassium chloride to a hypokalemic patient. Which action is correct?",
+   "a. Give it as a rapid IV push ✗: can cause fatal arrhythmia.",
+   "b. Give it undiluted IM ✗: potassium is not given IM.",
+   "c. Give it whether or not the patient is passing urine ✗: potassium builds up in renal failure.",
+   "d. Dilute it and infuse slowly as ordered ✓: slow, diluted infusion is the safe route."
+  ]
+ },
+ {
+  "note": "fn-dying-last-offices",
+  "unit": "fn-end",
+  "lines": [
+   "The family of a dying, unresponsive patient asks whether he can hear them. What should the nurse say?",
+   "a. No, he is unconscious and cannot hear ✗: hearing is thought to remain until late.",
+   "b. Hearing may be the last sense to go, so speak to him ✓: encourages comforting communication.",
+   "c. Only if you shout ✗: unnecessary and distressing.",
+   "d. It is better to leave the room ✗: family presence is encouraged."
+  ]
+ }
+]

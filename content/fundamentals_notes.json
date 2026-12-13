@@ -1,0 +1,2094 @@
+{
+ "course": "Fundamentals of Nursing",
+ "version": 1,
+ "updated": "2026-12-13",
+ "language": "en",
+ "sources": {},
+ "units": [
+  {
+   "id": "fn-process",
+   "title": "Nursing process & documentation",
+   "topics": [
+    {
+     "title": "Nursing process",
+     "notes": [
+      {
+       "id": "fn-assessment-diagnosis",
+       "title": "Assessment and nursing diagnosis",
+       "path": [
+        "Nursing process & documentation",
+        "Nursing process"
+       ],
+       "links": [
+        "fn-goals-priority",
+        "fn-documentation"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A newly admitted patient says, \"I feel short of breath when I walk.\" The nurse counts a respiratory rate of 28 a minute and hears crackles. She has started the nursing process by collecting data, and next she will turn the data into a nursing diagnosis."
+        },
+        {
+         "type": "h",
+         "text": "The nursing process"
+        },
+        {
+         "type": "p",
+         "text": "The nursing process is ADPIE: Assessment, Diagnosis, Planning, Implementation, Evaluation."
+        },
+        {
+         "type": "h",
+         "text": "Assessment"
+        },
+        {
+         "type": "p",
+         "text": "Subjective data are what the patient says or feels (symptoms), such as pain, nausea or \"I am dizzy\"."
+        },
+        {
+         "type": "p",
+         "text": "Objective data are what the nurse sees, measures or hears (signs), such as the respiratory rate, blood pressure, crackles or the size of a wound."
+        },
+        {
+         "type": "p",
+         "text": "The primary source of data is the patient. The family, the chart and other staff are secondary sources."
+        },
+        {
+         "type": "p",
+         "text": "Validate unclear data before acting on them, for example by rechecking an abnormal blood pressure."
+        },
+        {
+         "type": "h",
+         "text": "Nursing diagnosis"
+        },
+        {
+         "type": "p",
+         "text": "A nursing diagnosis (NANDA) follows the PES format: the Problem, related to the Etiology (cause), as evidenced by the Signs and symptoms."
+        },
+        {
+         "type": "p",
+         "text": "For example: Ineffective airway clearance related to thick secretions as evidenced by crackles and a weak cough."
+        },
+        {
+         "type": "p",
+         "text": "A risk diagnosis has no \"as evidenced by\" part, because the problem has not happened yet: Risk for infection related to IV cannula."
+        },
+        {
+         "type": "p",
+         "text": "A medical diagnosis names the disease (pneumonia). A nursing diagnosis names the patient's response to it (impaired gas exchange)."
+        },
+        {
+         "type": "p",
+         "text": "Never use a medical diagnosis as the etiology. \"Related to pneumonia\" is weak; \"related to retained secretions\" is correct."
+        },
+        {
+         "type": "key",
+         "text": "Subjective = what the patient says; objective = what the nurse observes. A nursing diagnosis is Problem + Etiology + Signs (PES)."
+        }
+       ]
+      },
+      {
+       "id": "fn-goals-priority",
+       "title": "SMART goals and setting priorities",
+       "path": [
+        "Nursing process & documentation",
+        "Nursing process"
+       ],
+       "links": [
+        "fn-assessment-diagnosis"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse has four patients: one with stridor, one with pain of 6/10, one who needs discharge teaching, and one with a full urine bag. She must decide whom to see first, and set goals for each."
+        },
+        {
+         "type": "h",
+         "text": "Goals"
+        },
+        {
+         "type": "p",
+         "text": "Goals are centred on the patient and are SMART: Specific, Measurable, Achievable, Realistic and Time-bound."
+        },
+        {
+         "type": "p",
+         "text": "A good goal: \"Patient will walk 20 metres with a walker by day 3.\" A bad goal: \"Patient will feel better.\""
+        },
+        {
+         "type": "p",
+         "text": "Start goals with \"Patient will…\", not \"Nurse will…\"."
+        },
+        {
+         "type": "h",
+         "text": "Setting priorities"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Airway, then Breathing, then Circulation (ABC).",
+          "Maslow's hierarchy: physiological needs first, then safety, love and belonging, esteem, and self-actualisation.",
+          "An actual problem before a risk problem; an acute (new, unstable) problem before a chronic (stable) one.",
+          "An unstable patient before a stable one. Teaching and paperwork come after physical needs."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Without an open airway and oxygen, a patient dies within minutes, while all other needs can wait a little. So pain is important, but the airway comes first, and the patient with stridor is seen first."
+        },
+        {
+         "type": "p",
+         "text": "Anxiety is a psychosocial problem. Physiological threats come before it, unless the anxiety is blocking breathing or safety."
+        },
+        {
+         "type": "key",
+         "text": "Priorities: ABC first, then the rest of Maslow's physiological needs; unstable before stable."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Documentation & admission",
+     "notes": [
+      {
+       "id": "fn-documentation",
+       "title": "Documentation, SOAP and legal points",
+       "path": [
+        "Nursing process & documentation",
+        "Documentation & admission"
+       ],
+       "links": [
+        "fn-assessment-diagnosis"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse wrote a wrong blood pressure value in a patient's chart and wants to correct it. In law, the chart is the record of care, so how it is written and corrected matters."
+        },
+        {
+         "type": "h",
+         "text": "SOAP notes"
+        },
+        {
+         "type": "list",
+         "items": [
+          "S = Subjective: what the patient says.",
+          "O = Objective: what you measure.",
+          "A = Assessment: your judgement or diagnosis.",
+          "P = Plan."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "SOAPIE adds I = Intervention and E = Evaluation."
+        },
+        {
+         "type": "h",
+         "text": "Rules of documentation"
+        },
+        {
+         "type": "p",
+         "text": "In law, \"not documented = not done\"."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Write in ink and legibly, with the date, time and your signature, in time order.",
+          "Write facts, not opinions: \"refused breakfast\", not \"uncooperative\".",
+          "Document after you give the care, never before.",
+          "Chart only your own care; never chart for another nurse.",
+          "Never erase, use correction fluid, or leave blank lines."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Correcting an error"
+        },
+        {
+         "type": "p",
+         "text": "Draw one line through the wrong entry, write \"error\" (or \"mistaken entry\"), initial and date it, and then write the correct entry."
+        },
+        {
+         "type": "h",
+         "text": "Incident reports and consent"
+        },
+        {
+         "type": "p",
+         "text": "Fill in an incident report when something goes wrong, but do not write \"incident report filed\" in the patient's chart."
+        },
+        {
+         "type": "p",
+         "text": "For informed consent, the doctor explains the procedure. The nurse may witness the signature and checks that the patient understood."
+        },
+        {
+         "type": "key",
+         "text": "An error: one line through it, write \"error\", initial and date. Never erase."
+        }
+       ]
+      },
+      {
+       "id": "fn-admission-discharge",
+       "title": "Admission, discharge and leaving against advice",
+       "path": [
+        "Nursing process & documentation",
+        "Documentation & admission"
+       ],
+       "links": [
+        "fn-vital-ranges",
+        "fn-body-mechanics"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "An elderly patient arrives on the ward from the emergency department. What the nurse does in the first minutes gives a baseline for later comparison and keeps the patient safe."
+        },
+        {
+         "type": "h",
+         "text": "Admission"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Greet and identify the patient (ID band), and orient them to the room, bed, toilet and call bell.",
+          "Take baseline vital signs, weight and height, and ask about allergies.",
+          "Record valuables and send them home or to safekeeping.",
+          "Put the bed in the low position with the wheels locked, and the call bell within reach."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Baseline data let you detect later changes, and orientation reduces falls and anxiety."
+        },
+        {
+         "type": "h",
+         "text": "Discharge"
+        },
+        {
+         "type": "p",
+         "text": "Discharge planning starts on the day of admission."
+        },
+        {
+         "type": "p",
+         "text": "At discharge, teach about medicines, diet, wound care, danger signs and the follow-up date, and check understanding with teach-back (the patient explains it back in their own words)."
+        },
+        {
+         "type": "h",
+         "text": "Leaving against medical advice"
+        },
+        {
+         "type": "p",
+         "text": "If a patient leaves against medical advice (LAMA or DAMA), inform the doctor, explain the risks, ask the patient to sign the form, and document it. You cannot hold a competent adult by force."
+        },
+        {
+         "type": "key",
+         "text": "Discharge planning starts on the day of admission."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-vitals",
+   "title": "Vital signs & pain",
+   "topics": [
+    {
+     "title": "Vital signs",
+     "notes": [
+      {
+       "id": "fn-vital-ranges",
+       "title": "Normal vital signs: adult, child, newborn",
+       "path": [
+        "Vital signs & pain",
+        "Vital signs"
+       ],
+       "links": [
+        "fn-vital-technique"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A newborn has a heart rate of 140 a minute and a respiratory rate of 50 a minute, and the mother is worried that it is too fast. Both are normal for a newborn. Normal values depend on age."
+        },
+        {
+         "type": "h",
+         "text": "Normal ranges"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Adult: pulse 60–100 a minute; respirations 12–20 a minute; blood pressure below 120/80; oral temperature about 36.5–37.5 °C; SpO2 95–100%.",
+          "Newborn: pulse 120–160 a minute; respirations 30–60 a minute.",
+          "Child (1–5 years): pulse about 80–120 a minute; respirations about 20–30 a minute."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "In adults, a pulse above 100 is tachycardia and below 60 is bradycardia. A respiratory rate above 20 is tachypnoea and below 12 is bradypnoea."
+        },
+        {
+         "type": "p",
+         "text": "Fever is an oral temperature of 38 °C or above."
+        },
+        {
+         "type": "h",
+         "text": "Counting pulse and respirations"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Count the pulse for 30 seconds and multiply by 2 if it is regular; count for a full 60 seconds if it is irregular.",
+          "In infants and children under 2, count the apical pulse for a full minute.",
+          "Count respirations without telling the patient, because people change their breathing when watched. Count them right after the pulse, while still holding the wrist.",
+          "Count a newborn's respirations for a full minute, because their breathing is irregular."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Newborn: pulse 120–160, respirations 30–60. Adult: pulse 60–100, respirations 12–20."
+        }
+       ]
+      },
+      {
+       "id": "fn-vital-technique",
+       "title": "Temperature, BP technique, pulse deficit, orthostatic hypotension",
+       "path": [
+        "Vital signs & pain",
+        "Vital signs"
+       ],
+       "links": [
+        "fn-vital-ranges"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient with atrial fibrillation has a radial pulse of 80 and an apical pulse of 102. The difference between them is the pulse deficit."
+        },
+        {
+         "type": "h",
+         "text": "Pulse deficit"
+        },
+        {
+         "type": "p",
+         "text": "Pulse deficit = apical pulse − radial pulse. Two nurses count at the same time for one full minute. Here, 102 − 80 = 22."
+        },
+        {
+         "type": "h",
+         "text": "Temperature"
+        },
+        {
+         "type": "p",
+         "text": "A rectal temperature is about 0.5 °C higher than an oral one; an axillary temperature is about 0.5 °C lower."
+        },
+        {
+         "type": "p",
+         "text": "Avoid oral temperatures in patients who are unconscious, confused, prone to seizures or breathing through the mouth, and in small children. After hot or cold drinks or smoking, wait 15–30 minutes before taking an oral temperature."
+        },
+        {
+         "type": "p",
+         "text": "Avoid rectal temperatures in newborns and in patients with diarrhoea, rectal surgery or low platelets."
+        },
+        {
+         "type": "h",
+         "text": "Blood pressure technique"
+        },
+        {
+         "type": "p",
+         "text": "The patient rests for 5 minutes first, with the arm supported at heart level. The cuff bladder should be about 40% of the arm's circumference."
+        },
+        {
+         "type": "list",
+         "items": [
+          "A cuff that is too small or too loose gives a falsely high reading; one that is too large gives a falsely low reading.",
+          "An arm below heart level gives a falsely high reading; above heart level, a falsely low reading."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Do not take the blood pressure on the side of a mastectomy, an AV fistula, an IV line or an injury."
+        },
+        {
+         "type": "h",
+         "text": "Orthostatic hypotension"
+        },
+        {
+         "type": "p",
+         "text": "Measure the blood pressure lying, then sitting, then standing (within 1–3 minutes). A drop in systolic pressure of 20 mmHg or more, or in diastolic pressure of 10 mmHg or more, is orthostatic hypotension. The patient is at risk of falling: teach them to rise slowly and dangle their legs first."
+        },
+        {
+         "type": "key",
+         "text": "Cuff too small = falsely high BP. Orthostatic hypotension = systolic falls by 20 or diastolic by 10 on standing."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pain",
+     "notes": [
+      {
+       "id": "fn-pain",
+       "title": "Pain assessment and management",
+       "path": [
+        "Vital signs & pain",
+        "Pain"
+       ],
+       "links": [
+        "fn-vital-ranges"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient after surgery is smiling and talking with visitors but rates their pain as 8/10. The nurse accepts the patient's rating: pain is what the patient says it is."
+        },
+        {
+         "type": "h",
+         "text": "Assessing pain"
+        },
+        {
+         "type": "p",
+         "text": "Self-report is the most reliable measure of pain. Normal vital signs or smiling do not rule pain out."
+        },
+        {
+         "type": "p",
+         "text": "Assess with PQRST: Provoking factors, Quality, Region and Radiation, Severity (0–10) and Timing."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Adults: a numeric scale from 0 to 10.",
+          "Children aged 3 and over: the Wong-Baker FACES scale.",
+          "Children who cannot speak: FLACC (Face, Legs, Activity, Cry, Consolability)."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Reassess after giving a drug: about 30 minutes after an IV or IM dose, and about 1 hour after an oral dose."
+        },
+        {
+         "type": "h",
+         "text": "Managing pain"
+        },
+        {
+         "type": "p",
+         "text": "Give the analgesic before the pain becomes severe, for example before a dressing change or walking."
+        },
+        {
+         "type": "p",
+         "text": "Non-drug methods include positioning, distraction, relaxation, massage, and heat or cold."
+        },
+        {
+         "type": "h",
+         "text": "Opioid safety"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Before giving an opioid, check the respiratory rate and level of sedation. If the respiratory rate is below 12 or the patient is very drowsy, hold the dose and report.",
+          "For respiratory depression from opioids, stop the opioid, support breathing, and give naloxone as ordered.",
+          "Prevent constipation in patients on opioids with fluids, fibre and a laxative as ordered."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Pain is what the patient says it is. Before an opioid, check respirations and sedation."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-ip",
+   "title": "Infection prevention",
+   "topics": [
+    {
+     "title": "Basics of infection prevention",
+     "notes": [
+      {
+       "id": "fn-chain-hand-hygiene",
+       "title": "Chain of infection and hand hygiene",
+       "path": [
+        "Infection prevention",
+        "Basics of infection prevention"
+       ],
+       "links": [
+        "fn-precautions-ppe"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse finishes changing a patient's bed linen and goes straight on to prepare another patient's injection, without cleaning her hands. She has carried germs from one patient towards another."
+        },
+        {
+         "type": "h",
+         "text": "The chain of infection"
+        },
+        {
+         "type": "p",
+         "text": "Infection spreads along a chain: agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host."
+        },
+        {
+         "type": "p",
+         "text": "Breaking any link stops the infection. Hand hygiene breaks the transmission link and is the single most important measure."
+        },
+        {
+         "type": "h",
+         "text": "The WHO 5 moments for hand hygiene"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Before touching a patient.",
+          "Before a clean or aseptic procedure.",
+          "After a risk of exposure to body fluids.",
+          "After touching a patient.",
+          "After touching the patient's surroundings."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "How to clean hands"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Alcohol hand rub: 20–30 seconds, until the hands are dry.",
+          "Soap and water: 40–60 seconds. Use it when the hands are visibly dirty, after using the toilet, and with diarrhoea or spore-forming organisms.",
+          "Remove rings and watches, keep nails short, and do not wear artificial nails."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Gloves do not replace hand hygiene: clean your hands before putting gloves on and after taking them off."
+        },
+        {
+         "type": "key",
+         "text": "Hand hygiene is the single most important measure for preventing infection."
+        }
+       ]
+      },
+      {
+       "id": "fn-precautions-ppe",
+       "title": "Standard and transmission-based precautions, PPE order",
+       "path": [
+        "Infection prevention",
+        "Basics of infection prevention"
+       ],
+       "links": [
+        "fn-chain-hand-hygiene",
+        "fn-needlestick-waste"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient with suspected pulmonary TB is admitted, and a nurse needs to enter the room. What she wears depends on how the disease spreads."
+        },
+        {
+         "type": "h",
+         "text": "Standard precautions"
+        },
+        {
+         "type": "p",
+         "text": "Standard precautions are used for all patients: hand hygiene, PPE chosen by the risk, safe handling of sharps, respiratory hygiene, and a clean environment. All blood and body fluids are treated as potentially infectious."
+        },
+        {
+         "type": "h",
+         "text": "Transmission-based precautions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Contact precautions: gloves and a gown. Used for MRSA, diarrhoea (C. difficile), scabies and infected wounds.",
+          "Droplet precautions: a surgical mask, and a private room or 1 metre between patients. Used for influenza, pertussis, meningococcal meningitis, mumps and diphtheria.",
+          "Airborne precautions: an N95 respirator, and a single room with the door closed (negative pressure if available). Used for TB, measles and chickenpox."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "When a patient with TB leaves the room, the patient wears a surgical mask."
+        },
+        {
+         "type": "h",
+         "text": "The order for PPE"
+        },
+        {
+         "type": "p",
+         "text": "Putting on (donning): gown → mask or respirator → goggles or face shield → gloves."
+        },
+        {
+         "type": "p",
+         "text": "Taking off (doffing): gloves → goggles or face shield → gown → mask or respirator (take the respirator off after leaving the room) → hand hygiene."
+        },
+        {
+         "type": "p",
+         "text": "The gloves come off first because they are the most contaminated."
+        },
+        {
+         "type": "key",
+         "text": "Airborne (TB, measles, chickenpox) = N95. Gloves go on last and come off first."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Asepsis & processing",
+     "notes": [
+      {
+       "id": "fn-sterile-field",
+       "title": "Surgical asepsis: sterile field rules",
+       "path": [
+        "Infection prevention",
+        "Asepsis & processing"
+       ],
+       "links": [
+        "fn-instrument-processing"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "While setting up a sterile dressing tray, a nurse turns her back to answer a phone call. The field is now contaminated, because she cannot know whether it stayed sterile."
+        },
+        {
+         "type": "h",
+         "text": "Rules of the sterile field"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Only sterile touches sterile.",
+          "If in doubt, it is contaminated: replace it.",
+          "Anything below waist level or table level is not sterile.",
+          "The 2.5 cm (1 inch) border of a sterile drape is not sterile.",
+          "A sterile field that is out of sight (back turned, or left alone) is contaminated.",
+          "A wet sterile field is contaminated, because moisture carries organisms through.",
+          "Do not reach across a sterile field, and do not talk, cough or sneeze over it.",
+          "When pouring a solution, pour a little away first (lipping the bottle), then pour from 10–15 cm above without touching the container."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Open a sterile pack with the first flap away from you and the last flap towards you."
+        },
+        {
+         "type": "p",
+         "text": "Keep sterile gloved hands above the waist and in front of the body."
+        },
+        {
+         "type": "key",
+         "text": "If in doubt, it is contaminated. A field out of sight is contaminated."
+        }
+       ]
+      },
+      {
+       "id": "fn-instrument-processing",
+       "title": "Decontamination, HLD, sterilization and 0.5% chlorine",
+       "path": [
+        "Infection prevention",
+        "Asepsis & processing"
+       ],
+       "links": [
+        "fn-sterile-field"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "After a delivery, a nurse must process the used scissors and cord clamps so they are safe to use again."
+        },
+        {
+         "type": "h",
+         "text": "The steps"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Decontamination: soak in 0.5% chlorine solution for 10 minutes, straight after use, then rinse.",
+          "Cleaning: scrub with a brush, detergent and water. This removes organic matter so that the later steps work.",
+          "High-level disinfection (HLD) or sterilisation.",
+          "Storage."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Sterilisation and HLD"
+        },
+        {
+         "type": "p",
+         "text": "Sterilisation kills all microorganisms, including bacterial spores. It uses an autoclave (steam) or dry heat."
+        },
+        {
+         "type": "p",
+         "text": "HLD kills all microorganisms except some bacterial spores. It uses boiling for 20 minutes or chemical HLD. When boiling, count the 20 minutes from when the water starts boiling, keep the lid closed, and add nothing once timing has started."
+        },
+        {
+         "type": "h",
+         "text": "Which method for which item"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Items that enter sterile tissue or blood (surgical instruments, needles): sterilise.",
+          "Items that touch mucous membranes or broken skin (a vaginal speculum): sterilise or HLD.",
+          "Items that touch intact skin (a BP cuff, a stethoscope): clean (low-level disinfection)."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Making 0.5% chlorine solution"
+        },
+        {
+         "type": "p",
+         "text": "Parts of water = (% of the concentrate ÷ % wanted) − 1. From 5% bleach: (5 ÷ 0.5) − 1 = 9, so mix 1 part bleach with 9 parts water."
+        },
+        {
+         "type": "p",
+         "text": "Make the chlorine solution fresh every day, or sooner if it becomes dirty."
+        },
+        {
+         "type": "key",
+         "text": "Decontaminate in 0.5% chlorine for 10 minutes. 5% bleach: 1 part bleach + 9 parts water."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Sharps & waste",
+     "notes": [
+      {
+       "id": "fn-needlestick-waste",
+       "title": "Needle-stick injury, PEP and waste segregation",
+       "path": [
+        "Infection prevention",
+        "Sharps & waste"
+       ],
+       "links": [
+        "fn-precautions-ppe"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse pricks her finger with a used needle after giving an injection to a patient whose HIV status is unknown. What she does in the next minutes and hours lowers her risk of infection."
+        },
+        {
+         "type": "h",
+         "text": "After a needle-stick injury"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Wash the site immediately with soap and running water, and let it bleed freely. Do not squeeze, scrub or suck it.",
+          "For a splash to the eyes or mouth, rinse with plenty of clean water.",
+          "Report at once to the supervisor or infection prevention focal person, and document the exposure.",
+          "Assess the source patient (HIV, HBV and HCV status, with consent) and test the staff member.",
+          "Start HIV post-exposure prophylaxis (PEP) as soon as possible, best within 2 hours and no later than 72 hours, and take it for 28 days.",
+          "Check hepatitis B vaccination status, and do follow-up testing as the guideline says."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Sharps and waste"
+        },
+        {
+         "type": "p",
+         "text": "Never recap needles. If it cannot be avoided, use the one-hand scoop technique."
+        },
+        {
+         "type": "p",
+         "text": "Drop sharps straight into a puncture-proof safety box. Seal and replace it when it is 3/4 full."
+        },
+        {
+         "type": "p",
+         "text": "Separate waste at the point of use:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Black bin: general, non-infectious waste.",
+          "Yellow bin: infectious waste, such as blood-soaked dressings and gloves.",
+          "Safety box: sharps."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "PEP: start as soon as possible, best within 2 hours, no later than 72 hours, for 28 days."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-meds",
+   "title": "Medications, IV therapy & transfusion",
+   "topics": [
+    {
+     "title": "Medication basics",
+     "notes": [
+      {
+       "id": "fn-med-rights",
+       "title": "Rights of medication administration and routes",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "Medication basics"
+       ],
+       "links": [
+        "fn-dose-calculation",
+        "fn-injections"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse is about to give oral digoxin, and the patient says, \"This tablet looks different from my usual one.\" The nurse stops and checks again before giving it. The rights of medication administration exist to prevent errors like this."
+        },
+        {
+         "type": "h",
+         "text": "The rights"
+        },
+        {
+         "type": "p",
+         "text": "The basic rights are: right patient, right drug, right dose, right route, right time and right documentation. Also: right reason, right response and the right to refuse."
+        },
+        {
+         "type": "h",
+         "text": "Safe practice"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Check the drug label 3 times: when taking it from storage, when preparing it, and at the bedside.",
+          "Identify the patient with 2 identifiers (the name and an ID number or date of birth), not the bed number.",
+          "If the patient questions a drug, stop and recheck the order and the drug before giving it.",
+          "Give only drugs that you prepared yourself, and document right after giving them.",
+          "A patient may refuse a drug. Explain its effect, document the refusal and inform the prescriber."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Specific drugs and routes"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Digoxin: count the apical pulse for 1 full minute first. If an adult's pulse is below 60 a minute, hold the dose and report.",
+          "Sublingual drugs (nitroglycerin): placed under the tongue until dissolved. The patient must not swallow it or drink.",
+          "Enteric-coated and sustained-release tablets: never crush them."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "When a patient questions a drug, stop and recheck before giving it."
+        }
+       ]
+      },
+      {
+       "id": "fn-injections",
+       "title": "Injection sites, volumes, angles and Z-track",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "Medication basics"
+       ],
+       "links": [
+        "fn-med-rights",
+        "fn-insulin-mixing"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse must give a 2.5 mL IM injection to an adult and a vaccine to a 2-month-old infant. The right site differs for each."
+        },
+        {
+         "type": "h",
+         "text": "Intramuscular sites"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Ventrogluteal: the preferred adult IM site. It has no large nerves or vessels and takes up to about 3 mL in adults.",
+          "Deltoid: a small muscle, for small volumes only (about 0.5–1 mL), such as vaccines.",
+          "Vastus lateralis (the outer middle third of the thigh): the preferred IM site for infants.",
+          "Dorsogluteal: avoided because of the risk of injuring the sciatic nerve."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Needle angles"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Intramuscular: 90°.",
+          "Subcutaneous: 45° (90° if you can pinch 5 cm of tissue).",
+          "Intradermal: 10–15°, with the bevel up."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Techniques"
+        },
+        {
+         "type": "p",
+         "text": "Z-track is used for irritating drugs such as iron. Pull the skin about 2.5–3.5 cm to one side, inject slowly, wait 10 seconds, withdraw the needle, then release the skin."
+        },
+        {
+         "type": "p",
+         "text": "Do not massage the site after Z-track, heparin or insulin injections."
+        },
+        {
+         "type": "p",
+         "text": "For an intradermal injection (the tuberculin test), a small bleb should form. Do not massage it."
+        },
+        {
+         "type": "p",
+         "text": "For subcutaneous heparin, do not aspirate and do not massage, because this causes bruising."
+        },
+        {
+         "type": "p",
+         "text": "Rotate the sites for repeated injections."
+        },
+        {
+         "type": "key",
+         "text": "Adult IM: ventrogluteal. Infant IM: vastus lateralis. Avoid the dorsogluteal site (sciatic nerve)."
+        }
+       ]
+      },
+      {
+       "id": "fn-insulin-mixing",
+       "title": "Insulin: drawing up and mixing",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "Medication basics"
+       ],
+       "links": [
+        "fn-injections"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient is ordered regular insulin 6 units and NPH insulin 14 units in one syringe, 20 units in total. The order of drawing them up matters."
+        },
+        {
+         "type": "h",
+         "text": "The rules"
+        },
+        {
+         "type": "p",
+         "text": "Regular (short-acting) insulin is clear; NPH (intermediate-acting) insulin is cloudy."
+        },
+        {
+         "type": "p",
+         "text": "The rule is clear before cloudy: draw up the regular insulin first, then the NPH. If cloudy NPH got into the regular vial, the regular insulin would no longer act as purely short-acting."
+        },
+        {
+         "type": "p",
+         "text": "Only regular insulin can be given IV."
+        },
+        {
+         "type": "p",
+         "text": "Do not mix long-acting insulin (glargine) with any other insulin."
+        },
+        {
+         "type": "h",
+         "text": "The steps"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Roll the NPH vial gently between the palms. Do not shake it.",
+          "Inject air equal to the NPH dose into the NPH vial. Do not withdraw any insulin.",
+          "Inject air equal to the regular dose into the regular vial, and withdraw the regular insulin.",
+          "Insert the needle into the NPH vial and withdraw the NPH dose."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Use an insulin syringe (marked in units), give it subcutaneously, rotate the sites, and do not massage."
+        },
+        {
+         "type": "key",
+         "text": "Clear before cloudy: regular insulin first, then NPH."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Calculations",
+     "notes": [
+      {
+       "id": "fn-dose-calculation",
+       "title": "Dose calculation with worked examples",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "Calculations"
+       ],
+       "links": [
+        "fn-drip-rate"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Ordered: amoxicillin 500 mg orally. Available: amoxicillin suspension 250 mg in 5 mL. How much does the nurse give? One formula answers most dose questions."
+        },
+        {
+         "type": "h",
+         "text": "The formula"
+        },
+        {
+         "type": "p",
+         "text": "Dose to give = (Desired ÷ Have) × Quantity, written D/H × Q."
+        },
+        {
+         "type": "p",
+         "text": "Make the units the same first: 1 g = 1000 mg, and 1 mg = 1000 mcg."
+        },
+        {
+         "type": "h",
+         "text": "Worked examples"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "D 500 mg, H 250 mg, Q 5 mL: (500 ÷ 250) × 5 = 2 × 5 = 10 mL.",
+          "Ordered 0.5 g; the tablets are 250 mg. 0.5 g = 500 mg, and 500 ÷ 250 = 2 tablets.",
+          "Ordered 75 mg IM; the vial has 100 mg in 2 mL. (75 ÷ 100) × 2 = 1.5 mL.",
+          "Weight-based: 10 mg/kg for a 20 kg child. 10 × 20 = 200 mg.",
+          "Ordered 1 mg; the ampoule has 500 mcg/mL. 1 mg = 1000 mcg, and 1000 ÷ 500 = 2 mL."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "If an answer needs many tablets or a very large volume, recheck your calculation and the order."
+        },
+        {
+         "type": "key",
+         "text": "D/H × Q, after converting to the same units."
+        }
+       ]
+      },
+      {
+       "id": "fn-drip-rate",
+       "title": "IV drip rate calculation (drops per minute)",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "Calculations"
+       ],
+       "links": [
+        "fn-dose-calculation",
+        "fn-iv-fluids"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Ordered: 1000 mL of normal saline over 8 hours, with a giving set that delivers 20 drops/mL. The nurse needs to set the drip in drops per minute."
+        },
+        {
+         "type": "h",
+         "text": "The formulas"
+        },
+        {
+         "type": "p",
+         "text": "Drops per minute = (Volume in mL × Drop factor) ÷ Time in minutes."
+        },
+        {
+         "type": "p",
+         "text": "The drop factor is written on the giving set: a macrodrip set gives 15 or 20 drops/mL; a microdrip set (paediatric burette) gives 60 drops/mL."
+        },
+        {
+         "type": "p",
+         "text": "mL per hour = Volume ÷ Hours."
+        },
+        {
+         "type": "p",
+         "text": "With a microdrip set (60 drops/mL), drops per minute = mL per hour."
+        },
+        {
+         "type": "p",
+         "text": "Convert hours to minutes before dividing, and round to the nearest whole drop."
+        },
+        {
+         "type": "h",
+         "text": "Worked examples"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "1000 mL over 8 h, drop factor 20: 8 h = 480 min, so (1000 × 20) ÷ 480 = 41.7, about 42 drops/min.",
+          "500 mL over 4 h, drop factor 15: 240 min, so (500 × 15) ÷ 240 = 31.25, about 31 drops/min.",
+          "100 mL over 1 h, drop factor 60: (100 × 60) ÷ 60 = 100 drops/min (= 100 mL/h).",
+          "1000 mL over 12 h: 1000 ÷ 12 = 83 mL/h."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "If an infusion is behind schedule, do not speed it up to \"catch up\" without an order, because of the risk of fluid overload."
+        },
+        {
+         "type": "key",
+         "text": "Drops/min = (mL × drop factor) ÷ minutes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "IV therapy",
+     "notes": [
+      {
+       "id": "fn-iv-fluids",
+       "title": "IV fluid types: isotonic, hypotonic, hypertonic",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "IV therapy"
+       ],
+       "links": [
+        "fn-iv-complications",
+        "fn-electrolytes"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient with severe vomiting and a low blood pressure needs rapid volume replacement. An isotonic fluid is the right choice, because it stays in the blood vessels."
+        },
+        {
+         "type": "h",
+         "text": "The three types"
+        },
+        {
+         "type": "p",
+         "text": "Isotonic fluids have the same concentration as plasma: 0.9% NaCl (normal saline) and Ringer's lactate. They stay in the blood vessels and expand the volume in hypovolaemia, shock and blood loss."
+        },
+        {
+         "type": "p",
+         "text": "5% dextrose (D5W) is isotonic in the bag, but becomes hypotonic once the body uses the sugar."
+        },
+        {
+         "type": "p",
+         "text": "Hypotonic fluids, such as 0.45% NaCl, let water move into the cells. They rehydrate the cells in cellular dehydration."
+        },
+        {
+         "type": "p",
+         "text": "Hypertonic fluids, such as 3% NaCl, D10W and D5 in normal saline, pull water out of the cells into the vessels."
+        },
+        {
+         "type": "p",
+         "text": "Only normal saline is used with a blood transfusion."
+        },
+        {
+         "type": "h",
+         "text": "Cautions"
+        },
+        {
+         "type": "p",
+         "text": "Avoid hypotonic fluids in raised intracranial pressure, head injury and burns, because the cells swell and the oedema gets worse."
+        },
+        {
+         "type": "p",
+         "text": "Watch closely for fluid overload with hypertonic fluids, and give them slowly."
+        },
+        {
+         "type": "key",
+         "text": "Isotonic (normal saline, Ringer's lactate) for shock. No hypotonic fluids in head injury."
+        }
+       ]
+      },
+      {
+       "id": "fn-iv-complications",
+       "title": "IV therapy complications",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "IV therapy"
+       ],
+       "links": [
+        "fn-iv-fluids"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "The skin around a patient's IV site is swollen, cool and pale, and the drip has slowed. The fluid is going into the tissue instead of the vein: this is infiltration."
+        },
+        {
+         "type": "h",
+         "text": "Recognising the complications"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Infiltration: swelling, coolness, pallor, discomfort and slow flow at the site (fluid in the tissue).",
+          "Phlebitis: redness, warmth, pain along the vein and a hard cord (inflammation of the vein).",
+          "Fluid overload: breathlessness, crackles, distended neck veins, high blood pressure and a bounding pulse.",
+          "Air embolism: sudden breathlessness, chest pain, low blood pressure and cyanosis."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "What the nurse does"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Infiltration: stop the infusion, remove the cannula, elevate the limb, and restart in another site (in the other limb).",
+          "Phlebitis: stop, remove the cannula, apply a warm moist compress, and restart in a new site.",
+          "Fluid overload: slow the infusion to a keep-vein-open rate, sit the patient upright (high Fowler's), give oxygen, and inform the doctor.",
+          "Air embolism: clamp the line, turn the patient onto the left side with the head down, give oxygen and call for help. Lying on the left side with the head down traps the air in the right atrium, so it does not block the pulmonary artery."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Inspect the IV site often, change peripheral sites as policy says, and label the tubing with the date."
+        },
+        {
+         "type": "key",
+         "text": "Air embolism: clamp, left side, head down, oxygen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Blood transfusion",
+     "notes": [
+      {
+       "id": "fn-blood-transfusion",
+       "title": "Blood transfusion basics and reactions",
+       "path": [
+        "Medications, IV therapy & transfusion",
+        "Blood transfusion"
+       ],
+       "links": [
+        "fn-iv-fluids"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Ten minutes after a unit of blood is started, a patient develops chills, fever, back pain and a low blood pressure. This is a transfusion reaction, and most severe reactions start early like this one."
+        },
+        {
+         "type": "h",
+         "text": "Giving blood safely"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Before: signed consent; two nurses check the patient's ID, blood group, unit number and expiry date at the bedside; take baseline vital signs.",
+          "Use a large cannula (18–20 G) and a blood set with a filter, primed with normal saline only.",
+          "Start within 30 minutes of collecting the blood from the blood bank, and finish within 4 hours.",
+          "Run it slowly and stay with the patient for the first 15 minutes.",
+          "Check vital signs before, 15 minutes after starting, and then as policy says until the end."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Never add drugs to blood, and never give it with dextrose, which causes haemolysis. Do not warm blood in hot water or a microwave."
+        },
+        {
+         "type": "h",
+         "text": "If a reaction happens"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Stop the transfusion immediately.",
+          "Keep the vein open with normal saline through new tubing.",
+          "Inform the doctor and monitor the vital signs.",
+          "Return the blood bag and set to the blood bank, and send blood and urine samples as ordered.",
+          "Document."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Reaction: stop the blood at once, keep the vein open with normal saline through new tubing."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-care",
+   "title": "Basic care procedures",
+   "topics": [
+    {
+     "title": "Breathing & oxygen",
+     "notes": [
+      {
+       "id": "fn-oxygen",
+       "title": "Oxygen therapy devices and flow rates",
+       "path": [
+        "Basic care procedures",
+        "Breathing & oxygen"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient with COPD has an SpO2 of 86%, and the doctor orders oxygen. The device and flow rate must match the patient: too little oxygen harms, and in COPD too much can also harm."
+        },
+        {
+         "type": "h",
+         "text": "Devices and flow rates"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Nasal cannula: 1–6 L/min (about 24–44% oxygen).",
+          "Simple face mask: 5–10 L/min (about 40–60%). Never use it below 5 L/min, because the patient rebreathes CO2.",
+          "Non-rebreather mask (with a reservoir bag): 10–15 L/min, the highest (about 60–90%). Keep the bag inflated.",
+          "Venturi mask: gives an exact percentage (24–60%). It is the best device for COPD."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Targets"
+        },
+        {
+         "type": "p",
+         "text": "For most patients the target SpO2 is 94–98%. For COPD with CO2 retention it is 88–92%."
+        },
+        {
+         "type": "p",
+         "text": "In COPD, too much oxygen can reduce the drive to breathe, so give a controlled low flow and monitor. But never withhold oxygen from a hypoxic patient."
+        },
+        {
+         "type": "h",
+         "text": "Safety"
+        },
+        {
+         "type": "p",
+         "text": "Oxygen is a drug: give it as ordered, except in an emergency."
+        },
+        {
+         "type": "p",
+         "text": "No smoking, open flames or oily products near oxygen, because of the fire risk."
+        },
+        {
+         "type": "p",
+         "text": "Humidify the oxygen when the flow is high or therapy is long, and check the ears and nose for pressure sores."
+        },
+        {
+         "type": "key",
+         "text": "COPD: Venturi mask, target SpO2 88–92%. Never give a simple mask below 5 L/min."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Skin & positioning",
+     "notes": [
+      {
+       "id": "fn-pressure-ulcers",
+       "title": "Pressure ulcers: Braden scale, stages, prevention",
+       "path": [
+        "Basic care procedures",
+        "Skin & positioning"
+       ],
+       "links": [
+        "fn-positioning"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "An immobile elderly patient has a red area over the sacrum that does not fade when pressed. This is a stage 1 pressure ulcer."
+        },
+        {
+         "type": "h",
+         "text": "The Braden scale"
+        },
+        {
+         "type": "p",
+         "text": "The Braden scale has 6 items: sensory perception, moisture, activity, mobility, nutrition, and friction and shear. The score runs from 6 to 23."
+        },
+        {
+         "type": "p",
+         "text": "A lower score means a higher risk. A score of 18 or below means the patient is at risk."
+        },
+        {
+         "type": "p",
+         "text": "Common sites are the sacrum, heels, hips, elbows, the back of the head and the ears."
+        },
+        {
+         "type": "h",
+         "text": "Stages"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Stage 1: intact skin with redness that does not blanch when pressed.",
+          "Stage 2: partial-thickness skin loss; a shallow open sore or a blister.",
+          "Stage 3: full-thickness loss; fat may be visible, but no bone, tendon or muscle.",
+          "Stage 4: full-thickness loss with exposed bone, tendon or muscle.",
+          "Unstageable: the base is covered by slough or eschar."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Prevention"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Turn and reposition the patient at least every 2 hours, using a 30° side-lying position.",
+          "Keep the head of the bed at 30° or lower when possible, to reduce shear.",
+          "Lift the patient, do not drag (use a lift sheet). Keep the skin clean and dry, and give good protein and fluid intake.",
+          "Float the heels off the bed with a pillow under the calves."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Do not massage reddened bony areas, because it damages the tissue. Doughnut (ring) cushions are not recommended."
+        },
+        {
+         "type": "key",
+         "text": "Braden: the lower the score, the higher the risk (18 or below = at risk). Turn at least every 2 hours."
+        }
+       ]
+      },
+      {
+       "id": "fn-positioning",
+       "title": "Patient positions and when each is used",
+       "path": [
+        "Basic care procedures",
+        "Skin & positioning"
+       ],
+       "links": [
+        "fn-pressure-ulcers",
+        "fn-enema"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse must position one patient for an enema, another with severe breathlessness, and a woman for a vaginal examination. Each needs a different position."
+        },
+        {
+         "type": "h",
+         "text": "The positions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Fowler's (head raised 45–60°): breathing difficulty, eating, NG feeding. Semi-Fowler's is 30–45°. High Fowler's (60–90°) is for severe dyspnoea and heart failure.",
+          "Sims' (semi-prone on the left side, upper knee bent): enemas, rectal examination or medication, and unconscious patients (secretions drain from the mouth).",
+          "Trendelenburg (head lower than the feet): postural drainage of the lower lobes, and air embolism (together with the left side).",
+          "Lithotomy (on the back, hips and knees bent, feet in stirrups): vaginal examination, delivery and perineal procedures.",
+          "Dorsal recumbent (on the back, knees bent, feet flat): female catheterisation, perineal care and abdominal examination.",
+          "Prone (on the abdomen): improves oxygenation in severe lung injury, and rests the hips in extension.",
+          "Orthopnoeic (sitting and leaning forward on a table): severe breathing difficulty and COPD.",
+          "Supine (flat on the back): physical examination and spinal injury."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Avoid the prone position in spinal injury and late pregnancy. Trendelenburg is not used in head injury, because it raises intracranial pressure."
+        },
+        {
+         "type": "key",
+         "text": "Enema: Sims' (left side). Vaginal exam: lithotomy. Severe dyspnoea: high Fowler's or orthopnoeic."
+        }
+       ]
+      },
+      {
+       "id": "fn-body-mechanics",
+       "title": "Body mechanics and safe transfer",
+       "path": [
+        "Basic care procedures",
+        "Skin & positioning"
+       ],
+       "links": [
+        "fn-vital-technique"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse needs to move a heavy patient with left-sided weakness from the bed to a chair. Good body mechanics protect the nurse's back, and a correct transfer protects the patient."
+        },
+        {
+         "type": "h",
+         "text": "Body mechanics"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Use a wide base of support (feet apart), bend the knees and hips, and keep the back straight.",
+          "Hold the load close to your body and lift with the leg muscles, not the back.",
+          "Turn with your feet (pivot); do not twist the spine.",
+          "Push, pull or slide rather than lift. Use a lift sheet, and get help for heavy or dependent patients."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Moving from bed to chair"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Lock the wheels of the bed and chair, and put the bed at its lowest height.",
+          "Put the chair beside the bed, facing the foot of the bed, on the patient's strong side. Moving towards the strong side lets the patient bear weight on the stronger leg.",
+          "Let the patient dangle their legs first, and watch for dizziness (orthostatic hypotension).",
+          "Use a gait (transfer) belt when one is available."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "When walking a weak patient, stand on the weak side, slightly behind."
+        },
+        {
+         "type": "p",
+         "text": "If the patient starts to fall, widen your stance, support them at the waist and guide them gently down to the floor. Do not try to hold them up."
+        },
+        {
+         "type": "key",
+         "text": "Chair on the patient's strong side; walk on the weak side."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Elimination",
+     "notes": [
+      {
+       "id": "fn-catheterization",
+       "title": "Urinary catheterization and residual urine",
+       "path": [
+        "Basic care procedures",
+        "Elimination"
+       ],
+       "links": [
+        "fn-specimens"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient has not passed urine for 8 hours after surgery and has a distended bladder, so a catheter is ordered."
+        },
+        {
+         "type": "h",
+         "text": "Inserting a catheter"
+        },
+        {
+         "type": "p",
+         "text": "Urinary catheterisation is a sterile procedure: sterile gloves, a sterile catheter and a closed drainage system."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Female: dorsal recumbent position. Clean the labia from front to back. Insert about 5–7.5 cm until urine flows, then 2.5–5 cm more.",
+          "Male: supine. Hold the penis at 90° to the body. Insert about 17–22.5 cm until urine flows, then advance a little more."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Inflate the balloon only after urine flows: inflating it in the urethra causes injury."
+        },
+        {
+         "type": "p",
+         "text": "If the catheter enters the vagina by mistake, leave it there as a landmark and insert a new sterile catheter."
+        },
+        {
+         "type": "h",
+         "text": "Catheter care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Keep the drainage bag below the bladder and off the floor, and keep the tubing free of kinks.",
+          "Take urine samples from the sampling port with a sterile syringe, never from the bag.",
+          "Clean around the catheter with soap and water daily, and encourage fluids if allowed."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Numbers"
+        },
+        {
+         "type": "p",
+         "text": "Post-void residual: catheterise (or use a bladder scan) right after the patient voids. More than about 100 mL suggests the bladder is not emptying fully."
+        },
+        {
+         "type": "p",
+         "text": "Adult urine output should be at least 30 mL an hour (0.5 mL/kg/h)."
+        },
+        {
+         "type": "key",
+         "text": "Inflate the balloon only after urine flows. Urine output at least 30 mL an hour."
+        }
+       ]
+      },
+      {
+       "id": "fn-enema",
+       "title": "Enema administration",
+       "path": [
+        "Basic care procedures",
+        "Elimination"
+       ],
+       "links": [
+        "fn-positioning"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "An adult is ordered a cleansing enema before a bowel procedure. During the flow, he complains of cramping."
+        },
+        {
+         "type": "h",
+         "text": "Giving an enema"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Explain, give privacy, and place the patient in the left Sims' position with the right knee bent.",
+          "Warm the solution to about body temperature (warm, not hot), and check it on your wrist.",
+          "Lubricate the tip and insert it gently towards the umbilicus: about 7.5–10 cm in an adult, 5–7.5 cm in a child, and 2.5–3.75 cm in an infant.",
+          "Hang the container about 30–45 cm above the anus, and let the solution flow slowly.",
+          "Ask the patient to hold the solution as long as possible, and keep a bedpan or toilet close."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "If cramping happens, lower the container or clamp the tube briefly, ask the patient to take slow deep breaths, then continue."
+        },
+        {
+         "type": "p",
+         "text": "Do not give an enema to a patient with undiagnosed abdominal pain (it could be appendicitis or obstruction). Never force the tube against resistance."
+        },
+        {
+         "type": "key",
+         "text": "Enema: left Sims' position; cramping means lower the container and breathe slowly."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Nutrition",
+     "notes": [
+      {
+       "id": "fn-ng-tube",
+       "title": "NG tube insertion, placement check and feeding",
+       "path": [
+        "Basic care procedures",
+        "Nutrition"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse is inserting an NG tube in an alert stroke patient. The patient starts coughing and turns cyanosed: the tube has gone into the airway and must be pulled out at once."
+        },
+        {
+         "type": "h",
+         "text": "Inserting the tube"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Position the patient in high Fowler's.",
+          "Measure from the tip of the nose to the earlobe to the xiphoid process (NEX), and mark the tube.",
+          "Lubricate with water-soluble gel, and insert along the floor of the nose.",
+          "Once the tube is past the throat, the patient bends the head forward (chin to chest) and swallows sips of water as the tube advances."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Coughing, choking, cyanosis or being unable to speak mean the tube is in the airway. Withdraw it immediately."
+        },
+        {
+         "type": "h",
+         "text": "Checking placement"
+        },
+        {
+         "type": "p",
+         "text": "An X-ray is the most accurate check, and is always used for the first placement when available."
+        },
+        {
+         "type": "p",
+         "text": "At the bedside, aspirate and test the pH: a gastric pH of 5 or below suggests the tube is in the stomach."
+        },
+        {
+         "type": "p",
+         "text": "Hearing air (the \"whoosh\" test) alone is not reliable."
+        },
+        {
+         "type": "p",
+         "text": "Check placement before every feed and every drug."
+        },
+        {
+         "type": "h",
+         "text": "Feeding"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Keep the head of the bed at least 30–45° during feeding and for 30–60 minutes afterwards.",
+          "Flush with water before and after each feed and drug. Give feeds by gravity; never force them.",
+          "Check the residual volume as policy says, and give drugs one at a time with flushes in between."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Check NG placement by aspirate pH (5 or below) before every feed; the whoosh test alone is not reliable."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Wound care",
+     "notes": [
+      {
+       "id": "fn-wound-care",
+       "title": "Wound healing and dressing",
+       "path": [
+        "Basic care procedures",
+        "Wound care"
+       ],
+       "links": [
+        "fn-hot-cold"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "On day 5 after abdominal surgery, a patient coughs and says, \"Something gave way.\" Intestines are visible in the wound. This is dehiscence with evisceration, an emergency."
+        },
+        {
+         "type": "h",
+         "text": "How wounds heal"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Primary intention: the wound edges are closed, as in a surgical incision. It heals fast with a small scar.",
+          "Secondary intention: the wound is left open and fills with granulation tissue, as in a pressure ulcer or a large burn. It heals slowly with a bigger scar and a higher risk of infection.",
+          "Tertiary (delayed primary) intention: a contaminated wound is left open, then closed later."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The phases of healing are haemostasis and inflammation, proliferation (granulation), and maturation (remodelling)."
+        },
+        {
+         "type": "h",
+         "text": "Dressing a wound"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Clean from clean to dirty: from the incision outwards, and from top to bottom.",
+          "One swab, one stroke: discard the swab after each stroke.",
+          "Usually clean with normal saline, and use sterile technique for open and surgical wounds."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Signs of infection are redness, heat, swelling, pain, pus and fever. They usually appear 2–7 days after surgery."
+        },
+        {
+         "type": "h",
+         "text": "Dehiscence and evisceration"
+        },
+        {
+         "type": "p",
+         "text": "Stay with the patient and call for help. Cover the wound with a sterile dressing soaked in saline, place the patient in low Fowler's with the knees bent, and do not push the organs back."
+        },
+        {
+         "type": "p",
+         "text": "To prevent dehiscence, teach the patient to splint the incision with a pillow when coughing."
+        },
+        {
+         "type": "key",
+         "text": "Evisceration: cover with sterile saline-soaked dressing, knees bent, never push organs back."
+        }
+       ]
+      },
+      {
+       "id": "fn-hot-cold",
+       "title": "Hot and cold applications",
+       "path": [
+        "Basic care procedures",
+        "Wound care"
+       ],
+       "links": [
+        "fn-wound-care"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient twisted his ankle 2 hours ago, and it is swollen and painful. In the first day after an injury, cold helps and heat harms."
+        },
+        {
+         "type": "h",
+         "text": "Cold and heat"
+        },
+        {
+         "type": "p",
+         "text": "Cold causes vasoconstriction. It reduces swelling, bleeding and pain, and is used in the first 24–48 hours after an injury."
+        },
+        {
+         "type": "p",
+         "text": "Heat causes vasodilation. It increases blood flow, relaxes muscles and reduces stiffness. It is used after the acute stage, for muscle spasm and joint stiffness."
+        },
+        {
+         "type": "p",
+         "text": "Apply either for about 20 minutes, then remove it. Longer use reverses the effect (the rebound effect)."
+        },
+        {
+         "type": "p",
+         "text": "Always put a cloth between the skin and the hot or cold source, and check the skin often."
+        },
+        {
+         "type": "h",
+         "text": "When not to use them"
+        },
+        {
+         "type": "p",
+         "text": "Heat is contraindicated in the first 24 hours after injury, with active bleeding, with acute inflammation (for example suspected appendicitis), and where sensation is reduced."
+        },
+        {
+         "type": "p",
+         "text": "Use cold with caution in poor circulation, in a patient who is shivering, and in the very young and the elderly."
+        },
+        {
+         "type": "p",
+         "text": "Take extra care with patients who cannot feel or report temperature, such as people with diabetic neuropathy, unconscious patients and infants."
+        },
+        {
+         "type": "key",
+         "text": "Fresh injury: cold, not heat. Apply for about 20 minutes."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Specimens",
+     "notes": [
+      {
+       "id": "fn-specimens",
+       "title": "Specimen collection: urine, 24-hour urine, sputum",
+       "path": [
+        "Basic care procedures",
+        "Specimens"
+       ],
+       "links": [
+        "fn-catheterization"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient is ordered a 24-hour urine collection starting at 08:00. A specimen collected the wrong way gives wrong results, so each type has its own method."
+        },
+        {
+         "type": "h",
+         "text": "Urine specimens"
+        },
+        {
+         "type": "p",
+         "text": "Midstream (clean-catch) urine: clean the meatus, pass the first part of the urine into the toilet, collect the middle part in a sterile container, and pass the rest into the toilet."
+        },
+        {
+         "type": "p",
+         "text": "24-hour urine:"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "At 08:00 the patient voids, and that urine is discarded. Record the time.",
+          "Collect all the urine for the next 24 hours.",
+          "At 08:00 the next day, ask the patient to void, and add that urine to the collection."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Keep the 24-hour container on ice or refrigerated as instructed, and label it. If any urine is lost or thrown away, restart the collection."
+        },
+        {
+         "type": "p",
+         "text": "Catheter urine is taken from the sampling port with a sterile syringe, never from the bag."
+        },
+        {
+         "type": "h",
+         "text": "Sputum"
+        },
+        {
+         "type": "p",
+         "text": "Collect sputum early in the morning, before eating. The patient rinses the mouth with water only (not mouthwash or toothpaste), takes a deep breath, and coughs deeply into a sterile container. Saliva is not sputum."
+        },
+        {
+         "type": "p",
+         "text": "Label specimens at the bedside and send them to the lab promptly."
+        },
+        {
+         "type": "key",
+         "text": "24-hour urine: discard the first void, keep the last one."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-end",
+   "title": "Fluids, electrolytes & end-of-life care",
+   "topics": [
+    {
+     "title": "Fluid & electrolytes",
+     "notes": [
+      {
+       "id": "fn-electrolytes",
+       "title": "Potassium and sodium imbalances",
+       "path": [
+        "Fluids, electrolytes & end-of-life care",
+        "Fluid & electrolytes"
+       ],
+       "links": [
+        "fn-iv-fluids",
+        "fn-med-rights"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient on furosemide has muscle weakness, leg cramps and a potassium of 2.9 mmol/L. The diuretic has washed out potassium."
+        },
+        {
+         "type": "p",
+         "text": "Normal potassium is 3.5–5.0 mmol/L. Normal sodium is 135–145 mmol/L."
+        },
+        {
+         "type": "h",
+         "text": "Potassium"
+        },
+        {
+         "type": "p",
+         "text": "Hypokalaemia (potassium below 3.5): muscle weakness, cramps, constipation, an irregular pulse, and flat T waves or U waves on the ECG. Causes include diuretics, vomiting, diarrhoea and NG suction."
+        },
+        {
+         "type": "p",
+         "text": "Hyperkalaemia (potassium above 5.0): muscle weakness, tingling, dangerous arrhythmias and tall peaked T waves. Causes include kidney failure, potassium-sparing diuretics and too much potassium replacement."
+        },
+        {
+         "type": "h",
+         "text": "Sodium"
+        },
+        {
+         "type": "p",
+         "text": "Hyponatraemia (sodium below 135): headache, nausea, confusion and seizures. Causes include water excess, vomiting, diuretics and SIADH."
+        },
+        {
+         "type": "p",
+         "text": "Hypernatraemia (sodium above 145): thirst, dry sticky mucous membranes, restlessness and confusion."
+        },
+        {
+         "type": "h",
+         "text": "Giving potassium safely"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Never give IV potassium as a push or bolus: IV push potassium can cause cardiac arrest. It is always diluted and given slowly by infusion as ordered.",
+          "Check the urine output before giving potassium, because the kidneys must be able to excrete it.",
+          "Low potassium increases digoxin toxicity, so report it before giving digoxin."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Never give potassium by IV push. Check urine output first."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "End of life",
+     "notes": [
+      {
+       "id": "fn-dying-last-offices",
+       "title": "Care of the dying patient and last offices",
+       "path": [
+        "Fluids, electrolytes & end-of-life care",
+        "End of life"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A dying patient has cool, mottled legs, noisy breathing and periods with no breathing. The family asks whether he can still hear them. Hearing is thought to be the last sense lost, so the nurse encourages them to keep talking to him."
+        },
+        {
+         "type": "h",
+         "text": "Signs that death is near"
+        },
+        {
+         "type": "list",
+         "items": [
+          "cool, mottled hands and feet",
+          "Cheyne-Stokes breathing (cycles of deep breathing and apnoea)",
+          "noisy breathing (the \"death rattle\")",
+          "falling blood pressure and urine output",
+          "reduced consciousness"
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Comfort care"
+        },
+        {
+         "type": "p",
+         "text": "Give mouth care, turn and position the patient, keep him clean and dry, manage pain, and lie him on his side to drain secretions."
+        },
+        {
+         "type": "p",
+         "text": "Support the family's presence, privacy, and spiritual and cultural wishes."
+        },
+        {
+         "type": "h",
+         "text": "Last offices"
+        },
+        {
+         "type": "p",
+         "text": "After death has been confirmed by the authorised person:"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Wear gloves and close the eyes.",
+          "Place the body supine with the head on a pillow, and straighten the limbs. The pillow prevents blood pooling in the face and discolouring it.",
+          "Insert dentures as policy says.",
+          "Remove tubes, unless there will be an autopsy or it is a legal case.",
+          "Clean and dress the body, and label it (ID tags) as policy says."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Do this soon, because rigor mortis begins in about 2–4 hours."
+        },
+        {
+         "type": "h",
+         "text": "Changes after death"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Algor mortis: the body cools.",
+          "Livor mortis: purple discolouration of the skin in the lowest parts of the body.",
+          "Rigor mortis: the body stiffens."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Hearing is thought to be the last sense lost. Rigor mortis begins in about 2–4 hours."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": []
+}
