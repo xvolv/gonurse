@@ -166,7 +166,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   }
 
   /// Sends the selected lines (in note order) to the AI with [mode].
-  void _send(Note note, AskMode mode) {
+  void _send(Note note, AiTarget target, AskMode mode) {
     final lines = [
       for (final b in note.readable)
         if (_selected.contains(b.n)) b,
@@ -182,6 +182,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       note: note,
       lines: lines,
       mode: mode,
+      target: target,
     );
   }
 
@@ -195,7 +196,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     final current = notes[_index.clamp(0, notes.length - 1)];
     final topic = course.topicByNoteId[current.id]!;
     final position =
-        '${topic.notes.indexOf(current) + 1} / ${topic.notes.length}';
+        '[ ${topic.notes.indexOf(current) + 1} | ${topic.notes.length} ]';
 
     return Scaffold(
       appBar: AppBar(
@@ -207,11 +208,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
               icon: const Icon(Icons.close),
               onPressed: () => setState(_selected.clear),
             ),
-          AskAiButton(
-            count: _selected.length,
-            label: ref.watch(aiTargetProvider).label,
-            onSend: (mode) => _send(current, mode),
-          ),
           Padding(
             padding: const EdgeInsets.only(right: 20, left: 4),
             child: Center(
@@ -285,6 +281,11 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
             if (target >= 0) _pages.jumpToPage(target);
           },
           selectedLines: i == _index ? _selected : const {},
+          selectionActions: i == _index && _selected.isNotEmpty && _pen == null
+              ? AskAiChoices(
+                  onSend: (target, mode) => _send(notes[i], target, mode),
+                )
+              : null,
           onToggleLine: _toggle,
           highlightedLines: _highlight?.noteId == notes[i].id
               ? _highlight!.lines

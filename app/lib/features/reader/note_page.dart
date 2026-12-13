@@ -27,6 +27,7 @@ class NotePage extends ConsumerStatefulWidget {
     this.marks = const [],
     this.onMarks,
     this.pen,
+    this.selectionActions,
   });
 
   final Course course;
@@ -49,6 +50,10 @@ class NotePage extends ConsumerStatefulWidget {
 
   /// Set while she is marking: the page then stops scrolling by one finger.
   final MarkPen? pen;
+
+  /// Shown at the right, just under the last selected line (the AI
+  /// logos).
+  final Widget? selectionActions;
 
   @override
   ConsumerState<NotePage> createState() => _NotePageState();
@@ -73,6 +78,9 @@ class _NotePageState extends ConsumerState<NotePage> {
     final course = widget.course;
     final related = [for (final id in note.links) ?course.notesById[id]];
     final next = widget.nextNote;
+    final lastSelected = note.blocks
+        .where((b) => widget.selectedLines.contains(b.n))
+        .lastOrNull;
 
     return NotificationListener<ScrollEndNotification>(
       onNotification: (_) {
@@ -115,7 +123,7 @@ class _NotePageState extends ConsumerState<NotePage> {
                         ),
                       ),
                       const SizedBox(height: 8),
-                      for (final block in note.blocks)
+                      for (final block in note.blocks) ...[
                         _BlockView(
                           block: block,
                           body: body,
@@ -129,6 +137,16 @@ class _NotePageState extends ConsumerState<NotePage> {
                           sourceKeys: course.sources.keys,
                           onRefs: (refs) => openRefs(context, course, refs),
                         ),
+                        if (block == lastSelected &&
+                            widget.selectionActions != null)
+                          Padding(
+                            padding: const EdgeInsets.only(top: 6, bottom: 6),
+                            child: Align(
+                              alignment: Alignment.centerRight,
+                              child: widget.selectionActions,
+                            ),
+                          ),
+                      ],
                       if (related.isNotEmpty) ...[
                         const _Label('Related notes'),
                         for (final r in related)

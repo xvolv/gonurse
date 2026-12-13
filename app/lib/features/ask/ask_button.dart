@@ -1,27 +1,48 @@
 import 'package:flutter/material.dart';
 
+import 'ai_target.dart';
 import 'prompt_templates.dart';
 
-/// App-bar button that sends the selected lines to the AI.
-///
-/// Greyed out until a line is selected; then shows how many. Tap sends with
-/// "Explain in Amharic"; long-press picks another mode for this send only.
-class AskAiButton extends StatelessWidget {
-  const AskAiButton({
-    super.key = const ValueKey('ask-ai'),
-    required this.count,
-    required this.label,
-    required this.onSend,
-  });
+/// The ChatGPT and DeepSeek logos, shown at the right just under the lines
+/// she selected. Tap one to send the lines there with "Explain in
+/// Amharic"; long-press one to pick another prompt (Quiz me, …).
+class AskAiChoices extends StatelessWidget {
+  const AskAiChoices({super.key, required this.onSend});
 
-  /// Number of selected lines.
-  final int count;
+  final void Function(AiTarget target, AskMode mode) onSend;
 
-  /// Name of the AI it opens (ChatGPT or DeepSeek), for screen readers.
-  final String label;
-  final ValueChanged<AskMode> onSend;
+  @override
+  Widget build(BuildContext context) => Row(
+    key: const ValueKey('ask-ai'),
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      for (final t in AiTarget.values) ...[
+        if (t != AiTarget.values.first) const SizedBox(width: 8),
+        _AiSquare(target: t, onSend: onSend),
+      ],
+    ],
+  );
+}
 
-  bool get _enabled => count > 0;
+/// The logo file of each AI (transparent background).
+String aiIcon(AiTarget t) => switch (t) {
+  AiTarget.chatGpt => 'assets/ai/chatgpt.png',
+  AiTarget.deepSeek => 'assets/ai/deepseek.png',
+};
+
+/// The ChatGPT logo is one colour: dark on light, light on dark.
+Widget aiLogo(BuildContext context, AiTarget t, double size) => Image.asset(
+  aiIcon(t),
+  width: size,
+  height: size,
+  color: t == AiTarget.chatGpt ? Theme.of(context).colorScheme.onSurface : null,
+);
+
+class _AiSquare extends StatelessWidget {
+  const _AiSquare({required this.target, required this.onSend});
+
+  final AiTarget target;
+  final void Function(AiTarget target, AskMode mode) onSend;
 
   Future<void> _chooseMode(BuildContext context) async {
     final box = context.findRenderObject()! as RenderBox;
@@ -43,55 +64,33 @@ class AskAiButton extends StatelessWidget {
           ),
       ],
     );
-    if (mode != null) onSend(mode);
+    if (mode != null) onSend(target, mode);
   }
 
   @override
   Widget build(BuildContext context) {
-    // Drawn in the app bar's colour (white on the red bar).
-    final barColor = IconTheme.of(context).color ?? Colors.white;
     final colors = Theme.of(context).colorScheme;
     return Semantics(
       button: true,
-      enabled: _enabled,
-      label: 'Ask $label about $count selected lines',
-      child: InkResponse(
-        radius: 24,
-        highlightShape: BoxShape.rectangle,
-        onTap: _enabled ? () => onSend(AskMode.explain) : null,
-        onLongPress: _enabled ? () => _chooseMode(context) : null,
-        child: SizedBox.square(
-          dimension: 48,
-          child: Stack(
-            alignment: Alignment.center,
-            children: [
-              Icon(
-                Icons.auto_awesome,
-                color: _enabled ? barColor : barColor.withAlpha(97),
-              ),
-              if (_enabled)
-                Positioned(
-                  top: 6,
-                  right: 4,
-                  // A square count, in brown, so it shows on the red bar.
-                  child: Container(
-                    constraints: const BoxConstraints(minWidth: 18),
-                    height: 18,
-                    padding: const EdgeInsets.symmetric(horizontal: 4),
-                    color: colors.secondary,
-                    alignment: Alignment.center,
-                    child: Text(
-                      '$count',
-                      key: const ValueKey('ask-count'),
-                      style: TextStyle(
-                        fontSize: 11,
-                        fontWeight: FontWeight.w700,
-                        color: colors.onSecondary,
-                      ),
-                    ),
-                  ),
-                ),
-            ],
+      label: 'Ask ${target.label} about the selected lines',
+      excludeSemantics: true,
+      child: Tooltip(
+        message: target.label,
+        child: Material(
+          color: Theme.of(context).cardTheme.color ?? colors.surface,
+          elevation: 3,
+          shadowColor: Colors.black.withValues(alpha: 0.3),
+          shape: RoundedRectangleBorder(
+            side: BorderSide(color: colors.outlineVariant),
+          ),
+          child: InkWell(
+            key: ValueKey('ask-${target.name}'),
+            onTap: () => onSend(target, AskMode.explain),
+            onLongPress: () => _chooseMode(context),
+            child: SizedBox.square(
+              dimension: 44,
+              child: Center(child: aiLogo(context, target, 26)),
+            ),
           ),
         ),
       ),

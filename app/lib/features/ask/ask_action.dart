@@ -65,6 +65,9 @@ Future<void> askAboutLines({
   required Note note,
   required Iterable<Block> lines,
   required AskMode mode,
+
+  /// Which AI to open; the one chosen in Settings when not given.
+  AiTarget? target,
 }) async {
   final prompt = buildPrompt(
     ref.read(promptTemplatesProvider)[mode]!,
@@ -72,9 +75,9 @@ Future<void> askAboutLines({
     note,
     lines,
   );
-  final target = ref.read(aiTargetProvider);
-  final uri = target.uriFor(prompt);
-  final prefilled = target.prefills(prompt);
+  final AiTarget ai = target ?? ref.read(aiTargetProvider);
+  final uri = ai.uriFor(prompt);
+  final prefilled = ai.prefills(prompt);
   final copy = Clipboard.setData(ClipboardData(text: prompt));
   AskPending(note.id, {
     for (final l in lines) l.n,
@@ -96,7 +99,7 @@ Future<void> askAboutLines({
     ..showSnackBar(
       SnackBar(
         content: Text(
-          prefilled ? target.openedToast! : target.copiedToast,
+          prefilled ? ai.openedToast! : ai.copiedToast,
           style: const TextStyle(fontSize: 16),
         ),
         duration: const Duration(seconds: 6),
