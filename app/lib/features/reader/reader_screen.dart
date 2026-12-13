@@ -12,6 +12,7 @@ import '../ask/ask_button.dart';
 import '../ask/prompt_templates.dart';
 import '../settings/settings_button.dart';
 import 'note_page.dart';
+import '../../widgets/brand.dart';
 
 /// Where she was reading, saved so the app reopens there.
 class LastPosition {
@@ -178,6 +179,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
               ),
             ),
           ),
+          const HomeButton(),
         ],
       ),
       body: PageView.builder(

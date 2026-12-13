@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../ask/prompt_templates.dart';
+import '../../widgets/brand.dart';
 
 /// Edit one Ask AI prompt template, or reset it to the default.
 class TemplateEditorScreen extends ConsumerStatefulWidget {
@@ -47,6 +48,7 @@ class _TemplateEditorScreenState extends ConsumerState<TemplateEditorScreen> {
         actions: [
           TextButton(onPressed: _reset, child: const Text('Reset to default')),
           const SizedBox(width: 8),
+          const HomeButton(),
         ],
       ),
       body: Center(

@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-
-import '../../widgets/brand.dart';
 import '../reader/reader_screen.dart';
 import 'question.dart';
+import '../../widgets/brand.dart';
 
 const _right = Color(0xFF2E7D32);
 
@@ -74,6 +73,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 ),
               ),
             ),
+          const HomeButton(),
         ],
         bottom: PreferredSize(
           preferredSize: const Size.fromHeight(4),

@@ -25,6 +25,7 @@ class CourseListScreen extends ConsumerWidget {
       appBar: AppBar(
         title: Text(read ? 'Study Notes' : 'Exam Practice'),
         backgroundColor: read ? null : colors.secondary,
+        actions: const [HomeButton()],
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),

@@ -221,3 +221,17 @@ class ListRow extends StatelessWidget {
     );
   }
 }
+
+/// Top-bar button back to the start page from anywhere: one tap instead
+/// of pressing back many times.
+class HomeButton extends StatelessWidget {
+  const HomeButton({super.key});
+
+  @override
+  Widget build(BuildContext context) => IconButton(
+    key: const ValueKey('go-home'),
+    tooltip: 'Home',
+    icon: const Icon(Icons.home_outlined),
+    onPressed: () => Navigator.of(context).popUntil((r) => r.isFirst),
+  );
+}

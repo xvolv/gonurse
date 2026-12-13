@@ -7,6 +7,7 @@ import '../../data/settings.dart';
 import '../ask/ai_target.dart';
 import '../ask/prompt_templates.dart';
 import 'template_editor_screen.dart';
+import '../../widgets/brand.dart';
 
 class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
@@ -39,7 +40,10 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Settings')),
+      appBar: AppBar(
+        title: const Text('Settings'),
+        actions: const [HomeButton()],
+      ),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),

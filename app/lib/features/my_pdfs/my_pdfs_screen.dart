@@ -41,7 +41,10 @@ class MyPdfsScreen extends ConsumerWidget {
     final pdfs = ref.watch(myPdfsProvider);
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
     return Scaffold(
-      appBar: AppBar(title: const Text('My PDFs')),
+      appBar: AppBar(
+        title: const Text('My PDFs'),
+        actions: const [HomeButton()],
+      ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
@@ -282,6 +285,7 @@ class _MyPdfScreenState extends ConsumerState<MyPdfScreen> {
               ),
           ],
         ),
+        actions: const [HomeButton()],
       ),
       body: FutureBuilder<File>(
         future: _file,
