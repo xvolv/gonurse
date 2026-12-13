@@ -4,6 +4,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
+import '../../widgets/floating_top_bar.dart';
 import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
@@ -12,7 +13,7 @@ import '../settings/profile_button.dart';
 import '../shell/app_shell.dart';
 
 /// The start page, in the same light list style as the study notes:
-/// a red bar, then sections with a brown heading and white rows.
+/// a floating red bar, then sections with a brown heading and white rows.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -20,12 +21,13 @@ class HomeScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final courses = ref.watch(coursesProvider);
     return Scaffold(
-      appBar: AppBar(
-        titleSpacing: 16,
+      appBar: FloatingTopBar(
         title: Row(
           children: [
-            Image.asset('assets/logo.png', width: 32, height: 32),
-            const SizedBox(width: 12),
+            ClipOval(
+              child: Image.asset('assets/logo.png', width: 36, height: 36),
+            ),
+            const SizedBox(width: 10),
             const Text('GoNurse'),
           ],
         ),
