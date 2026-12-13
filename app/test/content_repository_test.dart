@@ -161,7 +161,7 @@ void main() {
       ).readAsString(),
       client: offline,
     );
-    expect(await r.courseIds(), ['pharmacology', 'medsurg', 'obgyn']);
+    expect((await r.courseIds()).take(3), ['pharmacology', 'medsurg', 'obgyn']);
     expect((await r.load('pharmacology'))!.noteCount, pharmacologyNotes);
     expect((await r.load('medsurg'))!.course, 'Medical-Surgical Nursing');
     expect((await r.load('obgyn'))!.course, 'Obstetrics & Gynecology Nursing');

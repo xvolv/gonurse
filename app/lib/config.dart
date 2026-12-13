@@ -23,6 +23,7 @@ const plannedCourses = {
   'pediatrics': 'Pediatrics',
   'community_health': 'Community Health',
   'cdc': 'CDC (Communicable Disease Control)',
+  'leadership': 'Leadership & Management',
 };
 
 /// Chat sites for Ask AI (see `features/ask/ai_target.dart`).

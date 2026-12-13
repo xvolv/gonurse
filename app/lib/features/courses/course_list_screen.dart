@@ -36,28 +36,36 @@ class CourseListScreen extends ConsumerWidget {
               children: [
                 SectionLabel('Courses'),
                 for (final c in courses)
-                  ListCard(
-                    key: ValueKey('course-${c.id}'),
-                    icon: read
-                        ? Icons.menu_book_rounded
-                        : Icons.fact_check_rounded,
-                    accent: read ? colors.primary : colors.secondary,
-                    title: c.course.course,
-                    subtitle: read
-                        ? '${count(c.course.units.length, 'unit')} · '
-                              '${count(c.course.noteCount, 'note')}'
-                        : count(
-                            ref.watch(questionsProvider(c.id)).length,
-                            'question',
-                          ),
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute(
-                        builder: (_) => read
-                            ? CourseScreen(courseId: c.id)
-                            : ExamSetupScreen(courseId: c.id),
+                  if (!read && ref.watch(questionsProvider(c.id)).isEmpty)
+                    ListCard(
+                      key: ValueKey('course-${c.id}'),
+                      icon: Icons.fact_check_rounded,
+                      title: c.course.course,
+                      subtitle: 'Questions coming soon',
+                    )
+                  else
+                    ListCard(
+                      key: ValueKey('course-${c.id}'),
+                      icon: read
+                          ? Icons.menu_book_rounded
+                          : Icons.fact_check_rounded,
+                      accent: read ? colors.primary : colors.secondary,
+                      title: c.course.course,
+                      subtitle: read
+                          ? '${count(c.course.units.length, 'unit')} · '
+                                '${count(c.course.noteCount, 'note')}'
+                          : count(
+                              ref.watch(questionsProvider(c.id)).length,
+                              'question',
+                            ),
+                      onTap: () => Navigator.of(context).push(
+                        MaterialPageRoute(
+                          builder: (_) => read
+                              ? CourseScreen(courseId: c.id)
+                              : ExamSetupScreen(courseId: c.id),
+                        ),
                       ),
                     ),
-                  ),
                 for (final MapEntry(key: id, value: name)
                     in plannedCourses.entries)
                   if (!courses.any((c) => c.id == id))

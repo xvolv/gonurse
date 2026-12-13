@@ -1,0 +1,1183 @@
+{
+ "course": "First Aid & Emergency Care",
+ "version": 1,
+ "updated": "2026-12-13",
+ "language": "en",
+ "sources": {},
+ "units": [
+  {
+   "id": "fa-basics",
+   "title": "Primary survey, CPR & choking",
+   "topics": [
+    {
+     "title": "First steps",
+     "notes": [
+      {
+       "id": "fa-primary-survey",
+       "title": "Primary survey: DRSABC",
+       "path": [
+        "Primary survey, CPR & choking",
+        "First steps"
+       ],
+       "links": [
+        "fa-adult-cpr",
+        "fa-transport"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Imagine a nurse who sees a man lying still beside a busy road after a motorbike crash. Before doing anything else, she works through the same fixed order every time, called DRSABC. The order matters: each step protects the casualty, or protects her, before the next one."
+        },
+        {
+         "type": "h",
+         "text": "The six steps"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "D = Danger: make the scene safe, first for yourself, then for bystanders, then for the casualty. Never become a second casualty.",
+          "R = Response: tap the shoulders and shout \"Are you OK?\"",
+          "S = Send for help: call emergency services and ask someone to bring an AED.",
+          "A = Airway: open the airway with a head tilt–chin lift. If a neck injury is suspected, use a jaw thrust instead.",
+          "B = Breathing: look, listen and feel for no more than 10 seconds. Health workers check the pulse at the same time.",
+          "C = Circulation/CPR: if the person is not breathing normally, start chest compressions."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Gasping, also called agonal breathing, is not normal breathing. A casualty who is only gasping needs CPR."
+        },
+        {
+         "type": "h",
+         "text": "What the nurse does"
+        },
+        {
+         "type": "p",
+         "text": "If the casualty is unresponsive but breathing normally, and no spinal injury is suspected, put them in the recovery position and keep checking their breathing."
+        },
+        {
+         "type": "p",
+         "text": "Wear gloves when they are available. Do not move the casualty unless the place is dangerous."
+        },
+        {
+         "type": "key",
+         "text": "The first step at any scene is checking for danger, not running to the victim."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "CPR",
+     "notes": [
+      {
+       "id": "fa-adult-cpr",
+       "title": "Adult CPR and AED",
+       "path": [
+        "Primary survey, CPR & choking",
+        "CPR"
+       ],
+       "links": [
+        "fa-primary-survey",
+        "fa-child-infant-cpr"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "When a man collapses in a waiting area, does not respond, is not breathing normally and has no pulse, his heart has stopped. Chest compressions push blood to the brain until the heart can be restarted. In adults the sequence is C-A-B: Compressions first, then Airway, then Breathing."
+        },
+        {
+         "type": "h",
+         "text": "Good chest compressions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Place your hands on the centre of the chest (the lower half of the sternum), with your arms straight.",
+          "Push at 100–120 compressions a minute.",
+          "Push at least 5 cm deep, but not more than 6 cm.",
+          "Let the chest recoil fully after each push; do not lean on it.",
+          "Give 30 compressions, then 2 breaths, whether there are 1 or 2 rescuers.",
+          "Give each breath over about 1 second, just enough to make the chest rise.",
+          "Keep pauses short: less than 10 seconds.",
+          "Change the person doing compressions about every 2 minutes, because tiredness lowers the quality."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Using an AED"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "When the AED arrives, switch it on and follow its voice prompts.",
+          "Place one pad below the right collarbone and the other on the left side, below the armpit.",
+          "Nobody touches the patient while the AED analyses the rhythm or gives a shock: call \"Stand clear!\"",
+          "After the shock, restart compressions immediately for 2 minutes. Do not check the pulse first."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Before putting the pads on, dry any water from the chest and remove medication patches."
+        },
+        {
+         "type": "p",
+         "text": "If there is a pulse but the person is not breathing, give rescue breaths, one every 6 seconds, and check the pulse every 2 minutes."
+        },
+        {
+         "type": "key",
+         "text": "After a shock, go straight back to compressions for 2 minutes. Do not stop to feel for a pulse."
+        }
+       ]
+      },
+      {
+       "id": "fa-child-infant-cpr",
+       "title": "Child and infant CPR",
+       "path": [
+        "Primary survey, CPR & choking",
+        "CPR"
+       ],
+       "links": [
+        "fa-adult-cpr",
+        "fa-choking"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "CPR for babies and children follows the same idea as for adults, with changes for their size. An infant is a baby under 1 year; a child is from 1 year to puberty."
+        },
+        {
+         "type": "p",
+         "text": "Children usually arrest because of a breathing problem that starves them of oxygen (hypoxia), not because of a heart problem. That is why rescue breaths matter more in children than in adults."
+        },
+        {
+         "type": "h",
+         "text": "How CPR differs"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Pulse check: the brachial artery in an infant; the carotid or femoral artery in a child.",
+          "Rate: 100–120 compressions a minute, the same for all ages.",
+          "Depth: at least one third of the chest depth, which is about 4 cm in an infant and about 5 cm in a child.",
+          "Ratio: 30:2 with one rescuer, but 15:2 when there are two rescuers (for both infants and children).",
+          "Infant compressions: just below the nipple line. Two thumbs encircling the chest is the preferred way.",
+          "Child compressions: with the heel of one or two hands.",
+          "Infant airway: keep the head in a neutral position, not over-extended, and cover both the mouth and the nose with your mouth."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "When to get help"
+        },
+        {
+         "type": "p",
+         "text": "If you are alone with no phone and nobody saw the collapse, give about 2 minutes of CPR first, then go for help. If the collapse was sudden and witnessed, get help and an AED first."
+        },
+        {
+         "type": "p",
+         "text": "In an infant or child with a pulse below 60 a minute and poor perfusion, start compressions."
+        },
+        {
+         "type": "p",
+         "text": "For an AED, use paediatric pads if you have them. If not, use adult pads; place them front and back if they would touch each other."
+        },
+        {
+         "type": "key",
+         "text": "Two rescuers on an infant or child: 15 compressions to 2 breaths, not 30:2."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Choking",
+     "notes": [
+      {
+       "id": "fa-choking",
+       "title": "Choking: adult and infant",
+       "path": [
+        "Primary survey, CPR & choking",
+        "Choking"
+       ],
+       "links": [
+        "fa-child-infant-cpr"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A woman eating meat suddenly grabs her throat, cannot speak or cough, and is turning blue. Something is blocking her airway. What you do depends on how badly the airway is blocked."
+        },
+        {
+         "type": "h",
+         "text": "Mild or severe?"
+        },
+        {
+         "type": "p",
+         "text": "With a mild obstruction the person can still cough, speak and breathe. Encourage them to keep coughing, do not hit their back, and stay with them."
+        },
+        {
+         "type": "p",
+         "text": "With a severe obstruction the person cannot speak, cough or breathe, and often clutches the throat. Act immediately."
+        },
+        {
+         "type": "h",
+         "text": "Adult or child with severe choking"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Give up to 5 back blows between the shoulder blades.",
+          "Then give up to 5 abdominal thrusts (the Heimlich manoeuvre): stand behind the person, put your fist just above the navel and well below the breastbone, and give quick thrusts inwards and upwards.",
+          "Repeat back blows and thrusts until the object comes out."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "If the person is pregnant or very obese, give chest thrusts instead of abdominal thrusts."
+        },
+        {
+         "type": "h",
+         "text": "Infant with severe choking"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Lay the baby face down along your forearm, with the head lower than the chest, and give 5 back blows.",
+          "Turn the baby face up and give 5 chest thrusts with two fingers or your thumbs on the lower sternum.",
+          "Repeat."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Never give abdominal thrusts to an infant: they can injure the liver."
+        },
+        {
+         "type": "h",
+         "text": "If the person becomes unresponsive"
+        },
+        {
+         "type": "p",
+         "text": "Lower them to the ground, call for help and start CPR. Look in the mouth before giving breaths, and remove an object only if you can see it."
+        },
+        {
+         "type": "key",
+         "text": "No blind finger sweeps: feeling around in the mouth can push the object deeper."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fa-trauma",
+   "title": "Bleeding, injuries & burns",
+   "topics": [
+    {
+     "title": "Bleeding & shock",
+     "notes": [
+      {
+       "id": "fa-bleeding-shock",
+       "title": "Bleeding control and shock",
+       "path": [
+        "Bleeding, injuries & burns",
+        "Bleeding & shock"
+       ],
+       "links": [
+        "fa-transport"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A worker has a deep cut on his forearm with blood spurting out. He is pale and sweaty, and his pulse is fast and weak. He needs two things at once: the bleeding stopped, and treatment for shock."
+        },
+        {
+         "type": "h",
+         "text": "Stopping the bleeding"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Wear gloves if possible and press firmly and directly on the wound with a clean pad.",
+          "If blood soaks through, add more pads on top. Do not remove the first pad.",
+          "If bleeding from a limb is life-threatening and pressure does not stop it, apply a tourniquet 5–7 cm above the wound (not over a joint). Tighten it until the bleeding stops, write down the time, and do not loosen it.",
+          "Call for help."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "If an object is stuck in the wound, do not pull it out. Pad around it and bandage over the padding."
+        },
+        {
+         "type": "h",
+         "text": "Recognising shock"
+        },
+        {
+         "type": "p",
+         "text": "Shock means the body's organs are not getting enough blood. Its signs are:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "pale, cold, clammy skin",
+          "a fast, weak pulse",
+          "fast breathing",
+          "anxiety or confusion",
+          "thirst"
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Low blood pressure is a late sign. Do not wait for it before acting."
+        },
+        {
+         "type": "h",
+         "text": "Caring for shock"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Lay the casualty flat, and raise the legs if there is no leg, hip or spinal injury.",
+          "Keep them warm with a blanket and loosen tight clothing.",
+          "Give nothing by mouth: they may need surgery, and they may vomit.",
+          "Watch the breathing and pulse, and be ready to start CPR."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "A tourniquet goes 5–7 cm above the wound, not on a joint. Note the time and never loosen it."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Bones & joints",
+     "notes": [
+      {
+       "id": "fa-fractures-spine",
+       "title": "Fractures, spinal injury, dislocations and sprains",
+       "path": [
+        "Bleeding, injuries & burns",
+        "Bones & joints"
+       ],
+       "links": [
+        "fa-transport",
+        "fa-head-injury-gcs"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A man has fallen from a roof. He complains of neck pain and tingling in both hands. These signs point to a possible spinal injury, and the wrong movement could make it worse."
+        },
+        {
+         "type": "h",
+         "text": "Spinal injury"
+        },
+        {
+         "type": "p",
+         "text": "Suspect a spinal injury after a fall from height, a diving accident or a road crash, or when there is neck or back pain, numbness or weakness."
+        },
+        {
+         "type": "p",
+         "text": "Keep the head and neck still and in line with the body (manual in-line stabilisation). Do not move the casualty unless they are in danger. To open the airway, use a jaw thrust, not a head tilt."
+        },
+        {
+         "type": "p",
+         "text": "If the casualty must be turned, use a log roll: at least 3–4 people move the body as one unit, and the person at the head gives the commands."
+        },
+        {
+         "type": "h",
+         "text": "Fractures"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Immobilise the limb in the position you found it, with a splint that covers the joint above and the joint below the fracture.",
+          "Check circulation, sensation and movement below the injury before and after splinting.",
+          "In an open fracture, cover the wound with a sterile dressing and control bleeding by pressing around the bone, not on it. Never push the bone back in."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "A splint that is too tight makes the fingers or toes pale, cold and numb. If that happens, loosen it."
+        },
+        {
+         "type": "h",
+         "text": "Dislocations, sprains and strains"
+        },
+        {
+         "type": "p",
+         "text": "Do not try to put a dislocated joint back. Support and splint it as you found it."
+        },
+        {
+         "type": "p",
+         "text": "For a sprain or strain, use RICE:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Rest",
+          "Ice, wrapped in cloth, for about 20 minutes",
+          "Compression with a bandage",
+          "Elevation"
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Suspected spinal injury: keep the head and neck in line, open the airway with a jaw thrust, and move the body only by log roll."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Head injury",
+     "notes": [
+      {
+       "id": "fa-head-injury-gcs",
+       "title": "Head injury and Glasgow Coma Scale",
+       "path": [
+        "Bleeding, injuries & burns",
+        "Head injury"
+       ],
+       "links": [
+        "fa-fractures-spine"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "After an assault, a man opens his eyes only to pain, makes sounds that cannot be understood, and pulls away from pain. The Glasgow Coma Scale (GCS) turns these observations into a score that shows how badly his brain is affected."
+        },
+        {
+         "type": "h",
+         "text": "Scoring the GCS"
+        },
+        {
+         "type": "p",
+         "text": "The GCS adds three scores: Eye (1–4) + Verbal (1–5) + Motor (1–6). The total runs from 3 to 15."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Eye: 4 opens spontaneously; 3 to voice; 2 to pain; 1 none.",
+          "Verbal: 5 oriented; 4 confused; 3 inappropriate words; 2 incomprehensible sounds; 1 none.",
+          "Motor: 6 obeys commands; 5 localises pain; 4 withdraws from pain; 3 abnormal flexion; 2 extension; 1 none."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "A total of 13–15 is a mild head injury, 9–12 moderate, and 8 or less severe. At 8 or less the airway is at risk."
+        },
+        {
+         "type": "p",
+         "text": "The man in the example scores E2 + V2 + M4 = 8: a severe head injury."
+        },
+        {
+         "type": "h",
+         "text": "Danger signs"
+        },
+        {
+         "type": "list",
+         "items": [
+          "a falling GCS",
+          "a worsening headache",
+          "repeated vomiting",
+          "unequal pupils",
+          "a seizure",
+          "weakness of one side of the body",
+          "clear fluid or blood from the nose or ears"
+         ]
+        },
+        {
+         "type": "h",
+         "text": "What the nurse does"
+        },
+        {
+         "type": "p",
+         "text": "Assume there is also a neck injury and keep the head and neck in line. Keep the airway open; use the recovery position only if no spinal injury is suspected."
+        },
+        {
+         "type": "p",
+         "text": "If clear fluid comes from the nose or an ear, let it drain and cover it loosely. Do not plug it, and do not let the person blow their nose."
+        },
+        {
+         "type": "p",
+         "text": "Check the GCS, pupils and vital signs often, and refer urgently."
+        },
+        {
+         "type": "key",
+         "text": "GCS 8 or less = severe head injury, and the airway is at risk."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Burns",
+     "notes": [
+      {
+       "id": "fa-burns",
+       "title": "Burns first aid and rule of nines",
+       "path": [
+        "Bleeding, injuries & burns",
+        "Burns"
+       ],
+       "links": [
+        "fa-bleeding-shock"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A child pulls a pot of boiling water onto her chest and arm. What is done in the first minutes decides how deep the burn becomes."
+        },
+        {
+         "type": "h",
+         "text": "First aid for a burn"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Stop the burning: take the person away from the source. If clothes are on fire: stop, drop and roll.",
+          "Cool the burn under cool running water for 20 minutes, as soon as possible.",
+          "Remove jewellery and clothing near the burn, unless it is stuck to the skin.",
+          "Cover the burn loosely with cling film or a clean cloth that does not shed fibres.",
+          "Keep the rest of the body warm, because burned people, especially children, lose heat easily."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "For an electrical burn, switch off the power before touching the casualty. For a chemical burn, brush off any dry powder first, then rinse with large amounts of water for at least 20 minutes."
+        },
+        {
+         "type": "h",
+         "text": "What not to do"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Do not put ice, butter, oil, toothpaste or traditional remedies on a burn.",
+          "Do not burst blisters."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Burns that need referral"
+        },
+        {
+         "type": "p",
+         "text": "Refer burns of the face, hands, feet, genitals or joints, and burns that go all the way around a limb or the body (circumferential burns)."
+        },
+        {
+         "type": "p",
+         "text": "Singed nose hair, soot around the mouth or a hoarse voice mean the airway may be burned. Get urgent help."
+        },
+        {
+         "type": "h",
+         "text": "Estimating the burned area"
+        },
+        {
+         "type": "p",
+         "text": "The adult rule of nines gives the share of body surface: head 9%, each arm 9%, front of the trunk 18%, back of the trunk 18%, each leg 18%, perineum 1%."
+        },
+        {
+         "type": "p",
+         "text": "For small or scattered burns, the casualty's own palm with the fingers is about 1% of their body surface."
+        },
+        {
+         "type": "key",
+         "text": "Cool with running water for 20 minutes. No ice, no butter, no toothpaste."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Face injuries",
+     "notes": [
+      {
+       "id": "fa-eye-nose",
+       "title": "Eye injuries, chemical splash and nosebleed",
+       "path": [
+        "Bleeding, injuries & burns",
+        "Face injuries"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A cleaner gets bleach splashed into her right eye. Chemicals keep damaging the eye for as long as they stay in it, so rinsing starts at once."
+        },
+        {
+         "type": "h",
+         "text": "Chemical in the eye"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Rinse immediately with clean running water for at least 15–20 minutes.",
+          "Tilt the head so the injured eye is lower, and pour from the inner corner outwards. This keeps the water away from the other eye.",
+          "Remove contact lenses and hold the eyelids open.",
+          "Refer urgently."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Other eye injuries"
+        },
+        {
+         "type": "p",
+         "text": "If an object is stuck in the eye, do not remove it. Protect the eye with a cup or pad that does not press on it, and cover both eyes so that the eyes move less. Refer."
+        },
+        {
+         "type": "p",
+         "text": "A small loose particle can be blinked out or rinsed out with water. Do not rub the eye."
+        },
+        {
+         "type": "h",
+         "text": "Nosebleed"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Sit up and lean forward.",
+          "Pinch the soft part of the nose firmly for 10–15 minutes without letting go. Breathe through the mouth and spit out the blood.",
+          "A cold pack on the bridge of the nose may help."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Seek medical help if the bleeding lasts more than 20 minutes, follows a head injury, or the person takes blood thinners. Afterwards, avoid blowing or picking the nose for a few hours."
+        },
+        {
+         "type": "key",
+         "text": "Do not tilt the head back for a nosebleed: the blood is swallowed (causing vomiting) or breathed in."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fa-medical",
+   "title": "Poisoning, bites, environmental & medical emergencies",
+   "topics": [
+    {
+     "title": "Poisoning",
+     "notes": [
+      {
+       "id": "fa-poisoning",
+       "title": "Poisoning: organophosphate, kerosene, corrosives",
+       "path": [
+        "Poisoning, bites, environmental & medical emergencies",
+        "Poisoning"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A farmer is brought in after spraying pesticide. He has pinpoint pupils, drooling, sweating, wheezing and vomiting, and a slow pulse. These signs together point to organophosphate poisoning. Different poisons need different first aid, so knowing the poison matters."
+        },
+        {
+         "type": "h",
+         "text": "Organophosphate poisoning"
+        },
+        {
+         "type": "p",
+         "text": "Organophosphates cause too much acetylcholine in the body. This gives:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "small (pinpoint) pupils",
+          "salivation, tears and sweating",
+          "urination, diarrhoea and vomiting",
+          "wheeze with chest secretions",
+          "a slow pulse",
+          "muscle twitching"
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The antidote is atropine. It is given in a health facility and repeated until the chest secretions dry up."
+        },
+        {
+         "type": "h",
+         "text": "Kerosene, petrol and corrosives"
+        },
+        {
+         "type": "p",
+         "text": "After kerosene or petrol (hydrocarbons) has been swallowed, do not make the person vomit. Vomiting lets the liquid get into the lungs, causing pneumonia."
+        },
+        {
+         "type": "p",
+         "text": "After a corrosive (acid, alkali or bleach) has been swallowed, also do not make the person vomit, and do not try to neutralise it. Vomiting burns the throat a second time."
+        },
+        {
+         "type": "h",
+         "text": "What the nurse does"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Protect yourself: wear gloves. For organophosphates, remove contaminated clothes and wash the skin with soap and water.",
+          "Airway first: suction secretions, use the recovery position if the person is drowsy, and give oxygen.",
+          "If a corrosive was swallowed and the person is alert, rinse the mouth with water and seek urgent care.",
+          "Bring the container, or the name of the poison, to the health facility."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Give nothing by mouth to an unconscious person."
+        },
+        {
+         "type": "key",
+         "text": "Kerosene, petrol or corrosives swallowed: never make the person vomit."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Bites",
+     "notes": [
+      {
+       "id": "fa-snake-dog-bites",
+       "title": "Snake bite and dog bite",
+       "path": [
+        "Poisoning, bites, environmental & medical emergencies",
+        "Bites"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A boy is bitten on the leg by a dog that then runs away. The wound is bleeding slightly. The biggest danger is not the wound itself but rabies, which can be prevented if care starts quickly."
+        },
+        {
+         "type": "h",
+         "text": "Dog bite"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Wash the wound immediately with soap and running water for 15 minutes.",
+          "Then apply an antiseptic, such as povidone-iodine or alcohol.",
+          "Refer for rabies post-exposure prophylaxis (vaccine, plus rabies immunoglobulin for severe exposures) and for tetanus prophylaxis."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Bite wounds should not be tightly stitched straight away. If the dog can be found, it is watched for 10 days."
+        },
+        {
+         "type": "p",
+         "text": "Washing the wound is still urgent even if the person was vaccinated against rabies before."
+        },
+        {
+         "type": "h",
+         "text": "Snake bite"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Keep the person calm and still, and reassure them.",
+          "Immobilise the bitten limb with a splint, and remove rings and anything tight.",
+          "Note the time of the bite and mark the edge of the swelling.",
+          "Transport them quickly to a health facility, where antivenom can be given if needed."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Do not cut the bite, suck it, burn it, put ice on it, or tie a tight tourniquet. Do not try to catch or kill the snake."
+        },
+        {
+         "type": "key",
+         "text": "Dog bite: wash with soap and running water for 15 minutes, then refer for rabies prophylaxis."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Environmental emergencies",
+     "notes": [
+      {
+       "id": "fa-drowning",
+       "title": "Drowning",
+       "path": [
+        "Poisoning, bites, environmental & medical emergencies",
+        "Environmental emergencies"
+       ],
+       "links": [
+        "fa-adult-cpr"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A teenager is pulled from a river, unresponsive and not breathing. His heart stopped because he could not get oxygen, so in drowning, rescue breaths come first."
+        },
+        {
+         "type": "h",
+         "text": "Rescuing safely"
+        },
+        {
+         "type": "p",
+         "text": "Reach for the person with a pole, or throw a rope or a float. Do not go into the water unless you are trained."
+        },
+        {
+         "type": "h",
+         "text": "Resuscitation"
+        },
+        {
+         "type": "p",
+         "text": "Give initial rescue breaths (5, as European Resuscitation Council guidance says), then continue CPR at 30:2."
+        },
+        {
+         "type": "p",
+         "text": "Vomiting is common. If it happens, turn the person on their side, clear the mouth, and continue."
+        },
+        {
+         "type": "p",
+         "text": "Do not try to drain water from the lungs, for example with abdominal thrusts. It only wastes time."
+        },
+        {
+         "type": "h",
+         "text": "After the rescue"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Remove wet clothes, dry the person and cover them, because they get cold quickly (hypothermia).",
+          "Suspect a spinal injury only if there was a dive, a fall or a crash.",
+          "Everyone who needed rescuing from drowning goes to hospital: breathing problems can appear hours later."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Drowning: give rescue breaths first; the heart stopped from lack of oxygen."
+        }
+       ]
+      },
+      {
+       "id": "fa-heat-cold",
+       "title": "Heat stroke, heat exhaustion and hypothermia",
+       "path": [
+        "Poisoning, bites, environmental & medical emergencies",
+        "Environmental emergencies"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A soldier marching in the sun becomes confused and collapses. His skin is hot and his temperature is 41 °C. Heat illness ranges from heat exhaustion, which is uncomfortable, to heat stroke, which can kill."
+        },
+        {
+         "type": "h",
+         "text": "Heat exhaustion or heat stroke?"
+        },
+        {
+         "type": "p",
+         "text": "Heat exhaustion: heavy sweating, cool and clammy skin, weakness, headache, nausea and dizziness. The temperature is normal or only a little raised, and the mind is clear."
+        },
+        {
+         "type": "p",
+         "text": "Heat stroke: a temperature of 40 °C or more together with signs that the brain is affected, such as confusion, seizures or coma. The skin is hot and may be dry or sweaty. Heat stroke is life-threatening."
+        },
+        {
+         "type": "h",
+         "text": "Treating heat illness"
+        },
+        {
+         "type": "p",
+         "text": "For heat exhaustion, move the person to the shade, let them lie down with the legs raised, loosen their clothes, and give cool water or ORS to drink."
+        },
+        {
+         "type": "p",
+         "text": "For heat stroke, call for help and cool the person immediately. Immersion in cold water is best. Otherwise, soak them with water and fan them, and put ice packs on the neck, armpits and groin. A person with heat stroke who is confused must not be given anything by mouth."
+        },
+        {
+         "type": "p",
+         "text": "Paracetamol does not lower the temperature in heat stroke."
+        },
+        {
+         "type": "h",
+         "text": "Hypothermia"
+        },
+        {
+         "type": "p",
+         "text": "A person who is too cold shivers (the shivering stops when it becomes severe), slurs their speech, becomes confused, and has a slow pulse and slow breathing."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Move them to a warm place and remove wet clothes.",
+          "Cover them with dry blankets, including the head, and insulate them from the ground.",
+          "Give warm sweet drinks only if they are fully alert and can swallow. No alcohol.",
+          "Handle them gently, do not rub the limbs, and warm the trunk first.",
+          "If they stop breathing, start CPR."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Heat stroke = temperature of 40 °C or more plus confusion, seizures or coma. Cool at once."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Medical emergencies",
+     "notes": [
+      {
+       "id": "fa-seizure-syncope",
+       "title": "Seizures and fainting",
+       "path": [
+        "Poisoning, bites, environmental & medical emergencies",
+        "Medical emergencies"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A young man in a market suddenly falls and starts jerking all his limbs. During a seizure the aim is to keep him safe until it stops by itself."
+        },
+        {
+         "type": "h",
+         "text": "During a seizure"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Note the time the seizure starts.",
+          "Protect him from injury: move hard objects away and cushion his head.",
+          "Loosen tight clothing around the neck.",
+          "Do not hold him down, and do not put anything in his mouth.",
+          "When the jerking stops, put him in the recovery position, check his breathing, and stay until he is fully awake."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "When to call emergency help"
+        },
+        {
+         "type": "list",
+         "items": [
+          "the seizure lasts more than 5 minutes",
+          "seizures repeat without the person waking up in between",
+          "it is the person's first seizure",
+          "the person is injured or has difficulty breathing",
+          "the person is pregnant or has diabetes",
+          "the seizure happened in water"
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Fainting"
+        },
+        {
+         "type": "p",
+         "text": "Someone who feels faint should sit or lie down at once. If they have fainted, lay them flat, raise their legs, loosen tight clothes and give them fresh air."
+        },
+        {
+         "type": "p",
+         "text": "They usually recover within 1–2 minutes. Let them sit up slowly. If they do not recover quickly, treat them as unconscious: check their breathing, and use the recovery position or CPR."
+        },
+        {
+         "type": "key",
+         "text": "Seizure: do not hold the person down and put nothing in the mouth. Call help if it lasts more than 5 minutes."
+        }
+       ]
+      },
+      {
+       "id": "fa-anaphylaxis",
+       "title": "Anaphylaxis and IM adrenaline",
+       "path": [
+        "Poisoning, bites, environmental & medical emergencies",
+        "Medical emergencies"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Minutes after a penicillin injection, a patient develops hives, swollen lips, wheezing and low blood pressure. This is anaphylaxis, a severe allergic reaction. Adrenaline given quickly saves lives."
+        },
+        {
+         "type": "h",
+         "text": "Recognising anaphylaxis"
+        },
+        {
+         "type": "p",
+         "text": "Anaphylaxis starts suddenly after a trigger. It causes swelling of the airway (a hoarse voice, stridor), breathing difficulty (wheeze), and/or problems with the circulation (low blood pressure, collapse). Skin signs such as hives or flushing are common."
+        },
+        {
+         "type": "h",
+         "text": "Treatment"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Remove the trigger (stop the drug infusion) and call for help.",
+          "Give adrenaline (epinephrine) 1 mg/mL (1:1000) by intramuscular injection into the outer middle part of the thigh.",
+          "The dose is 0.5 mg (0.5 mL) for an adult, and 0.01 mg/kg for a child, up to 0.5 mg.",
+          "Repeat the dose after 5 minutes if there is no improvement."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Position the patient lying flat with the legs raised. If breathing is difficult, let them sit up; if pregnant, lay them on the left side. Do not let the patient stand or walk suddenly, as they can collapse."
+        },
+        {
+         "type": "p",
+         "text": "Then give oxygen, place an IV line and give fluids, and monitor the patient."
+        },
+        {
+         "type": "p",
+         "text": "Antihistamines and steroids are second-line drugs. Never delay adrenaline to give them."
+        },
+        {
+         "type": "p",
+         "text": "The 1:1000 strength is for IM injection into the thigh. It is not for an IV push."
+        },
+        {
+         "type": "key",
+         "text": "Anaphylaxis: adrenaline 1:1000 IM into the outer thigh, 0.5 mg for an adult, repeat after 5 minutes if needed."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fa-triage",
+   "title": "Triage & transport",
+   "topics": [
+    {
+     "title": "Triage",
+     "notes": [
+      {
+       "id": "fa-triage-start",
+       "title": "Mass casualty triage: START and colour codes",
+       "path": [
+        "Triage & transport",
+        "Triage"
+       ],
+       "links": [
+        "fa-transport"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A bus crash leaves 15 people injured, and the nurse is the first health worker there. She cannot treat everyone at once. Triage sorts the casualties so that those who can be saved, and need help most urgently, are treated first. START is a quick method for doing this."
+        },
+        {
+         "type": "h",
+         "text": "The four colours"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Red = immediate: a life-threatening injury, but the person can be saved.",
+          "Yellow = delayed: serious, but stable for now.",
+          "Green = minor: the walking wounded.",
+          "Black = dead, or expected to die."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "The START steps"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Call out \"Everyone who can walk, come here.\" Everyone who walks is green.",
+          "Breathing? If not, open the airway. If there is still no breathing, black. If the person starts breathing, red.",
+          "Breathing faster than 30 a minute: red.",
+          "Perfusion: capillary refill longer than 2 seconds, or no radial pulse: red.",
+          "Mental status: cannot follow simple commands: red.",
+          "A casualty who passes all these steps is yellow."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "During triage"
+        },
+        {
+         "type": "p",
+         "text": "While doing START, only open airways and stop major bleeding, then move on to the next casualty. Repeat the triage often, because casualties can get worse."
+        },
+        {
+         "type": "p",
+         "text": "The loudest patient is not always the sickest. A quiet patient may be critical."
+        },
+        {
+         "type": "key",
+         "text": "START: walking = green; not breathing after opening the airway = black; breathing over 30, capillary refill over 2 seconds or not obeying commands = red."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Transport",
+     "notes": [
+      {
+       "id": "fa-transport",
+       "title": "Positioning and transporting casualties",
+       "path": [
+        "Triage & transport",
+        "Transport"
+       ],
+       "links": [
+        "fa-fractures-spine",
+        "fa-bleeding-shock"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse is arranging transport for several casualties to a hospital 40 km away. How each person lies during the journey depends on their problem."
+        },
+        {
+         "type": "h",
+         "text": "The right position"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Unconscious and breathing, with no spinal injury: the recovery position (on the side).",
+          "Suspected spinal injury: flat on a firm board or stretcher, with the head and neck immobilised, moved by log roll.",
+          "Shock: lying flat with the legs raised, if there is no leg or spinal injury.",
+          "Conscious with breathing difficulty (for example asthma or heart failure): sitting up.",
+          "Late pregnancy: tilted or lying on the left side.",
+          "Head injury, conscious: head and shoulders slightly raised, if no spinal injury is suspected."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Moving the casualty"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Stabilise before moving: secure the airway, control bleeding and apply splints.",
+          "Move the casualty only when necessary, with enough helpers and a proper lifting technique.",
+          "Watch the airway, breathing, pulse and level of consciousness throughout. Write down the times and the care given.",
+          "Hand over clearly to the receiving staff: what happened, what you found, what treatment you gave, and any changes."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Late pregnancy travels tilted to the left side; breathing difficulty travels sitting up."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": []
+}

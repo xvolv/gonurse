@@ -31,7 +31,11 @@ Source format
 
     ! A line to remember. {RCVS p.117}       a Remember block
 
-A block without {ref} is allowed only for headings.
+A block without {ref} is allowed only for headings, except in a course
+with no source PDFs (empty `sources`), where refs are optional.
+
+A course that has no notes file yet starts from content-src/<course>/
+course.json: {"course": "Name", "version": 1, "updated": "YYYY-MM-DD"}.
 """
 import json
 import re
@@ -74,7 +78,7 @@ def split_ref(text):
 
 
 def parse(paths, sources):
-    pattern = ref_pattern(sources.keys())
+    pattern = ref_pattern(sources.keys()) if sources else None
     units, replaces = [], {}
     unit = topic = note = None
     block_lines = []
@@ -109,9 +113,15 @@ def parse(paths, sources):
             text, ref = split_ref(' '.join(l.strip() for l in lines))
             block = {'type': 'p', 'text': text}
         if not ref:
-            raise SystemExit(f'{where}: block without a source: {lines[0][:60]!r}')
-        check_ref(ref, sources, pattern, where)
-        block['ref'] = ref
+            if sources:
+                raise SystemExit(
+                    f'{where}: block without a source: {lines[0][:60]!r}')
+        else:
+            if not sources:
+                raise SystemExit(f'{where}: ref {ref!r} but the course has '
+                                 'no sources')
+            check_ref(ref, sources, pattern, where)
+            block['ref'] = ref
         note['blocks'].append(block)
 
     for path in paths:
@@ -155,7 +165,15 @@ def parse(paths, sources):
 
 def main(course_id):
     path = ROOT / 'content' / f'{course_id}_notes.json'
-    course = json.loads(path.read_text(encoding='utf-8'))
+    if path.exists():
+        course = json.loads(path.read_text(encoding='utf-8'))
+    else:
+        meta = ROOT / 'content-src' / course_id / 'course.json'
+        course = json.loads(meta.read_text(encoding='utf-8'))
+        course.setdefault('language', 'en')
+        course.setdefault('sources', {})
+        course.setdefault('units', [])
+        course.setdefault('questions', [])
     sources = course['sources']
     md = sorted((ROOT / 'content-src' / course_id).glob('*.md'))
     units, replaces = parse(md, sources)

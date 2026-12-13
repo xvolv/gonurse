@@ -1,0 +1,189 @@
+[
+ {
+  "note": "fa-primary-survey",
+  "unit": "fa-basics",
+  "lines": [
+   "A nurse arrives at a road traffic accident. What should she do first?",
+   "a. Check the victim's airway ✗: comes after making the scene safe.",
+   "b. Make sure the scene is safe ✓: rescuer safety first (D of DRSABC).",
+   "c. Start chest compressions ✗: not before checking danger and response.",
+   "d. Move the victim to the roadside ✗: moving may worsen a spinal injury."
+  ]
+ },
+ {
+  "note": "fa-adult-cpr",
+  "unit": "fa-basics",
+  "lines": [
+   "An AED has just delivered a shock to an adult in cardiac arrest. What should the nurse do next?",
+   "a. Check the carotid pulse for 10 seconds ✗: delays compressions; check after 2 minutes.",
+   "b. Give 2 rescue breaths only ✗: compressions must restart.",
+   "c. Wait for the AED to reanalyze ✗: the AED reanalyzes after 2 minutes of CPR.",
+   "d. Resume chest compressions immediately ✓: start with compressions for 2 minutes after every shock."
+  ]
+ },
+ {
+  "note": "fa-child-infant-cpr",
+  "unit": "fa-basics",
+  "lines": [
+   "Two nurses perform CPR on a 6-month-old infant. What compression-to-ventilation ratio is used?",
+   "a. 15:2 ✓: two-rescuer infant and child CPR.",
+   "b. 30:2 ✗: single-rescuer ratio.",
+   "c. 5:1 ✗: outdated ratio.",
+   "d. 30:1 ✗: not a recommended ratio."
+  ]
+ },
+ {
+  "note": "fa-choking",
+  "unit": "fa-basics",
+  "lines": [
+   "An adult is coughing forcefully after a piece of food went down the wrong way. He can speak. What should the nurse do?",
+   "a. Give abdominal thrusts ✗: not needed while coughing is effective.",
+   "b. Do a blind finger sweep ✗: may push the object deeper.",
+   "c. Encourage him to keep coughing and stay with him ✓: effective coughing is the best way to clear a mild obstruction.",
+   "d. Give 5 back blows immediately ✗: for severe obstruction only."
+  ]
+ },
+ {
+  "note": "fa-bleeding-shock",
+  "unit": "fa-trauma",
+  "lines": [
+   "A casualty with heavy bleeding is pale, cold and has a fast weak pulse. Which action is correct?",
+   "a. Give him plenty of water to drink ✗: nothing by mouth in shock.",
+   "b. Sit him upright ✗: reduces blood flow to the brain.",
+   "c. Lay him flat, raise his legs and keep him warm ✓: improves blood return and prevents heat loss.",
+   "d. Apply a hot water bottle to the skin ✗: can burn and dilate skin vessels."
+  ]
+ },
+ {
+  "note": "fa-fractures-spine",
+  "unit": "fa-trauma",
+  "lines": [
+   "A conscious casualty with neck pain after a fall must be turned to check his back. How should this be done?",
+   "a. Ask him to roll over by himself ✗: twisting may damage the spinal cord.",
+   "b. Log roll with several helpers keeping head, neck and body in line ✓: moves the spine as one unit.",
+   "c. Lift him by the arms and legs ✗: bends the spine.",
+   "d. Sit him up first ✗: flexes the neck."
+  ]
+ },
+ {
+  "note": "fa-head-injury-gcs",
+  "unit": "fa-trauma",
+  "lines": [
+   "A head-injured patient opens his eyes to voice, is confused, and obeys commands. What is his GCS?",
+   "a. 15 ✗: would need spontaneous eye opening and orientation.",
+   "b. 11 ✗: underestimates; motor obeys = 6.",
+   "c. 13 ✓: E3 + V4 + M6 = 13.",
+   "d. 8 ✗: far too low for these responses."
+  ]
+ },
+ {
+  "note": "fa-burns",
+  "unit": "fa-trauma",
+  "lines": [
+   "A man scalds his forearm with hot water. What is the best immediate first aid?",
+   "a. Cool under cool running water for 20 minutes ✓: reduces tissue damage and pain.",
+   "b. Apply ice directly ✗: causes further tissue injury.",
+   "c. Apply butter ✗: traps heat and increases infection risk.",
+   "d. Burst the blisters to release fluid ✗: increases infection risk."
+  ]
+ },
+ {
+  "note": "fa-eye-nose",
+  "unit": "fa-trauma",
+  "lines": [
+   "A child has a nosebleed. What should the nurse instruct?",
+   "a. Tilt the head back and lie down ✗: blood runs into the throat.",
+   "b. Pinch the bony upper part of the nose ✗: bleeding usually comes from the soft front part.",
+   "c. Pack the nose with tissue paper and blow often ✗: blowing restarts bleeding.",
+   "d. Sit up, lean forward and pinch the soft part of the nose for 10–15 minutes ✓: direct pressure on the bleeding area."
+  ]
+ },
+ {
+  "note": "fa-poisoning",
+  "unit": "fa-medical",
+  "lines": [
+   "A child swallowed kerosene 30 minutes ago and is alert. What should the nurse avoid?",
+   "a. Inducing vomiting ✓: vomited kerosene can be aspirated, causing chemical pneumonia.",
+   "b. Checking breathing ✗: essential; aspiration is the main danger.",
+   "c. Taking the child to a health facility ✗: needed for observation.",
+   "d. Asking what and how much was swallowed ✗: important history."
+  ]
+ },
+ {
+  "note": "fa-snake-dog-bites",
+  "unit": "fa-medical",
+  "lines": [
+   "A child has just been bitten by a stray dog. What is the most important immediate first aid?",
+   "a. Suture the wound tightly ✗: tight early closure is avoided in bite wounds.",
+   "b. Wash the wound with soap and running water for 15 minutes ✓: removes virus and greatly reduces rabies risk.",
+   "c. Apply a tourniquet above the bite ✗: not indicated.",
+   "d. Wait to see if the dog becomes sick ✗: delays wound care and PEP."
+  ]
+ },
+ {
+  "note": "fa-drowning",
+  "unit": "fa-medical",
+  "lines": [
+   "A child rescued from a pool is unresponsive and not breathing. What is the priority?",
+   "a. Abdominal thrusts to drain water ✗: wastes time and causes vomiting.",
+   "b. Wrap the child and wait for the ambulance ✗: no breathing needs CPR now.",
+   "c. Hang the child upside down ✗: harmful and useless.",
+   "d. Give rescue breaths and start CPR ✓: drowning arrest is from lack of oxygen."
+  ]
+ },
+ {
+  "note": "fa-heat-cold",
+  "unit": "fa-medical",
+  "lines": [
+   "A confused man collapsed in hot weather with temperature 41 °C. What is the priority action?",
+   "a. Give paracetamol and observe ✗: antipyretics do not work in heat stroke.",
+   "b. Rapid cooling of the body ✓: heat stroke is an emergency; cooling saves the brain.",
+   "c. Give large amounts of water by mouth ✗: confused patients may aspirate.",
+   "d. Cover him with a blanket ✗: traps heat."
+  ]
+ },
+ {
+  "note": "fa-seizure-syncope",
+  "unit": "fa-medical",
+  "lines": [
+   "A person is having a tonic-clonic seizure. Which action is correct?",
+   "a. Hold the arms and legs firmly ✗: restraint causes injury.",
+   "b. Put a spoon between the teeth ✗: breaks teeth and blocks the airway.",
+   "c. Pour water on the face ✗: risk of aspiration.",
+   "d. Cushion the head and time the seizure ✓: prevents injury and guides need for help."
+  ]
+ },
+ {
+  "note": "fa-anaphylaxis",
+  "unit": "fa-medical",
+  "lines": [
+   "A patient develops wheeze, lip swelling and hypotension after a drug injection. What is the first drug to give?",
+   "a. Oral antihistamine ✗: too slow; second-line.",
+   "b. IV hydrocortisone ✗: acts slowly; second-line.",
+   "c. IM adrenaline 0.5 mg (1:1000) in the thigh ✓: first-line treatment for anaphylaxis.",
+   "d. Salbutamol inhaler only ✗: does not treat airway swelling or shock."
+  ]
+ },
+ {
+  "note": "fa-triage-start",
+  "unit": "fa-triage",
+  "lines": [
+   "In START triage, a casualty is not walking, breathing 34 times/min, and has a radial pulse. Which tag?",
+   "a. Green ✗: only for walking wounded.",
+   "b. Yellow ✗: RR above 30 already makes it red.",
+   "c. Black ✗: he is breathing.",
+   "d. Red ✓: RR above 30/min = immediate."
+  ]
+ },
+ {
+  "note": "fa-transport",
+  "unit": "fa-triage",
+  "lines": [
+   "An unconscious casualty is breathing normally and has no suspected spinal injury. How should he be transported?",
+   "a. In the recovery (lateral) position ✓: keeps the airway open and lets vomit drain.",
+   "b. Supine with head tilted back ✗: tongue and vomit can block the airway.",
+   "c. Sitting upright ✗: unsafe for an unconscious person.",
+   "d. Prone with arms under the body ✗: restricts breathing and hides the airway."
+  ]
+ }
+]
