@@ -68,7 +68,8 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
           crossAxisCount: box.maxWidth > 560 ? 3 : 2,
           mainAxisSpacing: 12,
           crossAxisSpacing: 12,
-          mainAxisExtent: 168,
+          // Wider than tall: a low rectangle, not a square.
+          mainAxisExtent: 96,
         ),
         itemCount: course.units.length,
         itemBuilder: (context, i) => _UnitCard(
@@ -108,40 +109,36 @@ class _UnitCard extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(14, 14, 14, 12),
+          padding: const EdgeInsets.fromLTRB(12, 12, 12, 10),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Container(
-                width: 32,
-                height: 32,
+                width: 26,
+                height: 26,
                 color: colors.primary,
                 alignment: Alignment.center,
                 child: Text(
                   '$number',
                   style: TextStyle(
+                    fontSize: 13,
                     fontWeight: FontWeight.w800,
                     color: colors.onPrimary,
                   ),
                 ),
               ),
-              const SizedBox(height: 12),
+              const SizedBox(height: 8),
               Expanded(
                 child: Text(
                   unit.title,
-                  maxLines: 3,
+                  maxLines: 2,
                   overflow: TextOverflow.ellipsis,
                   style: const TextStyle(
-                    fontSize: 16,
+                    fontSize: 15,
                     fontWeight: FontWeight.w700,
-                    height: 1.25,
+                    height: 1.2,
                   ),
                 ),
-              ),
-              Text(
-                '${count(unit.topics.length, 'topic')} · '
-                '${count(unit.noteCount, 'note')}',
-                style: TextStyle(fontSize: 13, color: colors.secondary),
               ),
             ],
           ),
