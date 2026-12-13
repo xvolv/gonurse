@@ -1,0 +1,233 @@
+[
+ {
+  "note": "ch-health-system",
+  "unit": "ch-system",
+  "lines": [
+   "A nurse is asked which facilities make up one Primary Health Care Unit. Best answer?",
+   "a. One general hospital and its health centers ✗: a general hospital is secondary level.",
+   "b. One primary hospital and five health posts ✗: the PHCU is built around a health center, not a hospital.",
+   "c. One health center and about five satellite health posts ✓: this is the PHCU.",
+   "d. Five health centers and one specialized hospital ✗: a specialized hospital is tertiary level."
+  ]
+ },
+ {
+  "note": "ch-hep",
+  "unit": "ch-system",
+  "lines": [
+   "Which of the following is one of the 16 HEP packages under family health?",
+   "a. Malaria prevention and control ✗: this is under disease prevention and control.",
+   "b. Excreta disposal ✗: this is under hygiene and environmental sanitation.",
+   "c. First aid and emergency ✗: this is under disease prevention and control.",
+   "d. Adolescent reproductive health ✓: one of the 5 family health packages."
+  ]
+ },
+ {
+  "note": "ch-phc",
+  "unit": "ch-system",
+  "lines": [
+   "Community members contribute labour and decide the site of a new protected spring. Which PHC principle is this?",
+   "a. Community participation ✓: people are involved in deciding and acting.",
+   "b. Intersectoral collaboration ✗: this means different sectors working together.",
+   "c. Appropriate technology ✗: this is about the method used, not who decides.",
+   "d. Equitable distribution ✗: this is about fair access for all groups."
+  ]
+ },
+ {
+  "note": "ch-prevention-levels",
+  "unit": "ch-system",
+  "lines": [
+   "A nurse teaches a community that minimizing exposure prevents COVID-19. Which level of prevention is this?",
+   "a. Primordial ✗: primordial targets risk factors before they appear in a population, usually through policy.",
+   "b. Secondary ✗: secondary is early detection of existing disease.",
+   "c. Primary ✓: healthy people are protected from getting the disease.",
+   "d. Tertiary ✗: tertiary limits disability from established disease."
+  ]
+ },
+ {
+  "note": "ch-community-diagnosis",
+  "unit": "ch-practice",
+  "lines": [
+   "After collecting and analyzing data in a community, what is the nurse's next step?",
+   "a. Implement health education ✗: implementation comes after planning.",
+   "b. Identify and prioritize problems ✓: analysis leads to problem identification and priorities.",
+   "c. Evaluate outcomes ✗: evaluation is the last step.",
+   "d. Introduce the team to leaders ✗: community entry is the first step."
+  ]
+ },
+ {
+  "note": "ch-home-visit",
+  "unit": "ch-practice",
+  "lines": [
+   "During a home visit, which action by the nurse breaks bag technique?",
+   "a. Placing the bag on a clean paper on a table ✗: correct practice.",
+   "b. Washing hands before opening the bag ✗: correct practice.",
+   "c. Putting the used thermometer back without cleaning it ✓: contaminates the bag and spreads infection to the next family.",
+   "d. Closing the bag when not in use ✗: correct practice."
+  ]
+ },
+ {
+  "note": "ch-behavior-change",
+  "unit": "ch-practice",
+  "lines": [
+   "A woman says she will not use a bed net because she believes malaria only affects children. Which health belief model concept is low?",
+   "a. Perceived barriers ✗: barriers are the costs or obstacles to acting.",
+   "b. Perceived susceptibility ✓: she does not believe she can get malaria.",
+   "c. Cue to action ✗: a cue is a trigger, not a belief about risk.",
+   "d. Self-efficacy ✗: this is belief in one's ability to act."
+  ]
+ },
+ {
+  "note": "ch-health-education",
+  "unit": "ch-practice",
+  "lines": [
+   "What is the best method to teach a group of non-literate mothers how to prepare ORS?",
+   "a. Distributing printed leaflets ✗: they cannot read them.",
+   "b. Radio message ✗: gives awareness but not the practical skill.",
+   "c. Lecture on dehydration ✗: lectures do not build a hands-on skill.",
+   "d. Demonstration followed by return demonstration ✓: mothers see the skill and practise it."
+  ]
+ },
+ {
+  "note": "ch-school-health",
+  "unit": "ch-practice",
+  "lines": [
+   "A school nurse checks pupils' eyesight and weight and refers those with problems. Which school health component is this?",
+   "a. School health services ✓: screening and referral are services.",
+   "b. Healthful school environment ✗: this covers buildings, water, latrines.",
+   "c. Health education ✗: this is teaching, not screening.",
+   "d. School–community link ✗: this is about parents and community involvement."
+  ]
+ },
+ {
+  "note": "ch-occupational-health",
+  "unit": "ch-practice",
+  "lines": [
+   "A factory wants the most effective way to reduce a toxic solvent risk. What should the occupational health nurse recommend first?",
+   "a. Give all workers gloves and masks ✗: PPE is the least effective control.",
+   "b. Rotate workers to reduce exposure time ✗: administrative control, weaker than substitution.",
+   "c. Replace the solvent with a safer one ✓: substitution removes the hazard near its source.",
+   "d. Teach workers about the solvent ✗: training alone does not remove the hazard."
+  ]
+ },
+ {
+  "note": "ch-outbreak-types",
+  "unit": "ch-epi",
+  "lines": [
+   "Food handlers develop diarrhea within a short time and all are diagnosed with food poisoning. What type of outbreak is this?",
+   "a. Propagated ✗: propagated spread is person to person with successive waves.",
+   "b. Common source, point ✓: single shared exposure, cases in a short period.",
+   "c. Endemic ✗: endemic means constant usual presence, not an outbreak.",
+   "d. Pandemic ✗: pandemic spreads across countries and continents."
+  ]
+ },
+ {
+  "note": "ch-epi-terms",
+  "unit": "ch-epi",
+  "lines": [
+   "Of 200 people who ate at a ceremony, 50 developed diarrhea. What is the attack rate?",
+   "a. 10% ✗: wrong calculation.",
+   "b. 40% ✗: wrong calculation.",
+   "c. 4% ✗: wrong calculation.",
+   "d. 25% ✓: 50 ÷ 200 × 100 = 25%."
+  ]
+ },
+ {
+  "note": "ch-surveillance",
+  "unit": "ch-epi",
+  "lines": [
+   "A nurse at a health center sees one suspected case of neonatal tetanus. What should she do?",
+   "a. Wait for more cases before reporting ✗: one suspected case must be reported.",
+   "b. Report immediately to the next level ✓: neonatal tetanus is immediately reportable.",
+   "c. Include it only in the monthly report ✗: it is not a routine monthly item.",
+   "d. Report after the baby recovers ✗: reporting must not be delayed."
+  ]
+ },
+ {
+  "note": "ch-epi-schedule",
+  "unit": "ch-immun-env",
+  "lines": [
+   "A 4-month-old missed the 10-week vaccines and comes today. What should the nurse do?",
+   "a. Restart the series from the first dose ✗: series are never restarted.",
+   "b. Give only measles vaccine ✗: measles is due at 9 months.",
+   "c. Wait until 9 months and give all together ✗: delays protection unnecessarily.",
+   "d. Give the next due doses and continue the schedule ✓: continue where the child stopped."
+  ]
+ },
+ {
+  "note": "ch-cold-chain",
+  "unit": "ch-immun-env",
+  "lines": [
+   "What is the correct storage temperature for vaccines in a health center refrigerator?",
+   "a. +2 to +8 °C ✓: correct range for all vaccines at facility level.",
+   "b. –15 to –25 °C ✗: freezer range; freezes and destroys Penta, Td, PCV.",
+   "c. +8 to +15 °C ✗: too warm; vaccines lose potency.",
+   "d. 0 to +2 °C ✗: too close to freezing for freeze-sensitive vaccines."
+  ]
+ },
+ {
+  "note": "ch-safe-water",
+  "unit": "ch-immun-env",
+  "lines": [
+   "During a diarrhea outbreak, a family has only stream water and fuel to boil it. What should the nurse teach?",
+   "a. Bring it to a rolling boil for at least 1 minute and store covered ✓: boiling kills pathogens; covering prevents recontamination.",
+   "b. Let it settle overnight and drink the top layer ✗: settling alone does not kill pathogens.",
+   "c. Warm it until it feels hot ✗: warming is not enough; a rolling boil is needed.",
+   "d. Drink it only in the morning ✗: time of drinking does not make it safe."
+  ]
+ },
+ {
+  "note": "ch-sanitation",
+  "unit": "ch-immun-env",
+  "lines": [
+   "A family's well is on lower ground behind the house. Where should the new pit latrine be built?",
+   "a. Next to the well for easy access ✗: contaminates the water source.",
+   "b. Downhill from the well and at least 30 m away ✓: prevents faecal contamination of the well.",
+   "c. Uphill from the well at 10 m ✗: too close and seepage flows down to the well.",
+   "d. Anywhere, if it has a cover ✗: a cover does not stop groundwater contamination."
+  ]
+ },
+ {
+  "note": "ch-family-planning",
+  "unit": "ch-mch",
+  "lines": [
+   "A breastfeeding mother 6 weeks postpartum wants contraception for 3–4 years. Which method is most suitable?",
+   "a. Combined oral pills ✗: estrogen can reduce milk supply under 6 months.",
+   "b. Calendar method ✗: unreliable postpartum with irregular cycles.",
+   "c. Implant ✓: long-acting, progestin-only, safe in breastfeeding.",
+   "d. Tubal ligation ✗: permanent; she wants spacing only."
+  ]
+ },
+ {
+  "note": "ch-anc-pnc",
+  "unit": "ch-mch",
+  "lines": [
+   "During a postnatal home visit, which newborn finding needs urgent referral?",
+   "a. Respiratory rate 45/min ✗: normal newborn rate is about 30–60/min.",
+   "b. Small white spots on the nose ✗: milia, harmless.",
+   "c. Passing yellow seedy stools ✗: normal for a breastfed baby.",
+   "d. Not able to feed ✓: a newborn danger sign."
+  ]
+ },
+ {
+  "note": "ch-community-nutrition",
+  "unit": "ch-mch",
+  "lines": [
+   "A 2-year-old has MUAC 11 cm, no oedema, passes the appetite test and has no complications. Where should the child be managed?",
+   "a. Outpatient Therapeutic Program ✓: uncomplicated SAM with appetite → OTP with RUTF.",
+   "b. Stabilization center ✗: for SAM with complications or failed appetite test.",
+   "c. No treatment, just advice ✗: MUAC below 11.5 cm is SAM and needs treatment.",
+   "d. Supplementary feeding for MAM ✗: MUAC 11 cm is SAM, not MAM."
+  ]
+ },
+ {
+  "note": "ch-disaster",
+  "unit": "ch-mch",
+  "lines": [
+   "A health office runs drills, trains staff and stocks supplies before the rainy season. Which disaster phase is this?",
+   "a. Response ✗: response happens after the event.",
+   "b. Recovery ✗: recovery is rebuilding after the event.",
+   "c. Preparedness ✓: plans, training, drills and stockpiles before the event.",
+   "d. Rehabilitation ✗: part of recovery after the event."
+  ]
+ }
+]
