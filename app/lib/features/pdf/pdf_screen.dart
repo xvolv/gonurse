@@ -5,43 +5,49 @@ import 'package:pdfrx/pdfrx.dart';
 import '../../config.dart';
 import '../../models/course.dart';
 
-/// Builds the PDF view. A provider so widget tests (which have no PDFium)
-/// can replace it.
+/// Builds the PDF view of a bundled [asset] or a [file] on the phone (one
+/// of the two). A provider so widget tests (which have no PDFium) can
+/// replace it.
 typedef PdfViewBuilder =
     Widget Function({
-      required String asset,
+      String? asset,
+      String? file,
       required int initialPage,
       required ValueChanged<int> onPageChanged,
+      ValueChanged<int>? onPageCount,
     });
 
 final pdfViewBuilderProvider = Provider<PdfViewBuilder>((ref) => _pdfrxView);
 
 Widget _pdfrxView({
-  required String asset,
+  String? asset,
+  String? file,
   required int initialPage,
   required ValueChanged<int> onPageChanged,
+  ValueChanged<int>? onPageCount,
 }) {
-  return PdfViewer.asset(
-    asset,
-    initialPageNumber: initialPage,
-    params: PdfViewerParams(
-      backgroundColor: Colors.grey.shade300,
-      onPageChanged: (page) {
-        if (page != null) onPageChanged(page);
-      },
-      loadingBannerBuilder: (context, _, _) =>
-          const Center(child: CircularProgressIndicator()),
-      errorBannerBuilder: (context, error, _, _) => Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Text(
-            'Could not open this file.\n$error',
-            textAlign: TextAlign.center,
-          ),
+  assert((asset == null) != (file == null), 'give asset or file');
+  final params = PdfViewerParams(
+    onViewerReady: (document, _) => onPageCount?.call(document.pages.length),
+    backgroundColor: Colors.grey.shade300,
+    onPageChanged: (page) {
+      if (page != null) onPageChanged(page);
+    },
+    loadingBannerBuilder: (context, _, _) =>
+        const Center(child: CircularProgressIndicator()),
+    errorBannerBuilder: (context, error, _, _) => Center(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: Text(
+          'Could not open this file.\n$error',
+          textAlign: TextAlign.center,
         ),
       ),
     ),
   );
+  return asset != null
+      ? PdfViewer.asset(asset, initialPageNumber: initialPage, params: params)
+      : PdfViewer.file(file!, initialPageNumber: initialPage, params: params);
 }
 
 /// One of her source files (bundled with the app), opened at [page].

@@ -6,6 +6,7 @@ import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../courses/course_list_screen.dart';
 import '../exam/question.dart';
+import '../my_pdfs/my_pdfs_screen.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
@@ -30,6 +31,12 @@ class HomeScreen extends ConsumerWidget {
           ],
         ),
         actions: [
+          IconButton(
+            key: const ValueKey('my-pdfs'),
+            tooltip: 'My PDFs',
+            icon: const Icon(Icons.picture_as_pdf_outlined),
+            onPressed: () => _open(context, const MyPdfsScreen()),
+          ),
           IconButton(
             tooltip: 'Settings',
             icon: const Icon(Icons.settings_outlined),

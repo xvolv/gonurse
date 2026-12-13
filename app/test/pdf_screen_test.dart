@@ -57,11 +57,13 @@ void main() {
 
     // Stands in for pdfrx, which needs PDFium (not available in tests).
     Widget fakePdfView({
-      required String asset,
+      String? asset,
+      String? file,
       required int initialPage,
       required ValueChanged<int> onPageChanged,
+      ValueChanged<int>? onPageCount,
     }) {
-      shown.add((asset, initialPage));
+      shown.add((asset!, initialPage));
       turnPage = onPageChanged;
       return const Center(child: Text('PDF'));
     }
