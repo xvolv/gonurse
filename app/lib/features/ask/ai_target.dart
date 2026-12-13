@@ -20,25 +20,12 @@ enum AiTarget {
     'DeepSeek',
     deepSeekUrl,
     copiedToast: 'ተቀድቷል። DeepSeek ላይ Paste አድርገሽ ላኪ',
-  ),
-
-  /// Opens Guided Learning with the prompt filled in (`?query=`); she taps
-  /// send. The prompt is copied too, in case the Gemini app ignores it.
-  gemini(
-    'Gemini',
-    geminiUrl,
-    prefillParam: 'query',
-    webOnly: true,
-    // "Opened in Gemini. Press send."
-    openedToast: 'Gemini ላይ ተከፍቷል። Send ተጫኚ',
-    copiedToast: 'ተቀድቷል። Gemini ላይ Paste አድርገሽ ላኪ',
   );
 
   const AiTarget(
     this.label,
     this.url, {
     this.prefillParam,
-    this.webOnly = false,
     this.openedToast,
     required this.copiedToast,
   });
@@ -48,10 +35,6 @@ enum AiTarget {
 
   /// Query parameter that pre-fills the prompt, if the site supports one.
   final String? prefillParam;
-
-  /// Open the web page in a browser tab, never the site's own app (its app
-  /// ignores the pre-filled prompt).
-  final bool webOnly;
 
   /// Toast when the site opens with the prompt filled in.
   final String? openedToast;

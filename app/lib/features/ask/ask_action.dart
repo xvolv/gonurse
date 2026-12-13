@@ -16,23 +16,6 @@ final urlOpenerProvider = Provider<Future<bool> Function(Uri)>(
       (uri) => launchUrl(uri, mode: LaunchMode.externalApplication),
 );
 
-/// Opens a web page in a browser tab inside the app (a Chrome Custom Tab on
-/// Android), never in another app. Used for Gemini: the Gemini app takes
-/// gemini.google.com links but drops the prompt; the web page keeps it.
-/// Chrome's sign-in is shared, so she stays logged in.
-final browserOpenerProvider = Provider<Future<bool> Function(Uri)>(
-  (ref) => (uri) async {
-    try {
-      if (await launchUrl(uri, mode: LaunchMode.inAppBrowserView)) {
-        return true;
-      }
-    } catch (_) {
-      // No browser that supports tabs: fall through.
-    }
-    return launchUrl(uri, mode: LaunchMode.externalApplication);
-  },
-);
-
 /// The lines she asked about, highlighted when she comes back to the app.
 class AskPending {
   static const _key = 'ask_pending';
@@ -119,9 +102,7 @@ Future<void> askAboutLines({
         duration: const Duration(seconds: 6),
       ),
     );
-  await ref.read(target.webOnly ? browserOpenerProvider : urlOpenerProvider)(
-    uri,
-  );
+  await ref.read(urlOpenerProvider)(uri);
 }
 
 /// Shown when the clipboard fails: she can select the prompt herself, or try

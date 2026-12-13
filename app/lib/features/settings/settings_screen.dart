@@ -35,9 +35,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final textSize = ref.watch(textSizeProvider);
     final templates = ref.watch(promptTemplatesProvider);
-    final courses = ref.watch(coursesProvider).valueOrNull ?? const [];
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
 
     return Scaffold(
@@ -48,38 +46,8 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
           child: ListView(
             padding: const EdgeInsets.only(bottom: 32),
             children: [
-              const _Header('Reading'),
-              _Padded(
-                label: 'Text size',
-                child: SegmentedButton<int>(
-                  segments: const [
-                    ButtonSegment(value: 0, label: Text('Normal')),
-                    ButtonSegment(value: 1, label: Text('Large')),
-                    ButtonSegment(value: 2, label: Text('Extra large')),
-                  ],
-                  selected: {textSize},
-                  showSelectedIcon: false,
-                  onSelectionChanged: (s) =>
-                      ref.read(textSizeProvider.notifier).set(s.single),
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
-                child: Text(
-                  'The failing heart is a tired pump.',
-                  style: TextStyle(
-                    fontSize: ref.watch(bodyFontSizeProvider),
-                    height: 1.5,
-                  ),
-                ),
-              ),
-              CheckboxListTile(
-                contentPadding: const EdgeInsets.symmetric(horizontal: 20),
-                title: const Text('Dark theme'),
-                value: ref.watch(darkThemeProvider),
-                onChanged: (v) =>
-                    ref.read(darkThemeProvider.notifier).set(v ?? false),
-              ),
+              const _Header('Appearance'),
+              _ThemeRow(),
 
               const _Header('Ask AI'),
               _Padded(
@@ -115,15 +83,6 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                 ),
 
               const _Header('Notes'),
-              for (final entry in courses)
-                ListTile(
-                  contentPadding: const EdgeInsets.symmetric(horizontal: 20),
-                  title: Text(entry.course.course),
-                  subtitle: Text(
-                    'Version ${entry.course.version} · '
-                    '${entry.course.noteCount} notes',
-                  ),
-                ),
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
                 child: Align(
@@ -151,6 +110,29 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             ],
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// "Theme  Light" with a sun/moon button that switches it.
+class _ThemeRow extends ConsumerWidget {
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final dark = ref.watch(darkThemeProvider);
+    void toggle() => ref.read(darkThemeProvider.notifier).set(!dark);
+    return ListTile(
+      contentPadding: const EdgeInsets.fromLTRB(20, 0, 12, 0),
+      minTileHeight: 60,
+      title: const Text('Theme', style: TextStyle(fontSize: 16)),
+      subtitle: Text(dark ? 'Dark' : 'Light'),
+      onTap: toggle,
+      trailing: IconButton.filledTonal(
+        key: const ValueKey('theme-toggle'),
+        tooltip: dark ? 'Switch to light' : 'Switch to dark',
+        iconSize: 26,
+        icon: Icon(dark ? Icons.dark_mode : Icons.light_mode),
+        onPressed: toggle,
       ),
     );
   }

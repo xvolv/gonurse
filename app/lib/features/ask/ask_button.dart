@@ -17,7 +17,7 @@ class AskAiButton extends StatelessWidget {
   /// Number of selected lines.
   final int count;
 
-  /// Name of the AI it opens (ChatGPT, DeepSeek or Gemini), for screen readers.
+  /// Name of the AI it opens (ChatGPT or DeepSeek), for screen readers.
   final String label;
   final ValueChanged<AskMode> onSend;
 

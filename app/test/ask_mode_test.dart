@@ -191,10 +191,6 @@ void main() {
               opened.add(uri);
               return true;
             }),
-            browserOpenerProvider.overrideWithValue((uri) async {
-              opened.add(uri);
-              return true;
-            }),
           ],
           child: const MaterialApp(
             home: ReaderScreen(courseId: 'pharmacology', noteId: 'cvs-digoxin'),
@@ -356,19 +352,6 @@ void main() {
       expect(find.text(AiTarget.deepSeek.copiedToast), findsOneWidget);
     });
 
-    testWidgets('with Gemini chosen: opens with the prompt filled in', (
-      tester,
-    ) async {
-      await pumpReader(tester, ai: AiTarget.gemini);
-      await doubleTap(tester, 1);
-      await tester.tap(find.byType(AskAiButton));
-      await tester.pump();
-      expect(clipboard, contains(line(1).text));
-      expect(opened.single.toString(), startsWith('$geminiUrl?query='));
-      expect(opened.single.queryParameters['query'], clipboard);
-      expect(find.text(AiTarget.gemini.openedToast!), findsOneWidget);
-    });
-
     testWidgets('swiping to another note clears the selection', (tester) async {
       await pumpReader(tester);
       await doubleTap(tester, 1);
@@ -521,14 +504,6 @@ void main() {
       final prompt = 'x' * AiTarget.maxPrefillUrlLength;
       expect(AiTarget.chatGpt.uriFor(prompt), Uri.parse(chatGptUrl));
       expect(AiTarget.chatGpt.prefills(prompt), isFalse);
-    });
-
-    test('Gemini pre-fills through Guided Learning (?query=)', () {
-      expect(
-        AiTarget.gemini.uriFor('hello world').toString(),
-        '$geminiUrl?query=hello%20world',
-      );
-      expect(AiTarget.gemini.prefills('x' * 10000), isFalse);
     });
 
     test('DeepSeek never pre-fills', () {

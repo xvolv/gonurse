@@ -48,10 +48,5 @@
             <action android:name="android.intent.action.VIEW"/>
             <data android:scheme="https"/>
         </intent>
-        <!-- Gemini opens in a Chrome Custom Tab so the Gemini app can't drop
-             the pre-filled prompt (url_launcher inAppBrowserView). -->
-        <intent>
-            <action android:name="android.support.customtabs.action.CustomTabsService"/>
-        </intent>
     </queries>
 </manifest>

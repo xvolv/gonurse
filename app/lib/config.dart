@@ -29,10 +29,6 @@ const plannedCourses = {
 const chatGptUrl = 'https://chatgpt.com/';
 const deepSeekUrl = 'https://chat.deepseek.com/';
 
-/// Gemini's Guided Learning page: the only Gemini link that fills in a
-/// prompt (`?query=`). It fills the box; she taps send.
-const geminiUrl = 'https://gemini.google.com/guided-learning';
-
 /// Source PDFs are bundled from the repo's `files/` folder (see ../pubspec.yaml).
 const sourceFilesAssetDir = 'packages/gonurse_files/files/';
 

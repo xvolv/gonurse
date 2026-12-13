@@ -7,7 +7,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gonurse/data/content_repository.dart';
 import 'package:gonurse/data/providers.dart';
-import 'package:gonurse/data/settings.dart';
 import 'package:gonurse/features/ask/ai_target.dart';
 import 'package:gonurse/features/ask/prompt_templates.dart';
 import 'package:gonurse/main.dart';
@@ -85,45 +84,28 @@ void main() {
     return ProviderScope.containerOf(tester.element(find.text('Settings')));
   }
 
-  testWidgets('text size: 3 steps, saved, preview follows', (tester) async {
-    final container = await openSettings(tester);
-    await tester.tap(find.text('Extra large'));
-    await tester.pumpAndSettle();
-    expect(container.read(textSizeProvider), 2);
-    expect(uiBox.get('text_size'), 2);
-    final preview = tester.widget<Text>(
-      find.text('The failing heart is a tired pump.'),
-    );
-    expect(preview.style!.fontSize, 21);
-  });
-
   testWidgets('dark theme switches the whole app and is saved', (tester) async {
     await openSettings(tester);
     Brightness brightness() =>
-        Theme.of(tester.element(find.text('Dark theme'))).brightness;
+        Theme.of(tester.element(find.text('Theme'))).brightness;
     expect(brightness(), Brightness.light);
 
-    await tester.tap(find.text('Dark theme'));
+    await tester.tap(find.byKey(const ValueKey('theme-toggle')));
     await tester.pumpAndSettle();
     expect(brightness(), Brightness.dark);
     expect(uiBox.get('dark_theme'), true);
   });
 
-  testWidgets(
-    'AI for explanations: ChatGPT by default, DeepSeek or Gemini saved',
-    (tester) async {
-      final container = await openSettings(tester);
-      expect(container.read(aiTargetProvider), AiTarget.chatGpt);
-      await tester.tap(find.text('DeepSeek'));
-      await tester.pumpAndSettle();
-      expect(container.read(aiTargetProvider), AiTarget.deepSeek);
-      expect(uiBox.get('ai_target'), 'deepSeek');
-      await tester.tap(find.text('Gemini'));
-      await tester.pumpAndSettle();
-      expect(container.read(aiTargetProvider), AiTarget.gemini);
-      expect(uiBox.get('ai_target'), 'gemini');
-    },
-  );
+  testWidgets('AI for explanations: ChatGPT by default, DeepSeek saved', (
+    tester,
+  ) async {
+    final container = await openSettings(tester);
+    expect(container.read(aiTargetProvider), AiTarget.chatGpt);
+    await tester.tap(find.text('DeepSeek'));
+    await tester.pumpAndSettle();
+    expect(container.read(aiTargetProvider), AiTarget.deepSeek);
+    expect(uiBox.get('ai_target'), 'deepSeek');
+  });
 
   testWidgets('edit a prompt template, then reset it', (tester) async {
     final container = await openSettings(tester);
@@ -163,14 +145,6 @@ void main() {
 
   testWidgets('check for updated notes reports the result', (tester) async {
     await openSettings(tester);
-    for (final c in courses.values) {
-      expect(find.text(c.course), findsOneWidget);
-      expect(
-        find.text('Version ${c.version} · ${c.noteCount} notes'),
-        findsOneWidget,
-      );
-    }
-
     await tester.tap(find.text('Check for updated notes'));
     await tester.pumpAndSettle();
     expect(
