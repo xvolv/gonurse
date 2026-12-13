@@ -1,0 +1,211 @@
+[
+ {
+  "note": "rs-process",
+  "unit": "rs-process",
+  "lines": [
+   "A researcher has identified a problem. What is the next step in the research process?",
+   "a. Collect data ✗: comes after design and ethical clearance.",
+   "b. Analyze data ✗: comes after data collection.",
+   "c. Review related literature ✓: follows problem identification and shapes objectives.",
+   "d. Disseminate findings ✗: the final step."
+  ]
+ },
+ {
+  "note": "rs-objectives",
+  "unit": "rs-process",
+  "lines": [
+   "Which is the most appropriate specific objective for a study on factors of perinatal asphyxia?",
+   "a. To understand perinatal asphyxia ✗: vague verb; not measurable.",
+   "b. To reduce perinatal asphyxia in Ethiopia ✗: an intervention goal, not a study objective.",
+   "c. To know about newborn health ✗: vague and not specific.",
+   "d. To identify factors associated with perinatal asphyxia among newborns in Hospital X, 2024 ✓: measurable verb, clear who, where and when."
+  ]
+ },
+ {
+  "note": "rs-hypothesis-variables",
+  "unit": "rs-process",
+  "lines": [
+   "A study looks at whether smoking causes low birth weight. What is low birth weight in this study?",
+   "a. Independent variable ✗: that is smoking (exposure).",
+   "b. Dependent variable ✓: the outcome that depends on the exposure.",
+   "c. Confounding variable ✗: a third factor linked to both.",
+   "d. Null hypothesis ✗: a statement, not a variable."
+  ]
+ },
+ {
+  "note": "rs-ethics",
+  "unit": "rs-process",
+  "lines": [
+   "A participant wants to stop an interview halfway. What should the data collector do?",
+   "a. Allow her to withdraw without any penalty ✓: voluntary participation includes the right to withdraw at any time.",
+   "b. Ask her to finish because she signed consent ✗: consent can be withdrawn anytime.",
+   "c. Tell her she will lose services ✗: coercion; unethical.",
+   "d. Ask her husband to decide ✗: violates her autonomy."
+  ]
+ },
+ {
+  "note": "rs-cross-sectional",
+  "unit": "rs-designs",
+  "lines": [
+   "A study compares average sugar consumption and diabetes rates across 20 countries. What is the design?",
+   "a. Case-control ✗: starts with individuals with and without disease.",
+   "b. Ecological ✓: unit of analysis is the country (group).",
+   "c. Cohort ✗: follows individuals over time.",
+   "d. RCT ✗: assigns an intervention."
+  ]
+ },
+ {
+  "note": "rs-case-control",
+  "unit": "rs-designs",
+  "lines": [
+   "A study compares people with and without stomach cancer and asks about their past diet. Which design is this?",
+   "a. Prospective cohort ✗: would start with exposure and follow forward.",
+   "b. Cross-sectional ✗: measures both at one time, not by disease status.",
+   "c. Case-control ✓: groups chosen by disease status; exposure asked in the past.",
+   "d. Randomized controlled trial ✗: no intervention assigned."
+  ]
+ },
+ {
+  "note": "rs-cohort",
+  "unit": "rs-designs",
+  "lines": [
+   "Using 1990 employment records, researchers identify workers exposed and not exposed to asbestos, then check who developed lung cancer by 2020. Which design is this?",
+   "a. Retrospective cohort ✓: starts from past exposure records and looks at later outcome.",
+   "b. Case-control ✗: would start from people with and without lung cancer.",
+   "c. Cross-sectional ✗: measures at one point only.",
+   "d. Ecological ✗: uses group data."
+  ]
+ },
+ {
+  "note": "rs-rct",
+  "unit": "rs-designs",
+  "lines": [
+   "What is the main purpose of randomization in a clinical trial?",
+   "a. To make the sample large ✗: sample size is a separate step.",
+   "b. To make the study cheaper ✗: it does not reduce cost.",
+   "c. To help participants recall exposure ✗: recall relates to case-control.",
+   "d. To balance confounders between groups ✓: random allocation spreads known and unknown factors equally."
+  ]
+ },
+ {
+  "note": "rs-or-rr",
+  "unit": "rs-designs",
+  "lines": [
+   "A case-control study of mothers' exposure to indoor smoke and newborn low birth weight is analyzed. Which measure of association should be used?",
+   "a. Relative risk ✗: needs incidence, from cohort or RCT.",
+   "b. Odds ratio ✓: case-control studies estimate the odds ratio.",
+   "c. Prevalence ✗: a frequency measure, not association.",
+   "d. Attack rate ✗: used in outbreaks."
+  ]
+ },
+ {
+  "note": "rs-probability-sampling",
+  "unit": "rs-sampling",
+  "lines": [
+   "A researcher divides students by year of study and randomly selects students from each year. Which method is this?",
+   "a. Cluster sampling ✗: selects whole groups, not individuals from every group.",
+   "b. Quota sampling ✗: non-random filling of quotas.",
+   "c. Stratified random sampling ✓: random selection within each stratum.",
+   "d. Convenience sampling ✗: non-probability."
+  ]
+ },
+ {
+  "note": "rs-nonprobability-sampling",
+  "unit": "rs-sampling",
+  "lines": [
+   "A study of commercial sex workers' experiences recruits participants through referral by other participants. What is this method?",
+   "a. Snowball sampling ✓: participants refer others; for hidden populations.",
+   "b. Systematic sampling ✗: every k-th unit from a list.",
+   "c. Simple random sampling ✗: needs a sampling frame.",
+   "d. Cluster sampling ✗: selects random groups."
+  ]
+ },
+ {
+  "note": "rs-sample-size",
+  "unit": "rs-sampling",
+  "lines": [
+   "With 95% confidence, prevalence 40% and margin of error 4%, what is the sample size (before non-response)?",
+   "a. 384 ✗: uses p = 0.5 and d = 0.05.",
+   "b. 96 ✗: wrong margin of error.",
+   "c. 634 ✗: this is after adding 10% non-response.",
+   "d. 576 ✓: 1.96² × 0.4 × 0.6 ÷ 0.04² ≈ 576."
+  ]
+ },
+ {
+  "note": "rs-tools-validity",
+  "unit": "rs-sampling",
+  "lines": [
+   "What is the main purpose of a pretest of a questionnaire?",
+   "a. To calculate the sample size ✗: done before tool design.",
+   "b. To identify unclear questions and improve the tool ✓: pretest checks clarity, flow and timing.",
+   "c. To get ethical clearance ✗: done by the IRB.",
+   "d. To analyze the final data ✗: comes after data collection."
+  ]
+ },
+ {
+  "note": "rs-bias",
+  "unit": "rs-sampling",
+  "lines": [
+   "An interviewer who knows which participants are cases probes them more deeply about exposure. What bias is this?",
+   "a. Selection bias ✗: about who enters the study.",
+   "b. Recall bias ✗: comes from the participant's memory.",
+   "c. Interviewer bias ✓: the interviewer's knowledge changes how data are collected.",
+   "d. Lead-time bias ✗: a screening bias."
+  ]
+ },
+ {
+  "note": "rs-incidence-prevalence",
+  "unit": "rs-measures",
+  "lines": [
+   "A new drug keeps people with a chronic disease alive longer but does not cure it. What happens?",
+   "a. Incidence falls ✗: the drug does not prevent new cases.",
+   "b. Prevalence falls ✗: people live longer with the disease.",
+   "c. Prevalence rises ✓: longer duration → more existing cases.",
+   "d. Incidence and prevalence both fall ✗: neither falls."
+  ]
+ },
+ {
+  "note": "rs-rates",
+  "unit": "rs-measures",
+  "lines": [
+   "In a year there were 6 maternal deaths and 2,000 live births. What is the maternal mortality ratio?",
+   "a. 3 per 1000 live births ✗: MMR is expressed per 100,000.",
+   "b. 300 per 100,000 live births ✓: 6 ÷ 2,000 × 100,000 = 300.",
+   "c. 30 per 100,000 live births ✗: arithmetic error.",
+   "d. 0.3% ✗: wrong unit."
+  ]
+ },
+ {
+  "note": "rs-screening",
+  "unit": "rs-measures",
+  "lines": [
+   "Screened people appear to survive longer after diagnosis, but they die at the same age as unscreened people. Which bias is this?",
+   "a. Recall bias ✗: memory of past exposure.",
+   "b. Length-time bias ✗: over-detection of slow-growing disease.",
+   "c. Selection bias ✗: how participants are chosen.",
+   "d. Lead-time bias ✓: earlier diagnosis adds 'survival time' without delaying death."
+  ]
+ },
+ {
+  "note": "rs-descriptive-scales",
+  "unit": "rs-measures",
+  "lines": [
+   "Monthly income data in a community are highly skewed. Which measure best describes central tendency?",
+   "a. Mean ✗: pulled by extreme values.",
+   "b. Median ✓: not affected by outliers; best for skewed data.",
+   "c. Range ✗: a measure of spread, not center.",
+   "d. Standard deviation ✗: a measure of spread."
+  ]
+ },
+ {
+  "note": "rs-pvalue-ci",
+  "unit": "rs-measures",
+  "lines": [
+   "A study reports OR = 1.6, 95% CI 0.8–3.1. How should it be interpreted?",
+   "a. Not statistically significant ✓: the CI includes 1.",
+   "b. Significant risk factor ✗: the CI crosses 1, so no clear association.",
+   "c. Significant protective factor ✗: OR above 1 and CI crosses 1.",
+   "d. Proves causation ✗: no single association proves cause."
+  ]
+ }
+]
