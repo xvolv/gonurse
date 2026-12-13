@@ -12,6 +12,7 @@ import '../ask/ask_button.dart';
 import '../ask/prompt_templates.dart';
 import 'marks.dart';
 import 'note_page.dart';
+import '../../widgets/floating_top_bar.dart';
 
 /// Where she was reading, saved so the app reopens there.
 class LastPosition {
@@ -199,7 +200,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
         '[ ${topic.notes.indexOf(current) + 1} | ${topic.notes.length} ]';
 
     return Scaffold(
-      appBar: AppBar(
+      appBar: PageTopBar(
         title: Text(topic.title, overflow: TextOverflow.ellipsis),
         actions: [
           if (_selected.isNotEmpty)

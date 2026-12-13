@@ -11,10 +11,12 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
     super.key,
     required this.title,
     this.actions = const [],
+    this.padding = const EdgeInsets.fromLTRB(14, 6, 6, 6),
   });
 
   final Widget title;
   final List<Widget> actions;
+  final EdgeInsets padding;
 
   @override
   Size get preferredSize => const Size.fromHeight(76);
@@ -53,19 +55,25 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
                 ),
               ],
             ),
-            child: IconTheme(
-              data: IconThemeData(color: fg),
-              child: DefaultTextStyle(
-                style: (bar.titleTextStyle ?? const TextStyle()).copyWith(
-                  color: fg,
-                ),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(14, 6, 6, 6),
-                  child: Row(
-                    children: [
-                      Expanded(child: title),
-                      ...actions,
-                    ],
+            // White icons, text and text buttons on the red pill.
+            child: TextButtonTheme(
+              data: TextButtonThemeData(
+                style: TextButton.styleFrom(foregroundColor: fg),
+              ),
+              child: IconTheme(
+                data: IconThemeData(color: fg),
+                child: DefaultTextStyle(
+                  style: (bar.titleTextStyle ?? const TextStyle()).copyWith(
+                    color: fg,
+                  ),
+                  child: Padding(
+                    padding: padding,
+                    child: Row(
+                      children: [
+                        Expanded(child: title),
+                        ...actions,
+                      ],
+                    ),
                   ),
                 ),
               ),
@@ -116,4 +124,57 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
     ),
     actions: const [SettingsButton()],
   );
+}
+
+/// The floating top bar of inner pages (a course, a unit, a note, the
+/// quiz, Settings…): back arrow on the left, the title centred, buttons on
+/// the right, all in the same red pill as the main pages. An optional
+/// [bottom] (the quiz progress) sits just under the pill.
+class PageTopBar extends StatelessWidget implements PreferredSizeWidget {
+  const PageTopBar({
+    super.key,
+    required this.title,
+    this.actions = const [],
+    this.bottom,
+  });
+
+  final Widget title;
+  final List<Widget> actions;
+  final PreferredSizeWidget? bottom;
+
+  @override
+  Size get preferredSize => Size.fromHeight(
+    76 + (bottom == null ? 0 : bottom!.preferredSize.height + 6),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final canPop = ModalRoute.of(context)?.impliesAppBarDismissal ?? false;
+    final bar = FloatingTopBar(
+      padding: const EdgeInsets.fromLTRB(4, 6, 4, 6),
+      title: NavigationToolbar(
+        centerMiddle: true,
+        middleSpacing: 8,
+        leading: canPop ? const BackButton() : null,
+        middle: DefaultTextStyle.merge(
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          textAlign: TextAlign.center,
+          child: title,
+        ),
+        trailing: Row(mainAxisSize: MainAxisSize.min, children: actions),
+      ),
+    );
+    if (bottom == null) return bar;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        SizedBox(height: 76 + MediaQuery.paddingOf(context).top, child: bar),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(36, 0, 36, 6),
+          child: bottom,
+        ),
+      ],
+    );
+  }
 }

@@ -7,6 +7,7 @@ import '../../widgets/brand.dart';
 import '../news/news_screen.dart' show formatDate;
 import '../pdf/pdf_screen.dart';
 import 'my_pdfs.dart';
+import '../../widgets/floating_top_bar.dart';
 
 /// "850 KB", "4.2 MB", "1.3 GB".
 String formatSize(int bytes) {
@@ -41,7 +42,7 @@ class MyPdfsScreen extends ConsumerWidget {
     final pdfs = ref.watch(myPdfsProvider);
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
     return Scaffold(
-      appBar: AppBar(title: const Text('My PDFs')),
+      appBar: PageTopBar(title: const Text('My PDFs')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
@@ -266,9 +267,9 @@ class _MyPdfScreenState extends ConsumerState<MyPdfScreen> {
         _start;
     final notifier = ref.read(myPdfsProvider.notifier);
     return Scaffold(
-      appBar: AppBar(
+      appBar: PageTopBar(
         title: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
           children: [
             Text(
               pdf.name,

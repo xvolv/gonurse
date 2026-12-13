@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../reader/reader_screen.dart';
+import '../../widgets/floating_top_bar.dart';
 
 /// One unit: each topic is one flat block, its notes are rows inside it,
 /// separated by thin lines. Tap a row to read the note.
@@ -21,7 +22,7 @@ class UnitScreen extends ConsumerWidget {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
     return Scaffold(
-      appBar: AppBar(title: Text(unit.title)),
+      appBar: PageTopBar(title: Text(unit.title)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
         children: [

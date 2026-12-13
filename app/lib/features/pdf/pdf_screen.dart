@@ -4,6 +4,7 @@ import 'package:pdfrx/pdfrx.dart';
 
 import '../../config.dart';
 import '../../models/course.dart';
+import '../../widgets/floating_top_bar.dart';
 
 /// Builds the PDF view of a bundled [asset] or a [file] on the phone (one
 /// of the two). A provider so widget tests (which have no PDFium) can
@@ -72,9 +73,9 @@ class _PdfScreenState extends ConsumerState<PdfScreen> {
     final source = widget.source;
     final unit = source.isSlide ? 'Slide' : 'Page';
     return Scaffold(
-      appBar: AppBar(
+      appBar: PageTopBar(
         title: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+          mainAxisSize: MainAxisSize.min,
           children: [
             Text(
               source.pdfFile,
@@ -83,10 +84,7 @@ class _PdfScreenState extends ConsumerState<PdfScreen> {
             ),
             Text(
               '$unit $_page of ${source.pages}',
-              style: TextStyle(
-                fontSize: 13,
-                color: Theme.of(context).colorScheme.onSurfaceVariant,
-              ),
+              style: TextStyle(fontSize: 13, color: Colors.white70),
             ),
           ],
         ),

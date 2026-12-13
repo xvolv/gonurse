@@ -5,6 +5,7 @@ import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import 'question.dart';
 import 'quiz_screen.dart';
+import '../../widgets/floating_top_bar.dart';
 
 /// Pick what the exam covers: the whole course or one unit.
 class ExamSetupScreen extends ConsumerWidget {
@@ -33,10 +34,7 @@ class ExamSetupScreen extends ConsumerWidget {
         );
 
     return Scaffold(
-      appBar: AppBar(
-        title: Text(course.course),
-        backgroundColor: colors.secondary,
-      ),
+      appBar: PageTopBar(title: Text(course.course)),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
         children: [

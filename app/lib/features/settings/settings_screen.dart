@@ -8,6 +8,7 @@ import '../ask/ai_target.dart';
 import '../ask/prompt_templates.dart';
 import '../../widgets/brand.dart';
 import 'template_editor_screen.dart';
+import '../../widgets/floating_top_bar.dart';
 
 class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
@@ -40,7 +41,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final target = ref.watch(aiTargetProvider);
 
     return Scaffold(
-      appBar: AppBar(
+      appBar: PageTopBar(
         title: const Text('Settings'),
         actions: [
           // Check for updated notes, in the corner.

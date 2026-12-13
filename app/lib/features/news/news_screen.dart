@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../widgets/brand.dart';
 import '../ask/ask_action.dart';
 import 'news.dart';
+import '../../widgets/floating_top_bar.dart';
 
 const _months = [
   'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', //
@@ -86,7 +87,7 @@ class NewsDetailScreen extends StatelessWidget {
     final dark = Theme.of(context).brightness == Brightness.dark;
     return Scaffold(
       backgroundColor: dark ? null : Colors.white,
-      appBar: AppBar(title: const Text('News')),
+      appBar: PageTopBar(title: const Text('News')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
         children: [PageWidth(child: NewsCard(item))],

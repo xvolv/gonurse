@@ -6,6 +6,7 @@ import '../../models/course.dart';
 import '../../widgets/brand.dart';
 import '../reader/reader_screen.dart';
 import 'unit_screen.dart';
+import '../../widgets/floating_top_bar.dart';
 
 /// A course: its units as cards, and a search over all its notes.
 class CourseScreen extends ConsumerStatefulWidget {
@@ -34,7 +35,7 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
     }
     final query = _search.text.trim();
     return Scaffold(
-      appBar: AppBar(title: Text(course.course)),
+      appBar: PageTopBar(title: Text(course.course)),
       body: PageWidth(
         child: Column(
           children: [

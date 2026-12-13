@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../reader/reader_screen.dart';
 import 'question.dart';
 import '../../widgets/brand.dart';
+import '../../widgets/floating_top_bar.dart';
 
 const _right = Color(0xFF2E7D32);
 
@@ -59,9 +60,8 @@ class _QuizScreenState extends State<QuizScreen> {
     final colors = Theme.of(context).colorScheme;
     final total = widget.questions.length;
     return Scaffold(
-      appBar: AppBar(
+      appBar: PageTopBar(
         title: Text(widget.title, overflow: TextOverflow.ellipsis),
-        backgroundColor: colors.secondary,
         actions: [
           if (!_done)
             Padding(
@@ -83,7 +83,7 @@ class _QuizScreenState extends State<QuizScreen> {
             value: total == 0 ? 1 : _index / total,
             minHeight: 4,
             color: colors.primary,
-            backgroundColor: Colors.white24,
+            backgroundColor: colors.primaryContainer,
           ),
         ),
       ),
