@@ -1,0 +1,343 @@
+[
+ {
+  "note": "le-mgmt-functions",
+  "unit": "le-mgmt",
+  "lines": [
+   "An annual plan failed because the required resources could not be mobilized. Which management function failed?",
+   "a. Planning ✗: the plan was already prepared.",
+   "b. Controlling ✗: this checks performance after work starts.",
+   "c. Organizing ✓: arranging and mobilizing resources to run the plan is organizing.",
+   "d. Directing ✗: this is guiding and motivating staff."
+  ]
+ },
+ {
+  "note": "le-planning-process",
+  "unit": "le-mgmt",
+  "lines": [
+   "A nurse ranked identified problems based on how critical and frequent they are. What is the next step of planning?",
+   "a. Situation analysis ✗: already done before problems were identified.",
+   "b. Setting objectives ✓: after prioritizing, objectives are set for the chosen problems.",
+   "c. Implementation ✗: comes after objectives, strategies and the action plan.",
+   "d. Evaluation ✗: the last step."
+  ]
+ },
+ {
+  "note": "le-prioritization",
+  "unit": "le-mgmt",
+  "lines": [
+   "A community asks the health center head to address stock-outs of essential drugs. Which prioritization criterion is the head using when giving it priority?",
+   "a. Magnitude ✗: this is the number of people affected.",
+   "b. Feasibility ✗: this is whether it can be solved with resources.",
+   "c. Severity ✗: this is how serious the harm is.",
+   "d. Community concern ✓: the community itself is demanding a solution."
+  ]
+ },
+ {
+  "note": "le-action-plan",
+  "unit": "le-mgmt",
+  "lines": [
+   "An action plan lists activities, responsible persons and resources. What is missing?",
+   "a. Time frame ✓: every activity needs a start and end time.",
+   "b. Mission statement ✗: belongs to the organization, not the action plan.",
+   "c. Situation analysis ✗: an earlier planning step.",
+   "d. Organizational chart ✗: shows structure, not activities."
+  ]
+ },
+ {
+  "note": "le-leadership-styles",
+  "unit": "le-mgmt",
+  "lines": [
+   "A head nurse says: \"I will set the vision, coach each of you and help you grow beyond your current role.\" Which style is this?",
+   "a. Autocratic ✗: decides alone and gives orders.",
+   "b. Laissez-faire ✗: gives little direction.",
+   "c. Transactional ✗: focuses on rewards and punishment for tasks.",
+   "d. Transformational ✓: inspires a vision and develops followers."
+  ]
+ },
+ {
+  "note": "le-mintzberg",
+  "unit": "le-mgmt",
+  "lines": [
+   "A manager set priorities, assigned staff, prepared schedules, distributed materials and prepared the budget. Which managerial role is this?",
+   "a. Disturbance handler ✗: deals with crises and conflicts.",
+   "b. Resource allocator ✓: a decisional role: deciding how people, time, money and materials are distributed.",
+   "c. Monitor ✗: an informational role: gathering information.",
+   "d. Figurehead ✗: a symbolic interpersonal role."
+  ]
+ },
+ {
+  "note": "le-motivation",
+  "unit": "le-mgmt",
+  "lines": [
+   "A director supports staff to become ready for promotion. Which motivating factor is this?",
+   "a. Salary ✗: a hygiene factor.",
+   "b. Working conditions ✗: a hygiene factor.",
+   "c. Advancement ✓: promotion is advancement, a Herzberg motivator.",
+   "d. Job security ✗: a hygiene factor."
+  ]
+ },
+ {
+  "note": "le-hrm",
+  "unit": "le-mgmt",
+  "lines": [
+   "A head nurse reviewed applicants, gave them an exam, interviewed them and chose the best one. Which HR activity is this?",
+   "a. Selection ✓: choosing the best candidate from the applicants.",
+   "b. Recruitment ✗: attracting applicants, done before this.",
+   "c. Orientation ✗: comes after hiring.",
+   "d. Performance appraisal ✗: evaluates existing staff."
+  ]
+ },
+ {
+  "note": "le-delegation-time",
+  "unit": "le-mgmt",
+  "lines": [
+   "An RN delegates a task to a nurse aide. Which task is appropriate to delegate?",
+   "a. Initial assessment of a new admission ✗: assessment is not delegated.",
+   "b. Teaching a newly diagnosed diabetic ✗: needs nursing judgment.",
+   "c. Caring for a patient with unstable vital signs ✗: unstable patients stay with the RN.",
+   "d. Measuring vital signs of stable patients ✓: routine and predictable; suitable to delegate."
+  ]
+ },
+ {
+  "note": "le-conflict",
+  "unit": "le-mgmt",
+  "lines": [
+   "A manager helps two arguing nurses discuss their needs and find a solution that fully satisfies both. Which conflict management style is this?",
+   "a. Compromising ✗: each gives up part of what they want.",
+   "b. Accommodating ✗: one side gives in.",
+   "c. Collaborating ✓: a win-win solution reached together.",
+   "d. Avoiding ✗: the conflict is ignored."
+  ]
+ },
+ {
+  "note": "le-groups-roles",
+  "unit": "le-mgmt",
+  "lines": [
+   "New team members refuse to provide quality services according to the standard and resist all ideas. Which role are they playing?",
+   "a. Harmonizer ✗: a maintenance role that reduces tension.",
+   "b. Blocker (opposing role) ✓: an individual role that resists and obstructs group goals.",
+   "c. Initiator ✗: a task role that proposes ideas.",
+   "d. Gatekeeper ✗: a maintenance role that encourages participation."
+  ]
+ },
+ {
+  "note": "le-change-decision",
+  "unit": "le-mgmt",
+  "lines": [
+   "New charting has been used for months. The manager writes it into policy and rewards staff who use it. Which stage of Lewin's theory is this?",
+   "a. Unfreezing ✗: creating the need for change.",
+   "b. Moving ✗: introducing and trying the change.",
+   "c. Refreezing ✓: stabilizing the change as the new routine.",
+   "d. Forming ✗: a Tuckman group stage."
+  ]
+ },
+ {
+  "note": "le-supply-management",
+  "unit": "le-mgmt",
+  "lines": [
+   "Materials were recorded, labelled by group and placed in their proper location. Which material management principle is this?",
+   "a. Procurement ✗: buying the items.",
+   "b. Storing ✓: recording, labelling and placing items properly.",
+   "c. Distribution ✗: issuing items to users.",
+   "d. Disposal ✗: removing expired or damaged items."
+  ]
+ },
+ {
+  "note": "le-budget-communication",
+  "unit": "le-mgmt",
+  "lines": [
+   "A manager builds the budget by justifying every item as if starting from nothing. What type of budgeting is this?",
+   "a. Incremental ✗: adds a percentage to last year's budget.",
+   "b. Capital ✗: a type for major equipment, not a method.",
+   "c. Zero-based ✓: starts from zero and justifies every item.",
+   "d. Personnel ✗: covers salaries."
+  ]
+ },
+ {
+  "note": "le-ethical-principles",
+  "unit": "le-ethics",
+  "lines": [
+   "A hysterectomy is done to save a woman's life even though she wished to have more children. Which principle guided the decision?",
+   "a. Justice ✗: fair distribution and equal treatment.",
+   "b. Fidelity ✗: keeping promises.",
+   "c. Veracity ✗: telling the truth.",
+   "d. Beneficence ✓: acting for the patient's good by saving her life."
+  ]
+ },
+ {
+  "note": "le-ethical-dilemma",
+  "unit": "le-ethics",
+  "lines": [
+   "A competent adult refuses a recommended treatment after full explanation. Which action best respects ethics?",
+   "a. Respect the refusal and document it ✓: autonomy of a competent adult is respected.",
+   "b. Give the treatment secretly ✗: this is battery and violates autonomy.",
+   "c. Ask the family to sign consent instead ✗: family cannot override a competent adult.",
+   "d. Discharge the patient at once ✗: this is abandonment."
+  ]
+ },
+ {
+  "note": "le-informed-consent",
+  "unit": "le-ethics",
+  "lines": [
+   "A patient signed a surgical consent form but cannot explain the operation. What should the nurse do?",
+   "a. Proceed because the form is signed ✗: a signature without understanding is not informed consent.",
+   "b. Explain the full surgery herself ✗: the person doing the procedure explains it.",
+   "c. Inform the surgeon before the procedure ✓: comprehension is missing; the surgeon must explain again.",
+   "d. Ask the family to sign ✗: a competent adult consents for himself."
+  ]
+ },
+ {
+  "note": "le-legal-concepts",
+  "unit": "le-ethics",
+  "lines": [
+   "A nurse gives an injection to a patient who clearly refused it. What legal wrong is this?",
+   "a. Assault ✗: a threat without touching.",
+   "b. Slander ✗: spoken defamation.",
+   "c. Battery ✓: touching or treating without consent.",
+   "d. Libel ✗: written defamation."
+  ]
+ },
+ {
+  "note": "le-code-scope",
+  "unit": "le-ethics",
+  "lines": [
+   "A physician asks a nurse to do a procedure outside her scope of practice. What should the nurse do?",
+   "a. Do it because a physician ordered it ✗: an order does not widen legal scope.",
+   "b. Politely decline and explain it is outside her scope ✓: protects the patient and the nurse.",
+   "c. Do it and document carefully ✗: documentation does not make it legal.",
+   "d. Ask a colleague to do it secretly ✗: still outside scope and dishonest."
+  ]
+ },
+ {
+  "note": "le-professionalism",
+  "unit": "le-ethics",
+  "lines": [
+   "A nurse sees a colleague diverting opioids. Speaking to the colleague did not help. What is the next step?",
+   "a. Report to the nurse in charge or nursing director ✓: whistle-blowing through the proper chain of command.",
+   "b. Ignore it to keep team harmony ✗: patient safety is at risk.",
+   "c. Post about it on social media ✗: inappropriate and may be defamation.",
+   "d. Confront the colleague in front of patients ✗: unprofessional and unsafe."
+  ]
+ },
+ {
+  "note": "le-crc-respectful-care",
+  "unit": "le-ethics",
+  "lines": [
+   "A patient is kept in the ward after discharge because she cannot pay. Which form of disrespect and abuse is this?",
+   "a. Abandonment of care ✗: being left without care.",
+   "b. Discrimination ✗: unequal care because of a personal attribute.",
+   "c. Non-consented care ✗: procedures without consent.",
+   "d. Detention in facility ✓: being held after discharge for not paying."
+  ]
+ },
+ {
+  "note": "le-adult-learning",
+  "unit": "le-edu",
+  "lines": [
+   "A tutor uses the nurses' own clinical experiences as the basis of discussion. Which adult learning principle is this?",
+   "a. Learners depend on the teacher ✗: a pedagogy assumption.",
+   "b. Experience is a resource for learning ✓: adults learn from what they already know.",
+   "c. Learning is subject-centered ✗: adults are problem-centered.",
+   "d. Motivation is mainly external ✗: adults are mainly internally motivated."
+  ]
+ },
+ {
+  "note": "le-domains-bloom",
+  "unit": "le-edu",
+  "lines": [
+   "\"The student will insert a urinary catheter using sterile technique.\" Which learning domain is this?",
+   "a. Cognitive ✗: knowledge and thinking.",
+   "b. Affective ✗: attitudes and values.",
+   "c. Psychomotor ✓: a hands-on physical skill.",
+   "d. Spiritual ✗: not one of Bloom's domains."
+  ]
+ },
+ {
+  "note": "le-behavioral-objectives",
+  "unit": "le-edu",
+  "lines": [
+   "In the objective \"Given a mannequin, the student will take blood pressure with no error,\" what does \"given a mannequin\" represent?",
+   "a. Audience ✗: the learner (student).",
+   "b. Condition ✓: the circumstance or materials provided.",
+   "c. Behavior ✗: the action: take blood pressure.",
+   "d. Degree ✗: the standard: with no error."
+  ]
+ },
+ {
+  "note": "le-teaching-methods",
+  "unit": "le-edu",
+  "lines": [
+   "An instructor shows how to catheterize, then each student performs it under observation. Which method is this?",
+   "a. Demonstration and return demonstration ✓: teacher shows, then learners repeat the skill.",
+   "b. Lecture ✗: verbal delivery of facts.",
+   "c. Role play ✗: acting out situations.",
+   "d. Case study ✗: analysis of a patient case."
+  ]
+ },
+ {
+  "note": "le-clinical-teaching",
+  "unit": "le-edu",
+  "lines": [
+   "A new nurse is assigned one-to-one to an experienced nurse for a fixed period to learn the role. What is this called?",
+   "a. Mentorship ✗: long-term career guidance.",
+   "b. Preceptorship ✓: time-limited one-to-one clinical orientation.",
+   "c. Lecture ✗: group teaching.",
+   "d. Performance appraisal ✗: evaluates staff performance."
+  ]
+ },
+ {
+  "note": "le-curriculum-syllabus",
+  "unit": "le-edu",
+  "lines": [
+   "A syllabus states that students will be evaluated by oral, written and practical exams. Which component is this?",
+   "a. Course description ✗: a summary of the course.",
+   "b. Teaching method ✗: how content is taught.",
+   "c. References ✗: reading materials.",
+   "d. Assessment method ✓: how students will be evaluated."
+  ]
+ },
+ {
+  "note": "le-evaluation",
+  "unit": "le-edu",
+  "lines": [
+   "Curricula are evaluated every 5 years for accreditation. Which type of evaluation is this?",
+   "a. Diagnostic ✗: done before teaching to find baseline.",
+   "b. Formative ✗: done during teaching to improve learning.",
+   "c. Summative ✓: judges overall worth at the end of a period.",
+   "d. Placement ✗: assigns learners to the right level."
+  ]
+ },
+ {
+  "note": "le-health-education",
+  "unit": "le-edu",
+  "lines": [
+   "A nurse is about to teach a patient insulin self-injection. What is the first step?",
+   "a. Assess the patient's learning needs and readiness ✓: assessment is the first step of the teaching process.",
+   "b. Demonstrate the injection ✗: implementation comes after assessment and planning.",
+   "c. Give printed handouts ✗: not before knowing literacy and needs.",
+   "d. Evaluate with return demonstration ✗: the last step."
+  ]
+ },
+ {
+  "note": "le-quality-improvement",
+  "unit": "le-quality",
+  "lines": [
+   "A hospital measures the percentage of nurses who perform hand hygiene before patient contact. In Donabedian's model this is a:",
+   "a. Structure indicator ✗: resources and setting.",
+   "b. Outcome indicator ✗: results of care such as infection rate.",
+   "c. Process indicator ✓: an activity done during care.",
+   "d. Input indicator ✗: not a Donabedian category."
+  ]
+ },
+ {
+  "note": "le-patient-safety",
+  "unit": "le-quality",
+  "lines": [
+   "A nurse made a medication error and the patient had a minor complication. After making sure the patient is safe, what should the nurse do?",
+   "a. Wait to see if symptoms worsen before telling anyone ✗: delays care and hides the error.",
+   "b. Write \"incident report filed\" in the patient chart ✗: the incident report is not referred to in the chart.",
+   "c. Report to the nurse director and fill an incident report ✓: errors are reported promptly through the proper channel.",
+   "d. Ask a colleague to keep it secret ✗: unethical and unsafe."
+  ]
+ }
+]

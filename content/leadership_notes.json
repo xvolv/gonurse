@@ -1,0 +1,1882 @@
+{
+ "course": "Leadership, Management, Ethics & Nursing Education",
+ "version": 1,
+ "updated": "2026-12-13",
+ "language": "en",
+ "sources": {},
+ "units": [
+  {
+   "id": "le-mgmt",
+   "title": "Leadership & Management",
+   "topics": [
+    {
+     "title": "Management basics",
+     "notes": [
+      {
+       "id": "le-mgmt-functions",
+       "title": "Management functions: planning, organizing, staffing, directing, controlling",
+       "path": [
+        "Leadership & Management",
+        "Management basics"
+       ],
+       "links": [
+        "le-planning-process"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A health centre's annual plan was well written, but it failed because the head could not mobilise the staff, drugs and money to carry it out. The planning was fine; the organising failed."
+        },
+        {
+         "type": "h",
+         "text": "The functions of management"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Planning: deciding in advance what to do, how, when and by whom.",
+          "Organising: arranging people, structure and resources so that the plan can run.",
+          "Staffing: getting, placing and keeping the right number and kind of staff.",
+          "Directing (leading): guiding, motivating, supervising and communicating with staff.",
+          "Controlling: comparing performance with standards and correcting the gaps."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Gulick's POSDCORB lists Planning, Organising, Staffing, Directing, COordinating, Reporting and Budgeting."
+        },
+        {
+         "type": "p",
+         "text": "Planning is the first and basic function; all the others depend on it. Controlling is not punishment: it is measuring, comparing and correcting."
+        },
+        {
+         "type": "h",
+         "text": "Which function failed?"
+        },
+        {
+         "type": "list",
+         "items": [
+          "No clear goals and no written plan: planning failed.",
+          "A plan exists, but the resources could not be mobilised or arranged: organising failed.",
+          "Too few or the wrong staff on the ward: staffing failed.",
+          "Staff unmotivated, no supervision, unclear instructions: directing failed.",
+          "Nobody checked results against targets, and errors repeat: controlling failed."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Planning comes first. Controlling = measure, compare, correct."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Planning",
+     "notes": [
+      {
+       "id": "le-planning-process",
+       "title": "Planning process steps",
+       "path": [
+        "Leadership & Management",
+        "Planning"
+       ],
+       "links": [
+        "le-prioritization",
+        "le-action-plan"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse manager collected data on her ward, listed the problems, and ranked them by how serious and how frequent they are. Her next step is to set objectives."
+        },
+        {
+         "type": "h",
+         "text": "The steps, in order"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Situation analysis: collect data on the current state.",
+          "Problem identification: list the gaps between what is and what should be.",
+          "Prioritisation: rank the problems.",
+          "Setting objectives: write what will be achieved, by how much and by when.",
+          "Choosing strategies: choose the best way to reach the objectives.",
+          "Action plan: list the activities, people, time and resources.",
+          "Implementation.",
+          "Monitoring and evaluation."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Objectives come right after prioritisation, because you set objectives only for the problems you chose. Good objectives are SMART: Specific, Measurable, Achievable, Realistic and Time-bound."
+        },
+        {
+         "type": "p",
+         "text": "Do not jump to the action plan before the objectives and strategies exist."
+        },
+        {
+         "type": "p",
+         "text": "Monitoring is continuous during the work; evaluation judges the results at set points."
+        },
+        {
+         "type": "key",
+         "text": "After prioritisation comes setting objectives."
+        }
+       ]
+      },
+      {
+       "id": "le-prioritization",
+       "title": "Problem prioritization criteria",
+       "path": [
+        "Leadership & Management",
+        "Planning"
+       ],
+       "links": [
+        "le-planning-process"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "The community keeps asking the health centre head to solve drug stock-outs, and the head ranks this problem high. The criterion she is using is community concern."
+        },
+        {
+         "type": "h",
+         "text": "The criteria"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Magnitude: how many people are affected (how common the problem is).",
+          "Severity: how serious the harm is (death, disability).",
+          "Feasibility: whether it can be solved with the resources and technology available.",
+          "Community concern: how much the community worries about it or demands a solution.",
+          "Government concern: whether it is a national or government priority or policy issue."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Each problem is scored on each criterion, and the one with the highest total is tackled first."
+        },
+        {
+         "type": "h",
+         "text": "Recognising the criterion"
+        },
+        {
+         "type": "list",
+         "items": [
+          "\"The community complains or asks repeatedly\": community concern.",
+          "\"Affects many people\": magnitude.",
+          "\"Causes many deaths\": severity.",
+          "\"Can be solved with what we have\": feasibility.",
+          "\"The Ministry has made it a priority\": government concern."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Magnitude = how many; severity = how serious; feasibility = can we solve it."
+        }
+       ]
+      },
+      {
+       "id": "le-action-plan",
+       "title": "Components of an action plan",
+       "path": [
+        "Leadership & Management",
+        "Planning"
+       ],
+       "links": [
+        "le-planning-process"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A ward action plan lists the activities, the people responsible and the resources needed, but the supervisor says it is incomplete. It has no time frame, so no one knows when anything is due, and it cannot be monitored."
+        },
+        {
+         "type": "h",
+         "text": "The components"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Activity: what will be done.",
+          "Responsible person: who will do it.",
+          "Time frame: when it starts and ends.",
+          "Resources and budget: what is needed and how much it costs.",
+          "Indicator (expected output): how progress or success will be measured."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "A Gantt chart shows the activities against time."
+        },
+        {
+         "type": "p",
+         "text": "Objectives are written before the action plan; in this type of question they are not one of its columns."
+        },
+        {
+         "type": "key",
+         "text": "An action plan without a time frame cannot be monitored."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Leadership",
+     "notes": [
+      {
+       "id": "le-leadership-styles",
+       "title": "Leadership styles: identify from the story",
+       "path": [
+        "Leadership & Management",
+        "Leadership"
+       ],
+       "links": [
+        "le-motivation"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "During a cardiac arrest, the head nurse gives quick orders and expects them to be followed at once without discussion. This is autocratic leadership, and in an emergency it fits."
+        },
+        {
+         "type": "h",
+         "text": "The styles"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Autocratic (authoritarian): the leader decides alone and gives orders, with little staff input.",
+          "Democratic (participative): the leader involves staff in decisions, and the majority view counts.",
+          "Laissez-faire: the leader gives little direction, and staff do what they want.",
+          "Transformational: the leader inspires a shared vision and develops and empowers staff.",
+          "Transactional: the leader rewards good work and corrects poor work, as an exchange.",
+          "Situational (Hersey-Blanchard): the leader changes style to fit the staff's readiness and the situation.",
+          "Bureaucratic: the leader strictly follows rules and policies."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Which style fits?"
+        },
+        {
+         "type": "list",
+         "items": [
+          "An emergency, or new untrained staff: autocratic.",
+          "Experienced, motivated professionals: democratic or laissez-faire can work.",
+          "Laissez-faire with an untrained team leads to confusion and low productivity."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "No single style is best in every case; that is the idea behind situational leadership."
+        },
+        {
+         "type": "key",
+         "text": "Emergency = autocratic. No style is best everywhere (situational leadership)."
+        }
+       ]
+      },
+      {
+       "id": "le-mintzberg",
+       "title": "Mintzberg's managerial roles",
+       "path": [
+        "Leadership & Management",
+        "Leadership"
+       ],
+       "links": [
+        "le-mgmt-functions"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A ward manager sets priorities, assigns staff, sets schedules, distributes materials and prepares the budget. In all of these she is deciding who gets what: the resource allocator role."
+        },
+        {
+         "type": "h",
+         "text": "The three groups of roles"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Interpersonal roles: figurehead, leader, liaison.",
+          "Informational roles: monitor, disseminator, spokesperson.",
+          "Decisional roles: entrepreneur, disturbance handler, resource allocator, negotiator."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Recognising each role"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Attends ceremonies, signs documents, represents the unit symbolically: figurehead.",
+          "Motivates, hires and trains staff: leader.",
+          "Builds contacts with other units or outside bodies: liaison.",
+          "Gathers information, reads reports, scans the environment: monitor.",
+          "Passes information to her own staff: disseminator.",
+          "Speaks for the unit to outsiders, the media or higher officials: spokesperson.",
+          "Starts new projects and introduces improvements: entrepreneur.",
+          "Handles crises, strikes, conflicts and sudden problems: disturbance handler.",
+          "Decides who gets what (staff, time, money, materials, schedules): resource allocator.",
+          "Bargains with unions, suppliers or other departments: negotiator."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The disseminator passes information inside the unit; the spokesperson speaks outside it."
+        },
+        {
+         "type": "key",
+         "text": "Disseminator = inside the unit; spokesperson = outside it."
+        }
+       ]
+      },
+      {
+       "id": "le-motivation",
+       "title": "Motivation theories: Maslow, Herzberg, McGregor, McClelland, Vroom",
+       "path": [
+        "Leadership & Management",
+        "Leadership"
+       ],
+       "links": [
+        "le-leadership-styles"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nursing director supports her staff to prepare for promotion to higher posts. In Herzberg's theory, promotion is advancement, a motivator."
+        },
+        {
+         "type": "h",
+         "text": "The theories"
+        },
+        {
+         "type": "p",
+         "text": "Maslow (from bottom to top): physiological → safety → love and belonging → esteem → self-actualisation. Lower needs come first."
+        },
+        {
+         "type": "p",
+         "text": "Herzberg:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Hygiene factors prevent dissatisfaction: salary, policy, supervision, working conditions, relationships and job security.",
+          "Motivators create satisfaction: achievement, recognition, the work itself, responsibility, advancement and growth."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "McGregor: Theory X assumes staff are lazy, avoid work and need close control. Theory Y assumes staff like work, direct themselves and seek responsibility."
+        },
+        {
+         "type": "p",
+         "text": "McClelland: the needs for achievement, affiliation and power."
+        },
+        {
+         "type": "p",
+         "text": "Vroom's expectancy theory: effort leads to performance (expectancy), performance leads to reward (instrumentality), and the reward is valued (valence)."
+        },
+        {
+         "type": "h",
+         "text": "Recognising them"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Promotion, moving up: advancement (a Herzberg motivator).",
+          "Praise, a certificate, a best-nurse award: recognition.",
+          "A better salary or room: a hygiene factor. It removes dissatisfaction but does not motivate.",
+          "A manager who supervises closely, assuming staff avoid work: Theory X."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Salary is a hygiene factor in Herzberg's theory, not a motivator."
+        },
+        {
+         "type": "key",
+         "text": "Herzberg: salary is hygiene; recognition and advancement are motivators."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Human resources",
+     "notes": [
+      {
+       "id": "le-hrm",
+       "title": "Human resource management: recruitment to appraisal",
+       "path": [
+        "Leadership & Management",
+        "Human resources"
+       ],
+       "links": [
+        "le-delegation-time"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "The head reviewed the applicants' files, gave a written exam, interviewed them and chose the best candidate. This is selection."
+        },
+        {
+         "type": "h",
+         "text": "The steps"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Recruitment: attracting a pool of applicants (vacancy announcement, advertising).",
+          "Selection: choosing the best from the applicants (screening, exam, interview).",
+          "Orientation (induction): introducing the new employee to the organisation, its policies and the unit.",
+          "Placement: assigning the person to the job or unit that fits their skills.",
+          "Staff development: training, CPD and in-service education.",
+          "Performance appraisal: judging staff work against standards from time to time, and giving feedback.",
+          "Retention: keeping good staff (motivation, fair pay, a good environment)."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Recognising them"
+        },
+        {
+         "type": "list",
+         "items": [
+          "A vacancy posted on the notice board: recruitment.",
+          "Exam, interview and choosing: selection.",
+          "A first-week tour with policies explained: orientation.",
+          "The head rates each nurse's work every 6 months: performance appraisal."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Recruitment brings people in to apply; selection picks among them."
+        },
+        {
+         "type": "key",
+         "text": "Recruitment attracts applicants; selection chooses among them."
+        }
+       ]
+      },
+      {
+       "id": "le-delegation-time",
+       "title": "Delegation and time management",
+       "path": [
+        "Leadership & Management",
+        "Human resources"
+       ],
+       "links": [
+        "le-hrm"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A busy registered nurse asks a trained nurse aide to take the vital signs of stable patients, explains what to report, and checks back later. She has delegated correctly."
+        },
+        {
+         "type": "h",
+         "text": "Delegation"
+        },
+        {
+         "type": "p",
+         "text": "The five rights of delegation: right task, right circumstance, right person, right direction or communication, and right supervision."
+        },
+        {
+         "type": "p",
+         "text": "Delegate routine, predictable tasks for stable patients. Do not delegate assessment, nursing diagnosis, care planning, evaluation, or the care of unstable patients."
+        },
+        {
+         "type": "p",
+         "text": "The person who delegates stays accountable for the outcome; the delegate is responsible for doing the task correctly. Delegation moves the task, not the accountability."
+        },
+        {
+         "type": "p",
+         "text": "Checking back on the aide's work is the right supervision."
+        },
+        {
+         "type": "h",
+         "text": "Time management"
+        },
+        {
+         "type": "p",
+         "text": "Set priorities, make a daily plan, group activities together, avoid interruptions, and delegate."
+        },
+        {
+         "type": "key",
+         "text": "Delegation moves the task, not the accountability. Never delegate assessment or unstable patients."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Teams & conflict",
+     "notes": [
+      {
+       "id": "le-conflict",
+       "title": "Conflict: sources and management styles",
+       "path": [
+        "Leadership & Management",
+        "Teams & conflict"
+       ],
+       "links": [
+        "le-groups-roles"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Two nurses argue over who gets the weekend off. The head nurse meets both, explores what each one needs, and finds a schedule that fully satisfies both. This is collaborating, a win-win solution."
+        },
+        {
+         "type": "h",
+         "text": "Styles of managing conflict"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Avoiding: ignore the conflict or withdraw (lose-lose).",
+          "Accommodating: give in to the other side (lose-win).",
+          "Competing: push your own view using power (win-lose).",
+          "Compromising: each side gives up something (a partial win for both).",
+          "Collaborating: work together for a solution that fully meets both sides' needs (win-win)."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Collaborating is best for long-term solutions but takes time. Competing fits emergencies."
+        },
+        {
+         "type": "p",
+         "text": "Common sources of conflict: scarce resources, unclear roles, different values, poor communication and heavy workload."
+        },
+        {
+         "type": "h",
+         "text": "Recognising the style"
+        },
+        {
+         "type": "list",
+         "items": [
+          "\"Both get part of what they want\": compromising.",
+          "\"Both fully satisfied, problem solved together\": collaborating.",
+          "\"The manager uses authority to decide\": competing.",
+          "\"The issue is left for later\": avoiding."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Both partly satisfied = compromising; both fully satisfied = collaborating."
+        }
+       ]
+      },
+      {
+       "id": "le-groups-roles",
+       "title": "Team development and group roles",
+       "path": [
+        "Leadership & Management",
+        "Teams & conflict"
+       ],
+       "links": [
+        "le-conflict"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "New members have joined a team. Some refuse to give quality services to the standard and resist every suggestion. These members are playing the blocker role."
+        },
+        {
+         "type": "h",
+         "text": "Tuckman's stages"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Forming: polite and unsure; members depend on the leader.",
+          "Storming: conflict, competition, and resistance to the tasks and the leader.",
+          "Norming: rules are agreed, cooperation and cohesion grow.",
+          "Performing: the team works well and reaches its goals.",
+          "Adjourning: the task is complete and the team ends."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Group roles"
+        },
+        {
+         "type": "p",
+         "text": "Task roles help get the work done: initiator, information seeker, opinion giver, coordinator, evaluator, energiser and recorder."
+        },
+        {
+         "type": "p",
+         "text": "Maintenance roles keep relationships healthy: encourager, harmoniser, compromiser, gatekeeper and follower."
+        },
+        {
+         "type": "p",
+         "text": "Individual (blocking) roles harm the group: aggressor, blocker, recognition seeker, dominator, playboy and help seeker."
+        },
+        {
+         "type": "h",
+         "text": "Recognising roles"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Opposes everything, refuses, stubbornly resists: blocker.",
+          "Attacks or insults others: aggressor.",
+          "Boasts and seeks attention: recognition seeker.",
+          "Makes peace between members: harmoniser.",
+          "Makes sure quiet members get a chance to talk: gatekeeper."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Tuckman: forming, storming, norming, performing, adjourning."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Change & decisions",
+     "notes": [
+      {
+       "id": "le-change-decision",
+       "title": "Change theory, decision-making and SWOT",
+       "path": [
+        "Leadership & Management",
+        "Change & decisions"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A ward wants to introduce a new documentation system. The manager first explains why the old way is failing, so that staff feel the need to change. She is unfreezing, the first stage of Lewin's change theory."
+        },
+        {
+         "type": "h",
+         "text": "Lewin's change theory"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Unfreezing: create awareness that change is needed, and reduce resistance.",
+          "Changing (moving): the new method is introduced, taught and tried.",
+          "Refreezing: the new method becomes routine (through policy and reinforcement)."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Driving forces push change; restraining forces resist it."
+        },
+        {
+         "type": "p",
+         "text": "Resistance comes from fear of the unknown, loss of status, habit and poor communication. Reduce it by involving staff and explaining the benefits."
+        },
+        {
+         "type": "h",
+         "text": "Decision-making"
+        },
+        {
+         "type": "p",
+         "text": "Define the problem → gather information → list the options → weigh the options → choose → implement → evaluate."
+        },
+        {
+         "type": "h",
+         "text": "SWOT analysis"
+        },
+        {
+         "type": "p",
+         "text": "Strengths and Weaknesses are internal; Opportunities and Threats are external."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Skilled staff: a strength.",
+          "A shortage of equipment: a weakness.",
+          "An NGO offering support: an opportunity.",
+          "Rising drug prices: a threat."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Lewin: unfreeze, change, refreeze. SWOT: S and W inside, O and T outside."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Resources & budget",
+     "notes": [
+      {
+       "id": "le-supply-management",
+       "title": "Material and supply management",
+       "path": [
+        "Leadership & Management",
+        "Resources & budget"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Newly received materials are recorded, labelled by group, and put in their proper place in the store. This is the storing step of supply management."
+        },
+        {
+         "type": "h",
+         "text": "The supply cycle"
+        },
+        {
+         "type": "p",
+         "text": "Selection → quantification → procurement → receiving → storing → distribution → use → disposal."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Receiving: check the quantity, quality and expiry against the order.",
+          "Storing: record, label or group, and place items properly, keeping them safe and dry."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Key terms"
+        },
+        {
+         "type": "list",
+         "items": [
+          "FIFO: first in, first out.",
+          "FEFO: first expiry, first out. It is preferred for drugs, and beats FIFO when a newer batch expires sooner.",
+          "Bin card: kept with each item in the store; it records every receipt, issue and balance.",
+          "IPLS: the Integrated Pharmaceutical Logistics System of Ethiopia.",
+          "Stock-out: an item is not available when needed. Prevent it with regular inventory and timely reordering.",
+          "EOQ (economic order quantity): the order size that keeps the ordering and holding costs lowest."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Good storage"
+        },
+        {
+         "type": "p",
+         "text": "Store items off the floor, away from walls and out of direct sunlight, with heavy items low. Count stock (physical inventory) regularly and compare it with the bin card."
+        },
+        {
+         "type": "key",
+         "text": "FEFO (first expiry, first out) is preferred for drugs."
+        }
+       ]
+      },
+      {
+       "id": "le-budget-communication",
+       "title": "Budgeting and communication in management",
+       "path": [
+        "Leadership & Management",
+        "Resources & budget"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse manager prepares next year's money plan, starting from zero and justifying every item. This is a zero-based budget."
+        },
+        {
+         "type": "h",
+         "text": "Budgets"
+        },
+        {
+         "type": "p",
+         "text": "A budget is a financial plan for a set period, usually one year."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Operating budget: daily running costs (supplies, utilities).",
+          "Capital budget: large, long-lasting items (buildings, major equipment).",
+          "Personnel budget: salaries and benefits, usually the biggest part in nursing.",
+          "Incremental budget: last year's figure plus a percentage.",
+          "Zero-based budget: start from zero and justify every item."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Directions of communication"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Downward: from manager to staff (orders, policies).",
+          "Upward: from staff to manager (reports, complaints).",
+          "Lateral (horizontal): between equals or departments.",
+          "Grapevine: informal, fast and often inaccurate."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Zero-based budget: start from zero and justify every item."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-ethics",
+   "title": "Ethics, Law & Professionalism",
+   "topics": [
+    {
+     "title": "Ethical principles",
+     "notes": [
+      {
+       "id": "le-ethical-principles",
+       "title": "Ethical principles: identify from the story",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Ethical principles"
+       ],
+       "links": [
+        "le-ethical-dilemma"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A hysterectomy was done to save a woman's life, although she wanted more children. The action was taken for her good: beneficence."
+        },
+        {
+         "type": "h",
+         "text": "The principles"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Autonomy: respect the patient's right to decide for herself.",
+          "Beneficence: do good and act in the patient's best interest.",
+          "Non-maleficence: do no harm; avoid or minimise harm.",
+          "Justice: fair and equal treatment, and fair sharing of resources.",
+          "Veracity: tell the truth.",
+          "Fidelity: keep promises and be faithful to commitments.",
+          "Confidentiality: keep patient information private."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Doing good is beneficence; avoiding harm is non-maleficence."
+        },
+        {
+         "type": "h",
+         "text": "Recognising the principle"
+        },
+        {
+         "type": "list",
+         "items": [
+          "A life-saving action for the patient's good: beneficence.",
+          "The patient refuses treatment and the nurse respects it: autonomy.",
+          "The nurse checks the dose to avoid harm, or raises the side rails: non-maleficence.",
+          "The same care regardless of wealth, ethnicity or religion: justice.",
+          "The nurse comes back as promised: fidelity.",
+          "The nurse answers honestly about the diagnosis: veracity."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Beneficence = doing good; non-maleficence = avoiding harm."
+        }
+       ]
+      },
+      {
+       "id": "le-ethical-dilemma",
+       "title": "Ethical dilemmas and decision-making steps",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Ethical principles"
+       ],
+       "links": [
+        "le-ethical-principles",
+        "le-informed-consent"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A competent patient refuses a blood transfusion for religious reasons, and the family begs the nurse to give it. The patient's autonomy conflicts with what others see as her good."
+        },
+        {
+         "type": "h",
+         "text": "What an ethical dilemma is"
+        },
+        {
+         "type": "p",
+         "text": "An ethical dilemma is when two or more morally acceptable choices conflict, and no option is fully right."
+        },
+        {
+         "type": "p",
+         "text": "Moral distress is when the nurse knows the right action but is blocked from doing it."
+        },
+        {
+         "type": "h",
+         "text": "Common conflicts"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The patient's wish against the family's wish: autonomy against beneficence.",
+          "Telling the truth may cause distress: veracity against non-maleficence."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "A competent adult's informed refusal is respected, even if others disagree."
+        },
+        {
+         "type": "h",
+         "text": "Steps in ethical decision-making"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Gather the facts.",
+          "Identify the ethical problem.",
+          "Identify the people involved and their values.",
+          "List the options.",
+          "Weigh the options against the principles.",
+          "Decide and act.",
+          "Evaluate."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "A competent adult's informed refusal is respected."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Law & consent",
+     "notes": [
+      {
+       "id": "le-informed-consent",
+       "title": "Informed consent: elements and who can consent",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Law & consent"
+       ],
+       "links": [
+        "le-legal-concepts"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Before surgery, the nurse finds that the patient has signed the form but cannot say what operation he will have. His consent is not informed, and the procedure must not go ahead until he understands."
+        },
+        {
+         "type": "h",
+         "text": "The elements of informed consent"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Disclosure: information is given.",
+          "Comprehension: the patient understands it.",
+          "Capacity: the patient is competent.",
+          "Voluntariness: there is no pressure.",
+          "Authorisation: the patient agrees."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The information covers the procedure, its benefits, risks and alternatives, and the right to refuse."
+        },
+        {
+         "type": "p",
+         "text": "The person doing the procedure explains it. The nurse may witness the signature and checks that the patient understood."
+        },
+        {
+         "type": "h",
+         "text": "Who can consent"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Minors: a parent or legal guardian consents (adulthood is at 18 in Ethiopia).",
+          "An unconscious patient in a life-threatening emergency: implied consent; treat to save life.",
+          "A mentally incompetent adult: the legal guardian or next of kin."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Consent can be withdrawn at any time."
+        },
+        {
+         "type": "h",
+         "text": "What the nurse does"
+        },
+        {
+         "type": "list",
+         "items": [
+          "If the patient does not understand, stop and inform the person doing the procedure before it goes ahead.",
+          "Consent must be taken before the patient is sedated."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Signed but does not understand = not informed consent. Stop and inform the person doing the procedure."
+        }
+       ]
+      },
+      {
+       "id": "le-legal-concepts",
+       "title": "Legal concepts: negligence, malpractice, assault, battery and more",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Law & consent"
+       ],
+       "links": [
+        "le-informed-consent"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse forgot to raise the side rails for a sedated patient, who fell and broke a hip. This is negligence by a professional in her professional duty: malpractice."
+        },
+        {
+         "type": "h",
+         "text": "The terms"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Negligence: failure to give the care a reasonable person would give.",
+          "Malpractice: negligence by a professional in their professional duty.",
+          "Assault: a threat or attempt to touch without consent (no touching is needed).",
+          "Battery: actual touching or treatment without consent.",
+          "False imprisonment: keeping a person against their will without legal right (unneeded restraint, blocking discharge).",
+          "Defamation: a false statement that harms someone's reputation. Libel is written; slander is spoken.",
+          "Invasion of privacy: sharing patient information without permission."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "To prove negligence, four elements are needed: duty → breach of duty → causation → damage (harm)."
+        },
+        {
+         "type": "h",
+         "text": "Recognising them"
+        },
+        {
+         "type": "list",
+         "items": [
+          "\"I will inject you if you don't keep quiet\": assault.",
+          "An injection given after the patient refused: battery.",
+          "A patient tied to the bed without an order or a need: false imprisonment."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Documentation is a legal record: \"not documented = not done\". Write facts and the time, sign, and never erase."
+        },
+        {
+         "type": "key",
+         "text": "Assault = a threat; battery = actual touching without consent."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Professionalism",
+     "notes": [
+      {
+       "id": "le-code-scope",
+       "title": "Code of ethics, scope of practice and licensing",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Professionalism"
+       ],
+       "links": [
+        "le-professionalism"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A busy physician asks a nurse to perform a procedure she has never been trained or authorised to do. A physician's order does not extend the nurse's legal scope, so she should refuse."
+        },
+        {
+         "type": "h",
+         "text": "Definitions"
+        },
+        {
+         "type": "p",
+         "text": "Scope of practice is what a nurse is legally allowed to do, based on her education and licence."
+        },
+        {
+         "type": "p",
+         "text": "A code of ethics sets out the professional values that guide conduct towards patients, colleagues, the profession and society. The ICN code is the global model."
+        },
+        {
+         "type": "h",
+         "text": "Licensing in Ethiopia"
+        },
+        {
+         "type": "p",
+         "text": "Health professionals must be registered and licensed by the health regulatory body (the federal Ministry of Health or a regional health bureau) before they practise."
+        },
+        {
+         "type": "p",
+         "text": "The licence is renewed periodically, and renewal is linked to continuing professional development (CPD)."
+        },
+        {
+         "type": "p",
+         "text": "Practising outside the scope, or without a valid licence, is professional misconduct and carries legal risk."
+        },
+        {
+         "type": "h",
+         "text": "What the nurse does"
+        },
+        {
+         "type": "p",
+         "text": "Refuse tasks outside your scope, explain why, and find a qualified person. Keep your competence current through CPD."
+        },
+        {
+         "type": "key",
+         "text": "A physician's order does not extend the nurse's scope of practice."
+        }
+       ]
+      },
+      {
+       "id": "le-professionalism",
+       "title": "Professionalism, accountability, advocacy and whistle-blowing",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Professionalism"
+       ],
+       "links": [
+        "le-code-scope",
+        "le-patient-safety"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse repeatedly sees a colleague stealing opioids from the ward, and talking to the colleague did not help. She must report it through the chain of command."
+        },
+        {
+         "type": "h",
+         "text": "Definitions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Accountability: answering for one's own actions and their results.",
+          "Responsibility: the duty to carry out assigned work.",
+          "Advocacy: speaking and acting to protect the patient's rights and interests.",
+          "Whistle-blowing: reporting unsafe, illegal or unethical practice to someone who can act on it."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Report through the chain of command first: the nurse in charge → the nursing director → a higher authority."
+        },
+        {
+         "type": "p",
+         "text": "Ignoring unsafe practice to protect a friend breaks the duty to patients."
+        },
+        {
+         "type": "h",
+         "text": "Recognising them"
+        },
+        {
+         "type": "list",
+         "items": [
+          "A nurse questions a wrong drug order before giving it: advocacy and accountability.",
+          "A nurse admits her own error: accountability."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Professional behaviour includes competence, honesty, respect, punctuality, a proper uniform, confidentiality and lifelong learning."
+        },
+        {
+         "type": "key",
+         "text": "Report unsafe practice through the chain of command; never cover for a colleague."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Respectful care",
+     "notes": [
+      {
+       "id": "le-crc-respectful-care",
+       "title": "Compassionate, respectful care and forms of disrespect",
+       "path": [
+        "Ethics, Law & Professionalism",
+        "Respectful care"
+       ],
+       "links": [
+        "le-ethical-principles"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "After discharge, a mother is kept in the ward because she cannot pay the bill. This is detention in the facility, a form of disrespectful care."
+        },
+        {
+         "type": "h",
+         "text": "Compassionate, respectful care"
+        },
+        {
+         "type": "p",
+         "text": "CRC is the Compassionate, Respectful and Caring health workforce initiative of the Ethiopian Ministry of Health."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Compassion: feeling the patient's suffering and acting to relieve it.",
+          "Empathy: understanding the patient's feelings from their point of view.",
+          "Respect: treating every patient with dignity, privacy and courtesy."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Forms of disrespect and abuse"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Physical abuse: slapping, pinching, rough handling.",
+          "Non-consented care: procedures done without consent.",
+          "Non-confidential care: no privacy, or sharing information.",
+          "Non-dignified care: shouting, insulting, blaming.",
+          "Discrimination: based on age, ethnicity, HIV status or wealth.",
+          "Abandonment or denial of care: left alone or neglected, for example during labour.",
+          "Detention in the facility: kept after discharge because of failure to pay."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Recognising them"
+        },
+        {
+         "type": "list",
+         "items": [
+          "A nurse helps students understand patients' feelings: empathy.",
+          "A patient examined with the curtains open: non-confidential care.",
+          "\"You did not shout like this when you got pregnant\": non-dignified care."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Keeping a patient for failure to pay = detention, a form of disrespect."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-edu",
+   "title": "Nursing Education",
+   "topics": [
+    {
+     "title": "Learning principles",
+     "notes": [
+      {
+       "id": "le-adult-learning",
+       "title": "Adult learning (andragogy) and teaching principles",
+       "path": [
+        "Nursing Education",
+        "Learning principles"
+       ],
+       "links": [
+        "le-teaching-methods"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A tutor asks experienced nurses at a workshop to share their own cases and to choose the problems they face every day for discussion. She is using the principles of adult learning."
+        },
+        {
+         "type": "h",
+         "text": "Andragogy"
+        },
+        {
+         "type": "p",
+         "text": "Andragogy (Knowles) is the art and science of helping adults learn. Pedagogy is teaching children."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Adults are self-directed.",
+          "Adults bring experience, which is a resource for learning.",
+          "Adults are ready to learn what they need for their roles.",
+          "Adults are problem-centred: they want to use what they learn straight away.",
+          "Adults are mostly motivated from within, and need to know why they are learning something."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "General teaching principles"
+        },
+        {
+         "type": "p",
+         "text": "Go from simple to complex, and from known to unknown. Active participation and feedback improve learning."
+        },
+        {
+         "type": "h",
+         "text": "Recognising the principle"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Learners use their own work experience: the experience principle.",
+          "Content tied to a current job problem: problem-centred learning and readiness."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Adults are self-directed, use their experience, and are problem-centred."
+        }
+       ]
+      },
+      {
+       "id": "le-domains-bloom",
+       "title": "Learning domains and Bloom's taxonomy",
+       "path": [
+        "Nursing Education",
+        "Learning principles"
+       ],
+       "links": [
+        "le-behavioral-objectives"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "An objective reads: \"At the end of the session the student will insert a urinary catheter using sterile technique.\" Inserting a catheter is a physical skill, so this objective is in the psychomotor domain."
+        },
+        {
+         "type": "h",
+         "text": "The three domains"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Cognitive: knowledge and thinking.",
+          "Affective: attitudes, values and feelings.",
+          "Psychomotor: physical skills."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Levels within each domain"
+        },
+        {
+         "type": "p",
+         "text": "Bloom's cognitive levels (revised, from low to high): remember → understand → apply → analyse → evaluate → create. The original names were knowledge → comprehension → application → analysis → synthesis → evaluation."
+        },
+        {
+         "type": "p",
+         "text": "Affective levels: receiving → responding → valuing → organising → characterising."
+        },
+        {
+         "type": "p",
+         "text": "Psychomotor levels (Simpson): perception → set → guided response → mechanism → complex overt response → adaptation → origination."
+        },
+        {
+         "type": "h",
+         "text": "Recognising the level from the verb"
+        },
+        {
+         "type": "list",
+         "items": [
+          "List, define, name, recall: remember.",
+          "Explain, describe, summarise: understand.",
+          "Use, calculate, demonstrate in a new case: apply.",
+          "Compare, differentiate: analyse.",
+          "Judge, justify, critique: evaluate.",
+          "Design, construct, develop a plan: create.",
+          "Value, accept, show respect: affective.",
+          "Insert, perform, bathe, give an injection: psychomotor."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Cognitive = knowledge; affective = attitudes; psychomotor = skills."
+        }
+       ]
+      },
+      {
+       "id": "le-behavioral-objectives",
+       "title": "Writing behavioral objectives (ABCD)",
+       "path": [
+        "Nursing Education",
+        "Learning principles"
+       ],
+       "links": [
+        "le-domains-bloom"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A tutor writes: \"Given a mannequin, the student will take blood pressure with no error.\" A colleague asks which part is the condition. It is \"given a mannequin\"."
+        },
+        {
+         "type": "h",
+         "text": "ABCD"
+        },
+        {
+         "type": "list",
+         "items": [
+          "A = Audience: who will learn (the student).",
+          "B = Behaviour: an observable action verb (take blood pressure).",
+          "C = Condition: the circumstances or materials given (given a mannequin).",
+          "D = Degree: the standard of acceptable performance (with no error, within 5 minutes)."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "\"With 100% accuracy\" is the degree, not the condition."
+        },
+        {
+         "type": "p",
+         "text": "Use measurable verbs such as list, demonstrate and calculate. Avoid vague verbs such as know, understand and appreciate."
+        },
+        {
+         "type": "p",
+         "text": "Objectives describe what the learner does, not what the teacher does."
+        },
+        {
+         "type": "key",
+         "text": "Condition = what is given; degree = how well it must be done."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Teaching methods",
+     "notes": [
+      {
+       "id": "le-teaching-methods",
+       "title": "Teaching methods and when to use each",
+       "path": [
+        "Nursing Education",
+        "Teaching methods"
+       ],
+       "links": [
+        "le-adult-learning",
+        "le-clinical-teaching"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "An instructor shows catheterisation step by step, then each student performs the procedure while she watches. She is using demonstration and return demonstration."
+        },
+        {
+         "type": "h",
+         "text": "The methods"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Lecture: for a large group, delivering facts quickly; learners are passive.",
+          "Demonstration: the teacher shows a skill step by step.",
+          "Return demonstration: the learner repeats the skill while the teacher observes and corrects.",
+          "Role play: learners act out situations (communication, breaking bad news).",
+          "Case study: analysis of a real or written patient case, for problem-solving.",
+          "Simulation: realistic practice on mannequins or scenarios, without risk to patients.",
+          "Group discussion: sharing ideas and opinions in small groups.",
+          "Problem-based learning: students work through a problem and find the knowledge themselves, while the teacher facilitates."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Choosing a method"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Psychomotor skills: demonstration and return demonstration.",
+          "Attitudes and communication: role play.",
+          "Clinical reasoning: case study or problem-based learning."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Skills: demonstration and return demonstration. Communication: role play."
+        }
+       ]
+      },
+      {
+       "id": "le-clinical-teaching",
+       "title": "Clinical teaching and preceptorship",
+       "path": [
+        "Nursing Education",
+        "Teaching methods"
+       ],
+       "links": [
+        "le-teaching-methods"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A new graduate nurse is paired one-to-one with an experienced staff nurse for her first months on the ward. This is preceptorship."
+        },
+        {
+         "type": "h",
+         "text": "Definitions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Preceptorship: a one-to-one, time-limited pairing of a learner or new nurse with an experienced clinician, for skills and the move into the role.",
+          "Mentorship: a longer-term relationship for career and personal growth.",
+          "Clinical conference: in the pre-conference, plan the day's care; in the post-conference, discuss the experiences and learning.",
+          "Bedside teaching: teaching at the patient's side with real cases."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The clinical teacher is a role model, supervisor and evaluator, and gives timely feedback."
+        },
+        {
+         "type": "p",
+         "text": "A preceptor gives short-term skill orientation; a mentor gives long-term guidance."
+        },
+        {
+         "type": "key",
+         "text": "Preceptor = short-term, one-to-one; mentor = long-term guidance."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Curriculum",
+     "notes": [
+      {
+       "id": "le-curriculum-syllabus",
+       "title": "Curriculum and syllabus components",
+       "path": [
+        "Nursing Education",
+        "Curriculum"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A course syllabus states that students will be evaluated by oral, written and practical examinations. This part of the syllabus is the assessment method."
+        },
+        {
+         "type": "h",
+         "text": "Curriculum and syllabus"
+        },
+        {
+         "type": "p",
+         "text": "A curriculum is the whole planned programme of a school or department. Its components: philosophy → objectives → content → learning experiences (methods) → evaluation."
+        },
+        {
+         "type": "p",
+         "text": "A syllabus is the plan for one course. Its components: course description → objectives → content and schedule → teaching methods → assessment methods → references."
+        },
+        {
+         "type": "h",
+         "text": "Curriculum models"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Tyler: objectives, learning experiences, organisation and evaluation (objective-based and linear).",
+          "Taba: grassroots; teachers build the curriculum from the bottom up.",
+          "Wheeler: cyclical; evaluation feeds back into the objectives."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Recognising the parts"
+        },
+        {
+         "type": "list",
+         "items": [
+          "\"Oral, written and practical exams; quiz 20%, final 50%\": assessment method.",
+          "\"Lecture, demonstration, group work\": teaching method.",
+          "A short summary of what the course is about: course description.",
+          "Beliefs about nursing, people and education: philosophy."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Curriculum = the whole programme; syllabus = one course."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Evaluation",
+     "notes": [
+      {
+       "id": "le-evaluation",
+       "title": "Evaluation types, assessment tools, validity and reliability",
+       "path": [
+        "Nursing Education",
+        "Evaluation"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nursing school curriculum is evaluated every 5 years for accreditation. This is summative evaluation: a judgement of the programme's worth."
+        },
+        {
+         "type": "h",
+         "text": "Types of evaluation"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Diagnostic: before teaching; finds the learners' baseline and weak areas (a pretest).",
+          "Formative: during teaching; gives feedback to improve (quizzes, practice). It is not mainly for grades. A mid-course quiz given for feedback is formative, even if it is marked.",
+          "Summative: at the end; judges final achievement or the worth of a programme (final exam, accreditation review)."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Validity and reliability"
+        },
+        {
+         "type": "p",
+         "text": "Validity: the test measures what it is meant to measure. Reliability: the test gives consistent results when it is repeated. A test can be reliable without being valid, but a valid test must also be reliable."
+        },
+        {
+         "type": "h",
+         "text": "Assessment tools"
+        },
+        {
+         "type": "list",
+         "items": [
+          "MCQ: tests knowledge, covers wide content, with objective scoring.",
+          "OSCE: tests clinical skills at timed stations.",
+          "Checklist: yes or no, was each step done.",
+          "Rating scale: how well each item was done (graded levels).",
+          "Portfolio: a collection of the learner's work over time."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Formative = during, for feedback; summative = at the end, for judgement."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Health education",
+     "notes": [
+      {
+       "id": "le-health-education",
+       "title": "Patient health education process",
+       "path": [
+        "Nursing Education",
+        "Health education"
+       ],
+       "links": [
+        "le-adult-learning"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A newly diagnosed diabetic is to be taught insulin injection. The nurse first asks what he already knows and whether he is ready to learn. Assessment comes before teaching."
+        },
+        {
+         "type": "h",
+         "text": "The process"
+        },
+        {
+         "type": "p",
+         "text": "Assess learning needs → nursing diagnosis (knowledge deficit) → plan (objectives, content, method) → implement the teaching → evaluate the learning."
+        },
+        {
+         "type": "h",
+         "text": "Assessing the learner"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Readiness: pain, anxiety and fatigue block learning. If the pain or anxiety is severe, relieve it first and teach later.",
+          "Literacy, language, culture and preferred learning style."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Teaching"
+        },
+        {
+         "type": "p",
+         "text": "Use simple words and small amounts at a time, and involve the family."
+        },
+        {
+         "type": "p",
+         "text": "Teach-back: the patient explains or shows in their own words, to confirm understanding. The best evidence that a skill has been learned is the patient performing a correct return demonstration."
+        },
+        {
+         "type": "key",
+         "text": "Severe pain or anxiety: relieve it first, teach later. Confirm with teach-back."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "le-quality",
+   "title": "Quality & Patient Safety",
+   "topics": [
+    {
+     "title": "Quality",
+     "notes": [
+      {
+       "id": "le-quality-improvement",
+       "title": "Quality improvement: PDSA, QA vs QI, Donabedian",
+       "path": [
+        "Quality & Patient Safety",
+        "Quality"
+       ],
+       "links": [
+        "le-patient-safety"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A ward team notices high post-operative infection rates. They try a new hand-hygiene reminder for one month, measure infections, and then decide whether to keep it. They are using the PDSA cycle."
+        },
+        {
+         "type": "h",
+         "text": "The PDSA cycle"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Plan: choose the change and how to measure it.",
+          "Do: test the change on a small scale.",
+          "Study: analyse the data and compare it with the prediction.",
+          "Act: adopt, adapt or abandon the change, and start the next cycle."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "QA and QI"
+        },
+        {
+         "type": "p",
+         "text": "Quality assurance (QA) checks compliance with standards and finds who fell short; it is like an inspection."
+        },
+        {
+         "type": "p",
+         "text": "Quality improvement (QI) is continuous, team-based improvement of systems and processes."
+        },
+        {
+         "type": "h",
+         "text": "Donabedian's model"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Structure: the resources and setting, such as staff numbers, equipment, buildings and policies.",
+          "Process: what is done, such as care activities, following protocols and hand washing.",
+          "Outcome: the results, such as infection rate, mortality and patient satisfaction."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Recognising them:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The nurse–patient ratio, or whether gloves are available: structure.",
+          "The percentage of nurses who check ID before giving drugs: process.",
+          "The fall rate or readmission rate: outcome."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "PDSA: Plan, Do, Study, Act. Donabedian: structure, process, outcome."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Patient safety",
+     "notes": [
+      {
+       "id": "le-patient-safety",
+       "title": "Patient safety, medication errors and incident reporting",
+       "path": [
+        "Quality & Patient Safety",
+        "Patient safety"
+       ],
+       "links": [
+        "le-quality-improvement",
+        "le-professionalism"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse gives the wrong medication, and the patient develops a minor complication. Her first duty is to the patient, then to report."
+        },
+        {
+         "type": "h",
+         "text": "After a medication error"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "First, assess and stabilise the patient (vital signs, check for harm).",
+          "Then report to the nurse in charge or nursing director, and to the physician.",
+          "Then complete an incident report, and document the facts in the chart."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "An incident report is used for learning and improving the system, not for blame. It is not mentioned in the patient's chart."
+        },
+        {
+         "type": "p",
+         "text": "Never hide or alter records after an error. Hiding a minor error because \"no harm occurred\" is wrong: all errors and near misses are reported."
+        },
+        {
+         "type": "h",
+         "text": "Terms"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Near miss: an error caught before it reached the patient. It is still reported.",
+          "Adverse event: harm caused by care, not by the disease.",
+          "Sentinel event: an unexpected death or serious harm. It needs a root cause analysis.",
+          "Just culture: staff report errors openly; system faults are fixed, and reckless acts are dealt with."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Prevent drug errors with the rights of medication administration and two patient identifiers."
+        },
+        {
+         "type": "key",
+         "text": "After an error: assess the patient first, then report, then the incident report."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": []
+}
