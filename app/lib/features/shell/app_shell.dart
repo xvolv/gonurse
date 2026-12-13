@@ -1,16 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import '../activity/activity_screen.dart';
 import '../courses/course_list_screen.dart';
 import '../home/home_screen.dart';
 
-/// The four places in the floating dock. Profile is in the top bar.
+/// The three places in the floating dock. Settings is in the top bar.
 enum AppTab {
   home('Home', Icons.home_outlined, Icons.home),
   library('Library', Icons.local_library_outlined, Icons.local_library),
-  practice('Practice', Icons.quiz_outlined, Icons.quiz),
-  activity('Activity', Icons.insights_outlined, Icons.insights);
+  practice('Practice', Icons.quiz_outlined, Icons.quiz);
 
   const AppTab(this.label, this.icon, this.selectedIcon);
 
@@ -54,7 +52,6 @@ class _AppShellState extends State<AppShell> {
     AppTab.home => const HomeScreen(),
     AppTab.library => const CourseListScreen(mode: StudyMode.read),
     AppTab.practice => const CourseListScreen(mode: StudyMode.exam),
-    AppTab.activity => const ActivityScreen(),
   };
 
   /// Android back: first back within the tab, then to Home, then out.

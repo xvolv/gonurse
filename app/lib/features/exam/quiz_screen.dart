@@ -1,8 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../data/activity.dart';
-import '../../data/providers.dart';
 import '../reader/reader_screen.dart';
 import 'question.dart';
 import '../../widgets/brand.dart';
@@ -49,19 +46,6 @@ class _QuizScreenState extends State<QuizScreen> {
       _index++;
       _chosen = null;
     });
-    // A finished round goes into Activity.
-    if (_done) {
-      QuizResults.add(
-        ProviderScope.containerOf(context).read(uiBoxProvider),
-        QuizResult(
-          widget.courseId,
-          widget.title,
-          _score,
-          widget.questions.length,
-          DateTime.now(),
-        ),
-      );
-    }
   }
 
   void _restart() => setState(() {

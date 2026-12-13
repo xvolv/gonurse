@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import '../features/settings/profile_button.dart';
+import '../features/settings/settings_button.dart';
 import 'ecg_line.dart';
 
 /// A red top bar that floats like the bottom dock: a rounded pill with
@@ -78,7 +78,7 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
 }
 
 /// The floating top bar of the main pages: round logo, the page name (if
-/// any), a white heartbeat line, and Profile on the right.
+/// any), a white heartbeat line, and Settings on the right.
 class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
   const BrandTopBar({super.key, this.label});
 
@@ -105,7 +105,7 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
           const SizedBox(width: 12),
           Text(label),
         ],
-        // A white heartbeat line up to Profile.
+        // A white heartbeat line up to Settings.
         Expanded(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 14),
@@ -114,6 +114,6 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
         ),
       ],
     ),
-    actions: const [ProfileButton()],
+    actions: const [SettingsButton()],
   );
 }

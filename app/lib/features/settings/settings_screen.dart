@@ -1,18 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:hive_flutter/hive_flutter.dart';
-
-import '../../data/activity.dart';
 
 import '../../data/content_repository.dart';
 import '../../data/providers.dart';
 import '../../data/settings.dart';
 import '../ask/ai_target.dart';
 import '../ask/prompt_templates.dart';
-import '../reader/marks.dart';
 import 'template_editor_screen.dart';
 
-/// The Profile tab: a summary of her study, then the settings.
 class SettingsScreen extends ConsumerStatefulWidget {
   const SettingsScreen({super.key});
 
@@ -44,14 +39,13 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Profile')),
+      appBar: AppBar(title: const Text('Settings')),
       body: Center(
         child: ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 720),
           child: ListView(
             padding: const EdgeInsets.only(bottom: 32),
             children: [
-              const _StudySummary(),
               const _Header('Appearance'),
               _ThemeRow(),
 
@@ -183,63 +177,4 @@ class _Padded extends StatelessWidget {
       ],
     ),
   );
-}
-
-/// Notes read, notes marked, practice rounds and their average score.
-class _StudySummary extends ConsumerWidget {
-  const _StudySummary();
-
-  @override
-  Widget build(BuildContext context, WidgetRef ref) {
-    final colors = Theme.of(context).colorScheme;
-    return ValueListenableBuilder(
-      valueListenable: ref.watch(uiBoxProvider).listenable(),
-      builder: (context, box, _) {
-        final read = ReadingHistory.read(box).length;
-        final marked = MarksStore.marked(box).length;
-        final results = QuizResults.read(box);
-        final average = results.isEmpty
-            ? null
-            : (results.fold(0, (n, r) => n + r.percent) / results.length)
-                  .round();
-        Widget stat(String value, String label) => Expanded(
-          child: Column(
-            children: [
-              Text(
-                value,
-                style: TextStyle(
-                  fontSize: 24,
-                  fontWeight: FontWeight.w800,
-                  color: colors.primary,
-                ),
-              ),
-              const SizedBox(height: 2),
-              Text(
-                label,
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 12, color: colors.onSurfaceVariant),
-              ),
-            ],
-          ),
-        );
-        return Container(
-          key: const ValueKey('study-summary'),
-          margin: const EdgeInsets.fromLTRB(16, 16, 16, 0),
-          padding: const EdgeInsets.symmetric(vertical: 16),
-          decoration: BoxDecoration(
-            color: Theme.of(context).cardTheme.color,
-            border: Border.all(color: colors.outlineVariant),
-          ),
-          child: Row(
-            children: [
-              stat('$read', 'notes read\nlately'),
-              stat('$marked', 'notes\nmarked'),
-              stat('${results.length}', 'practice\nrounds'),
-              stat(average == null ? '–' : '$average%', 'average\nscore'),
-            ],
-          ),
-        );
-      },
-    );
-  }
 }

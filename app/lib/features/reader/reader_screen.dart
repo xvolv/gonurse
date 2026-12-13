@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive/hive.dart';
 
-import '../../data/activity.dart';
 import '../../data/providers.dart';
 import '../../models/course.dart';
 import '../ask/ai_target.dart';
@@ -90,7 +89,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     _index = i < 0 ? 0 : i;
     _pages = PageController(initialPage: _index);
     _save(widget.noteId, widget.initialOffset);
-    ReadingHistory.add(ref.read(uiBoxProvider), widget.courseId, widget.noteId);
     _lifecycle = AppLifecycleListener(onResume: _showPendingHighlight);
     // Also covers the app being closed while she was in the AI app.
     WidgetsBinding.instance.addPostFrameCallback(
@@ -272,11 +270,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
             _selected.clear();
           });
           _save(notes[i].id, 0);
-          ReadingHistory.add(
-            ref.read(uiBoxProvider),
-            widget.courseId,
-            notes[i].id,
-          );
         },
         itemBuilder: (context, i) => NotePage(
           key: ValueKey(notes[i].id),
