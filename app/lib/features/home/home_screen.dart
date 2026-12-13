@@ -22,14 +22,15 @@ class HomeScreen extends ConsumerWidget {
     final courses = ref.watch(coursesProvider);
     return Scaffold(
       appBar: FloatingTopBar(
-        title: Row(
-          children: [
-            ClipOval(
-              child: Image.asset('assets/logo.png', width: 36, height: 36),
-            ),
-            const SizedBox(width: 10),
-            const Text('GoNurse'),
-          ],
+        title: Align(
+          alignment: Alignment.centerLeft,
+          child: Image.asset(
+            'assets/logo.png',
+            width: 40,
+            height: 40,
+            fit: BoxFit.cover,
+            semanticLabel: 'GoNurse',
+          ),
         ),
         actions: const [ProfileButton()],
       ),
