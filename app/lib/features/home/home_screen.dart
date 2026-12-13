@@ -92,9 +92,12 @@ class HomeScreen extends ConsumerWidget {
   }
 }
 
-/// The latest news, in full, with a link to all news.
+/// The newest news as short rows under a "Latest news" heading; tap one
+/// to read it. "All news" when there are more.
 class _LatestNews extends ConsumerWidget {
   const _LatestNews();
+
+  static const shown = 5;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -104,23 +107,39 @@ class _LatestNews extends ConsumerWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Row(
-          children: [
-            const Expanded(child: SectionLabel('News')),
-            if (items.length > 1)
-              TextButton(
-                key: const ValueKey('all-news'),
-                onPressed: () => Navigator.of(
-                  context,
-                ).push(MaterialPageRoute(builder: (_) => const NewsScreen())),
+        Padding(
+          padding: const EdgeInsets.only(top: 24, bottom: 8),
+          child: Row(
+            children: [
+              Icon(Icons.campaign_outlined, color: colors.primary, size: 22),
+              const SizedBox(width: 8),
+              Expanded(
                 child: Text(
-                  'All news (${items.length})',
-                  style: TextStyle(color: colors.primary),
+                  'Latest news',
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.w800,
+                    color: colors.onSurface,
+                  ),
                 ),
               ),
-          ],
+              if (items.length > shown)
+                TextButton(
+                  key: const ValueKey('all-news'),
+                  onPressed: () => Navigator.of(
+                    context,
+                  ).push(MaterialPageRoute(builder: (_) => const NewsScreen())),
+                  child: Text(
+                    'All news',
+                    style: TextStyle(color: colors.primary),
+                  ),
+                ),
+            ],
+          ),
         ),
-        NewsCard(items.first),
+        ListGroup(
+          children: [for (final item in items.take(shown)) NewsRow(item)],
+        ),
       ],
     );
   }

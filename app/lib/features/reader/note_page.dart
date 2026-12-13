@@ -88,7 +88,8 @@ class _NotePageState extends ConsumerState<NotePage> {
             physics: widget.pen == null
                 ? null
                 : const NeverScrollableScrollPhysics(),
-            padding: const EdgeInsets.fromLTRB(20, 20, 20, 48),
+            // Room at the end so the pen button never covers the last lines.
+            padding: const EdgeInsets.fromLTRB(20, 20, 20, 96),
             children: [
               Stack(
                 children: [
@@ -294,7 +295,7 @@ class _BlockView extends StatelessWidget {
             : highlighted
             ? colors.primaryContainer
             : remember
-            ? colors.secondaryContainer
+            ? colors.surfaceContainerHighest
             : colors.primaryContainer.withAlpha(0),
         child: InkWell(
           // Single tap does nothing, so reading and scrolling stay calm.
@@ -363,7 +364,7 @@ class _BlockView extends StatelessWidget {
             fontSize: 12,
             fontWeight: FontWeight.w800,
             letterSpacing: 1,
-            color: colors.secondary,
+            color: colors.primary,
           ),
         ),
         const SizedBox(height: 6),

@@ -35,8 +35,13 @@ ThemeData buildTheme(Brightness brightness) {
         ? const Color(0xFF4A3020)
         : const Color(0xFFFBEBDB),
     onSecondaryContainer: dark ? Brand.cream : Brand.brownDark,
-    surface: dark ? const Color(0xFF1C1614) : Brand.paper,
-    outlineVariant: dark ? const Color(0xFF4A3A33) : const Color(0xFFE8D6C6),
+    // Light theme: plain white pages and neutral text, easy to read.
+    surface: dark ? const Color(0xFF1C1614) : Colors.white,
+    onSurface: dark ? null : const Color(0xFF1A1A1A),
+    onSurfaceVariant: dark ? null : const Color(0xFF5F5F5F),
+    outline: dark ? null : const Color(0xFF8A8A8A),
+    outlineVariant: dark ? const Color(0xFF4A3A33) : const Color(0xFFE4E4E4),
+    surfaceContainerHighest: dark ? null : const Color(0xFFF4F4F4),
   );
   final cardColor = dark ? const Color(0xFF261D1A) : Colors.white;
   final onBar = dark ? colors.onSurface : Colors.white;

@@ -67,7 +67,7 @@ void main() {
     }
   });
 
-  testWidgets('the news picture opens full screen', (tester) async {
+  testWidgets('a news item shows its text, never a picture', (tester) async {
     final item = parseNews(bundled).firstWhere((i) => i.image.isNotEmpty);
     await tester.pumpWidget(
       ProviderScope(
@@ -77,21 +77,9 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    // The picture has no height until it decodes (never, in widget tests),
-    // so look off screen too. Only the picture: no text is added under it.
-    expect(
-      find.byKey(ValueKey('news-image-${item.id}'), skipOffstage: false),
-      findsOneWidget,
-    );
-    expect(find.text('What you need', skipOffstage: false), findsNothing);
-    // Pictures do not finish decoding in widget tests, so tap in code.
-    tester
-        .widget<GestureDetector>(
-          find.byKey(ValueKey('news-image-${item.id}'), skipOffstage: false),
-        )
-        .onTap!();
-    await tester.pumpAndSettle();
-    expect(find.byType(InteractiveViewer), findsOneWidget);
+    expect(find.byType(Image), findsNothing);
+    expect(find.text(item.title), findsOneWidget);
+    expect(find.text('What you need'), findsOneWidget);
   });
 
   test(
@@ -132,7 +120,7 @@ void main() {
     expect(item.links, isEmpty, reason: 'no addresses filled in yet');
   });
 
-  testWidgets('home: news below Study Notes and Exam Practice, in full', (
+  testWidgets('home: latest news as short rows; tap one to read it in full', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(800, 2400);
@@ -181,7 +169,7 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    // Below the two main blocks.
+    // Below the two main blocks, newest first, short: label, date, title.
     final news = find.byKey(const ValueKey('news-b'));
     expect(
       tester.getTopLeft(news).dy,
@@ -189,6 +177,25 @@ void main() {
         tester.getBottomLeft(find.byKey(const ValueKey('home-exam'))).dy,
       ),
     );
+    expect(find.text('Latest news'), findsOneWidget);
+    expect(
+      tester.getTopLeft(news).dy,
+      lessThan(tester.getTopLeft(find.byKey(const ValueKey('news-a'))).dy),
+    );
+    expect(
+      find.descendant(of: news, matching: find.text('RE-SIT  ·  10 Feb 2027')),
+      findsOneWidget,
+    );
+    expect(find.text('Open for two weeks.'), findsNothing);
+    expect(
+      find.byKey(const ValueKey('all-news')),
+      findsNothing,
+      reason: 'only 2 items',
+    );
+
+    await tester.tap(news);
+    await tester.pumpAndSettle();
+    final card = find.byKey(const ValueKey('news-card-b'));
     for (final text in [
       'RE-SIT',
       'Re-sit registration',
@@ -199,19 +206,50 @@ void main() {
       'Re-sit only',
     ]) {
       expect(
-        find.descendant(of: news, matching: find.text(text)),
+        find.descendant(of: card, matching: find.text(text)),
         findsOneWidget,
         reason: text,
       );
     }
-    expect(find.text('NEW'), findsNothing);
-
     await tester.tap(find.text('Register'));
     expect(opened, [Uri.parse('https://example.org/register')]);
+  });
 
+  testWidgets('more than five: All news lists them all', (tester) async {
+    tester.view.physicalSize = const Size(800, 2400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final json = jsonEncode({
+      'items': [
+        for (var i = 1; i <= 7; i++)
+          {'id': 'n$i', 'date': '2027-01-0$i', 'title': 'News $i'},
+      ],
+    });
+    await tester.pumpWidget(
+      ProviderScope(
+        overrides: [
+          contentRepositoryProvider.overrideWithValue(
+            FakeRepository({'pharmacology': loadCourse('pharmacology')}),
+          ),
+          uiBoxProvider.overrideWithValue(uiBox),
+          newsRepositoryProvider.overrideWithValue(
+            NewsRepository(
+              box,
+              loadAsset: (_) async => bundled,
+              client: serving(json),
+            ),
+          ),
+        ],
+        child: const GoNurseApp(),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('News 7'), findsOneWidget);
+    expect(find.text('News 2'), findsNothing);
     await tester.tap(find.byKey(const ValueKey('all-news')));
     await tester.pumpAndSettle();
-    expect(find.text('Older'), findsOneWidget);
-    expect(find.text('Re-sit registration'), findsOneWidget);
+    for (var i = 1; i <= 7; i++) {
+      expect(find.text('News $i'), findsOneWidget);
+    }
   });
 }

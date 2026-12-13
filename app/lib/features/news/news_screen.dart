@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../config.dart';
 import '../../widgets/brand.dart';
 import '../ask/ask_action.dart';
 import 'news.dart';
@@ -15,7 +14,7 @@ String formatDate(DateTime d) => '${d.day} ${_months[d.month - 1]} ${d.year}';
 
 const _green = Color(0xFF2E7D32);
 
-/// All news, newest first.
+/// All news, newest first, as a compact list.
 class NewsScreen extends ConsumerWidget {
   const NewsScreen({super.key});
 
@@ -40,12 +39,11 @@ class NewsScreen extends ConsumerWidget {
                     color: Theme.of(context).colorScheme.onSurfaceVariant,
                   ),
                 ),
-              ),
-            for (final item in items)
+              )
+            else
               PageWidth(
-                child: Padding(
-                  padding: const EdgeInsets.only(bottom: 16),
-                  child: NewsCard(item),
+                child: ListGroup(
+                  children: [for (final item in items) NewsRow(item)],
                 ),
               ),
           ],
@@ -55,15 +53,91 @@ class NewsScreen extends ConsumerWidget {
   }
 }
 
-/// The deep panel behind the headline, like the registration page.
-const _night = Color(0xFF2B1A14);
+/// One news item in a list: label and date, then the title. Tap to read.
+class NewsRow extends StatelessWidget {
+  const NewsRow(this.item, {super.key});
+
+  final NewsItem item;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Material(
+      type: MaterialType.transparency,
+      child: InkWell(
+        key: ValueKey('news-${item.id}'),
+        onTap: () => Navigator.of(
+          context,
+        ).push(MaterialPageRoute(builder: (_) => NewsDetailScreen(item))),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(16, 12, 8, 12),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      [
+                        if (item.tag.isNotEmpty) item.tag.toUpperCase(),
+                        formatDate(item.date),
+                      ].join('  ·  '),
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
+                        letterSpacing: 0.4,
+                        color: colors.primary,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      item.title,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 15.5,
+                        fontWeight: FontWeight.w600,
+                        height: 1.3,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Icon(Icons.chevron_right, color: colors.outline),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One news item in full, on a plain white page.
+class NewsDetailScreen extends StatelessWidget {
+  const NewsDetailScreen(this.item, {super.key});
+
+  final NewsItem item;
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return Scaffold(
+      backgroundColor: dark ? null : Colors.white,
+      appBar: AppBar(title: const Text('News')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(20, 20, 20, 32),
+        children: [PageWidth(child: NewsCard(item))],
+      ),
+    );
+  }
+}
+
 const _gold = Color(0xFFE8B04A);
 
-/// One news item, laid out like the exit-exam registration page.
-///
-/// With a picture: only the picture (tap to enlarge). Without one: a dark
-/// headline panel, then a light panel with "What you need" and the status.
-/// Flat and square.
+/// One news item in full: label, date, title, text, notice, buttons,
+/// "What you need" and the status. Flat, square, no picture.
 class NewsCard extends ConsumerWidget {
   const NewsCard(this.item, {super.key});
 
@@ -73,11 +147,6 @@ class NewsCard extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final colors = Theme.of(context).colorScheme;
     final status = item.status;
-    final hasImage = item.image.isNotEmpty;
-    final lightPanel = BoxDecoration(
-      color: Theme.of(context).cardTheme.color ?? colors.surface,
-      border: Border.all(color: colors.outlineVariant),
-    );
     final details = [
       if (item.needs.isNotEmpty) ...[
         const SizedBox(height: 18),
@@ -119,79 +188,10 @@ class NewsCard extends ConsumerWidget {
       if (status != null) ...[const SizedBox(height: 10), _Status(status)],
     ];
 
-    final text = Column(
+    return Column(
+      key: ValueKey('news-card-${item.id}'),
       crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Container(
-          color: _night,
-          padding: const EdgeInsets.fromLTRB(20, 20, 20, 22),
-          child: _Headline(item, onDark: true),
-        ),
-        if (details.isNotEmpty)
-          Container(
-            decoration: lightPanel,
-            padding: const EdgeInsets.fromLTRB(18, 0, 18, 18),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: details,
-            ),
-          ),
-      ],
-    );
-    // A news picture is the whole news: nothing is added under it. The
-    // text version shows only if the picture cannot be loaded.
-    return KeyedSubtree(
-      key: ValueKey('news-${item.id}'),
-      child: hasImage ? _NewsImage(item, fallback: text) : text,
-    );
-  }
-}
-
-/// The news picture: the bundled copy, else the one in the content repo.
-/// Tap to see it full screen and zoom in.
-class _NewsImage extends StatelessWidget {
-  const _NewsImage(this.item, {required this.fallback});
-
-  final NewsItem item;
-
-  /// Shown when the picture is neither bundled nor downloadable.
-  final Widget fallback;
-
-  Widget _picture({BoxFit fit = BoxFit.fitWidth}) => Image.asset(
-    '$bundledContentDir${item.image}',
-    fit: fit,
-    errorBuilder: (_, _, _) => Image.network(
-      '$contentBaseUrl${item.image}',
-      fit: fit,
-      errorBuilder: (_, _, _) => fallback,
-    ),
-  );
-
-  @override
-  Widget build(BuildContext context) {
-    return Semantics(
-      button: true,
-      label: '${item.title}. Enlarge picture',
-      child: GestureDetector(
-        key: ValueKey('news-image-${item.id}'),
-        onTap: () => Navigator.of(context).push(
-          MaterialPageRoute(
-            builder: (_) => Scaffold(
-              backgroundColor: Colors.black,
-              appBar: AppBar(
-                backgroundColor: Colors.black,
-                foregroundColor: Colors.white,
-                title: Text(item.title),
-              ),
-              body: InteractiveViewer(
-                maxScale: 5,
-                child: Center(child: _picture(fit: BoxFit.contain)),
-              ),
-            ),
-          ),
-        ),
-        child: _picture(),
-      ),
+      children: [_Headline(item, onDark: false), ...details],
     );
   }
 }
@@ -208,7 +208,7 @@ class _Headline extends ConsumerWidget {
     final colors = Theme.of(context).colorScheme;
     final text = onDark ? Colors.white : colors.onSurface;
     final soft = onDark ? Colors.white70 : colors.onSurfaceVariant;
-    final gold = onDark ? _gold : colors.secondary;
+    final gold = onDark ? _gold : colors.primary;
     final status = item.status;
     final actions = item.links.take(1).toList();
     final help = item.links.skip(1).toList();
@@ -233,7 +233,7 @@ class _Headline extends ConsumerWidget {
                     fontSize: 12,
                     fontWeight: FontWeight.w800,
                     letterSpacing: 0.6,
-                    color: onDark ? _gold : colors.secondary,
+                    color: onDark ? _gold : colors.primary,
                   ),
                 ),
               ),
@@ -257,7 +257,11 @@ class _Headline extends ConsumerWidget {
           const SizedBox(height: 10),
           Text(
             item.body,
-            style: TextStyle(fontSize: 16, height: 1.5, color: soft),
+            style: TextStyle(
+              fontSize: 16,
+              height: 1.55,
+              color: onDark ? soft : colors.onSurface,
+            ),
           ),
         ],
         if (item.notice case final notice?) ...[
@@ -344,7 +348,7 @@ class _Notice extends StatelessWidget {
         color: onDark
             ? Colors.white.withValues(alpha: 0.07)
             : colors.secondaryContainer.withValues(alpha: 0.6),
-        border: Border(left: BorderSide(color: gold, width: 4)),
+        border: Border.all(color: gold.withValues(alpha: 0.5)),
       ),
       padding: const EdgeInsets.fromLTRB(14, 12, 14, 14),
       child: Row(
