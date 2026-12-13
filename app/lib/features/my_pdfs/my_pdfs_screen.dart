@@ -8,6 +8,14 @@ import '../news/news_screen.dart' show formatDate;
 import '../pdf/pdf_screen.dart';
 import 'my_pdfs.dart';
 
+/// "850 KB", "4.2 MB", "1.3 GB".
+String formatSize(int bytes) {
+  const kb = 1024, mb = kb * 1024, gb = mb * 1024;
+  if (bytes >= gb) return '${(bytes / gb).toStringAsFixed(1)} GB';
+  if (bytes >= mb) return '${(bytes / mb).toStringAsFixed(1)} MB';
+  return '${(bytes / kb).ceil()} KB';
+}
+
 /// PDFs she added from her phone: add, read, rename, delete.
 class MyPdfsScreen extends ConsumerWidget {
   const MyPdfsScreen({super.key});
@@ -66,6 +74,16 @@ class MyPdfsScreen extends ConsumerWidget {
                 else ...[
                   const SectionLabel('Your PDFs'),
                   ListGroup(children: [for (final pdf in pdfs) _PdfRow(pdf)]),
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(4, 10, 4, 0),
+                    child: Text(
+                      key: const ValueKey('pdf-total'),
+                      'Your PDFs use ${formatSize(pdfs.fold(0, (n, p) => n + p.bytes))} '
+                      'of the phone\'s storage. Delete ones you no longer '
+                      'need to free space.',
+                      style: TextStyle(fontSize: 13, height: 1.4, color: muted),
+                    ),
+                  ),
                 ],
               ],
             ),
@@ -86,9 +104,12 @@ class _PdfRow extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final colors = Theme.of(context).colorScheme;
-    final where = pdf.pages > 0
-        ? 'Page ${pdf.page} of ${pdf.pages}'
-        : 'Added ${formatDate(pdf.added)}';
+    final where = [
+      pdf.pages > 0
+          ? 'Page ${pdf.page} of ${pdf.pages}'
+          : 'Added ${formatDate(pdf.added)}',
+      if (pdf.bytes > 0) formatSize(pdf.bytes),
+    ].join(' · ');
     return Material(
       type: MaterialType.transparency,
       child: InkWell(

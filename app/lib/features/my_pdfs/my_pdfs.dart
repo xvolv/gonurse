@@ -17,23 +17,28 @@ class MyPdf {
   final int page;
   final int pages;
 
+  /// Size of the copy on the phone, in bytes.
+  final int bytes;
+
   const MyPdf({
     required this.id,
     required this.name,
     required this.added,
     this.page = 1,
     this.pages = 0,
+    this.bytes = 0,
   });
 
   /// The copy's file name inside the app's PDF folder.
   String get fileName => '$id.pdf';
 
-  MyPdf copyWith({String? name, int? page, int? pages}) => MyPdf(
+  MyPdf copyWith({String? name, int? page, int? pages, int? bytes}) => MyPdf(
     id: id,
     name: name ?? this.name,
     added: added,
     page: page ?? this.page,
     pages: pages ?? this.pages,
+    bytes: bytes ?? this.bytes,
   );
 
   Map<String, dynamic> toJson() => {
@@ -42,6 +47,7 @@ class MyPdf {
     'added': added.toIso8601String(),
     'page': page,
     'pages': pages,
+    'bytes': bytes,
   };
 
   factory MyPdf.fromJson(Map json) => MyPdf(
@@ -50,6 +56,7 @@ class MyPdf {
     added: DateTime.parse(json['added'] as String),
     page: json['page'] as int? ?? 1,
     pages: json['pages'] as int? ?? 0,
+    bytes: json['bytes'] as int? ?? 0,
   );
 }
 
@@ -58,7 +65,12 @@ class PickedPdf {
   final String name;
   final Stream<List<int>> Function() open;
 
-  const PickedPdf(this.name, this.open);
+  /// The picker's own temporary copy (Android copies picked files into the
+  /// app's cache). It is moved, not copied again, so the PDF is stored
+  /// once. Never set for her original files.
+  final String? tempCopy;
+
+  const PickedPdf(this.name, this.open, {this.tempCopy});
 }
 
 /// Opens the phone's file picker for PDFs. A provider so tests can replace
@@ -69,8 +81,21 @@ final pdfPickerProvider = Provider<Future<List<PickedPdf>> Function()>(
       type: FileType.custom,
       allowedExtensions: const ['pdf'],
     );
-    return [for (final f in files) PickedPdf(f.name, f.readAsByteStream)];
+    final cache = (await getTemporaryDirectory()).path;
+    return [
+      for (final f in files)
+        PickedPdf(
+          f.name,
+          f.readAsByteStream,
+          tempCopy: f.path != null && f.path!.startsWith(cache) ? f.path : null,
+        ),
+    ];
   },
+);
+
+/// Clears what the picker left in the cache. A provider so tests skip it.
+final pickerCleanupProvider = Provider<Future<void> Function()>(
+  (ref) => FilePicker.clearTemporaryFiles,
 );
 
 /// The folder holding the copies. A provider so tests can use a temp folder.
@@ -116,17 +141,45 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
         added: DateTime.now(),
       );
       final file = await fileOf(pdf);
-      final sink = file.openWrite();
       try {
-        await sink.addStream(p.open());
-      } finally {
-        await sink.close();
+        await _store(p, file);
+      } catch (_) {
+        // Half a PDF is no use and takes space.
+        if (file.existsSync()) await file.delete();
+        rethrow;
       }
-      added = [pdf, ...added];
+      added = [pdf.copyWith(bytes: file.lengthSync()), ...added];
     }
     if (added.isNotEmpty) _save([...added, ...state]);
+    try {
+      await ref.read(pickerCleanupProvider)();
+    } catch (_) {
+      // The cache is the phone's to clear; nothing she needs to know.
+    }
     return added.length;
   }
+
+  /// Moves the picker's temporary copy in (no extra space); otherwise
+  /// copies the bytes.
+  static Future<void> _store(PickedPdf p, File file) async {
+    if (p.tempCopy case final temp?) {
+      try {
+        await File(temp).rename(file.path);
+        return;
+      } on FileSystemException {
+        // A different drive: copy instead.
+      }
+    }
+    final sink = file.openWrite();
+    try {
+      await sink.addStream(p.open());
+    } finally {
+      await sink.close();
+    }
+  }
+
+  /// Space all her PDFs take on the phone.
+  int get totalBytes => state.fold(0, (n, p) => n + p.bytes);
 
   void rename(MyPdf pdf, String name) {
     final clean = name.trim();

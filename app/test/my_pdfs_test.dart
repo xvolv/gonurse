@@ -19,12 +19,14 @@ void main() {
   late List<(String, int)> shown;
   late ValueChanged<int> turnPage;
   late ValueChanged<int>? setCount;
+  late int cleanups;
 
   setUp(() async {
     uiBox = await Hive.openBox('ui', bytes: Uint8List(0));
     dir = Directory.systemTemp.createTempSync('my_pdfs_test');
     toPick = [];
     shown = [];
+    cleanups = 0;
   });
   tearDown(() async {
     await uiBox.close();
@@ -56,6 +58,7 @@ void main() {
           ),
           uiBoxProvider.overrideWithValue(uiBox),
           pdfPickerProvider.overrideWithValue(() async => toPick),
+          pickerCleanupProvider.overrideWithValue(() async => cleanups++),
           myPdfDirProvider.overrideWith((ref) async => dir),
           pdfViewBuilderProvider.overrideWithValue(fakePdfView),
         ],
@@ -110,7 +113,11 @@ void main() {
     expect(find.text('Page 12 of 30'), findsOneWidget);
     await tester.pageBack();
     await tester.pumpAndSettle();
-    expect(find.text('Page 12 of 30'), findsOneWidget, reason: 'in the list');
+    expect(
+      find.text('Page 12 of 30 · 1 KB'),
+      findsOneWidget,
+      reason: 'in the list, with its size',
+    );
     await tapIo(tester, find.text('Burns lecture'));
     expect(shown.last, (copy.path, 12), reason: 'reopens where she stopped');
     await tester.pageBack();
@@ -149,5 +156,53 @@ void main() {
     ];
     expect(names, ['B', 'a']);
     expect(dir.listSync(), hasLength(2));
+  });
+
+  testWidgets('the picker\'s temporary copy is moved in, not copied again; '
+      'sizes are shown', (tester) async {
+    final temp = File('${dir.path}${Platform.pathSeparator}picker_cache.pdf')
+      ..writeAsStringSync('x' * 3000);
+    await openApp(tester);
+    await tap(tester, find.byKey(const ValueKey('my-pdfs')));
+
+    toPick = [
+      PickedPdf(
+        'Big book.pdf',
+        () => throw StateError('must not be read: it is moved'),
+        tempCopy: temp.path,
+      ),
+    ];
+    await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
+    final saved = MyPdf.fromJson((uiBox.get('my_pdfs') as List).single as Map);
+    final copy = File('${dir.path}${Platform.pathSeparator}${saved.fileName}');
+    expect(temp.existsSync(), isFalse, reason: 'moved, so stored once');
+    expect(copy.lengthSync(), 3000);
+    expect(saved.bytes, 3000);
+    expect(find.textContaining('3 KB'), findsWidgets);
+    expect(
+      find.text(
+        'Your PDFs use 3 KB of the phone\'s storage. Delete ones you no '
+        'longer need to free space.',
+      ),
+      findsOneWidget,
+    );
+    expect(cleanups, 1, reason: 'picker cache cleared');
+  });
+
+  testWidgets('a failed copy leaves nothing behind', (tester) async {
+    await openApp(tester);
+    await tap(tester, find.byKey(const ValueKey('my-pdfs')));
+    toPick = [
+      PickedPdf(
+        'broken.pdf',
+        () => Stream.fromIterable([
+          [1, 2, 3],
+        ]).asyncMap<List<int>>((_) => throw const FileSystemException('full')),
+      ),
+    ];
+    await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
+    expect(find.textContaining('Could not add the PDF'), findsOneWidget);
+    expect(uiBox.get('my_pdfs'), isNull);
+    expect(dir.listSync(), isEmpty, reason: 'no half-written file');
   });
 }
