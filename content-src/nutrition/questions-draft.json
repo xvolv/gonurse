@@ -1,0 +1,200 @@
+[
+ {
+  "note": "nu-macro",
+  "unit": "nu-nutrients",
+  "lines": [
+   "A post-operative patient is taught to eat protein-rich foods. Which complication does this mainly help prevent?",
+   "a. Constipation ✗: fiber and fluid prevent constipation.",
+   "b. Hypoglycemia ✗: carbohydrate prevents low glucose.",
+   "c. Wound dehiscence (poor healing) ✓: protein repairs tissue and makes collagen; deficiency delays healing and wounds break open.",
+   "d. Night blindness ✗: caused by vitamin A deficiency."
+  ]
+ },
+ {
+  "note": "nu-vit-a",
+  "unit": "nu-nutrients",
+  "lines": [
+   "A 9-month-old comes for routine vitamin A. What dose is correct?",
+   "a. 200,000 IU ✗: dose for 12–59 months.",
+   "b. 100,000 IU ✓: correct dose for infants 6–11 months.",
+   "c. 50,000 IU ✗: not the routine dose for this age.",
+   "d. No dose until 1 year ✗: supplementation starts at 6 months."
+  ]
+ },
+ {
+  "note": "nu-vit-dk",
+  "unit": "nu-nutrients",
+  "lines": [
+   "Why is vitamin K given to every newborn?",
+   "a. To prevent neonatal jaundice ✗: vitamin K does not prevent jaundice.",
+   "b. To prevent rickets ✗: rickets is vitamin D deficiency.",
+   "c. To boost immunity ✗: this is not its role.",
+   "d. To prevent bleeding from low clotting factors ✓: newborns have low vitamin K and gut bacteria to make it."
+  ]
+ },
+ {
+  "note": "nu-vit-bc",
+  "unit": "nu-nutrients",
+  "lines": [
+   "A patient on a maize-based diet has rough dark skin on the neck and hands, diarrhea and memory loss. Which nutrient is lacking?",
+   "a. Niacin ✓: dermatitis, diarrhea and dementia = pellagra.",
+   "b. Thiamine ✗: causes beriberi and Wernicke.",
+   "c. Vitamin C ✗: causes scurvy.",
+   "d. Vitamin A ✗: causes eye problems."
+  ]
+ },
+ {
+  "note": "nu-folate-iron",
+  "unit": "nu-nutrients",
+  "lines": [
+   "A pregnant woman asks how to get the most benefit from her iron tablets. What should the nurse advise?",
+   "a. Take them with coffee ✗: coffee and tea reduce iron absorption.",
+   "b. Take them with milk at each meal ✗: calcium reduces absorption.",
+   "c. Stop if stools turn black ✗: black stool is an expected effect.",
+   "d. Take them with orange juice ✓: vitamin C increases iron absorption."
+  ]
+ },
+ {
+  "note": "nu-iodine-zinc",
+  "unit": "nu-nutrients",
+  "lines": [
+   "Which practice best keeps the iodine in household salt?",
+   "a. Store it in a covered container away from sun ✓: light, heat and moisture destroy iodine.",
+   "b. Add it at the start of long boiling ✗: long cooking loses iodine.",
+   "c. Wash the salt before use ✗: washing removes iodine.",
+   "d. Store it open near the fire ✗: heat and air cause loss."
+  ]
+ },
+ {
+  "note": "nu-abcd",
+  "unit": "nu-assess",
+  "lines": [
+   "A nurse asks a mother everything her child ate and drank in the last day. Which assessment method is this?",
+   "a. Anthropometric ✗: uses body measurements.",
+   "b. Biochemical ✗: uses laboratory tests.",
+   "c. Dietary (24-hour recall) ✓: asks about food intake over the previous 24 hours.",
+   "d. Clinical ✗: looks for physical signs."
+  ]
+ },
+ {
+  "note": "nu-muac",
+  "unit": "nu-assess",
+  "lines": [
+   "A 30-month-old has MUAC 11.0 cm and no edema. How is the child classified?",
+   "a. Normal ✗: normal is 12.5 cm or more.",
+   "b. Moderate acute malnutrition ✗: MAM is 11.5 to below 12.5 cm.",
+   "c. Severe acute malnutrition ✓: MUAC below 11.5 cm = SAM.",
+   "d. Stunting ✗: stunting is low height-for-age."
+  ]
+ },
+ {
+  "note": "nu-kwash",
+  "unit": "nu-assess",
+  "lines": [
+   "A child weighs 55% of expected weight and has no edema. What is the diagnosis?",
+   "a. Kwashiorkor ✗: needs edema.",
+   "b. Marasmus ✓: below 60% without edema.",
+   "c. Marasmic-kwashiorkor ✗: needs edema.",
+   "d. Underweight only ✗: that is 60–80% without edema."
+  ]
+ },
+ {
+  "note": "nu-sam-care",
+  "unit": "nu-assess",
+  "lines": [
+   "Which electrolyte abnormality is most typical of refeeding syndrome?",
+   "a. High sodium ✗: not the hallmark.",
+   "b. High potassium ✗: potassium falls, it does not rise.",
+   "c. Low calcium only ✗: not the main change.",
+   "d. Low phosphate ✓: phosphate shifts into cells as insulin rises."
+  ]
+ },
+ {
+  "note": "nu-ebf",
+  "unit": "nu-iycf",
+  "lines": [
+   "A mother asks if she should give her 3-month-old water because the weather is hot. What is the best response?",
+   "a. Yes, give boiled water twice a day ✗: water adds infection risk and reduces breast milk intake.",
+   "b. Give breast milk only; it meets all fluid needs ✓: exclusive breastfeeding to 6 months covers water needs.",
+   "c. Give sugar water instead ✗: not recommended.",
+   "d. Start cow's milk ✗: not suitable for infants under 12 months."
+  ]
+ },
+ {
+  "note": "nu-attach",
+  "unit": "nu-iycf",
+  "lines": [
+   "Which finding shows good attachment during breastfeeding?",
+   "a. More areola visible below the lower lip ✗: more should be visible ABOVE.",
+   "b. Cheeks pulled in while sucking ✗: sign of poor attachment.",
+   "c. Chin touching the breast ✓: one of the 4 good attachment signs.",
+   "d. Lips pushed forward around the nipple only ✗: poor attachment; causes sore nipples."
+  ]
+ },
+ {
+  "note": "nu-formula",
+  "unit": "nu-iycf",
+  "lines": [
+   "A grandmother is taught to prepare formula for a 3-day-old. Which statement shows she needs more teaching?",
+   "a. I will add extra water to make the tin last longer ✓: over-dilution causes malnutrition; use the tin's exact ratio.",
+   "b. I will wash my hands before preparing ✗: correct.",
+   "c. I will throw away milk left after the feed ✗: correct; leftovers grow bacteria.",
+   "d. I will feed with a clean cup ✗: correct; cups are easier to clean than bottles."
+  ]
+ },
+ {
+  "note": "nu-compfeed",
+  "unit": "nu-iycf",
+  "lines": [
+   "A mother asks when to start giving her baby other foods besides breast milk. What is correct?",
+   "a. At 4 months ✗: too early; increases infection risk.",
+   "b. At 6 months, while continuing breastfeeding ✓: breast milk alone no longer meets needs after 6 months.",
+   "c. At 12 months ✗: too late; risk of malnutrition.",
+   "d. When she stops breastfeeding ✗: breastfeeding continues to 2 years or more."
+  ]
+ },
+ {
+  "note": "nu-diabetic-lowna",
+  "unit": "nu-diet",
+  "lines": [
+   "Which food choice should the nurse advise a patient with heart failure to avoid?",
+   "a. Fresh fruit ✗: low in sodium; encouraged.",
+   "b. Fresh vegetables ✗: low in sodium; encouraged.",
+   "c. Canned soup and salted dried meat ✓: very high in sodium → fluid retention.",
+   "d. Plain boiled rice ✗: low in sodium."
+  ]
+ },
+ {
+  "note": "nu-renal-liver",
+  "unit": "nu-diet",
+  "lines": [
+   "A patient with chronic kidney disease (no dialysis) has potassium 6.2 mmol/L. Which snack is best?",
+   "a. Banana ✗: high in potassium.",
+   "b. Orange juice ✗: high in potassium.",
+   "c. Boiled potato ✗: high in potassium.",
+   "d. Apple ✓: relatively low in potassium."
+  ]
+ },
+ {
+  "note": "nu-hospital-diets",
+  "unit": "nu-diet",
+  "lines": [
+   "A patient is on a clear liquid diet. Which item can the nurse give?",
+   "a. Milk ✗: full liquid, not clear.",
+   "b. Clear apple juice ✓: transparent, no residue → clear liquid.",
+   "c. Ice cream ✗: full liquid.",
+   "d. Cream soup ✗: full liquid."
+  ]
+ },
+ {
+  "note": "nu-food-safety",
+  "unit": "nu-diet",
+  "lines": [
+   "Which practice best prevents food poisoning from cooked meat?",
+   "a. Leave it covered on the table overnight ✗: room temperature lets bacteria multiply.",
+   "b. Store raw and cooked meat together ✗: cross-contamination.",
+   "c. Wash the cooked meat with water ✗: does not remove toxins.",
+   "d. Refrigerate within 2 hours of cooking ✓: keeps food out of the danger zone."
+  ]
+ }
+]
