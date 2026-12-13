@@ -45,17 +45,13 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    testWidgets('five tabs, each opens its page', (tester) async {
+    testWidgets('four tabs in the dock, each opens its page; Profile is in '
+        'the top bar', (tester) async {
       await openApp(tester);
-      for (final name in [
-        'home',
-        'library',
-        'practice',
-        'activity',
-        'profile',
-      ]) {
+      for (final name in ['home', 'library', 'practice', 'activity']) {
         expect(tab(name), findsOneWidget);
       }
+      expect(tab('profile'), findsNothing);
       await tap(tester, tab('library'));
       expect(find.widgetWithText(AppBar, 'Library'), findsOneWidget);
       expect(find.byKey(const ValueKey('my-pdfs')), findsOneWidget);
@@ -63,8 +59,9 @@ void main() {
       expect(find.widgetWithText(AppBar, 'Practice'), findsOneWidget);
       await tap(tester, tab('activity'));
       expect(find.widgetWithText(AppBar, 'Activity'), findsOneWidget);
-      await tap(tester, tab('profile'));
+      await tap(tester, find.byKey(const ValueKey('profile')));
       expect(find.byKey(const ValueKey('study-summary')), findsOneWidget);
+      expect(find.byKey(const ValueKey('bottom-bar')), findsOneWidget);
       await tap(tester, tab('home'));
       expect(find.byKey(const ValueKey('home-study')), findsOneWidget);
     });
@@ -140,8 +137,9 @@ void main() {
       await tap(tester, find.byKey(ValueKey('read-${read.id}')));
       expect(find.text(read.title), findsWidgets);
 
-      await tap(tester, tab('profile'));
-      expect(find.text('80%'), findsOneWidget, reason: 'average score');
+      await tap(tester, tab('activity'));
+      await tap(tester, find.byKey(const ValueKey('profile')));
+      expect(find.text('80%'), findsWidgets, reason: 'average score');
     });
   });
 

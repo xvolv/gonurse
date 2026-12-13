@@ -8,6 +8,7 @@ import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
+import '../settings/profile_button.dart';
 import '../shell/app_shell.dart';
 
 /// The start page, in the same light list style as the study notes:
@@ -28,6 +29,7 @@ class HomeScreen extends ConsumerWidget {
             const Text('GoNurse'),
           ],
         ),
+        actions: const [ProfileButton()],
       ),
       body: courses.when(
         loading: () => const Center(child: CircularProgressIndicator()),

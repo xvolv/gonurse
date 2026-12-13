@@ -81,7 +81,7 @@ void main() {
 
   Future<ProviderContainer> openSettings(WidgetTester tester) async {
     await openApp(tester);
-    await tester.tap(find.byKey(const ValueKey('tab-profile')));
+    await tester.tap(find.byKey(const ValueKey('profile')));
     await tester.pumpAndSettle();
     return ProviderScope.containerOf(tester.element(summary));
   }

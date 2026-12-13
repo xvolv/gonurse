@@ -7,6 +7,7 @@ import '../../widgets/brand.dart';
 import '../exam/exam_setup_screen.dart';
 import '../exam/question.dart';
 import '../my_pdfs/my_pdfs_screen.dart';
+import '../settings/profile_button.dart';
 import 'course_screen.dart';
 
 enum StudyMode { read, exam }
@@ -27,6 +28,7 @@ class CourseListScreen extends ConsumerWidget {
       appBar: AppBar(
         title: Text(read ? 'Library' : 'Practice'),
         backgroundColor: read ? null : colors.secondary,
+        actions: const [ProfileButton()],
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),

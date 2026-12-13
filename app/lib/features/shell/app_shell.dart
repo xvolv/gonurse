@@ -4,15 +4,13 @@ import 'package:flutter/services.dart';
 import '../activity/activity_screen.dart';
 import '../courses/course_list_screen.dart';
 import '../home/home_screen.dart';
-import '../settings/settings_screen.dart';
 
-/// The five places at the bottom of every screen.
+/// The four places in the floating dock. Profile is in the top bar.
 enum AppTab {
   home('Home', Icons.home_outlined, Icons.home),
   library('Library', Icons.local_library_outlined, Icons.local_library),
   practice('Practice', Icons.quiz_outlined, Icons.quiz),
-  activity('Activity', Icons.insights_outlined, Icons.insights),
-  profile('Profile', Icons.person_outline, Icons.person);
+  activity('Activity', Icons.insights_outlined, Icons.insights);
 
   const AppTab(this.label, this.icon, this.selectedIcon);
 
@@ -57,7 +55,6 @@ class _AppShellState extends State<AppShell> {
     AppTab.library => const CourseListScreen(mode: StudyMode.read),
     AppTab.practice => const CourseListScreen(mode: StudyMode.exam),
     AppTab.activity => const ActivityScreen(),
-    AppTab.profile => const SettingsScreen(),
   };
 
   /// Android back: first back within the tab, then to Home, then out.
@@ -95,27 +92,124 @@ class _AppShellState extends State<AppShell> {
               ),
           ],
         ),
-        bottomNavigationBar: DecoratedBox(
-          decoration: BoxDecoration(
-            border: Border(
-              top: BorderSide(
-                color: Theme.of(context).colorScheme.outlineVariant,
+        bottomNavigationBar: _Dock(selected: _tab, onSelect: _select),
+      ),
+    );
+  }
+}
+
+/// The bottom navigation as a floating pill: centred, with room on every
+/// side and a soft shadow. The one rounded shape in the app (her choice).
+class _Dock extends StatelessWidget {
+  const _Dock({required this.selected, required this.onSelect});
+
+  final AppTab selected;
+  final ValueChanged<AppTab> onSelect;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colors = theme.colorScheme;
+    return SafeArea(
+      top: false,
+      minimum: const EdgeInsets.only(bottom: 16),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(36, 6, 36, 0),
+        child: Center(
+          heightFactor: 1,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 440),
+            child: DecoratedBox(
+              decoration: const ShapeDecoration(
+                shape: StadiumBorder(),
+                shadows: [
+                  BoxShadow(
+                    color: Color(0x24000000),
+                    blurRadius: 20,
+                    offset: Offset(0, 6),
+                  ),
+                  BoxShadow(
+                    color: Color(0x14000000),
+                    blurRadius: 4,
+                    offset: Offset(0, 1),
+                  ),
+                ],
+              ),
+              child: Material(
+                key: const ValueKey('bottom-bar'),
+                color: theme.cardTheme.color ?? colors.surface,
+                shape: StadiumBorder(
+                  side: BorderSide(color: colors.outlineVariant),
+                ),
+                clipBehavior: Clip.antiAlias,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 6,
+                    vertical: 6,
+                  ),
+                  child: Row(
+                    children: [
+                      for (final t in AppTab.values)
+                        Expanded(child: _DockItem(t, t == selected, onSelect)),
+                    ],
+                  ),
+                ),
               ),
             ),
           ),
-          child: NavigationBar(
-            key: const ValueKey('bottom-bar'),
-            selectedIndex: _tab.index,
-            onDestinationSelected: (i) => _select(AppTab.values[i]),
-            destinations: [
-              for (final t in AppTab.values)
-                NavigationDestination(
-                  key: ValueKey('tab-${t.name}'),
-                  icon: Icon(t.icon),
-                  selectedIcon: Icon(t.selectedIcon),
-                  label: t.label,
+        ),
+      ),
+    );
+  }
+}
+
+class _DockItem extends StatelessWidget {
+  const _DockItem(this.tab, this.active, this.onSelect);
+
+  final AppTab tab;
+  final bool active;
+  final ValueChanged<AppTab> onSelect;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final fg = active ? colors.primary : colors.onSurfaceVariant;
+    return Semantics(
+      selected: active,
+      button: true,
+      label: tab.label,
+      excludeSemantics: true,
+      child: Material(
+        type: MaterialType.transparency,
+        shape: const StadiumBorder(),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          key: ValueKey('tab-${tab.name}'),
+          onTap: () => onSelect(tab),
+          child: AnimatedContainer(
+            duration: const Duration(milliseconds: 180),
+            padding: const EdgeInsets.symmetric(vertical: 7),
+            decoration: ShapeDecoration(
+              shape: const StadiumBorder(),
+              color: active ? colors.primaryContainer : Colors.transparent,
+            ),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(active ? tab.selectedIcon : tab.icon, color: fg, size: 24),
+                const SizedBox(height: 2),
+                Text(
+                  tab.label,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: 11.5,
+                    fontWeight: active ? FontWeight.w700 : FontWeight.w500,
+                    color: fg,
+                  ),
                 ),
-            ],
+              ],
+            ),
           ),
         ),
       ),

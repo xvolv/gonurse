@@ -7,6 +7,7 @@ import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../reader/marks.dart';
 import '../reader/reader_screen.dart';
+import '../settings/profile_button.dart';
 
 /// What she has done: notes she read lately, notes she marked with the
 /// pen, and her practice scores.
@@ -18,7 +19,10 @@ class ActivityScreen extends ConsumerWidget {
     final courses = ref.watch(coursesProvider).valueOrNull ?? const [];
     final box = ref.watch(uiBoxProvider);
     return Scaffold(
-      appBar: AppBar(title: const Text('Activity')),
+      appBar: AppBar(
+        title: const Text('Activity'),
+        actions: const [ProfileButton()],
+      ),
       body: ValueListenableBuilder(
         valueListenable: box.listenable(),
         builder: (context, box, _) {
