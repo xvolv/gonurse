@@ -10,16 +10,14 @@ enum AiTarget {
     'ChatGPT',
     chatGptUrl,
     prefillParam: 'q',
-    // "Opened in ChatGPT."
-    openedToast: 'ChatGPT ላይ ተከፍቷል',
-    // "Copied. Paste it in ChatGPT and send."
-    copiedToast: 'ተቀድቷል። ChatGPT ላይ Paste አድርገሽ ላኪ',
+    openedToast: 'Opened in ChatGPT.',
+    copiedToast: 'Copied. Paste it in ChatGPT and send.',
   ),
 
   deepSeek(
     'DeepSeek',
     deepSeekUrl,
-    copiedToast: 'ተቀድቷል። DeepSeek ላይ Paste አድርገሽ ላኪ',
+    copiedToast: 'Copied. Paste it in DeepSeek and send.',
   );
 
   const AiTarget(
