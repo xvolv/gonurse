@@ -24,12 +24,14 @@ class HomeScreen extends ConsumerWidget {
       appBar: FloatingTopBar(
         title: Align(
           alignment: Alignment.centerLeft,
-          child: Image.asset(
-            'assets/logo.png',
-            width: 40,
-            height: 40,
-            fit: BoxFit.cover,
-            semanticLabel: 'GoNurse',
+          child: ClipOval(
+            child: Image.asset(
+              'assets/logo.png',
+              width: 40,
+              height: 40,
+              fit: BoxFit.cover,
+              semanticLabel: 'GoNurse',
+            ),
           ),
         ),
         actions: const [ProfileButton()],
