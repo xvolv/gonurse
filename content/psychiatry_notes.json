@@ -1,0 +1,1905 @@
+{
+ "course": "Psychiatric & Mental Health Nursing",
+ "version": 1,
+ "updated": "2026-12-13",
+ "language": "en",
+ "sources": {},
+ "units": [
+  {
+   "id": "ps-found",
+   "title": "Foundations of psychiatric nursing",
+   "topics": [
+    {
+     "title": "Therapeutic communication",
+     "notes": [
+      {
+       "id": "ps-comm-techniques",
+       "title": "Therapeutic communication: techniques that help",
+       "path": [
+        "Foundations of psychiatric nursing",
+        "Therapeutic communication"
+       ],
+       "links": [
+        "ps-comm-blocks",
+        "ps-suicide"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A newly admitted woman sits alone and says, \"Nobody cares what happens to me.\" How the nurse answers matters. The most therapeutic response focuses on the patient's feelings and invites her to say more."
+        },
+        {
+         "type": "h",
+         "text": "Techniques that help"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Open-ended question: \"Tell me about…\", \"How did you feel?\" The patient has to talk; she cannot answer yes or no.",
+          "Broad opening: \"What would you like to talk about?\" The patient chooses the topic.",
+          "Reflecting: \"You feel nobody cares?\" This returns the feelings to the patient.",
+          "Restating: repeating the main idea in similar words. This shows you are listening.",
+          "Clarifying: \"I'm not sure I follow. Do you mean…?\" This makes the meaning clear.",
+          "Focusing: keeping the talk on one important topic when the patient jumps from topic to topic.",
+          "Silence: giving the patient time to think and feel.",
+          "Offering self: \"I'll sit with you for a while.\" This is offered without conditions and shows care.",
+          "Giving recognition: \"I see you combed your hair.\" This notices without praising.",
+          "Presenting reality: \"I don't hear voices, but I know they are real to you.\"",
+          "Voicing doubt: \"That seems hard to believe.\" This gently questions a false idea.",
+          "Summarising: reviewing the main points at the end of a talk."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "How the nurse sits and speaks"
+        },
+        {
+         "type": "p",
+         "text": "Sit at the patient's level, keep good eye contact (as far as is culturally acceptable), and use a calm tone."
+        },
+        {
+         "type": "p",
+         "text": "A statement like \"Nobody cares\" may hide thoughts of suicide. Ask directly about thoughts of suicide as well."
+        },
+        {
+         "type": "key",
+         "text": "The best answer focuses on the patient's feelings and invites her to say more."
+        }
+       ]
+      },
+      {
+       "id": "ps-comm-blocks",
+       "title": "Communication blocks: wrong answers to avoid",
+       "path": [
+        "Foundations of psychiatric nursing",
+        "Therapeutic communication"
+       ],
+       "links": [
+        "ps-comm-techniques"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient about to have ECT says, \"I'm scared I will die.\" The nurse answers, \"Don't worry, everything will be fine.\" This sounds kind, but it stops the patient from talking about her fear. In exam questions, any option that stops the patient from talking about feelings is a wrong answer."
+        },
+        {
+         "type": "h",
+         "text": "Common blocks"
+        },
+        {
+         "type": "list",
+         "items": [
+          "False reassurance: \"Don't worry\", \"Everything will be fine.\"",
+          "Giving advice: \"If I were you I would…\" This takes away the patient's choice.",
+          "Asking \"why\": \"Why did you do that?\" This demands an explanation and makes the patient defensive.",
+          "Approving or disapproving: \"That's good\", \"That's bad.\" This judges the patient.",
+          "Belittling feelings: \"Everyone feels that way sometimes.\"",
+          "Changing the subject, or giving a stock phrase such as \"Have a nice day.\"",
+          "Defending: \"The doctor is very good, he wouldn't do that.\"",
+          "Arguing with a delusion, or agreeing with it. Both are wrong.",
+          "Closed yes/no questions when you want the patient to talk.",
+          "Talking about yourself too much (excessive self-disclosure), which moves the focus away from the patient."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "A better answer"
+        },
+        {
+         "type": "p",
+         "text": "Replace the block with a response that focuses on feelings: \"You are afraid. Tell me what worries you about the treatment.\""
+        },
+        {
+         "type": "key",
+         "text": "\"Don't worry, everything will be fine\" is false reassurance, a block."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Relationship and milieu",
+     "notes": [
+      {
+       "id": "ps-relationship-milieu",
+       "title": "Nurse-patient relationship phases and the therapeutic milieu",
+       "path": [
+        "Foundations of psychiatric nursing",
+        "Relationship and milieu"
+       ],
+       "links": [
+        "ps-comm-techniques"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "At their first meeting, a nurse introduces herself, agrees to meet the patient every day at 10 a.m. for 30 minutes, and explains when their meetings will end. She is in the orientation phase of the nurse–patient relationship."
+        },
+        {
+         "type": "h",
+         "text": "The four phases"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Pre-interaction phase: the nurse reviews the chart and explores her own feelings and fears before meeting the patient.",
+          "Orientation phase: introduce yourself, build trust, set the contract (time, place, length and goals), explain confidentiality and its limits, and set the termination date.",
+          "Working phase: the patient explores problems and learns coping skills. Resistance and transference appear in this phase.",
+          "Termination phase: review progress and discuss feelings about ending. The patient may regress or become angry."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Planning for termination starts in the orientation phase."
+        },
+        {
+         "type": "p",
+         "text": "In the orientation phase the patient may test the nurse by being late, silent or rude. Stay consistent and keep your promises."
+        },
+        {
+         "type": "h",
+         "text": "Transference and countertransference"
+        },
+        {
+         "type": "p",
+         "text": "Transference: the patient reacts to the nurse as if she were an important person from the patient's past."
+        },
+        {
+         "type": "p",
+         "text": "Countertransference: the nurse's own feelings towards the patient. The nurse discusses these with a supervisor."
+        },
+        {
+         "type": "h",
+         "text": "The therapeutic milieu"
+        },
+        {
+         "type": "p",
+         "text": "The milieu is the whole ward environment, used as treatment. It is safe and structured, with consistent rules. It includes community meetings and a daily routine, and patients take part in decisions and ward duties. Every interaction with every staff member is part of therapy."
+        },
+        {
+         "type": "p",
+         "text": "The relationship is professional, not social: no continuing friendship and no exchange of phone numbers after discharge."
+        },
+        {
+         "type": "key",
+         "text": "Planning for termination begins in the orientation phase."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Defense mechanisms",
+     "notes": [
+      {
+       "id": "ps-defense",
+       "title": "Defense mechanisms: identify from the scenario",
+       "path": [
+        "Foundations of psychiatric nursing",
+        "Defense mechanisms"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A man is shouted at by his boss, then comes home and shouts at his wife. He has moved his anger to a safer target: this is displacement. Defence mechanisms are ways to reduce anxiety and are mostly unconscious. The exception is suppression, which is conscious."
+        },
+        {
+         "type": "h",
+         "text": "The mechanisms"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Displacement: feelings are moved to a safer target, from the boss to the wife.",
+          "Projection: one's own unacceptable feelings are blamed on others: \"He hates me,\" when in fact I hate him.",
+          "Denial: refusing to accept reality: \"I don't have cancer\" after the diagnosis, or a heavy drinker saying \"I'm not an alcoholic.\"",
+          "Rationalisation: a good-sounding excuse: \"I failed because the exam was unfair.\"",
+          "Reaction formation: acting the opposite of the true feeling, such as being extra kind to a person she dislikes.",
+          "Regression: returning to childish behaviour, such as a toilet-trained child wetting the bed when a sibling is born.",
+          "Repression: unconsciously forgetting a painful event.",
+          "Suppression: consciously deciding not to think about something now.",
+          "Sublimation: an unacceptable drive turned into an acceptable activity, such as an aggressive person taking up boxing.",
+          "Compensation: making up for a weakness by excelling elsewhere, such as a poor athlete becoming a top student.",
+          "Intellectualisation: talking about facts to avoid feelings, such as describing her diagnosis only in medical terms.",
+          "Undoing: an act to cancel a bad act, such as buying gifts after hitting his wife.",
+          "Identification: taking on the traits of an admired person.",
+          "Introjection: absorbing other people's values as one's own.",
+          "Splitting: seeing people as all good or all bad. It is typical of borderline personality disorder.",
+          "Conversion: anxiety turned into a physical symptom, such as sudden paralysis after trauma."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Repression is unconscious forgetting; suppression is a conscious choice not to think about it."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Legal and ethical issues",
+     "notes": [
+      {
+       "id": "ps-legal",
+       "title": "Legal and ethical: admission, rights, confidentiality",
+       "path": [
+        "Foundations of psychiatric nursing",
+        "Legal and ethical issues"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A man with schizophrenia threatens to kill his neighbour and refuses admission. His family brings him to the hospital. Whether he can be admitted against his will, and what rights he keeps, are legal questions."
+        },
+        {
+         "type": "h",
+         "text": "Voluntary and involuntary admission"
+        },
+        {
+         "type": "p",
+         "text": "Voluntary admission: the patient asks for or agrees to admission. He may ask to leave; staff can hold him only if he meets the criteria for involuntary admission."
+        },
+        {
+         "type": "p",
+         "text": "Involuntary admission: a mental illness plus danger to self or others, or inability to care for basic needs. The patient is admitted without consent, through a legal process."
+        },
+        {
+         "type": "p",
+         "text": "Involuntary patients keep their rights: humane care, communication with family and a lawyer, refusing treatment except in an emergency, and care in the least restrictive environment."
+        },
+        {
+         "type": "p",
+         "text": "Being admitted does not mean the patient is incompetent."
+        },
+        {
+         "type": "p",
+         "text": "Informed consent (for example for ECT) needs a competent patient, full information and a free choice. It can be withdrawn at any time."
+        },
+        {
+         "type": "h",
+         "text": "Confidentiality"
+        },
+        {
+         "type": "p",
+         "text": "Share information only with the treating team, or with the patient's consent."
+        },
+        {
+         "type": "p",
+         "text": "Confidentiality is broken when the patient threatens a specific person (the duty to warn and protect), when child abuse is suspected, or under a court order."
+        },
+        {
+         "type": "p",
+         "text": "If a patient tells the nurse a \"secret\" about suicide or homicide, the nurse cannot promise to keep it."
+        },
+        {
+         "type": "p",
+         "text": "Restraint, seclusion or medicine used as punishment or for staff convenience is never acceptable."
+        },
+        {
+         "type": "key",
+         "text": "The nurse cannot promise to keep a secret about suicide or homicide."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Crisis intervention",
+     "notes": [
+      {
+       "id": "ps-crisis",
+       "title": "Crisis intervention",
+       "path": [
+        "Foundations of psychiatric nursing",
+        "Crisis intervention"
+       ],
+       "links": [
+        "ps-suicide"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A woman whose husband died in a road accident 3 days ago cannot sleep, cries, and says, \"I can't think. I don't know what to do.\" She is in crisis."
+        },
+        {
+         "type": "h",
+         "text": "What a crisis is"
+        },
+        {
+         "type": "p",
+         "text": "A crisis happens when a person's usual ways of coping fail in the face of a stressful event. It brings high anxiety and disorganisation."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Maturational crisis: a normal stage of life, such as adolescence or retirement.",
+          "Situational crisis: an event such as losing a job, a death or a divorce.",
+          "Adventitious crisis: a disaster, war or assault."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "A crisis is self-limiting: it resolves, well or badly, in about 4–6 weeks. The goal is to return the person to at least the level of functioning she had before the crisis."
+        },
+        {
+         "type": "h",
+         "text": "Crisis intervention"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Safety first: assess the risk of suicide or homicide.",
+          "Focus on the here and now and on the immediate problem, not on childhood history.",
+          "Be active and directive: the person is too anxious to make big decisions alone.",
+          "Identify the event, how she sees it, her support people and how she has coped before.",
+          "Mobilise support: family, friends, church or mosque, and the community (for example the idir).",
+          "Plan small, concrete steps, and follow up."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Crisis resolves in about 4–6 weeks; the nurse is active and directive and focuses on the here and now."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps-psychosis",
+   "title": "Psychosis and antipsychotics",
+   "topics": [
+    {
+     "title": "Mental status exam",
+     "notes": [
+      {
+       "id": "ps-mse-terms",
+       "title": "Mental status exam terms",
+       "path": [
+        "Psychosis and antipsychotics",
+        "Mental status exam"
+       ],
+       "links": [
+        "ps-schizophrenia"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 25-year-old man says the radio talks about him and that voices tell him he is a prophet. His speech jumps between unrelated ideas. To describe what is happening, the nurse uses the terms of the mental status exam."
+        },
+        {
+         "type": "h",
+         "text": "Perception: hallucinations and illusions"
+        },
+        {
+         "type": "p",
+         "text": "A hallucination is a false perception with no real stimulus, such as hearing voices in an empty room."
+        },
+        {
+         "type": "p",
+         "text": "Auditory hallucinations are the most common type in schizophrenia. Visual or tactile hallucinations (such as insects on the skin) suggest delirium, alcohol withdrawal or drugs."
+        },
+        {
+         "type": "p",
+         "text": "An illusion is a real stimulus that is misread, such as seeing a rope and thinking it is a snake."
+        },
+        {
+         "type": "h",
+         "text": "Thought content: delusions"
+        },
+        {
+         "type": "p",
+         "text": "A delusion is a fixed false belief. Proof does not change it, and the person's culture does not share it."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Persecutory: being followed or poisoned.",
+          "Grandiose: having special powers, being a prophet, being very rich.",
+          "Reference: the TV, the radio or strangers are sending him messages.",
+          "Control: outside forces control his actions.",
+          "Nihilistic: \"My body is dead.\"",
+          "Somatic: a false belief about the body.",
+          "Jealousy: the partner is unfaithful.",
+          "Thought broadcasting, insertion and withdrawal: others can hear his thoughts, put thoughts in, or take them out."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Beliefs shared by the culture, such as the evil eye or spirit possession, are not delusions on their own."
+        },
+        {
+         "type": "h",
+         "text": "Thought form: how ideas connect"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Flight of ideas: rapid speech in which the topics change fast but are linked. It is seen in mania.",
+          "Loosening of associations: the ideas are not connected. It is seen in schizophrenia; its worst form is word salad.",
+          "Tangential: drifts off and never reaches the point.",
+          "Circumstantial: gives many details but does reach the point.",
+          "Neologism: inventing new words.",
+          "Clang association: linking words by rhyme (\"cat, hat, bat\"). It is seen in mania.",
+          "Echolalia: repeating other people's words. Echopraxia: copying other people's movements.",
+          "Perseveration: repeating the same idea again and again.",
+          "Thought blocking: stopping in the middle of a sentence.",
+          "Concrete thinking: cannot explain proverbs and takes words literally."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Affect"
+        },
+        {
+         "type": "p",
+         "text": "Affect is the emotion that others can observe. It can be flat (none), blunted (reduced), inappropriate (laughing at sad news) or labile (changing fast)."
+        },
+        {
+         "type": "key",
+         "text": "Hallucination = no real stimulus; illusion = a real stimulus misread. Flight of ideas = mania; loose associations = schizophrenia."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Schizophrenia",
+     "notes": [
+      {
+       "id": "ps-schizophrenia",
+       "title": "Schizophrenia and related psychoses: symptoms and durations",
+       "path": [
+        "Psychosis and antipsychotics",
+        "Schizophrenia"
+       ],
+       "links": [
+        "ps-mse-terms",
+        "ps-eps"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 22-year-old student has heard voices for 8 months, believes his neighbours are poisoning his food, has stopped bathing and barely speaks. His family first took him to holy water. This is the typical picture of schizophrenia."
+        },
+        {
+         "type": "h",
+         "text": "Positive and negative symptoms"
+        },
+        {
+         "type": "p",
+         "text": "Positive symptoms are things added to normal experience: hallucinations, delusions, disorganised speech, disorganised behaviour and catatonia."
+        },
+        {
+         "type": "p",
+         "text": "Negative symptoms are things lost: flat affect, alogia (poverty of speech), avolition (no motivation), anhedonia and asociality."
+        },
+        {
+         "type": "p",
+         "text": "Positive symptoms respond better to antipsychotics. Negative symptoms cause more long-term disability."
+        },
+        {
+         "type": "p",
+         "text": "Catatonia means stupor, mutism, posturing, waxy flexibility, or excited movement without purpose."
+        },
+        {
+         "type": "h",
+         "text": "Disorders and their durations"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Schizophrenia: 2 or more key symptoms (at least one being delusions, hallucinations or disorganised speech) for at least 1 month, with the whole illness lasting at least 6 months.",
+          "Schizophreniform disorder: the same symptoms, lasting 1 to 6 months.",
+          "Brief psychotic disorder: at least 1 day but less than 1 month, then full recovery. It often follows a severe stressor or childbirth.",
+          "Delusional disorder: delusions for 1 month or more, while the person otherwise functions fairly well.",
+          "Schizoaffective disorder: a mood episode plus psychosis, with psychosis for 2 weeks or more without mood symptoms."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The older subtypes (paranoid, disorganised, catatonic, undifferentiated and residual) were removed in DSM-5 but still appear in exam questions. The paranoid type has delusions of persecution and auditory hallucinations, with little disorganisation."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "For a patient who is hallucinating, ask what the voices say: command hallucinations telling him to harm someone are a danger. Present reality and keep the environment calm.",
+          "Do not argue with delusions and do not agree with them. Focus on feelings and on real activities.",
+          "Support adherence to medicine, involve the family, and reduce stigma."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Schizophrenia needs at least 6 months of illness; 1–6 months is schizophreniform; under 1 month is brief psychotic disorder."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Antipsychotics",
+     "notes": [
+      {
+       "id": "ps-eps",
+       "title": "Extrapyramidal side effects (EPS)",
+       "path": [
+        "Psychosis and antipsychotics",
+        "Antipsychotics"
+       ],
+       "links": [
+        "ps-antipsychotics"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Six hours after a haloperidol injection, a young man's neck twists to one side and his eyes roll upwards. He is frightened. This is acute dystonia, one of the extrapyramidal side effects (EPS) of antipsychotics."
+        },
+        {
+         "type": "p",
+         "text": "EPS are most common with typical (first-generation) antipsychotics such as haloperidol and fluphenazine. Young men in the first days of treatment have the highest risk of acute dystonia."
+        },
+        {
+         "type": "h",
+         "text": "The four EPS, in order of onset"
+        },
+        {
+         "type": "p",
+         "text": "Acute dystonia (hours to days): sudden muscle spasm, such as torticollis, oculogyric crisis (the eyes roll up), tongue protrusion or laryngospasm. Give an anticholinergic (benztropine or biperiden) or diphenhydramine IM or IV as ordered. Laryngospasm is an airway emergency."
+        },
+        {
+         "type": "p",
+         "text": "Akathisia (days to weeks): an inner restlessness; the patient cannot sit still and paces. It is often mistaken for worsening agitation. Report it; the dose may be lowered, or propranolol or a benzodiazepine given as ordered."
+        },
+        {
+         "type": "p",
+         "text": "Parkinsonism (weeks): tremor, rigidity, a shuffling gait, a mask-like face and drooling. It is treated with an anticholinergic such as trihexyphenidyl."
+        },
+        {
+         "type": "p",
+         "text": "Tardive dyskinesia (months to years): lip smacking, tongue thrusting, chewing movements and facial grimacing. It is often permanent. Anticholinergics do not help. Report it early and screen for it regularly (with the AIMS); the drug may be reduced or changed."
+        },
+        {
+         "type": "p",
+         "text": "A patient on haloperidol who paces restlessly may have akathisia. Think of it before giving more antipsychotic."
+        },
+        {
+         "type": "key",
+         "text": "Dystonia comes in hours, akathisia in days, parkinsonism in weeks, tardive dyskinesia in months to years, and it is often permanent."
+        }
+       ]
+      },
+      {
+       "id": "ps-antipsychotics",
+       "title": "Antipsychotics: typical vs atypical, NMS, clozapine",
+       "path": [
+        "Psychosis and antipsychotics",
+        "Antipsychotics"
+       ],
+       "links": [
+        "ps-eps",
+        "ps-schizophrenia"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Two days after starting haloperidol, a patient has a temperature of 40 °C, severe muscle rigidity, sweating, a fluctuating blood pressure, and confusion. This is neuroleptic malignant syndrome (NMS), the most dangerous reaction to antipsychotics."
+        },
+        {
+         "type": "h",
+         "text": "Typical and atypical antipsychotics"
+        },
+        {
+         "type": "p",
+         "text": "Typical (first-generation) antipsychotics are haloperidol, chlorpromazine and fluphenazine. They treat positive symptoms and cause more EPS."
+        },
+        {
+         "type": "p",
+         "text": "Fluphenazine decanoate and haloperidol decanoate are long-acting depot injections, used for patients who do not take tablets regularly."
+        },
+        {
+         "type": "p",
+         "text": "Chlorpromazine causes sedation, orthostatic hypotension and photosensitivity, so teach sun protection."
+        },
+        {
+         "type": "p",
+         "text": "Atypical (second-generation) antipsychotics are risperidone, olanzapine, quetiapine and clozapine. They cause fewer EPS, but they cause weight gain and raise glucose and lipids (metabolic syndrome)."
+        },
+        {
+         "type": "p",
+         "text": "Anticholinergic effects (dry mouth, constipation, urinary retention, blurred vision) are managed with sips of water, fibre and fluids."
+        },
+        {
+         "type": "p",
+         "text": "Antipsychotics take weeks to have their full effect. Teach patients not to stop them when they feel better."
+        },
+        {
+         "type": "h",
+         "text": "Neuroleptic malignant syndrome"
+        },
+        {
+         "type": "p",
+         "text": "High fever, severe \"lead-pipe\" rigidity, confusion, an unstable blood pressure and pulse, and a high CK mean NMS."
+        },
+        {
+         "type": "p",
+         "text": "It is life-threatening. Stop the antipsychotic, notify the prescriber, cool the patient and give IV fluids. Dantrolene or bromocriptine is given as ordered."
+        },
+        {
+         "type": "h",
+         "text": "Clozapine"
+        },
+        {
+         "type": "p",
+         "text": "Clozapine is used for schizophrenia that has not responded to other antipsychotics."
+        },
+        {
+         "type": "p",
+         "text": "Its main danger is agranulocytosis, so the WBC and neutrophil count are checked before starting and regularly during treatment. If the patient has a sore throat, fever or mouth ulcers, hold the drug, report, and check the blood count."
+        },
+        {
+         "type": "p",
+         "text": "Its other effects are seizures, drooling, sedation and weight gain."
+        },
+        {
+         "type": "key",
+         "text": "NMS = high fever + lead-pipe rigidity + confusion + unstable vital signs: stop the antipsychotic."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps-mood",
+   "title": "Mood disorders and their treatment",
+   "topics": [
+    {
+     "title": "Depression",
+     "notes": [
+      {
+       "id": "ps-depression",
+       "title": "Major depressive disorder",
+       "path": [
+        "Mood disorders and their treatment",
+        "Depression"
+       ],
+       "links": [
+        "ps-suicide",
+        "ps-antidepressants"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "For 3 weeks a 40-year-old woman has felt sad and lost interest in everything. She sleeps poorly, eats little, feels worthless and cannot concentrate. She has major depressive disorder."
+        },
+        {
+         "type": "h",
+         "text": "Diagnosis"
+        },
+        {
+         "type": "p",
+         "text": "Major depression needs 5 or more symptoms for at least 2 weeks, nearly every day. At least one of them must be depressed mood or loss of interest (anhedonia)."
+        },
+        {
+         "type": "p",
+         "text": "The symptoms can be remembered as SIG E CAPS:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Sleep change",
+          "Interest loss",
+          "Guilt or worthlessness",
+          "Energy low",
+          "Concentration poor",
+          "Appetite or weight change",
+          "Psychomotor slowing or agitation",
+          "Suicidal thoughts"
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Persistent depressive disorder (dysthymia) is a milder depressed mood on most days for at least 2 years."
+        },
+        {
+         "type": "h",
+         "text": "What the nurse notices"
+        },
+        {
+         "type": "p",
+         "text": "Slow speech, long pauses, poor hygiene and avoiding people show psychomotor retardation and withdrawal."
+        },
+        {
+         "type": "p",
+         "text": "Many vague physical complaints, such as headache and body pain, are a common way for depression to present in Ethiopia."
+        },
+        {
+         "type": "p",
+         "text": "Normal grief after a death is not automatically depression. Strong guilt, worthlessness and suicidal thoughts point to depression."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "First, assess the risk of suicide.",
+          "Use simple, direct sentences and give the patient time to answer. Spend short, frequent periods with her.",
+          "Help with hygiene, nutrition and sleep, and offer simple activities that she can succeed at.",
+          "Do not try to cheer her up and do not argue; accept her feelings."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Treatment is antidepressants and psychotherapy (CBT), with ECT for severe or suicidal cases."
+        },
+        {
+         "type": "key",
+         "text": "Major depression: 5 or more symptoms for at least 2 weeks, including low mood or loss of interest. Assess suicide risk first."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Suicide",
+     "notes": [
+      {
+       "id": "ps-suicide",
+       "title": "Suicide risk assessment and precautions",
+       "path": [
+        "Mood disorders and their treatment",
+        "Suicide"
+       ],
+       "links": [
+        "ps-depression",
+        "ps-antidepressants"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A depressed man started fluoxetine 2 weeks ago. Today he is suddenly calm and cheerful, and he has given his watch to his brother. These are warning signs that he may have decided to end his life."
+        },
+        {
+         "type": "h",
+         "text": "Assessing the risk"
+        },
+        {
+         "type": "p",
+         "text": "Ask directly: \"Are you thinking of killing yourself?\" Asking does not put the idea into the patient's head."
+        },
+        {
+         "type": "p",
+         "text": "Assess his thoughts, plan, method, the means available, the timing, and any previous attempts."
+        },
+        {
+         "type": "p",
+         "text": "A specific plan, a lethal method and access to the means together give the highest risk. A previous attempt is the strongest single predictor of future suicide."
+        },
+        {
+         "type": "h",
+         "text": "Warning signs and high-risk times"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Sudden calm or happiness after deep depression may mean the decision to die has been made.",
+          "Giving away possessions, saying goodbye and writing a will are warning signs.",
+          "The risk rises when energy returns: in the first weeks of antidepressant treatment, early in recovery, and soon after discharge."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Groups at higher risk: men (more completed suicides), women (more attempts), older adults, people living alone, people who use alcohol or drugs, people with psychosis and command voices, people with chronic illness, and people who feel hopeless."
+        },
+        {
+         "type": "h",
+         "text": "Suicide precautions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "High risk: constant one-to-one observation within arm's reach, including in the toilet.",
+          "Remove dangerous items such as belts, shoelaces, sharps, glass and cords, and check that medicines are swallowed.",
+          "Search belongings, and give a room near the nursing station.",
+          "Increase observation at weekends, at shift changes and when staff are busy."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "A no-suicide contract does not replace observation."
+        },
+        {
+         "type": "key",
+         "text": "Asking directly about suicide does not put the idea in the patient's head. A previous attempt is the strongest predictor."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Bipolar disorder",
+     "notes": [
+      {
+       "id": "ps-mania",
+       "title": "Bipolar disorder and mania: nursing care",
+       "path": [
+        "Mood disorders and their treatment",
+        "Bipolar disorder"
+       ],
+       "links": [
+        "ps-lithium"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A man has not slept for 5 nights. He talks fast without stopping, has spent all his money on gifts, says he will become president, and is very irritable. He is in a manic episode."
+        },
+        {
+         "type": "h",
+         "text": "Definitions"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Manic episode: an elevated or irritable mood with increased energy for at least 1 week (any duration if he is admitted to hospital).",
+          "Hypomania: milder, lasting at least 4 days, without psychosis and without needing hospital.",
+          "Bipolar I: at least one manic episode.",
+          "Bipolar II: hypomania plus major depression, with no mania.",
+          "Cyclothymia: mood swings that do not meet the full criteria, lasting at least 2 years."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Signs of mania include a decreased need for sleep, pressured speech, flight of ideas, grandiosity, distractibility, and risky spending and sex."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The priority is safety and physical exhaustion, along with the risk of injury to himself or others.",
+          "Keep stimulation low: a quiet room, few people, and no group activities that excite him.",
+          "Give high-calorie finger foods and drinks that he can take while moving, and record his weight and intake.",
+          "Offer simple physical activity, such as walking, instead of competitive games.",
+          "Set firm, calm, consistent limits. Use short, clear sentences and do not argue."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Manipulation and testing of limits are common, so all staff apply the same rules."
+        },
+        {
+         "type": "p",
+         "text": "Mood stabilisers are lithium, valproate and carbamazepine. Antipsychotics are used for acute mania."
+        },
+        {
+         "type": "key",
+         "text": "Mania: low stimulation, finger foods, and the same firm limits from every staff member."
+        }
+       ]
+      },
+      {
+       "id": "ps-lithium",
+       "title": "Lithium: levels, toxicity, sodium and fluids",
+       "path": [
+        "Mood disorders and their treatment",
+        "Bipolar disorder"
+       ],
+       "links": [
+        "ps-mania"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A woman on lithium has had vomiting and diarrhoea for 2 days, a coarse hand tremor and an unsteady walk. Fluid loss has pushed her lithium level up into the toxic range."
+        },
+        {
+         "type": "h",
+         "text": "Levels"
+        },
+        {
+         "type": "p",
+         "text": "The therapeutic level is about 0.6–1.2 mEq/L; in acute mania it may be kept up to about 1.5. The blood level is drawn about 12 hours after the last dose."
+        },
+        {
+         "type": "p",
+         "text": "Above 1.5 mEq/L is toxic:"
+        },
+        {
+         "type": "list",
+         "items": [
+          "1.5–2.0: vomiting, diarrhoea, coarse tremor, muscle weakness, unsteady gait and slurred speech.",
+          "2.0–3.5: confusion, muscle twitching, marked ataxia and a very large urine output.",
+          "Above 3.5: seizures, coma and death."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Lithium, sodium and fluids"
+        },
+        {
+         "type": "p",
+         "text": "Lithium and sodium compete in the kidney. Low sodium or dehydration makes the kidney keep lithium, which leads to toxicity."
+        },
+        {
+         "type": "p",
+         "text": "Teach the patient to keep a normal salt intake and to drink about 2.5–3 L of fluid a day."
+        },
+        {
+         "type": "p",
+         "text": "Vomiting, diarrhoea, heavy sweating, fever, diuretics and NSAIDs all raise the lithium level."
+        },
+        {
+         "type": "h",
+         "text": "Expected and long-term effects"
+        },
+        {
+         "type": "p",
+         "text": "Early effects that are expected: a fine hand tremor, thirst, frequent urination and mild nausea."
+        },
+        {
+         "type": "p",
+         "text": "In the long term lithium causes hypothyroidism and kidney effects, so thyroid and kidney function are checked. It is avoided in pregnancy because it causes heart defects."
+        },
+        {
+         "type": "p",
+         "text": "Lithium takes 1–3 weeks to work, so an antipsychotic or a benzodiazepine may be used in the meantime."
+        },
+        {
+         "type": "p",
+         "text": "If signs of toxicity appear, withhold the dose, notify the prescriber and check the lithium level."
+        },
+        {
+         "type": "key",
+         "text": "Fine tremor is expected; coarse tremor, vomiting and diarrhoea mean toxicity. Keep salt and fluids normal."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Antidepressants",
+     "notes": [
+      {
+       "id": "ps-antidepressants",
+       "title": "Antidepressants: SSRI, TCA, MAOI, serotonin syndrome",
+       "path": [
+        "Mood disorders and their treatment",
+        "Antidepressants"
+       ],
+       "links": [
+        "ps-depression",
+        "ps-suicide"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient taking amitriptyline is brought in after swallowing his whole month's supply. He has a fast, irregular pulse and is drowsy. Tricyclic overdose is one of the most dangerous overdoses, which is why the choice of antidepressant matters."
+        },
+        {
+         "type": "p",
+         "text": "All antidepressants take about 2–4 weeks to improve mood, and the side effects come first. A patient who stops after 1 week because \"it doesn't work\" needs to be taught that it takes weeks. Do not stop an antidepressant suddenly, as this causes discontinuation symptoms; taper it as ordered."
+        },
+        {
+         "type": "h",
+         "text": "The groups"
+        },
+        {
+         "type": "p",
+         "text": "SSRIs (fluoxetine, sertraline) are first-line and safer in overdose. Side effects: nausea, headache, insomnia and sexual problems."
+        },
+        {
+         "type": "p",
+         "text": "TCAs (amitriptyline, imipramine) cause anticholinergic effects, sedation and orthostatic hypotension. In overdose they cause heart arrhythmias, seizures and coma, and they are very lethal, so suicidal patients are given only small supplies."
+        },
+        {
+         "type": "p",
+         "text": "MAOIs (phenelzine) require avoiding foods with tyramine: aged cheese, cured or smoked meats, salami, red wine, beer, soy sauce and fermented foods. An MAOI together with tyramine causes a hypertensive crisis: a severe headache at the back of the head, a stiff neck, palpitations and a very high blood pressure."
+        },
+        {
+         "type": "h",
+         "text": "Serotonin syndrome"
+        },
+        {
+         "type": "p",
+         "text": "Too much serotonin, for example from an SSRI with an MAOI or from two serotonergic drugs, causes agitation, confusion, fever, sweating, tremor, muscle jerks, hyperreflexia and diarrhoea."
+        },
+        {
+         "type": "p",
+         "text": "Stop the drug, notify the prescriber and give supportive care."
+        },
+        {
+         "type": "p",
+         "text": "Leave a gap of at least 2 weeks (longer after fluoxetine) when switching to or from an MAOI."
+        },
+        {
+         "type": "key",
+         "text": "TCA overdose is very lethal: give suicidal patients small supplies. MAOIs + tyramine = hypertensive crisis."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "ECT",
+     "notes": [
+      {
+       "id": "ps-ect",
+       "title": "Electroconvulsive therapy (ECT): nursing care",
+       "path": [
+        "Mood disorders and their treatment",
+        "ECT"
+       ],
+       "links": [
+        "ps-depression",
+        "ps-legal"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A severely depressed, actively suicidal woman who is not eating is scheduled for ECT tomorrow morning."
+        },
+        {
+         "type": "h",
+         "text": "Indications and how it is given"
+        },
+        {
+         "type": "p",
+         "text": "ECT is used for severe depression with a high suicide risk or refusal of food, for catatonia, and for mania or depression that has not responded to drugs."
+        },
+        {
+         "type": "p",
+         "text": "It is usually given 2–3 times a week, in a course of about 6–12 treatments. It is done under a short general anaesthetic with a muscle relaxant (succinylcholine), so only a small seizure is visible."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "p",
+         "text": "Before: written informed consent; nothing by mouth for 6–8 hours; the patient voids; dentures, glasses, jewellery and hairpins are removed; baseline vital signs are taken."
+        },
+        {
+         "type": "p",
+         "text": "During: oxygen, airway support and monitoring. An anticholinergic (atropine) may be given to reduce secretions."
+        },
+        {
+         "type": "p",
+         "text": "After: keep her lying on her side until she is awake, check vital signs and the airway, reorient her, and check the gag reflex before giving food or drink."
+        },
+        {
+         "type": "p",
+         "text": "Confusion, headache and short-term memory loss after ECT are expected and usually temporary."
+        },
+        {
+         "type": "key",
+         "text": "After ECT, check the gag reflex before food or drink; brief confusion and memory loss are expected."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps-anxiety",
+   "title": "Anxiety, somatic, personality and eating disorders",
+   "topics": [
+    {
+     "title": "Anxiety disorders",
+     "notes": [
+      {
+       "id": "ps-anxiety-gad-panic",
+       "title": "Anxiety levels, GAD and panic disorder",
+       "path": [
+        "Anxiety, somatic, personality and eating disorders",
+        "Anxiety disorders"
+       ],
+       "links": [
+        "ps-anxiety-ocd-ptsd"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A woman suddenly has chest pain, palpitations, shortness of breath, trembling and a fear that she is dying. Her ECG is normal, and the attack peaked within 10 minutes. This is a panic attack."
+        },
+        {
+         "type": "h",
+         "text": "Levels of anxiety"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Mild: alert and learns well.",
+          "Moderate: narrowed focus; can learn with help.",
+          "Severe: very narrowed focus; cannot learn.",
+          "Panic: disorganised; cannot follow complex instructions."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Disorders"
+        },
+        {
+         "type": "p",
+         "text": "A panic attack is sudden intense fear with physical symptoms that peaks within minutes."
+        },
+        {
+         "type": "p",
+         "text": "Panic disorder means repeated, unexpected attacks plus at least 1 month of worry about more attacks, or avoidance."
+        },
+        {
+         "type": "p",
+         "text": "Agoraphobia is fear of places where escape is hard, such as crowds, buses and markets."
+        },
+        {
+         "type": "p",
+         "text": "Generalised anxiety disorder (GAD) is excessive worry about many things, on more days than not, for at least 6 months. It comes with restlessness, fatigue, poor concentration, irritability, muscle tension and poor sleep."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "p",
+         "text": "During a panic attack, stay with the patient, use a calm voice and short, simple directions, take her to a quiet place, and help her breathe slowly."
+        },
+        {
+         "type": "p",
+         "text": "Teach coping skills only when anxiety is mild or moderate, not during the attack."
+        },
+        {
+         "type": "p",
+         "text": "Long-term treatment is CBT, relaxation and SSRIs."
+        },
+        {
+         "type": "h",
+         "text": "Benzodiazepines"
+        },
+        {
+         "type": "p",
+         "text": "Benzodiazepines give fast relief, but they are used only short-term because of tolerance and dependence."
+        },
+        {
+         "type": "p",
+         "text": "Teach: no alcohol (it adds to respiratory depression), care with driving, and do not stop suddenly, as this causes withdrawal and seizures. The antidote for an overdose is flumazenil."
+        },
+        {
+         "type": "p",
+         "text": "Buspirone causes no dependence, but it takes weeks to work."
+        },
+        {
+         "type": "key",
+         "text": "During panic: stay, speak calmly, give short directions. Teach coping only when anxiety is lower."
+        }
+       ]
+      },
+      {
+       "id": "ps-anxiety-ocd-ptsd",
+       "title": "Phobia, OCD and PTSD",
+       "path": [
+        "Anxiety, somatic, personality and eating disorders",
+        "Anxiety disorders"
+       ],
+       "links": [
+        "ps-anxiety-gad-panic"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A man washes his hands for hours every day because he fears germs. His hands are cracked and he is late for every activity. He has obsessive-compulsive disorder."
+        },
+        {
+         "type": "h",
+         "text": "Phobia"
+        },
+        {
+         "type": "p",
+         "text": "A specific phobia is an intense, irrational fear of an object or situation, such as dogs or heights, leading to avoidance. It is treated with systematic desensitisation or gradual exposure."
+        },
+        {
+         "type": "h",
+         "text": "OCD"
+        },
+        {
+         "type": "p",
+         "text": "OCD has obsessions (unwanted, repeated thoughts) and compulsions (rituals done to reduce the anxiety). The patient knows they are excessive."
+        },
+        {
+         "type": "p",
+         "text": "It is treated with exposure and response prevention (a form of CBT) and SSRIs."
+        },
+        {
+         "type": "p",
+         "text": "Do not stop the rituals suddenly, because the anxiety will rise. Allow time for the ritual, then slowly limit it together with the patient. Build a structured daily schedule, and care for skin damaged by washing."
+        },
+        {
+         "type": "h",
+         "text": "PTSD"
+        },
+        {
+         "type": "p",
+         "text": "Post-traumatic stress disorder follows a traumatic event. It causes intrusive memories, flashbacks, nightmares, avoidance, a negative mood, and being on edge and easily startled, lasting more than 1 month."
+        },
+        {
+         "type": "p",
+         "text": "Acute stress disorder is the same picture from 3 days to 1 month after the trauma."
+        },
+        {
+         "type": "p",
+         "text": "PTSD is treated with trauma-focused CBT, SSRIs, safety and support. Provide a calm, predictable environment, let the patient talk at his own pace, and screen for alcohol use and suicide."
+        },
+        {
+         "type": "key",
+         "text": "OCD: never stop rituals suddenly; limit them slowly with the patient. PTSD lasts more than 1 month."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Somatic disorders",
+     "notes": [
+      {
+       "id": "ps-somatic",
+       "title": "Somatic symptom and conversion disorder",
+       "path": [
+        "Anxiety, somatic, personality and eating disorders",
+        "Somatic disorders"
+       ],
+       "links": [
+        "ps-defense"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "After seeing her brother killed, a young woman suddenly cannot move her legs. The neurological examination is normal, and she seems calm about it. This is conversion disorder."
+        },
+        {
+         "type": "h",
+         "text": "The disorders"
+        },
+        {
+         "type": "p",
+         "text": "Conversion (functional neurological symptom) disorder: paralysis, blindness, loss of voice or non-epileptic seizures that do not fit any medical disease, often after a stressor."
+        },
+        {
+         "type": "p",
+         "text": "La belle indifférence is a calm lack of concern about a serious symptom."
+        },
+        {
+         "type": "p",
+         "text": "Primary gain is the relief of anxiety. Secondary gain is attention or avoiding duties."
+        },
+        {
+         "type": "p",
+         "text": "Somatic symptom disorder: one or more distressing body symptoms, with excessive worry and time spent on them, usually for 6 months or more."
+        },
+        {
+         "type": "p",
+         "text": "Illness anxiety disorder: fear of having a serious illness, with few or no symptoms."
+        },
+        {
+         "type": "p",
+         "text": "The symptoms are not faked. Faking symptoms for an outside reward (money, avoiding court) is malingering. Faking illness in order to be a patient is factitious disorder."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "First rule out a physical cause.",
+          "Do not say \"it's all in your head\", and do not argue that the symptom is not real.",
+          "Give little attention to the symptom, and give attention to the patient and her feelings.",
+          "Help her link stress to her symptoms and learn other ways of coping, and avoid repeated tests."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Somatic symptoms are not faked. Faking for a reward is malingering."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Personality disorders",
+     "notes": [
+      {
+       "id": "ps-personality",
+       "title": "Personality disorders: borderline and antisocial",
+       "path": [
+        "Anxiety, somatic, personality and eating disorders",
+        "Personality disorders"
+       ],
+       "links": [
+        "ps-defense"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A woman with cuts on her wrists tells the night nurse, \"You are the only one who understands me; the day nurses are horrible.\" Last week she praised the day nurses. This is splitting, typical of borderline personality disorder."
+        },
+        {
+         "type": "h",
+         "text": "The clusters"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Cluster A (odd): paranoid, schizoid, schizotypal.",
+          "Cluster B (dramatic): antisocial, borderline, histrionic, narcissistic.",
+          "Cluster C (anxious): avoidant, dependent, obsessive-compulsive."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Borderline and antisocial"
+        },
+        {
+         "type": "p",
+         "text": "Borderline: unstable relationships and mood, fear of abandonment, impulsivity, self-harm, chronic emptiness and splitting."
+        },
+        {
+         "type": "p",
+         "text": "Antisocial: ignores the rights of others, lies, manipulates, and feels no guilt or remorse. The person is 18 or older and had conduct problems before age 15."
+        },
+        {
+         "type": "p",
+         "text": "Splitting and manipulation divide the staff against each other."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Set clear limits, explain them once with their consequences, and have all staff enforce them the same way.",
+          "Hold regular staff meetings to stay consistent, and assign one main nurse if possible.",
+          "For self-harm, safety comes first. Give care calmly, without extra attention that rewards the act.",
+          "Help the patient name feelings and use other ways of coping (DBT skills in borderline disorder).",
+          "With antisocial patients, be firm, do not accept flattery or special requests, and check facts."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Accepting praise and agreeing that the other staff are bad reinforces splitting. Bending the rules \"just this once\" invites more manipulation."
+        },
+        {
+         "type": "key",
+         "text": "Borderline splitting: all staff keep the same limits; never agree that other staff are bad."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Eating disorders",
+     "notes": [
+      {
+       "id": "ps-eating",
+       "title": "Anorexia vs bulimia, and refeeding",
+       "path": [
+        "Anxiety, somatic, personality and eating disorders",
+        "Eating disorders"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 17-year-old girl with a BMI of 15 says she is fat. She has fine body hair, a pulse of 48 and feels cold, and she exercises for hours every day. She has anorexia nervosa."
+        },
+        {
+         "type": "h",
+         "text": "Anorexia and bulimia"
+        },
+        {
+         "type": "p",
+         "text": "Anorexia nervosa: restricted eating leading to very low weight, intense fear of gaining weight, and a distorted body image. Signs: bradycardia, hypotension, hypothermia, lanugo (fine body hair), dry skin, constipation and missed periods."
+        },
+        {
+         "type": "p",
+         "text": "Bulimia nervosa: binge eating with compensation (vomiting, laxatives, diuretics, fasting or exercise) at least once a week for 3 months. The weight is often normal. Signs: dental erosion, swollen parotid glands, calluses on the knuckles (Russell's sign) and low potassium."
+        },
+        {
+         "type": "p",
+         "text": "Binge eating disorder is bingeing without compensation."
+        },
+        {
+         "type": "h",
+         "text": "Refeeding syndrome"
+        },
+        {
+         "type": "p",
+         "text": "Feeding a starved patient too fast makes phosphate, potassium and magnesium fall, which can cause heart failure and arrhythmias. Start feeding slowly, increase it gradually, and monitor electrolytes and the heart."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "The priority is medical stability: electrolytes, heart rate and fluids.",
+          "Supervise meals and observe the patient for 1–2 hours afterwards, with no bathroom visits alone.",
+          "Weigh her at the same time, on the same scale, in the same clothes, with her back to the scale.",
+          "Do not bargain or argue about food; focus on feelings, not weight."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "Treatment includes nutritional rehabilitation, CBT and family therapy."
+        },
+        {
+         "type": "key",
+         "text": "Refeeding too fast drops phosphate, potassium and magnesium: start slowly and monitor."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps-substance",
+   "title": "Substance use disorders",
+   "topics": [
+    {
+     "title": "Alcohol",
+     "notes": [
+      {
+       "id": "ps-alcohol",
+       "title": "Alcohol withdrawal, delirium tremens, Wernicke, CAGE",
+       "path": [
+        "Substance use disorders",
+        "Alcohol"
+       ],
+       "links": [
+        "ps-khat-opioids",
+        "ps-delirium-dementia"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "Two days after surgery, a man who drinks araki every day is sweating, shaking and confused. He picks at the bedsheets and says insects are crawling on the wall. He is in alcohol withdrawal, and it has reached delirium tremens."
+        },
+        {
+         "type": "h",
+         "text": "The withdrawal timeline"
+        },
+        {
+         "type": "list",
+         "items": [
+          "6–24 hours after the last drink: tremor, sweating, anxiety, nausea, insomnia, a fast pulse and high blood pressure.",
+          "12–48 hours: withdrawal seizures, and alcoholic hallucinosis (hallucinations while consciousness stays clear).",
+          "48–72 hours (sometimes later): delirium tremens, with confusion, disorientation, visual and tactile hallucinations, fever and severe autonomic instability. It is a medical emergency."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Give a benzodiazepine (diazepam or chlordiazepoxide) as ordered to control the withdrawal.",
+          "Check vital signs often, take seizure precautions, keep the room quiet and well lit, reorient the patient, and manage fluids and electrolytes.",
+          "Give thiamine before glucose: glucose without thiamine can trigger Wernicke encephalopathy."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Wernicke and Korsakoff"
+        },
+        {
+         "type": "p",
+         "text": "Wernicke encephalopathy is caused by thiamine deficiency. It gives confusion, ataxia and eye problems (nystagmus, paralysis of eye muscles). It needs urgent thiamine and is reversible."
+        },
+        {
+         "type": "p",
+         "text": "Korsakoff syndrome is severe memory loss with confabulation (making up stories to fill the gaps). It is often permanent."
+        },
+        {
+         "type": "h",
+         "text": "Screening and treatment"
+        },
+        {
+         "type": "p",
+         "text": "The CAGE questions: have you felt you should Cut down? Have people Annoyed you by criticising your drinking? Have you felt Guilty about drinking? Have you needed an Eye-opener in the morning? Two or more \"yes\" answers mean a likely alcohol problem."
+        },
+        {
+         "type": "p",
+         "text": "A patient on disulfiram must take no alcohol at all, including the alcohol in mouthwash and cough syrup, or he will have severe flushing, vomiting and palpitations."
+        },
+        {
+         "type": "p",
+         "text": "Denial and rationalisation are common defences in alcohol use."
+        },
+        {
+         "type": "key",
+         "text": "Give thiamine before glucose. Delirium tremens appears 48–72 hours after the last drink."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Khat and opioids",
+     "notes": [
+      {
+       "id": "ps-khat-opioids",
+       "title": "Khat and opioids: intoxication and withdrawal",
+       "path": [
+        "Substance use disorders",
+        "Khat and opioids"
+       ],
+       "links": [
+        "ps-alcohol"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 24-year-old man who chews khat for long hours every day has stopped sleeping, believes people are plotting to kill him, and has lost weight. Heavy khat use has caused psychosis."
+        },
+        {
+         "type": "h",
+         "text": "Khat"
+        },
+        {
+         "type": "p",
+         "text": "Khat contains cathinone, a stimulant similar to amphetamine."
+        },
+        {
+         "type": "p",
+         "text": "Its effects are alertness, euphoria, talkativeness, insomnia, poor appetite, constipation, a fast pulse and high blood pressure. Heavy use causes anxiety, paranoia and psychosis (persecutory delusions and hallucinations)."
+        },
+        {
+         "type": "p",
+         "text": "Stopping khat brings low mood, tiredness, sleepiness, nightmares and craving."
+        },
+        {
+         "type": "p",
+         "text": "Alcohol or sedatives are often used to \"come down\" after khat, so screen for both."
+        },
+        {
+         "type": "h",
+         "text": "Opioids"
+        },
+        {
+         "type": "p",
+         "text": "Opioid intoxication (heroin, morphine, pethidine) causes pinpoint pupils, drowsiness and slow breathing, and it can be fatal. For an overdose, support the airway and breathing and give naloxone as ordered."
+        },
+        {
+         "type": "p",
+         "text": "Opioid withdrawal causes dilated pupils, yawning, a runny nose and eyes, goose bumps, diarrhoea, muscle aches and craving. It is very uncomfortable but rarely life-threatening."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "p",
+         "text": "For psychosis with khat: safety, a calm environment, an antipsychotic as ordered, and stopping khat. Screen for depression after he stops."
+        },
+        {
+         "type": "p",
+         "text": "Use motivational, non-judgemental talk, involve the family, and give a brief intervention (mhGAP)."
+        },
+        {
+         "type": "key",
+         "text": "Pinpoint pupils = opioid intoxication. Dilated pupils with yawning and a runny nose = opioid withdrawal."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ps-special",
+   "title": "Neurocognitive, child, epilepsy and emergencies",
+   "topics": [
+    {
+     "title": "Neurocognitive disorders",
+     "notes": [
+      {
+       "id": "ps-delirium-dementia",
+       "title": "Delirium vs dementia",
+       "path": [
+        "Neurocognitive, child, epilepsy and emergencies",
+        "Neurocognitive disorders"
+       ],
+       "links": [
+        "ps-alcohol"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 78-year-old woman with a urinary tract infection became confused and agitated overnight. This morning she is drowsy, then alert again. She was normal last week. This is delirium, not dementia."
+        },
+        {
+         "type": "h",
+         "text": "Delirium"
+        },
+        {
+         "type": "p",
+         "text": "Delirium starts suddenly (over hours to days) and fluctuates, getting worse at night. Attention is poor, the level of consciousness is altered, and visual hallucinations are common."
+        },
+        {
+         "type": "p",
+         "text": "Its causes include infection, drugs, hypoxia, dehydration, electrolyte problems, alcohol withdrawal and surgery."
+        },
+        {
+         "type": "p",
+         "text": "Delirium is usually reversible: find and treat the cause. It is a medical emergency."
+        },
+        {
+         "type": "h",
+         "text": "Dementia"
+        },
+        {
+         "type": "p",
+         "text": "Dementia is slow and progressive, and consciousness stays clear. Memory is lost first (recent memory), then language, judgement and self-care."
+        },
+        {
+         "type": "p",
+         "text": "Alzheimer disease is the most common cause of dementia and is usually irreversible."
+        },
+        {
+         "type": "p",
+         "text": "Sundowning, confusion and agitation that get worse in the late afternoon and evening, is seen in dementia."
+        },
+        {
+         "type": "h",
+         "text": "Nursing care"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Delirium: treat the cause, keep the patient safe, provide a calm, well-lit room with a clock and calendar, encourage family presence, and reorient her often.",
+          "Dementia: keep a fixed routine, give simple one-step instructions, label rooms, guard against wandering and falls, and use reminiscence.",
+          "In dementia, do not argue or test memory again and again; redirect the patient if she is upset.",
+          "Avoid restraints whenever possible, as they increase agitation and injury."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Delirium is sudden, fluctuating and usually reversible; dementia is slow, progressive, with clear consciousness."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Child psychiatry",
+     "notes": [
+      {
+       "id": "ps-child",
+       "title": "ADHD, autism and intellectual disability",
+       "path": [
+        "Neurocognitive, child, epilepsy and emergencies",
+        "Child psychiatry"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 7-year-old boy cannot stay in his seat, interrupts others, loses his books, and is in trouble both at school and at home. He may have ADHD."
+        },
+        {
+         "type": "h",
+         "text": "ADHD"
+        },
+        {
+         "type": "p",
+         "text": "ADHD means inattention and/or hyperactivity-impulsivity, with several symptoms before age 12, in 2 or more settings (such as home and school), for at least 6 months."
+        },
+        {
+         "type": "p",
+         "text": "It is treated with behaviour management, parent training and a stimulant (methylphenidate). Methylphenidate causes poor appetite, insomnia and slowed growth, so give it in the morning and monitor weight and height."
+        },
+        {
+         "type": "h",
+         "text": "Autism spectrum disorder"
+        },
+        {
+         "type": "p",
+         "text": "Autism begins in early childhood. It causes poor social communication (eye contact, play, speech) together with restricted, repetitive behaviour and a strong need for sameness."
+        },
+        {
+         "type": "p",
+         "text": "Care: keep routines consistent, prepare the child for changes, use simple and clear language, and protect him from self-injury."
+        },
+        {
+         "type": "h",
+         "text": "Intellectual disability"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Mild: IQ about 50–70. Can learn to about grade 6 and live with some support.",
+          "Moderate: about 35–50. Can learn to about grade 2, with self-care under supervision.",
+          "Severe: about 20–35. Basic self-care with training; needs close supervision.",
+          "Profound: below about 20. Needs constant care."
+         ]
+        },
+        {
+         "type": "p",
+         "text": "The diagnosis also needs low adaptive functioning that starts in childhood. DSM-5 grades severity by adaptive functioning."
+        },
+        {
+         "type": "key",
+         "text": "ADHD: symptoms before age 12, in 2 or more settings, for at least 6 months. Give methylphenidate in the morning."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Epilepsy",
+     "notes": [
+      {
+       "id": "ps-epilepsy",
+       "title": "Epilepsy in mental health care (mhGAP)",
+       "path": [
+        "Neurocognitive, child, epilepsy and emergencies",
+        "Epilepsy"
+       ],
+       "links": [],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A young woman with repeated seizures was kept at holy water for months. Her family fears epilepsy is contagious and keeps her away from other people. Teaching the family is a large part of her care."
+        },
+        {
+         "type": "h",
+         "text": "Key facts"
+        },
+        {
+         "type": "p",
+         "text": "Epilepsy is one of the mhGAP priority conditions managed by mental health services in Ethiopia."
+        },
+        {
+         "type": "p",
+         "text": "Epilepsy is a brain disorder. It is not contagious and not caused by evil spirits."
+        },
+        {
+         "type": "p",
+         "text": "Status epilepticus is a seizure lasting 5 minutes or more, or repeated seizures without recovery in between. It is an emergency."
+        },
+        {
+         "type": "p",
+         "text": "Common drugs are phenobarbital, carbamazepine, phenytoin and valproate. They are taken every day and must not be stopped suddenly. Avoid valproate in women who may become pregnant."
+        },
+        {
+         "type": "p",
+         "text": "Depression, anxiety and psychosis are more common in people with epilepsy."
+        },
+        {
+         "type": "h",
+         "text": "During and after a seizure"
+        },
+        {
+         "type": "p",
+         "text": "During: protect the head, loosen tight clothes, turn her on her side, put nothing in the mouth, do not hold her down, and time the seizure."
+        },
+        {
+         "type": "p",
+         "text": "After: put her in the recovery position, check the airway, let her rest, and record what happened."
+        },
+        {
+         "type": "h",
+         "text": "Teaching the family"
+        },
+        {
+         "type": "p",
+         "text": "Teach adherence to the medicine. She should avoid fire, open water and heights when alone. Work to reduce stigma. Holy water can be used alongside the medicine, but not instead of it."
+        },
+        {
+         "type": "key",
+         "text": "Epilepsy is not contagious. Status epilepticus = 5 minutes or more, or repeated seizures without recovery."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Psychiatric emergencies",
+     "notes": [
+      {
+       "id": "ps-aggression-restraint",
+       "title": "Aggressive patient: de-escalation and restraint",
+       "path": [
+        "Neurocognitive, child, epilepsy and emergencies",
+        "Psychiatric emergencies"
+       ],
+       "links": [
+        "ps-legal"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient is pacing, clenching his fists, shouting and staring at another patient who took his chair. These are early warning signs of violence. The nurse acts now, before violence happens."
+        },
+        {
+         "type": "p",
+         "text": "Early warning signs include pacing, clenched fists, a loud voice, staring, a tense face and threats."
+        },
+        {
+         "type": "h",
+         "text": "De-escalation"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Stay calm, speak in a low, slow, firm voice, and use the patient's name.",
+          "Keep a safe distance (more than an arm's length), never turn your back, and keep an exit open for yourself and for the patient.",
+          "Remove other patients, and objects that could be used as weapons.",
+          "Acknowledge his feelings and offer choices: \"Would you like to talk in your room or take your medicine?\" Offer PRN medication as ordered.",
+          "If violence is about to happen, call for enough trained staff before acting."
+         ]
+        },
+        {
+         "type": "h",
+         "text": "Restraint and seclusion"
+        },
+        {
+         "type": "p",
+         "text": "Restraint is a last resort, used only to prevent harm after less restrictive measures have failed. It needs a doctor's order (or follows hospital policy in an emergency). It is never used as punishment or for staff convenience."
+        },
+        {
+         "type": "list",
+         "items": [
+          "Check the patient at least every 15 minutes: breathing, circulation and skin. Offer fluids, food and toileting, and take vital signs.",
+          "Explain to him why he is restrained and what is needed for release. Release him as soon as he is calm.",
+          "Document the behaviour, the measures tried, the time, the checks and the release."
+         ]
+        },
+        {
+         "type": "key",
+         "text": "Restraint is the last resort, never a punishment; check at least every 15 minutes."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "questions": []
+}

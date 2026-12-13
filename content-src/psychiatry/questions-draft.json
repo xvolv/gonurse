@@ -1,0 +1,299 @@
+[
+ {
+  "note": "ps-comm-techniques",
+  "unit": "ps-found",
+  "lines": [
+   "A patient says, 'I'm a failure. My family would be better off without me.' Which response is most therapeutic?",
+   "a. 'Don't say that. Your family loves you.' ✗: false reassurance; dismisses her feeling.",
+   "b. 'Why do you think you are a failure?' ✗: 'why' questions put the patient on the defensive.",
+   "c. 'You feel your family would be better off without you. Are you thinking of killing yourself?' ✓: reflects the feeling and asks directly about suicide.",
+   "d. 'Let's talk about something more cheerful.' ✗: changes the subject; blocks communication."
+  ]
+ },
+ {
+  "note": "ps-comm-blocks",
+  "unit": "ps-found",
+  "lines": [
+   "A patient says, 'The doctor doesn't know what he is doing.' Which nurse response is a communication block?",
+   "a. 'You sound unhappy with your care.' ✗: reflecting; therapeutic.",
+   "b. 'Tell me more about what happened.' ✗: open-ended; therapeutic.",
+   "c. 'What makes you feel that way?' ✗: explores the feeling; acceptable.",
+   "d. 'Dr. Abebe is the best doctor in this hospital.' ✓: defending; blocks the patient from expressing concern."
+  ]
+ },
+ {
+  "note": "ps-relationship-milieu",
+  "unit": "ps-found",
+  "lines": [
+   "A patient says, 'I'm going to miss you. Can I have your phone number to stay in touch?' The nurse is in the termination phase. What is the best response?",
+   "a. Give the number so the patient feels supported ✗: the relationship is professional and must end.",
+   "b. 'It sounds like ending our meetings is hard for you. Let's talk about that.' ✓: explores feelings about termination while keeping boundaries.",
+   "c. 'I'm not allowed to do that.' ✗: blocks feelings and blames rules.",
+   "d. Avoid the patient for the last few days ✗: abandons the patient; termination should be planned."
+  ]
+ },
+ {
+  "note": "ps-defense",
+  "unit": "ps-found",
+  "lines": [
+   "A student who failed an exam says, 'The teacher didn't like me, so she gave me a low mark.' Which defense mechanism is this?",
+   "a. Rationalization ✓: gives a reasonable-sounding excuse for failure.",
+   "b. Displacement ✗: would mean taking anger out on a safer person.",
+   "c. Sublimation ✗: turns a drive into a socially useful activity.",
+   "d. Reaction formation ✗: would mean acting opposite to true feelings."
+  ]
+ },
+ {
+  "note": "ps-legal",
+  "unit": "ps-found",
+  "lines": [
+   "A patient says, 'I'll tell you something if you promise not to tell anyone.' What is the best response?",
+   "a. 'I promise. You can trust me.' ✗: the nurse cannot keep secrets that affect safety.",
+   "b. 'Then don't tell me.' ✗: shuts the patient down.",
+   "c. 'I'll only tell the doctor.' ✗: still a promise she may not be able to keep; not honest.",
+   "d. 'I can't promise that. If it affects your safety or others', I must share it with the team.' ✓: honest about the limits of confidentiality."
+  ]
+ },
+ {
+  "note": "ps-crisis",
+  "unit": "ps-found",
+  "lines": [
+   "A man arrives at the clinic in crisis after his house burned down. What is the nurse's first priority?",
+   "a. Assess his risk of harming himself ✓: safety is always first in crisis.",
+   "b. Explore his childhood relationships ✗: crisis work focuses on the present.",
+   "c. Refer him for long-term psychotherapy ✗: not the immediate need.",
+   "d. Teach relaxation exercises ✗: useful later; safety comes first."
+  ]
+ },
+ {
+  "note": "ps-mse-terms",
+  "unit": "ps-psychosis",
+  "lines": [
+   "A patient on the ward repeats every word the nurse says. What is this called?",
+   "a. Neologism ✗: inventing new words.",
+   "b. Perseveration ✗: repeating his own idea, not the nurse's words.",
+   "c. Clang association ✗: rhyming words.",
+   "d. Echolalia ✓: repeating another person's words."
+  ]
+ },
+ {
+  "note": "ps-schizophrenia",
+  "unit": "ps-psychosis",
+  "lines": [
+   "A man has had hallucinations and disorganized speech for 3 months. Before this he was well. What is the most likely diagnosis?",
+   "a. Brief psychotic disorder ✗: lasts less than 1 month.",
+   "b. Schizophrenia ✗: needs at least 6 months of illness.",
+   "c. Schizophreniform disorder ✓: psychotic symptoms lasting 1 to 6 months.",
+   "d. Delusional disorder ✗: has delusions only, without disorganized speech."
+  ]
+ },
+ {
+  "note": "ps-eps",
+  "unit": "ps-psychosis",
+  "lines": [
+   "A woman on chlorpromazine for 5 years has repeated lip smacking and tongue thrusting. What is this?",
+   "a. Acute dystonia ✗: sudden spasm in the first days of treatment.",
+   "b. Akathisia ✗: restlessness and inability to sit still.",
+   "c. Tardive dyskinesia ✓: late, involuntary mouth and face movements after long use.",
+   "d. Neuroleptic malignant syndrome ✗: fever, rigidity and confusion; an emergency."
+  ]
+ },
+ {
+  "note": "ps-antipsychotics",
+  "unit": "ps-psychosis",
+  "lines": [
+   "A patient on clozapine reports sore throat and fever. What should the nurse do first?",
+   "a. Give paracetamol and continue the dose ✗: may be agranulocytosis; this hides the problem.",
+   "b. Encourage warm salt-water gargles ✗: does not address the danger.",
+   "c. Withhold the dose and report for a blood count ✓: infection signs on clozapine suggest agranulocytosis.",
+   "d. Reassure that this is a common cold ✗: false reassurance; potentially fatal."
+  ]
+ },
+ {
+  "note": "ps-depression",
+  "unit": "ps-mood",
+  "lines": [
+   "A severely depressed patient sits alone in her room. What is the best nursing action?",
+   "a. Leave her alone until she is ready to talk ✗: increases isolation.",
+   "b. Ask her to lead the ward group meeting ✗: too demanding; sets her up to fail.",
+   "c. Sit with her for short periods, even in silence ✓: shows acceptance and builds trust without pressure.",
+   "d. Tell her to cheer up because she has much to live for ✗: belittles her feelings."
+  ]
+ },
+ {
+  "note": "ps-suicide",
+  "unit": "ps-mood",
+  "lines": [
+   "When is a depressed patient most at risk of suicide?",
+   "a. When energy improves after starting antidepressants ✓: the patient now has the energy to carry out a plan.",
+   "b. On the first day of admission when deeply withdrawn ✗: risk is present, but too little energy to act is common.",
+   "c. While asleep at night ✗: not a recognized peak.",
+   "d. During group therapy ✗: observed setting; not the highest risk."
+  ]
+ },
+ {
+  "note": "ps-mania",
+  "unit": "ps-mood",
+  "lines": [
+   "A manic patient cannot sit still long enough to eat. Which intervention is best?",
+   "a. Insist he sits at the table until he finishes ✗: unrealistic; leads to power struggles.",
+   "b. Offer sandwiches and fruit he can eat while walking ✓: high-calorie finger foods meet nutrition needs.",
+   "c. Wait until he is hungry enough to sit ✗: he may not notice hunger; risk of exhaustion.",
+   "d. Let him eat with the whole group to encourage him ✗: too stimulating."
+  ]
+ },
+ {
+  "note": "ps-lithium",
+  "unit": "ps-mood",
+  "lines": [
+   "A patient on lithium has severe diarrhea, coarse tremor and ataxia. What should the nurse do first?",
+   "a. Hold the dose and notify for a lithium level ✓: signs of toxicity; stop and check the level.",
+   "b. Give the next dose with food ✗: may worsen toxicity.",
+   "c. Restrict fluids ✗: dehydration raises lithium levels.",
+   "d. Advise a low-salt diet ✗: low sodium increases lithium retention."
+  ]
+ },
+ {
+  "note": "ps-antidepressants",
+  "unit": "ps-mood",
+  "lines": [
+   "A patient taking phenelzine (an MAOI) asks which food to avoid. Which answer is correct?",
+   "a. Fresh fruit ✗: allowed.",
+   "b. Fresh chicken ✗: fresh meat is low in tyramine.",
+   "c. Rice ✗: allowed.",
+   "d. Aged cheese ✓: high in tyramine; can cause hypertensive crisis."
+  ]
+ },
+ {
+  "note": "ps-ect",
+  "unit": "ps-mood",
+  "lines": [
+   "A patient is awake after ECT and asks, 'Where am I? What happened?' What is the best nursing action?",
+   "a. Report this as a serious complication ✗: temporary confusion is expected.",
+   "b. Give her breakfast right away ✗: first check that she is fully awake and the gag reflex is present.",
+   "c. Calmly reorient her to time, place and the treatment ✓: post-ECT confusion is managed by reorientation.",
+   "d. Cancel the remaining treatments ✗: not indicated for expected confusion."
+  ]
+ },
+ {
+  "note": "ps-anxiety-gad-panic",
+  "unit": "ps-anxiety",
+  "lines": [
+   "A patient is having a panic attack in the clinic. What should the nurse do first?",
+   "a. Stay with her and guide slow breathing in a calm voice ✓: presence and simple directions reduce panic.",
+   "b. Teach her about the causes of panic attacks ✗: she cannot learn during panic.",
+   "c. Leave her alone to calm down ✗: she may feel abandoned and unsafe.",
+   "d. Ask her why she is so anxious ✗: 'why' questions add pressure."
+  ]
+ },
+ {
+  "note": "ps-anxiety-ocd-ptsd",
+  "unit": "ps-anxiety",
+  "lines": [
+   "A newly admitted patient with OCD checks the door lock many times and is late for breakfast. What is the best initial action?",
+   "a. Lock the door so he cannot check it ✗: blocking the ritual raises anxiety.",
+   "b. Tell him he will miss breakfast if he is late again ✗: punitive; does not reduce anxiety.",
+   "c. Wake him earlier so he has time for the ritual before breakfast ✓: allows the ritual early on while meeting needs.",
+   "d. Explain that his fears are not logical ✗: he already knows; this does not help."
+  ]
+ },
+ {
+  "note": "ps-somatic",
+  "unit": "ps-anxiety",
+  "lines": [
+   "A patient with conversion blindness says, 'I can't see anything.' What is the best nursing approach?",
+   "a. Tell him there is nothing wrong with his eyes ✗: argues; increases anxiety.",
+   "b. Do everything for him ✗: reinforces the sick role.",
+   "c. Ask the doctor for more eye tests ✗: the physical cause has already been ruled out.",
+   "d. Focus on his feelings and stressors rather than the blindness ✓: reduces secondary gain and addresses the anxiety."
+  ]
+ },
+ {
+  "note": "ps-personality",
+  "unit": "ps-anxiety",
+  "lines": [
+   "A patient with antisocial personality asks the nurse for a cigarette break outside ward rules: 'You're the nicest nurse here.' Best response?",
+   "a. 'OK, just this once.' ✗: breaks limits; rewards manipulation.",
+   "b. 'Why are you trying to manipulate me?' ✗: accusing and defensive.",
+   "c. 'The ward rule applies to everyone. Breaks are at 3 p.m.' ✓: firm, consistent limit setting.",
+   "d. 'I'll ask the other nurses if they will allow it.' ✗: invites splitting of staff."
+  ]
+ },
+ {
+  "note": "ps-eating",
+  "unit": "ps-anxiety",
+  "lines": [
+   "A patient with bulimia goes to the bathroom right after every meal. What should the nurse do?",
+   "a. Allow privacy to build trust ✗: she may vomit.",
+   "b. Give her laxatives to prevent constipation ✗: laxatives are a purging method.",
+   "c. Let her eat alone in her room ✗: removes supervision.",
+   "d. Supervise her for 1–2 hours after meals ✓: prevents purging."
+  ]
+ },
+ {
+  "note": "ps-alcohol",
+  "unit": "ps-substance",
+  "lines": [
+   "A malnourished man with alcohol dependence is confused, ataxic and has nystagmus. His glucose is low. What should the nurse expect to give first?",
+   "a. 50% dextrose alone ✗: glucose before thiamine can worsen Wernicke encephalopathy.",
+   "b. Thiamine ✓: treats Wernicke and must come before glucose.",
+   "c. Haloperidol ✗: does not treat the cause; lowers seizure threshold.",
+   "d. Naloxone ✗: reverses opioids, not alcohol."
+  ]
+ },
+ {
+  "note": "ps-khat-opioids",
+  "unit": "ps-substance",
+  "lines": [
+   "A patient is unresponsive with respirations of 6/min and pinpoint pupils. Which drug should the nurse prepare?",
+   "a. Flumazenil ✗: reverses benzodiazepines.",
+   "b. Thiamine ✗: for Wernicke encephalopathy.",
+   "c. Naloxone ✓: reverses opioid respiratory depression.",
+   "d. Diazepam ✗: would worsen respiratory depression."
+  ]
+ },
+ {
+  "note": "ps-delirium-dementia",
+  "unit": "ps-special",
+  "lines": [
+   "Which finding best suggests delirium rather than dementia?",
+   "a. Sudden confusion that fluctuates during the day ✓: acute, fluctuating course is typical of delirium.",
+   "b. Gradual memory loss over 3 years ✗: dementia.",
+   "c. Clear level of consciousness ✗: seen in dementia.",
+   "d. Difficulty finding words ✗: progressive language loss is seen in dementia."
+  ]
+ },
+ {
+  "note": "ps-child",
+  "unit": "ps-special",
+  "lines": [
+   "A child with autism becomes very upset when his daily routine changes. What is the best nursing action?",
+   "a. Change his routine often so he gets used to it ✗: increases distress.",
+   "b. Ignore the outbursts ✗: does not address the cause; risk of self-injury.",
+   "c. Place him in a busy group playroom ✗: overstimulating.",
+   "d. Keep a consistent daily routine and prepare him before changes ✓: sameness reduces anxiety in autism."
+  ]
+ },
+ {
+  "note": "ps-epilepsy",
+  "unit": "ps-special",
+  "lines": [
+   "A man is having a generalized tonic-clonic seizure on the ward. What should the nurse do?",
+   "a. Put a spoon between his teeth ✗: can break teeth and block the airway.",
+   "b. Hold his arms and legs firmly ✗: restraint can cause injury.",
+   "c. Pour water on his face ✗: risk of aspiration; a harmful traditional practice.",
+   "d. Protect his head and turn him on his side ✓: prevents injury and aspiration."
+  ]
+ },
+ {
+  "note": "ps-aggression-restraint",
+  "unit": "ps-special",
+  "lines": [
+   "An agitated patient is shouting and pacing but has not hit anyone. What should the nurse do first?",
+   "a. Apply restraints immediately ✗: not the first step; less restrictive measures first.",
+   "b. Tell him he will be secluded if he doesn't stop ✗: threatening escalates aggression.",
+   "c. Ignore him until he calms down ✗: risk of escalation to violence.",
+   "d. Talk to him calmly and offer choices while keeping a safe distance ✓: verbal de-escalation is the first intervention."
+  ]
+ }
+]
