@@ -4,13 +4,11 @@ import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
-import '../../widgets/ecg_line.dart';
 import '../../widgets/floating_top_bar.dart';
 import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
-import '../settings/profile_button.dart';
 import '../shell/app_shell.dart';
 
 /// The start page, in the same light list style as the study notes:
@@ -22,29 +20,7 @@ class HomeScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final courses = ref.watch(coursesProvider);
     return Scaffold(
-      appBar: FloatingTopBar(
-        title: Row(
-          children: [
-            ClipOval(
-              child: Image.asset(
-                'assets/logo.png',
-                width: 40,
-                height: 40,
-                fit: BoxFit.cover,
-                semanticLabel: 'GoNurse',
-              ),
-            ),
-            // A white heartbeat line between the logo and Profile.
-            Expanded(
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 14),
-                child: EcgLine(color: Colors.white.withValues(alpha: 0.85)),
-              ),
-            ),
-          ],
-        ),
-        actions: const [ProfileButton()],
-      ),
+      appBar: const BrandTopBar(),
       body: courses.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(

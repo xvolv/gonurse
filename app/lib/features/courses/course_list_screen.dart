@@ -4,10 +4,10 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../config.dart';
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
+import '../../widgets/floating_top_bar.dart';
 import '../exam/exam_setup_screen.dart';
 import '../exam/question.dart';
 import '../my_pdfs/my_pdfs_screen.dart';
-import '../settings/profile_button.dart';
 import 'course_screen.dart';
 
 enum StudyMode { read, exam }
@@ -25,11 +25,7 @@ class CourseListScreen extends ConsumerWidget {
     final read = mode == StudyMode.read;
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(
-        title: Text(read ? 'Library' : 'Practice'),
-        backgroundColor: read ? null : colors.secondary,
-        actions: const [ProfileButton()],
-      ),
+      appBar: BrandTopBar(label: read ? 'Library' : 'Practice'),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
         children: [

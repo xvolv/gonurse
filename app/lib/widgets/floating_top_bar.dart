@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../features/settings/profile_button.dart';
+import 'ecg_line.dart';
+
 /// A red top bar that floats like the bottom dock: a rounded pill with
 /// room on every side and a soft shadow. Use as `Scaffold.appBar`.
 class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
@@ -72,4 +75,45 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
       ),
     );
   }
+}
+
+/// The floating top bar of the main pages: round logo, the page name (if
+/// any), a white heartbeat line, and Profile on the right.
+class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
+  const BrandTopBar({super.key, this.label});
+
+  /// The page name, e.g. "Library". None on Home.
+  final String? label;
+
+  @override
+  Size get preferredSize => const Size.fromHeight(76);
+
+  @override
+  Widget build(BuildContext context) => FloatingTopBar(
+    title: Row(
+      children: [
+        ClipOval(
+          child: Image.asset(
+            'assets/logo.png',
+            width: 40,
+            height: 40,
+            fit: BoxFit.cover,
+            semanticLabel: 'GoNurse',
+          ),
+        ),
+        if (label case final label?) ...[
+          const SizedBox(width: 12),
+          Text(label),
+        ],
+        // A white heartbeat line up to Profile.
+        Expanded(
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14),
+            child: EcgLine(color: Colors.white.withValues(alpha: 0.85)),
+          ),
+        ),
+      ],
+    ),
+    actions: const [ProfileButton()],
+  );
 }
