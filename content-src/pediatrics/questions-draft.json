@@ -1,0 +1,332 @@
+[
+ {
+  "note": "pd-milestones",
+  "unit": "pd-grow",
+  "lines": [
+   "A 9-month-old sits alone and crawls but cannot walk. What is the most appropriate nursing response?",
+   "a. Refer urgently for developmental delay ✗: walking is expected around 12 months; not delayed yet.",
+   "b. Order an X-ray of the legs ✗: no indication.",
+   "c. Reassure the mother that development is normal for age ✓: sitting and crawling are on time at 9 months.",
+   "d. Advise a baby walker ✗: walkers cause injuries and do not speed walking."
+  ]
+ },
+ {
+  "note": "pd-epi-schedule",
+  "unit": "pd-grow",
+  "lines": [
+   "A 10-week-old received only BCG and OPV0 at birth. What should the nurse give today?",
+   "a. Pentavalent 2, OPV2, PCV2, Rota 2 ✗: first doses were never given; start with dose 1.",
+   "b. Restart all vaccines from birth doses ✗: never restart; BCG and OPV0 count.",
+   "c. Wait until 14 weeks ✗: delaying leaves the baby unprotected.",
+   "d. Pentavalent 1, OPV1, PCV1, Rota 1 ✓: give the missed first doses now and continue with 4-week intervals."
+  ]
+ },
+ {
+  "note": "pd-vaccine-facts",
+  "unit": "pd-grow",
+  "lines": [
+   "A 4-month-old has a runny nose and temperature 37.8°C at the vaccination session. What should the nurse do?",
+   "a. Give the scheduled vaccines today ✓: mild illness is not a contraindication; delay causes missed doses.",
+   "b. Postpone vaccines for 2 weeks ✗: an unnecessary missed opportunity.",
+   "c. Refer to hospital ✗: no danger signs; not needed.",
+   "d. Give only oral vaccines ✗: no reason to withhold injectable vaccines."
+  ]
+ },
+ {
+  "note": "pd-imnci-danger",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 3-year-old with diarrhea is very sleepy and difficult to wake. How does the nurse classify by IMNCI?",
+   "a. Some dehydration, Plan B ✗: lethargy points to a severe classification.",
+   "b. No danger sign; reassess tomorrow ✗: lethargy is a danger sign.",
+   "c. Has a general danger sign: needs urgent referral after pre-referral care ✓: lethargic/unconscious is a general danger sign.",
+   "d. Home care with ORS ✗: dangerous; child needs urgent care."
+  ]
+ },
+ {
+  "note": "pd-imnci-young",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 2-week-old has a temperature of 35.0°C and is feeding poorly. What is the most appropriate action?",
+   "a. Advise warm clothing and review in 2 days ✗: low temperature + poor feeding = very severe disease.",
+   "b. Give first dose of IM ampicillin and gentamicin, keep warm, refer urgently ✓: very severe disease needs pre-referral antibiotics and referral.",
+   "c. Give paracetamol ✗: not the problem; may hide signs.",
+   "d. Give oral amoxicillin at home ✗: for pneumonia with fast breathing only."
+  ]
+ },
+ {
+  "note": "pd-pneumonia",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 2-year-old has cough and breathes 44/min. No chest indrawing, no stridor, no danger signs. Classify.",
+   "a. Cough or cold ✗: 44/min is fast for a 2-year-old (40 or more).",
+   "b. Severe pneumonia ✗: needs a danger sign, stridor or low SpO2.",
+   "c. Pneumonia ✓: fast breathing in a 12-month to 5-year child = 40 or more.",
+   "d. Very severe febrile disease ✗: not a fever classification."
+  ]
+ },
+ {
+  "note": "pd-dehydration",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 10-kg child has some dehydration. How much ORS should the nurse give in the first 4 hours?",
+   "a. 750 ml ✓: 75 ml/kg × 10 kg = 750 ml over 4 hours (Plan B).",
+   "b. 100 ml after each stool ✗: that is Plan A.",
+   "c. 1000 ml IV ✗: IV is Plan C for severe dehydration.",
+   "d. 300 ml ✗: too little; 30 ml/kg is the first part of Plan C."
+  ]
+ },
+ {
+  "note": "pd-persistent-dysentery",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 2-year-old has diarrhea with blood for 2 days, no dehydration, no danger signs. What is the best treatment?",
+   "a. ORS only, no antibiotic ✗: bloody diarrhea needs an antibiotic.",
+   "b. Metronidazole for amoebiasis as first choice ✗: first-line for dysentery is ciprofloxacin.",
+   "c. Refer urgently ✗: not needed unless severe signs, young infant or SAM.",
+   "d. Oral ciprofloxacin for 3 days, zinc, follow up in 3 days ✓: standard treatment for dysentery."
+  ]
+ },
+ {
+  "note": "pd-malaria",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 3-year-old with fever has convulsions and a positive malaria RDT. What is the priority?",
+   "a. Give oral AL and send home ✗: a danger sign means very severe disease.",
+   "b. Give pre-referral artesunate, manage convulsion, prevent hypoglycemia, refer ✓: danger sign + fever → very severe febrile disease.",
+   "c. Give paracetamol and review in 2 days ✗: dangerous delay.",
+   "d. Repeat the RDT tomorrow ✗: diagnosis is already confirmed; act now."
+  ]
+ },
+ {
+  "note": "pd-measles",
+  "unit": "pd-imnci",
+  "lines": [
+   "A 2-year-old has measles with pus draining from both eyes. Which treatment is most important to prevent blindness?",
+   "a. Paracetamol ✗: only for fever.",
+   "b. Vitamin A, plus tetracycline eye ointment ✓: vitamin A protects the cornea; ointment treats the eye infection.",
+   "c. Measles vaccine now ✗: not a treatment for current measles.",
+   "d. Steroid eye drops ✗: can worsen eye infection."
+  ]
+ },
+ {
+  "note": "pd-sam-criteria",
+  "unit": "pd-sam",
+  "lines": [
+   "A 3-year-old has MUAC 11.2 cm, no edema, alert, and refuses RUTF in the appetite test. What is the correct decision?",
+   "a. Outpatient RUTF, follow up weekly ✗: failed appetite test means inpatient care.",
+   "b. Supplementary feeding program ✗: for MAM, not SAM.",
+   "c. Discharge with nutrition counseling ✗: SAM needs treatment.",
+   "d. Admit to the stabilization center ✓: SAM + failed appetite test = complicated SAM."
+  ]
+ },
+ {
+  "note": "pd-sam-10steps",
+  "unit": "pd-sam",
+  "lines": [
+   "A child with SAM is admitted, cold and hypoglycemic. Which feed is started in the stabilization phase?",
+   "a. F-75 in small frequent feeds ✓: low protein and energy; safe for the weak gut, heart and liver.",
+   "b. F-100 every 4 hours ✗: used in transition/rehabilitation.",
+   "c. Family food ✗: not tolerated in stabilization.",
+   "d. Standard IV fluid maintenance ✗: IV fluids are avoided except in shock."
+  ]
+ },
+ {
+  "note": "pd-resuscitation",
+  "unit": "pd-neo",
+  "lines": [
+   "A newborn is not breathing after drying and stimulation. What should the nurse do next?",
+   "a. Wait and assess APGAR at 5 minutes ✗: delay causes brain injury.",
+   "b. Give oxygen by nasal prongs ✗: a non-breathing baby needs ventilation.",
+   "c. Start chest compressions ✗: ventilation comes first.",
+   "d. Start bag-and-mask ventilation within the golden minute ✓: breathing for the baby is the most important step."
+  ]
+ },
+ {
+  "note": "pd-jaundice",
+  "unit": "pd-neo",
+  "lines": [
+   "A baby is yellow at 18 hours of age. What is the best interpretation?",
+   "a. Physiologic jaundice; reassure ✗: physiologic jaundice starts after 24 hours.",
+   "b. Breast milk jaundice ✗: appears after the first week.",
+   "c. Pathologic jaundice needing urgent evaluation and treatment ✓: jaundice in the first 24 hours is always pathologic.",
+   "d. Normal newborn color change ✗: yellow skin in the first day is not normal."
+  ]
+ },
+ {
+  "note": "pd-neonatal-sepsis",
+  "unit": "pd-neo",
+  "lines": [
+   "A 6-day-old is lethargic with temperature 35.2°C. Which action is the priority?",
+   "a. Give first dose of ampicillin and gentamicin and keep warm ✓: signs of sepsis; antibiotics must start without delay.",
+   "b. Bathe the baby in warm water ✗: bathing causes more heat loss.",
+   "c. Give paracetamol ✗: not indicated; temperature is low.",
+   "d. Observe for 24 hours ✗: delay can be fatal."
+  ]
+ },
+ {
+  "note": "pd-hypothermia-kmc",
+  "unit": "pd-neo",
+  "lines": [
+   "A stable 1800 g newborn has axillary temperature 35.9°C. What is the best nursing action?",
+   "a. Bathe in warm water ✗: bathing causes more heat loss.",
+   "b. Place in skin-to-skin contact (KMC), cover the head, keep feeding ✓: the best and safest way to rewarm a stable LBW baby.",
+   "c. Give IV antibiotics only ✗: warming is needed first; antibiotics only if signs of infection.",
+   "d. Put under a fan to aid breathing ✗: causes more cooling."
+  ]
+ },
+ {
+  "note": "pd-chd-acyanotic",
+  "unit": "pd-sys",
+  "lines": [
+   "A preterm baby has a continuous machinery murmur and bounding pulses. What is the most likely condition?",
+   "a. Ventricular septal defect ✗: harsh holosystolic murmur, not continuous.",
+   "b. Tetralogy of Fallot ✗: cyanotic, with spells.",
+   "c. Atrial septal defect ✗: fixed split S2, usually quiet.",
+   "d. Patent ductus arteriosus ✓: classic machinery murmur and bounding pulses, common in preterms."
+  ]
+ },
+ {
+  "note": "pd-tof",
+  "unit": "pd-sys",
+  "lines": [
+   "A child with tetralogy of Fallot has a sudden hypercyanotic spell. What is the first nursing action?",
+   "a. Lay the child flat on the back ✗: does not improve lung blood flow.",
+   "b. Place the child in knee-chest position ✓: raises systemic resistance and pushes more blood to the lungs.",
+   "c. Encourage crying to expand lungs ✗: crying worsens the spell.",
+   "d. Give a large fluid bolus first ✗: not the first action."
+  ]
+ },
+ {
+  "note": "pd-rheumatic-fever",
+  "unit": "pd-sys",
+  "lines": [
+   "A child recovering from rheumatic fever is discharged. Which teaching is most important?",
+   "a. Avoid all physical activity for life ✗: not needed for most children.",
+   "b. Take aspirin daily for life ✗: aspirin is only for the acute phase.",
+   "c. Receive benzathine penicillin injections regularly as prescribed ✓: prevents repeat strep infections that damage heart valves.",
+   "d. A low-protein diet ✗: no role."
+  ]
+ },
+ {
+  "note": "pd-croup-epi-bronch",
+  "unit": "pd-sys",
+  "lines": [
+   "A child has sudden high fever, drooling and tripod position. Which action must the nurse avoid?",
+   "a. Examining the throat with a tongue depressor ✓: can trigger complete airway obstruction.",
+   "b. Keeping the child on the mother's lap ✗: keeps the child calm.",
+   "c. Preparing intubation equipment ✗: needed for possible airway loss.",
+   "d. Allowing the child to sit upright ✗: eases breathing."
+  ]
+ },
+ {
+  "note": "pd-asthma",
+  "unit": "pd-sys",
+  "lines": [
+   "During an asthma attack, the wheeze disappears but the child becomes drowsy and breathless. What does this mean?",
+   "a. The attack is resolving ✗: drowsiness and breathlessness mean worsening.",
+   "b. Wheeze has gone due to salbutamol; send home ✗: dangerous misreading.",
+   "c. Child is falling asleep from tiredness; let him rest ✗: drowsiness may be from hypoxia and CO2 retention.",
+   "d. Silent chest: life-threatening attack needing urgent help ✓: very little air is moving."
+  ]
+ },
+ {
+  "note": "pd-agn-nephrotic",
+  "unit": "pd-sys",
+  "lines": [
+   "A 4-year-old has generalized edema, frothy urine, 4+ proteinuria and normal BP. What is the most likely diagnosis?",
+   "a. Acute glomerulonephritis ✗: would show hematuria and hypertension.",
+   "b. Nephrotic syndrome ✓: massive proteinuria, generalized edema, normal BP, typical age.",
+   "c. Urinary tract infection ✗: does not cause massive edema.",
+   "d. Heart failure ✗: proteinuria 4+ points to the kidney."
+  ]
+ },
+ {
+  "note": "pd-febrile-seizure",
+  "unit": "pd-neuro",
+  "lines": [
+   "A 2-year-old is having a generalized seizure with fever. What should the nurse do first?",
+   "a. Put a spoon between the teeth ✗: causes injury; never put anything in the mouth.",
+   "b. Hold the limbs firmly ✗: restraint can cause injury.",
+   "c. Turn the child on the side and protect from injury ✓: keeps the airway clear and prevents injury.",
+   "d. Give oral paracetamol immediately ✗: never give oral drugs during a seizure."
+  ]
+ },
+ {
+  "note": "pd-meningitis",
+  "unit": "pd-neuro",
+  "lines": [
+   "A 6-month-old has fever, irritability and a bulging fontanelle. What is the most likely diagnosis?",
+   "a. Severe dehydration ✗: causes a sunken fontanelle.",
+   "b. Bacterial meningitis ✓: bulging fontanelle + fever + irritability in an infant.",
+   "c. Simple febrile seizure ✗: no bulging fontanelle.",
+   "d. Teething ✗: does not cause bulging fontanelle."
+  ]
+ },
+ {
+  "note": "pd-hydrocephalus-sb",
+  "unit": "pd-neuro",
+  "lines": [
+   "A newborn has an unruptured myelomeningocele. What is the best position?",
+   "a. Prone, with a sterile moist dressing over the sac ✓: keeps pressure off the sac and protects it.",
+   "b. Supine with a pillow under the back ✗: presses on the sac.",
+   "c. Sitting upright ✗: puts strain on the sac.",
+   "d. Side-lying with the sac left open to air ✗: the sac must be covered and kept moist."
+  ]
+ },
+ {
+  "note": "pd-sickle-cell",
+  "unit": "pd-neuro",
+  "lines": [
+   "A child with sickle cell disease has a painful crisis. What is the priority intervention?",
+   "a. Restrict fluids ✗: dehydration worsens sickling.",
+   "b. Apply ice packs to painful joints ✗: cold causes vasoconstriction and more sickling.",
+   "c. Hydration and adequate pain relief ✓: fluids reduce sickling; pain control is essential.",
+   "d. Encourage exercise ✗: increases oxygen demand."
+  ]
+ },
+ {
+  "note": "pd-hiv",
+  "unit": "pd-neuro",
+  "lines": [
+   "A 6-week-old HIV-exposed infant comes for follow-up. Which test confirms infection at this age?",
+   "a. Rapid antibody test ✗: maternal antibodies make it unreliable before 18 months.",
+   "b. CD4 count ✗: not a diagnostic test.",
+   "c. ELISA ✗: also detects maternal antibodies.",
+   "d. DNA PCR ✓: detects the virus itself; used for early infant diagnosis."
+  ]
+ },
+ {
+  "note": "pd-poisoning-choking",
+  "unit": "pd-safe",
+  "lines": [
+   "A 3-year-old swallowed kerosene 15 minutes ago and is coughing. What should the nurse do?",
+   "a. Induce vomiting ✗: vomiting causes aspiration and chemical pneumonitis.",
+   "b. Give activated charcoal ✗: does not bind kerosene; risk of aspiration.",
+   "c. Avoid inducing vomiting, monitor breathing, give oxygen if needed ✓: breathing is the main danger.",
+   "d. Give salt water to drink ✗: harmful and causes vomiting."
+  ]
+ },
+ {
+  "note": "pd-drug-calc",
+  "unit": "pd-safe",
+  "lines": [
+   "A child weighing 20 kg is ordered a drug at 10 mg/kg per dose. The suspension is 250 mg per 5 ml. How many ml per dose?",
+   "a. 2 ml ✗: this would be 100 mg.",
+   "b. 4 ml ✓: 20 × 10 = 200 mg; 200 ÷ 250 × 5 = 4 ml.",
+   "c. 8 ml ✗: this would be 400 mg.",
+   "d. 10 ml ✗: this would be 500 mg."
+  ]
+ },
+ {
+  "note": "pd-child-abuse",
+  "unit": "pd-safe",
+  "lines": [
+   "A nurse suspects physical abuse in a 2-year-old with patterned bruises. What is the priority action?",
+   "a. Confront the parents about the abuse ✗: can endanger the child and the process.",
+   "b. Ensure the child's safety and document findings objectively ✓: safety first, then accurate records for reporting.",
+   "c. Send the child home and recheck next week ✗: leaves the child at risk.",
+   "d. Wait until abuse is proven before acting ✗: suspicion is enough to protect and report."
+  ]
+ }
+]
