@@ -9,7 +9,7 @@ class ListCard extends StatelessWidget {
   const ListCard({
     super.key,
     required this.title,
-    required this.onTap,
+    this.onTap,
     this.subtitle,
     this.icon,
     this.accent,
@@ -23,12 +23,15 @@ class ListCard extends StatelessWidget {
   /// Colour of the icon square; the brand red by default.
   final Color? accent;
   final Widget? trailing;
-  final VoidCallback onTap;
+
+  /// Null: a placeholder, shown greyed out and not tappable.
+  final VoidCallback? onTap;
 
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
-    final color = accent ?? colors.primary;
+    final enabled = onTap != null;
+    final color = enabled ? accent ?? colors.primary : colors.outlineVariant;
     return Card(
       child: InkWell(
         onTap: onTap,
@@ -51,10 +54,11 @@ class ListCard extends StatelessWidget {
                   children: [
                     Text(
                       title,
-                      style: const TextStyle(
+                      style: TextStyle(
                         fontSize: 17,
                         fontWeight: FontWeight.w600,
                         height: 1.25,
+                        color: enabled ? null : colors.onSurfaceVariant,
                       ),
                     ),
                     if (subtitle != null) ...[
@@ -71,7 +75,8 @@ class ListCard extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 8),
-              trailing ?? Icon(Icons.chevron_right, color: colors.outline),
+              if (enabled)
+                trailing ?? Icon(Icons.chevron_right, color: colors.outline),
             ],
           ),
         ),

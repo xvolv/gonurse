@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:gonurse/config.dart';
 import 'package:gonurse/widgets/brand.dart';
 import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/main.dart';
@@ -53,6 +54,39 @@ void main() {
           ),
           findsOneWidget,
         );
+      }
+    });
+
+    testWidgets('planned courses: name-only cards after the real ones', (
+      tester,
+    ) async {
+      await openApp(tester);
+      for (final button in ['home-study', 'home-exam']) {
+        await tap(tester, find.byKey(ValueKey(button)));
+        for (final MapEntry(key: id, value: name) in plannedCourses.entries) {
+          final card = find.byKey(ValueKey('course-$id'), skipOffstage: false);
+          expect(card, findsOneWidget, reason: name);
+          expect(
+            find.descendant(of: card, matching: find.text(name)),
+            findsOneWidget,
+          );
+          expect(
+            tester.widget<ListCard>(card).onTap,
+            isNull,
+            reason: 'nothing to open yet',
+          );
+        }
+        expect(
+          find.text(
+            button == 'home-study'
+                ? 'Notes coming soon'
+                : 'Questions coming soon',
+            skipOffstage: false,
+          ),
+          findsNWidgets(plannedCourses.length),
+        );
+        await tester.pageBack();
+        await tester.pumpAndSettle();
       }
     });
 

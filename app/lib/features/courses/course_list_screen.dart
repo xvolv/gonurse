@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../config.dart';
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../exam/exam_setup_screen.dart';
@@ -56,6 +57,19 @@ class CourseListScreen extends ConsumerWidget {
                       ),
                     ),
                   ),
+                for (final MapEntry(key: id, value: name)
+                    in plannedCourses.entries)
+                  if (!courses.any((c) => c.id == id))
+                    ListCard(
+                      key: ValueKey('course-$id'),
+                      icon: read
+                          ? Icons.menu_book_rounded
+                          : Icons.fact_check_rounded,
+                      title: name,
+                      subtitle: read
+                          ? 'Notes coming soon'
+                          : 'Questions coming soon',
+                    ),
               ],
             ),
           ),

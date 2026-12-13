@@ -10,6 +10,21 @@ const contentBaseUrl =
 /// (the repo's `content/` folder, see ../pubspec.yaml).
 const bundledContentDir = 'packages/gonurse_files/content/';
 
+/// Exit-exam courses without notes yet: shown as name-only cards after the
+/// real courses, in this order. A course drops off this list by itself once
+/// `version.json` has a course with the same ID. (Maternity and Gynecology
+/// are covered by `obgyn`; Medical-Surgical I & II by `medsurg`.)
+const plannedCourses = {
+  'first_aid': 'First Aid',
+  'research': 'Research',
+  'psychiatry': 'Psychiatry',
+  'fundamentals': 'Fundamentals of Nursing',
+  'nutrition': 'Nutrition',
+  'pediatrics': 'Pediatrics',
+  'community_health': 'Community Health',
+  'cdc': 'CDC (Communicable Disease Control)',
+};
+
 /// Chat sites for Ask AI (see `features/ask/ai_target.dart`).
 const chatGptUrl = 'https://chatgpt.com/';
 const deepSeekUrl = 'https://chat.deepseek.com/';
