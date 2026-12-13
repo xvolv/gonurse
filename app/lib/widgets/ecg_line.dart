@@ -1,22 +1,5 @@
 import 'package:flutter/material.dart';
 
-/// One heartbeat as (x, y) in a 0–1 box; y = 0.5 is the baseline.
-const ecgBeat = [
-  (0.00, 0.50),
-  (0.10, 0.50),
-  (0.16, 0.38), // P wave
-  (0.22, 0.50),
-  (0.30, 0.50),
-  (0.34, 0.62), // Q
-  (0.42, 0.02), // R
-  (0.50, 0.98), // S
-  (0.56, 0.50),
-  (0.64, 0.50),
-  (0.74, 0.30), // T wave
-  (0.84, 0.50),
-  (1.00, 0.50),
-];
-
 /// A static heartbeat line: flat, then a P bump, a sharp QRS spike and a
 /// T bump, then flat again. Decoration only.
 class EcgLine extends StatelessWidget {
@@ -39,7 +22,22 @@ class _EcgPainter extends CustomPainter {
 
   final Color color;
 
-  static const _beat = ecgBeat;
+  /// One beat as (x, y) in a 0–1 box; y = 0.5 is the baseline.
+  static const _beat = [
+    (0.00, 0.50),
+    (0.10, 0.50),
+    (0.16, 0.38), // P wave
+    (0.22, 0.50),
+    (0.30, 0.50),
+    (0.34, 0.62), // Q
+    (0.42, 0.02), // R
+    (0.50, 0.98), // S
+    (0.56, 0.50),
+    (0.64, 0.50),
+    (0.74, 0.30), // T wave
+    (0.84, 0.50),
+    (1.00, 0.50),
+  ];
 
   @override
   void paint(Canvas canvas, Size size) {

@@ -1,6 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- Launch screen colour: the brand red, the same as the app's own
-         loading screen, so the handover is seamless. -->
-    <color name="splash_bg">#D12824</color>
-</resources>
