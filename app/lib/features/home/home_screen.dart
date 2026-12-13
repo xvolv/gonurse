@@ -3,15 +3,16 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../data/providers.dart';
-import '../../theme.dart';
 import '../../widgets/brand.dart';
 import '../courses/course_list_screen.dart';
+import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
 import '../reader/reader_screen.dart';
 import '../settings/settings_screen.dart';
 
-/// The start page: Continue reading, Study Notes, Exam Practice, then News.
+/// The start page, in the same light list style as the study notes:
+/// a red bar, then sections with a brown heading and white rows.
 class HomeScreen extends ConsumerWidget {
   const HomeScreen({super.key});
 
@@ -19,6 +20,23 @@ class HomeScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final courses = ref.watch(coursesProvider);
     return Scaffold(
+      appBar: AppBar(
+        titleSpacing: 16,
+        title: Row(
+          children: [
+            Image.asset('assets/logo.png', width: 32, height: 32),
+            const SizedBox(width: 12),
+            const Text('GoNurse'),
+          ],
+        ),
+        actions: [
+          IconButton(
+            tooltip: 'Settings',
+            icon: const Icon(Icons.settings_outlined),
+            onPressed: () => _open(context, const SettingsScreen()),
+          ),
+        ],
+      ),
       body: courses.when(
         loading: () => const Center(child: CircularProgressIndicator()),
         error: (e, _) => Center(
@@ -30,117 +48,62 @@ class HomeScreen extends ConsumerWidget {
             ),
           ),
         ),
-        data: (list) => ListView(
-          padding: EdgeInsets.zero,
-          children: [
-            const _Header(),
-            PageWidth(
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+        data: (list) {
+          final notes = list.fold(0, (n, c) => n + c.course.noteCount);
+          final questions = list.fold(
+            0,
+            (n, c) => n + ref.watch(questionsProvider(c.id)).length,
+          );
+          return ListView(
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 32),
+            children: [
+              PageWidth(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     _ContinueReading(list),
-                    const SizedBox(height: 6),
-                    IntrinsicHeight(
-                      child: Row(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: [
-                          Expanded(
-                            child: _BigChoice(
-                              key: const ValueKey('home-study'),
-                              icon: Icons.menu_book_rounded,
-                              title: 'Study Notes',
-                              subtitle: 'Your courses, unit by unit',
-                              color: Brand.red,
-                              onTap: () => _open(
-                                context,
-                                const CourseListScreen(mode: StudyMode.read),
-                              ),
-                            ),
+                    const SectionLabel('Study'),
+                    ListGroup(
+                      children: [
+                        ListRow(
+                          key: const ValueKey('home-study'),
+                          icon: Icons.menu_book_rounded,
+                          title: 'Study Notes',
+                          subtitle:
+                              '${count(list.length, 'course')} · '
+                              '${count(notes, 'note')}',
+                          onTap: () => _open(
+                            context,
+                            const CourseListScreen(mode: StudyMode.read),
                           ),
-                          const SizedBox(width: 10),
-                          Expanded(
-                            child: _BigChoice(
-                              key: const ValueKey('home-exam'),
-                              icon: Icons.fact_check_rounded,
-                              title: 'Exam Practice',
-                              subtitle: 'Questions with explained answers',
-                              color: Brand.brown,
-                              onTap: () => _open(
-                                context,
-                                const CourseListScreen(mode: StudyMode.exam),
-                              ),
-                            ),
+                        ),
+                        ListRow(
+                          key: const ValueKey('home-exam'),
+                          icon: Icons.fact_check_rounded,
+                          title: 'Exam Practice',
+                          subtitle:
+                              '${count(questions, 'question')} '
+                              'with explained answers',
+                          onTap: () => _open(
+                            context,
+                            const CourseListScreen(mode: StudyMode.exam),
                           ),
-                        ],
-                      ),
+                        ),
+                      ],
                     ),
-                    const SizedBox(height: 8),
                     const _LatestNews(),
                   ],
                 ),
               ),
-            ),
-          ],
-        ),
+            ],
+          );
+        },
       ),
     );
   }
 
   static void _open(BuildContext context, Widget screen) =>
       Navigator.of(context).push(MaterialPageRoute(builder: (_) => screen));
-}
-
-/// Flat red band with the logo, name and settings.
-class _Header extends StatelessWidget {
-  const _Header();
-
-  @override
-  Widget build(BuildContext context) {
-    final top = MediaQuery.paddingOf(context).top;
-    return Container(
-      color: Brand.red,
-      padding: EdgeInsets.fromLTRB(20, top + 16, 8, 24),
-      child: PageWidth(
-        child: Row(
-          children: [
-            Image.asset('assets/logo.png', width: 60, height: 60),
-            const SizedBox(width: 16),
-            const Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    'GoNurse',
-                    style: TextStyle(
-                      color: Colors.white,
-                      fontSize: 28,
-                      fontWeight: FontWeight.w800,
-                      height: 1.1,
-                    ),
-                  ),
-                  SizedBox(height: 4),
-                  Text(
-                    'Nursing exit exam preparation',
-                    style: TextStyle(color: Brand.cream, fontSize: 15),
-                  ),
-                ],
-              ),
-            ),
-            IconButton(
-              tooltip: 'Settings',
-              color: Colors.white,
-              icon: const Icon(Icons.settings_outlined),
-              onPressed: () => Navigator.of(
-                context,
-              ).push(MaterialPageRoute(builder: (_) => const SettingsScreen())),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
 }
 
 /// The latest news, in full, with a link to all news.
@@ -198,75 +161,30 @@ class _ContinueReading extends ConsumerWidget {
     final entry = courses.where((c) => c.id == last.courseId).firstOrNull;
     final note = entry?.course.notesById[last.noteId];
     if (note == null) return const SizedBox.shrink();
-    return ListCard(
-      key: const ValueKey('continue-reading'),
-      icon: Icons.bookmark_rounded,
-      title: note.title,
-      subtitle: 'Continue reading · ${entry!.course.course}',
-      onTap: () => Navigator.of(context).push(
-        MaterialPageRoute(
-          builder: (_) => ReaderScreen(
-            courseId: last.courseId,
-            noteId: last.noteId,
-            initialOffset: last.offset,
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// A large flat block in a brand colour, sharp corners.
-class _BigChoice extends StatelessWidget {
-  const _BigChoice({
-    super.key,
-    required this.icon,
-    required this.title,
-    required this.subtitle,
-    required this.color,
-    required this.onTap,
-  });
-
-  final IconData icon;
-  final String title;
-  final String subtitle;
-  final Color color;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    return Material(
-      color: color,
-      child: InkWell(
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(18, 20, 18, 20),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Icon(icon, color: Colors.white, size: 34),
-              const SizedBox(height: 36),
-              Text(
-                title,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 21,
-                  fontWeight: FontWeight.w800,
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const SectionLabel('Continue reading'),
+        ListGroup(
+          children: [
+            ListRow(
+              key: const ValueKey('continue-reading'),
+              icon: Icons.bookmark_rounded,
+              title: note.title,
+              subtitle: entry!.course.course,
+              onTap: () => Navigator.of(context).push(
+                MaterialPageRoute(
+                  builder: (_) => ReaderScreen(
+                    courseId: last.courseId,
+                    noteId: last.noteId,
+                    initialOffset: last.offset,
+                  ),
                 ),
               ),
-              const SizedBox(height: 4),
-              Text(
-                subtitle,
-                style: TextStyle(
-                  color: Colors.white.withValues(alpha: 0.88),
-                  fontSize: 14,
-                  height: 1.3,
-                ),
-              ),
-            ],
-          ),
+            ),
+          ],
         ),
-      ),
+      ],
     );
   }
 }

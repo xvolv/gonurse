@@ -44,89 +44,28 @@ class UnitScreen extends ConsumerWidget {
               children: [
                 for (final topic in unit.topics) ...[
                   SectionLabel(topic.title),
-                  _TopicBlock(
-                    notes: topic.notes,
-                    onOpen: (note) => Navigator.of(context).push(
-                      MaterialPageRoute(
-                        builder: (_) =>
-                            ReaderScreen(courseId: courseId, noteId: note.id),
-                      ),
-                    ),
+                  ListGroup(
+                    children: [
+                      for (final note in topic.notes)
+                        ListRow(
+                          key: ValueKey('note-${note.id}'),
+                          title: note.title,
+                          subtitle: '${readingMinutes(note)} min read',
+                          onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute(
+                              builder: (_) => ReaderScreen(
+                                courseId: courseId,
+                                noteId: note.id,
+                              ),
+                            ),
+                          ),
+                        ),
+                    ],
                   ),
                 ],
               ],
             ),
           ),
-        ],
-      ),
-    );
-  }
-}
-
-class _TopicBlock extends StatelessWidget {
-  const _TopicBlock({required this.notes, required this.onOpen});
-
-  final List<Note> notes;
-  final void Function(Note) onOpen;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-    return Container(
-      decoration: BoxDecoration(
-        color: Theme.of(context).cardTheme.color ?? colors.surface,
-        border: Border.all(color: colors.outlineVariant),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          for (final (i, note) in notes.indexed) ...[
-            if (i > 0)
-              Divider(
-                height: 1,
-                thickness: 1,
-                indent: 16,
-                color: colors.outlineVariant,
-              ),
-            Material(
-              type: MaterialType.transparency,
-              child: InkWell(
-                key: ValueKey('note-${note.id}'),
-                onTap: () => onOpen(note),
-                child: Padding(
-                  padding: const EdgeInsets.fromLTRB(16, 14, 8, 14),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              note.title,
-                              style: const TextStyle(
-                                fontSize: 16,
-                                fontWeight: FontWeight.w600,
-                                height: 1.3,
-                              ),
-                            ),
-                            const SizedBox(height: 3),
-                            Text(
-                              '${readingMinutes(note)} min read',
-                              style: TextStyle(
-                                fontSize: 13,
-                                color: colors.onSurfaceVariant,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                      Icon(Icons.chevron_right, color: colors.outline),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ],
         ],
       ),
     );
