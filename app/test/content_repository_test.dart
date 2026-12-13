@@ -17,16 +17,16 @@ String notesJson(String id, {required int version, required String name}) {
   return jsonEncode({...json, 'version': version, 'course': name});
 }
 
-/// Note count of the real bundled Pharmacology file.
-final pharmacologyNotes = [
+/// Note count of a real bundled notes file.
+int realNoteCount(String id) => [
   for (final u
-      in (jsonDecode(
-                File('../content/pharmacology_notes.json').readAsStringSync(),
-              )
+      in (jsonDecode(File('../content/${id}_notes.json').readAsStringSync())
               as Map)['units']
           as List)
     for (final t in u['topics'] as List) ...t['notes'] as List,
 ].length;
+
+final pharmacologyNotes = realNoteCount('pharmacology');
 
 void main() {
   late Directory dir;
@@ -150,7 +150,7 @@ void main() {
     expect(await later.courseIds(), ['pharmacology', 'medsurg']);
     final medsurg = (await later.load('medsurg'))!;
     expect(medsurg.course, 'Remote medsurg');
-    expect(medsurg.noteCount, 47);
+    expect(medsurg.noteCount, realNoteCount('medsurg'));
   });
 
   test('the real bundled version.json: all courses, from the files', () async {

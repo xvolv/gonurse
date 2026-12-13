@@ -32,7 +32,9 @@ Source format
     ! A line to remember. {RCVS p.117}       a Remember block
 
 A block without {ref} is allowed only for headings, except in a course
-with no source PDFs (empty `sources`), where refs are optional.
+with no source PDFs (empty `sources`), or in a unit whose header is
+followed by the line `sources: none` (a unit written from material that
+is not among the course's PDFs). There refs are optional.
 
 A course that has no notes file yet starts from content-src/<course>/
 course.json: {"course": "Name", "version": 1, "updated": "YYYY-MM-DD"}.
@@ -113,7 +115,7 @@ def parse(paths, sources):
             text, ref = split_ref(' '.join(l.strip() for l in lines))
             block = {'type': 'p', 'text': text}
         if not ref:
-            if sources:
+            if sources and not unit.get('_norefs'):
                 raise SystemExit(
                     f'{where}: block without a source: {lines[0][:60]!r}')
         else:
@@ -146,6 +148,9 @@ def parse(paths, sources):
                 uid, title = line[7:].split(':', 1)
                 unit = {'id': uid.strip(), 'title': title.strip(), 'topics': []}
                 units.append(unit)
+            elif unit is not None and not unit['topics'] \
+                    and line.strip() == 'sources: none':
+                unit['_norefs'] = True
             elif note is not None and not note['blocks'] and not block_lines \
                     and line.startswith(('replaces:', 'links:')):
                 key, value = line.split(':', 1)
@@ -178,6 +183,8 @@ def main(course_id):
     md = sorted((ROOT / 'content-src' / course_id).glob('*.md'))
     units, replaces = parse(md, sources)
 
+    for u in units:
+        u.pop('_norefs', None)
     written = {u['id']: u for u in units}
     kept = [u['id'] for u in course['units'] if u['id'] not in written]
     units = [written.pop(u['id'], u) for u in course['units']] + list(written.values())
