@@ -7,7 +7,7 @@ import 'package:path_provider/path_provider.dart';
 import 'data/content_repository.dart';
 import 'data/providers.dart';
 import 'data/settings.dart';
-import 'features/shell/app_shell.dart';
+import 'features/startup/loading_screen.dart';
 import 'features/news/news.dart';
 import 'theme.dart';
 
@@ -48,7 +48,7 @@ class GoNurseApp extends ConsumerWidget {
       themeMode: ref.watch(darkThemeProvider)
           ? ThemeMode.dark
           : ThemeMode.light,
-      home: const AppShell(),
+      home: const StartupGate(),
     );
   }
 }
