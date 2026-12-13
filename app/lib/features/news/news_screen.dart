@@ -61,9 +61,9 @@ const _gold = Color(0xFFE8B04A);
 
 /// One news item, laid out like the exit-exam registration page.
 ///
-/// With a picture: the picture on top (tap to enlarge), then everything
-/// on one light panel. Without one: a dark headline panel, then a light
-/// panel with "What you need" and the status. Flat and square.
+/// With a picture: only the picture (tap to enlarge). Without one: a dark
+/// headline panel, then a light panel with "What you need" and the status.
+/// Flat and square.
 class NewsCard extends ConsumerWidget {
   const NewsCard(this.item, {super.key});
 
@@ -119,25 +119,7 @@ class NewsCard extends ConsumerWidget {
       if (status != null) ...[const SizedBox(height: 10), _Status(status)],
     ];
 
-    if (hasImage) {
-      return Column(
-        key: ValueKey('news-${item.id}'),
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          _NewsImage(item),
-          Container(
-            decoration: lightPanel,
-            padding: const EdgeInsets.fromLTRB(18, 18, 18, 18),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [_Headline(item, onDark: false), ...details],
-            ),
-          ),
-        ],
-      );
-    }
-    return Column(
-      key: ValueKey('news-${item.id}'),
+    final text = Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Container(
@@ -156,15 +138,24 @@ class NewsCard extends ConsumerWidget {
           ),
       ],
     );
+    // A news picture is the whole news: nothing is added under it. The
+    // text version shows only if the picture cannot be loaded.
+    return KeyedSubtree(
+      key: ValueKey('news-${item.id}'),
+      child: hasImage ? _NewsImage(item, fallback: text) : text,
+    );
   }
 }
 
 /// The news picture: the bundled copy, else the one in the content repo.
 /// Tap to see it full screen and zoom in.
 class _NewsImage extends StatelessWidget {
-  const _NewsImage(this.item);
+  const _NewsImage(this.item, {required this.fallback});
 
   final NewsItem item;
+
+  /// Shown when the picture is neither bundled nor downloadable.
+  final Widget fallback;
 
   Widget _picture({BoxFit fit = BoxFit.fitWidth}) => Image.asset(
     '$bundledContentDir${item.image}',
@@ -172,7 +163,7 @@ class _NewsImage extends StatelessWidget {
     errorBuilder: (_, _, _) => Image.network(
       '$contentBaseUrl${item.image}',
       fit: fit,
-      errorBuilder: (_, _, _) => const SizedBox.shrink(),
+      errorBuilder: (_, _, _) => fallback,
     ),
   );
 
@@ -180,7 +171,7 @@ class _NewsImage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       button: true,
-      label: 'Enlarge picture',
+      label: '${item.title}. Enlarge picture',
       child: GestureDetector(
         key: ValueKey('news-image-${item.id}'),
         onTap: () => Navigator.of(context).push(

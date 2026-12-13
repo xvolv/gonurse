@@ -77,10 +77,18 @@ void main() {
       ),
     );
     await tester.pumpAndSettle();
-    expect(find.byType(Image), findsOneWidget);
+    // The picture has no height until it decodes (never, in widget tests),
+    // so look off screen too. Only the picture: no text is added under it.
+    expect(
+      find.byKey(ValueKey('news-image-${item.id}'), skipOffstage: false),
+      findsOneWidget,
+    );
+    expect(find.text('What you need', skipOffstage: false), findsNothing);
     // Pictures do not finish decoding in widget tests, so tap in code.
     tester
-        .widget<GestureDetector>(find.byKey(ValueKey('news-image-${item.id}')))
+        .widget<GestureDetector>(
+          find.byKey(ValueKey('news-image-${item.id}'), skipOffstage: false),
+        )
         .onTap!();
     await tester.pumpAndSettle();
     expect(find.byType(InteractiveViewer), findsOneWidget);
