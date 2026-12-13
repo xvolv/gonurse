@@ -181,11 +181,14 @@ class _ContinueReading extends ConsumerWidget {
         ),
       ),
     );
-    // Not a section like Study: one tinted panel she can pick up from.
+    // Not a section like Study: one bordered panel she can pick up from.
     return Padding(
       padding: const EdgeInsets.only(top: 16),
       child: Material(
-        color: colors.primaryContainer,
+        color: Theme.of(context).cardTheme.color ?? colors.surface,
+        shape: RoundedRectangleBorder(
+          side: BorderSide(color: colors.outlineVariant),
+        ),
         child: InkWell(
           key: const ValueKey('continue-reading'),
           onTap: open,
@@ -225,7 +228,7 @@ class _ContinueReading extends ConsumerWidget {
                           fontSize: 19,
                           fontWeight: FontWeight.w800,
                           height: 1.2,
-                          color: colors.onPrimaryContainer,
+                          color: colors.onSurface,
                         ),
                       ),
                       const SizedBox(height: 4),
@@ -238,9 +241,7 @@ class _ContinueReading extends ConsumerWidget {
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontSize: 13,
-                          color: colors.onPrimaryContainer.withValues(
-                            alpha: 0.75,
-                          ),
+                          color: colors.onSurfaceVariant,
                         ),
                       ),
                     ],
