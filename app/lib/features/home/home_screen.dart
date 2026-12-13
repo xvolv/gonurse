@@ -168,30 +168,101 @@ class _ContinueReading extends ConsumerWidget {
     final entry = courses.where((c) => c.id == last.courseId).firstOrNull;
     final note = entry?.course.notesById[last.noteId];
     if (note == null) return const SizedBox.shrink();
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const SectionLabel('Continue reading'),
-        ListGroup(
-          children: [
-            ListRow(
-              key: const ValueKey('continue-reading'),
-              icon: Icons.bookmark_rounded,
-              title: note.title,
-              subtitle: entry!.course.course,
-              onTap: () => Navigator.of(context).push(
-                MaterialPageRoute(
-                  builder: (_) => ReaderScreen(
-                    courseId: last.courseId,
-                    noteId: last.noteId,
-                    initialOffset: last.offset,
+    final colors = Theme.of(context).colorScheme;
+    void open() => Navigator.of(context).push(
+      MaterialPageRoute(
+        builder: (_) => ReaderScreen(
+          courseId: last.courseId,
+          noteId: last.noteId,
+          initialOffset: last.offset,
+        ),
+      ),
+    );
+    // Not a section like Study: one tinted panel she can pick up from.
+    return Padding(
+      padding: const EdgeInsets.only(top: 16),
+      child: Material(
+        color: colors.primaryContainer,
+        child: InkWell(
+          key: const ValueKey('continue-reading'),
+          onTap: open,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 14, 12, 16),
+            child: Row(
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(
+                            Icons.bookmark_rounded,
+                            size: 16,
+                            color: colors.primary,
+                          ),
+                          const SizedBox(width: 6),
+                          Text(
+                            'CONTINUE READING',
+                            style: TextStyle(
+                              fontSize: 12,
+                              fontWeight: FontWeight.w800,
+                              letterSpacing: 1,
+                              color: colors.primary,
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        note.title,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 19,
+                          fontWeight: FontWeight.w800,
+                          height: 1.2,
+                          color: colors.onPrimaryContainer,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        [
+                          entry!.course.course,
+                          ?note.path.firstOrNull,
+                        ].join('  ·  '),
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 13,
+                          color: colors.onPrimaryContainer.withValues(
+                            alpha: 0.75,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
                 ),
-              ),
+                const SizedBox(width: 12),
+                FilledButton(
+                  onPressed: open,
+                  style: FilledButton.styleFrom(
+                    padding: const EdgeInsets.symmetric(horizontal: 14),
+                  ),
+                  child: const Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text('Continue'),
+                      SizedBox(width: 4),
+                      Icon(Icons.arrow_forward, size: 18),
+                    ],
+                  ),
+                ),
+              ],
             ),
-          ],
+          ),
         ),
-      ],
+      ),
     );
   }
 }
