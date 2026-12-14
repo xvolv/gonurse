@@ -236,7 +236,7 @@ class _ResumeQuizButton extends ConsumerWidget {
   }
 }
 
-/// The small outlined Resume button used on both Study rows.
+/// The small borderless "Resume >" button used on both Study rows.
 class _ResumeChip extends StatelessWidget {
   const _ResumeChip({
     super.key,
@@ -248,16 +248,21 @@ class _ResumeChip extends StatelessWidget {
   final String semantics;
 
   @override
-  Widget build(BuildContext context) => OutlinedButton.icon(
+  Widget build(BuildContext context) => TextButton(
     onPressed: onPressed,
-    style: OutlinedButton.styleFrom(
+    style: TextButton.styleFrom(
       visualDensity: VisualDensity.compact,
       tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-      padding: const EdgeInsets.symmetric(horizontal: 8),
+      padding: const EdgeInsets.only(left: 8, right: 2),
       minimumSize: const Size(0, 26),
-      textStyle: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
+      textStyle: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w700),
     ),
-    icon: const Icon(Icons.history, size: 15),
-    label: Text('Resume', semanticsLabel: semantics),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Text('Resume', semanticsLabel: semantics),
+        const Icon(Icons.chevron_right, size: 18),
+      ],
+    ),
   );
 }
