@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gonurse/data/activity.dart';
 import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/features/reader/marks.dart';
 import 'package:gonurse/features/reader/reader_screen.dart';
@@ -26,6 +25,12 @@ void main() {
 
   Finder tab(String name) => find.byKey(ValueKey('tab-$name'));
 
+  /// [text] as the title in the floating top bar.
+  Finder barTitle(String text) => find.descendant(
+    of: find.byKey(const ValueKey('top-bar')),
+    matching: find.text(text),
+  );
+
   group('bottom bar', () {
     Future<void> openApp(WidgetTester tester) async {
       tester.view.physicalSize = const Size(420, 2400);
@@ -45,25 +50,34 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    testWidgets('four tabs in the dock, each opens its page; Profile is in '
-        'the top bar', (tester) async {
+    testWidgets('three tabs in the dock, each opens its page; Settings is '
+        'in the top bar', (tester) async {
       await openApp(tester);
-      for (final name in ['home', 'library', 'practice', 'activity']) {
+      for (final name in ['home', 'library', 'practice']) {
         expect(tab(name), findsOneWidget);
       }
-      expect(tab('profile'), findsNothing);
+      expect(tab('activity'), findsNothing);
       await tap(tester, tab('library'));
-      expect(find.widgetWithText(AppBar, 'Library'), findsOneWidget);
-      expect(find.byKey(const ValueKey('my-pdfs')), findsOneWidget);
+      expect(barTitle('Library'), findsOneWidget);
       await tap(tester, tab('practice'));
-      expect(find.widgetWithText(AppBar, 'Practice'), findsOneWidget);
-      await tap(tester, tab('activity'));
-      expect(find.widgetWithText(AppBar, 'Activity'), findsOneWidget);
-      await tap(tester, find.byKey(const ValueKey('profile')));
-      expect(find.byKey(const ValueKey('study-summary')), findsOneWidget);
+      expect(barTitle('Practice'), findsOneWidget);
+      await tap(tester, find.byKey(const ValueKey('settings')));
+      expect(barTitle('Settings'), findsOneWidget);
       expect(find.byKey(const ValueKey('bottom-bar')), findsOneWidget);
       await tap(tester, tab('home'));
       expect(find.byKey(const ValueKey('home-study')), findsOneWidget);
+    });
+
+    testWidgets('Library: Courses first, My files second', (tester) async {
+      await openApp(tester);
+      await tap(tester, tab('library'));
+      expect(find.byKey(const ValueKey('course-medsurg')), findsOneWidget);
+      expect(find.byKey(const ValueKey('add-pdf')), findsNothing);
+      await tap(tester, find.byKey(const ValueKey('library-tab-1')));
+      expect(find.byKey(const ValueKey('add-pdf')), findsOneWidget);
+      expect(find.byKey(const ValueKey('course-medsurg')), findsNothing);
+      await tap(tester, find.byKey(const ValueKey('library-tab-0')));
+      expect(find.byKey(const ValueKey('course-medsurg')), findsOneWidget);
     });
 
     testWidgets('each tab keeps its place; tapping it again goes to its '
@@ -71,22 +85,16 @@ void main() {
       await openApp(tester);
       await tap(tester, tab('library'));
       await tap(tester, find.byKey(const ValueKey('course-medsurg')));
-      expect(
-        find.widgetWithText(AppBar, 'Medical-Surgical Nursing'),
-        findsOneWidget,
-      );
+      expect(barTitle('Medical-Surgical Nursing'), findsOneWidget);
       // The bar stays on deeper pages.
       expect(find.byKey(const ValueKey('bottom-bar')), findsOneWidget);
 
       await tap(tester, tab('practice'));
       await tap(tester, tab('library'));
-      expect(
-        find.widgetWithText(AppBar, 'Medical-Surgical Nursing'),
-        findsOneWidget,
-      );
+      expect(barTitle('Medical-Surgical Nursing'), findsOneWidget);
 
       await tap(tester, tab('library'));
-      expect(find.widgetWithText(AppBar, 'Library'), findsOneWidget);
+      expect(barTitle('Library'), findsOneWidget);
     });
 
     testWidgets('back goes up within the tab, then to Home', (tester) async {
@@ -95,7 +103,7 @@ void main() {
       await tap(tester, find.byKey(const ValueKey('course-medsurg')));
       await tester.binding.handlePopRoute();
       await tester.pumpAndSettle();
-      expect(find.widgetWithText(AppBar, 'Library'), findsOneWidget);
+      expect(barTitle('Library'), findsOneWidget);
       await tester.binding.handlePopRoute();
       await tester.pumpAndSettle();
       expect(find.byKey(const ValueKey('home-study')), findsOneWidget);
@@ -104,63 +112,10 @@ void main() {
     testWidgets('Home links switch to Library and Practice', (tester) async {
       await openApp(tester);
       await tap(tester, find.byKey(const ValueKey('home-study')));
-      expect(find.widgetWithText(AppBar, 'Library'), findsOneWidget);
+      expect(barTitle('Library'), findsOneWidget);
       await tap(tester, tab('home'));
       await tap(tester, find.byKey(const ValueKey('home-exam')));
-      expect(find.widgetWithText(AppBar, 'Practice'), findsOneWidget);
-    });
-
-    testWidgets('Activity lists read notes, marked notes and scores', (
-      tester,
-    ) async {
-      final read = pharm.allNotes[2];
-      final marked = pharm.allNotes[5];
-      ReadingHistory.add(uiBox, 'pharmacology', read.id);
-      MarksStore.write(uiBox, 'pharmacology', marked.id, [
-        Stroke(MarkTool.pen, markColors.first, const [
-          Offset(0.1, 10),
-          Offset(0.5, 20),
-        ]),
-      ]);
-      QuizResults.add(
-        uiBox,
-        QuizResult('pharmacology', 'CVS drugs', 8, 10, DateTime.now()),
-      );
-      await openApp(tester);
-      await tap(tester, tab('activity'));
-      expect(find.byKey(ValueKey('read-${read.id}')), findsOneWidget);
-      expect(find.byKey(ValueKey('marked-${marked.id}')), findsOneWidget);
-      expect(find.textContaining('1 mark'), findsOneWidget);
-      expect(find.text('80%'), findsOneWidget);
-      expect(find.textContaining('8 of 10 correct'), findsOneWidget);
-
-      await tap(tester, find.byKey(ValueKey('read-${read.id}')));
-      expect(find.text(read.title), findsWidgets);
-
-      await tap(tester, tab('activity'));
-      await tap(tester, find.byKey(const ValueKey('profile')));
-      expect(find.text('80%'), findsWidgets, reason: 'average score');
-    });
-  });
-
-  group('activity data', () {
-    test('history: newest first, one entry per note, at most 30', () {
-      for (var i = 0; i < 35; i++) {
-        ReadingHistory.add(uiBox, 'c', 'n$i');
-      }
-      ReadingHistory.add(uiBox, 'c', 'n10');
-      final h = ReadingHistory.read(uiBox);
-      expect(h.length, ReadingHistory.max);
-      expect(h.first.noteId, 'n10');
-      expect(h.where((e) => e.noteId == 'n10').length, 1);
-    });
-
-    test('whenText', () {
-      final now = DateTime(2026, 12, 13, 9);
-      expect(whenText(DateTime(2026, 12, 13, 1), now: now), 'Today');
-      expect(whenText(DateTime(2026, 12, 12, 23), now: now), 'Yesterday');
-      expect(whenText(DateTime(2026, 12, 10), now: now), '3 days ago');
-      expect(whenText(DateTime(2026, 11, 2), now: now), '2/11/2026');
+      expect(barTitle('Practice'), findsOneWidget);
     });
   });
 
@@ -215,7 +170,6 @@ void main() {
       // Marks come back when the note is opened again.
       await tap(tester, find.byKey(const ValueKey('mark-done')));
       expect(layer, findsNothing);
-      expect(ReadingHistory.read(uiBox).first.noteId, note.id);
 
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
       await tap(tester, find.byKey(const ValueKey('mark-undo')));
