@@ -129,12 +129,13 @@ class NewsCard extends ConsumerWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
-                  width: 20,
-                  height: 20,
-                  margin: const EdgeInsets.only(top: 2),
-                  color: _green,
-                  child: const Icon(Icons.check, size: 16, color: Colors.white),
+                Padding(
+                  padding: const EdgeInsets.only(top: 2),
+                  child: Icon(
+                    Icons.task_alt,
+                    size: 20,
+                    color: colors.primary,
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(
