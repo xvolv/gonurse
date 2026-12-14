@@ -17,9 +17,20 @@ String formatSize(int bytes) {
   return '${(bytes / kb).ceil()} KB';
 }
 
-/// PDFs she added from her phone: add, read, rename, delete.
-class MyPdfsScreen extends ConsumerWidget {
+/// PDFs she added from her phone, as a page of its own.
+class MyPdfsScreen extends StatelessWidget {
   const MyPdfsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: PageTopBar(title: const Text('My PDFs')),
+    body: const MyPdfsList(),
+  );
+}
+
+/// Her PDFs: add, read, rename, delete. Also the My files tab of Library.
+class MyPdfsList extends ConsumerWidget {
+  const MyPdfsList({super.key});
 
   Future<void> _add(BuildContext context, WidgetRef ref) async {
     final messenger = ScaffoldMessenger.of(context);
@@ -41,56 +52,53 @@ class MyPdfsScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final pdfs = ref.watch(myPdfsProvider);
     final muted = Theme.of(context).colorScheme.onSurfaceVariant;
-    return Scaffold(
-      appBar: PageTopBar(title: const Text('My PDFs')),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
-        children: [
-          PageWidth(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                FilledButton.icon(
-                  key: const ValueKey('add-pdf'),
-                  onPressed: () => _add(context, ref),
-                  style: FilledButton.styleFrom(
-                    minimumSize: const Size.fromHeight(52),
+    return ListView(
+      padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+      children: [
+        PageWidth(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              FilledButton.icon(
+                key: const ValueKey('add-pdf'),
+                onPressed: () => _add(context, ref),
+                style: FilledButton.styleFrom(
+                  minimumSize: const Size.fromHeight(52),
+                ),
+                icon: const Icon(Icons.upload_file),
+                label: const Text(
+                  'Add a PDF from your phone',
+                  style: TextStyle(fontSize: 16),
+                ),
+              ),
+              if (pdfs.isEmpty)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(8, 32, 8, 0),
+                  child: Text(
+                    'Add any PDF, such as a handout, a past paper or a book, '
+                    'and read it here, even offline.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 16, height: 1.5, color: muted),
                   ),
-                  icon: const Icon(Icons.upload_file),
-                  label: const Text(
-                    'Add a PDF from your phone',
-                    style: TextStyle(fontSize: 16),
+                )
+              else ...[
+                const SectionLabel('Your PDFs'),
+                ListGroup(children: [for (final pdf in pdfs) _PdfRow(pdf)]),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(4, 10, 4, 0),
+                  child: Text(
+                    key: const ValueKey('pdf-total'),
+                    'Your PDFs use ${formatSize(pdfs.fold(0, (n, p) => n + p.bytes))} '
+                    'of the phone\'s storage. Delete ones you no longer '
+                    'need to free space.',
+                    style: TextStyle(fontSize: 13, height: 1.4, color: muted),
                   ),
                 ),
-                if (pdfs.isEmpty)
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(8, 32, 8, 0),
-                    child: Text(
-                      'Add any PDF, such as a handout, a past paper or a book, '
-                      'and read it here, even offline.',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: 16, height: 1.5, color: muted),
-                    ),
-                  )
-                else ...[
-                  const SectionLabel('Your PDFs'),
-                  ListGroup(children: [for (final pdf in pdfs) _PdfRow(pdf)]),
-                  Padding(
-                    padding: const EdgeInsets.fromLTRB(4, 10, 4, 0),
-                    child: Text(
-                      key: const ValueKey('pdf-total'),
-                      'Your PDFs use ${formatSize(pdfs.fold(0, (n, p) => n + p.bytes))} '
-                      'of the phone\'s storage. Delete ones you no longer '
-                      'need to free space.',
-                      style: TextStyle(fontSize: 13, height: 1.4, color: muted),
-                    ),
-                  ),
-                ],
               ],
-            ),
+            ],
           ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }
