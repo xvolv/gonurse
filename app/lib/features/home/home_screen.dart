@@ -45,7 +45,6 @@ class HomeScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _ContinueReading(list),
                     const SectionLabel('Study'),
                     ListGroup(
                       children: [
@@ -70,6 +69,7 @@ class HomeScreen extends ConsumerWidget {
                         ),
                       ],
                     ),
+                    _ContinueReading(list),
                     const _LatestNews(),
                   ],
                 ),
@@ -193,7 +193,7 @@ class _ContinueReading extends ConsumerWidget {
           key: const ValueKey('continue-reading'),
           onTap: open,
           child: Padding(
-            padding: const EdgeInsets.fromLTRB(16, 14, 12, 16),
+            padding: const EdgeInsets.fromLTRB(14, 10, 8, 10),
             child: Row(
               children: [
                 Expanded(
@@ -204,14 +204,14 @@ class _ContinueReading extends ConsumerWidget {
                         children: [
                           Icon(
                             Icons.bookmark_rounded,
-                            size: 16,
+                            size: 14,
                             color: colors.primary,
                           ),
                           const SizedBox(width: 6),
                           Text(
                             'CONTINUE READING',
                             style: TextStyle(
-                              fontSize: 12,
+                              fontSize: 11,
                               fontWeight: FontWeight.w800,
                               letterSpacing: 1,
                               color: colors.primary,
@@ -219,49 +219,43 @@ class _ContinueReading extends ConsumerWidget {
                           ),
                         ],
                       ),
-                      const SizedBox(height: 8),
+                      const SizedBox(height: 4),
                       Text(
                         note.title,
-                        maxLines: 2,
+                        maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          fontSize: 19,
-                          fontWeight: FontWeight.w800,
+                          fontSize: 16,
+                          fontWeight: FontWeight.w700,
                           height: 1.2,
                           color: colors.onSurface,
                         ),
                       ),
-                      const SizedBox(height: 4),
+                      const SizedBox(height: 2),
                       Text(
                         [
                           entry!.course.course,
                           ?note.path.firstOrNull,
                         ].join('  ·  '),
-                        maxLines: 2,
+                        maxLines: 1,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          fontSize: 13,
+                          fontSize: 12.5,
                           color: colors.onSurfaceVariant,
                         ),
                       ),
                     ],
                   ),
                 ),
-                const SizedBox(width: 12),
-                FilledButton(
-                  onPressed: open,
-                  style: FilledButton.styleFrom(
-                    padding: const EdgeInsets.symmetric(horizontal: 14),
-                  ),
-                  child: const Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      Text('Continue'),
-                      SizedBox(width: 4),
-                      Icon(Icons.arrow_forward, size: 18),
-                    ],
-                  ),
+                const SizedBox(width: 8),
+                // A small red arrow; the whole panel is tappable anyway.
+                Icon(
+                  Icons.arrow_forward,
+                  key: const ValueKey('continue-go'),
+                  size: 22,
+                  color: colors.primary,
                 ),
+                const SizedBox(width: 6),
               ],
             ),
           ),
