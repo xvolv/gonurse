@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 import '../features/settings/settings_button.dart';
 import 'ecg_line.dart';
 
-/// A red top bar that floats like the bottom dock: a rounded pill with
+/// A white top bar that floats like the bottom dock: a rounded pill with
 /// room on every side and a soft shadow. Use as `Scaffold.appBar`.
 class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
   const FloatingTopBar({
@@ -25,7 +25,9 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final bar = theme.appBarTheme;
-    final fg = bar.foregroundColor ?? Colors.white;
+    final colors = theme.colorScheme;
+    // Red icons and buttons, dark title, on a white pill.
+    final fg = colors.primary;
     // The page shows behind the status bar now, so its icons go dark on
     // the light theme.
     final overlay = theme.brightness == Brightness.dark
@@ -40,11 +42,13 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
           child: DecoratedBox(
             key: const ValueKey('top-bar'),
             decoration: ShapeDecoration(
-              color: bar.backgroundColor ?? theme.colorScheme.primary,
-              shape: const StadiumBorder(),
+              color: theme.cardTheme.color ?? colors.surface,
+              shape: StadiumBorder(
+                side: BorderSide(color: colors.outlineVariant),
+              ),
               shadows: const [
                 BoxShadow(
-                  color: Color(0x33000000),
+                  color: Color(0x1F000000),
                   blurRadius: 18,
                   offset: Offset(0, 6),
                 ),
@@ -55,7 +59,7 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
                 ),
               ],
             ),
-            // White icons, text and text buttons on the red pill.
+            // Red icons and text buttons on the white pill.
             child: TextButtonTheme(
               data: TextButtonThemeData(
                 style: TextButton.styleFrom(foregroundColor: fg),
@@ -64,7 +68,7 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
                 data: IconThemeData(color: fg),
                 child: DefaultTextStyle(
                   style: (bar.titleTextStyle ?? const TextStyle()).copyWith(
-                    color: fg,
+                    color: colors.onSurface,
                   ),
                   child: Padding(
                     padding: padding,
@@ -86,7 +90,7 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
 }
 
 /// The floating top bar of the main pages: round logo, the page name (if
-/// any), a white heartbeat line, and Settings on the right.
+/// any), a red heartbeat line, and Settings on the right.
 class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
   const BrandTopBar({super.key, this.label});
 
@@ -113,11 +117,11 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
           const SizedBox(width: 12),
           Text(label),
         ],
-        // A white heartbeat line up to Settings.
+        // A red heartbeat line up to Settings.
         Expanded(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 14),
-            child: EcgLine(color: Colors.white.withValues(alpha: 0.85)),
+            child: EcgLine(color: Theme.of(context).colorScheme.primary),
           ),
         ),
       ],
@@ -128,7 +132,7 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
 
 /// The floating top bar of inner pages (a course, a unit, a note, the
 /// quiz, Settings…): back arrow on the left, the title centred, buttons on
-/// the right, all in the same red pill as the main pages. An optional
+/// the right, all in the same white pill as the main pages. An optional
 /// [bottom] (the quiz progress) sits just under the pill.
 class PageTopBar extends StatelessWidget implements PreferredSizeWidget {
   const PageTopBar({

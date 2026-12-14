@@ -84,7 +84,10 @@ class _PdfScreenState extends ConsumerState<PdfScreen> {
             ),
             Text(
               '$unit $_page of ${source.pages}',
-              style: TextStyle(fontSize: 13, color: Colors.white70),
+              style: TextStyle(
+                fontSize: 13,
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
+              ),
             ),
           ],
         ),

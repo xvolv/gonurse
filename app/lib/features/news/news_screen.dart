@@ -131,11 +131,7 @@ class NewsCard extends ConsumerWidget {
               children: [
                 Padding(
                   padding: const EdgeInsets.only(top: 2),
-                  child: Icon(
-                    Icons.task_alt,
-                    size: 20,
-                    color: colors.primary,
-                  ),
+                  child: Icon(Icons.task_alt, size: 20, color: colors.primary),
                 ),
                 const SizedBox(width: 12),
                 Expanded(

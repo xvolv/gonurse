@@ -52,10 +52,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             icon: _checking
                 ? const SizedBox.square(
                     dimension: 20,
-                    child: CircularProgressIndicator(
-                      strokeWidth: 2,
-                      color: Colors.white,
-                    ),
+                    child: CircularProgressIndicator(strokeWidth: 2),
                   )
                 : const Icon(Icons.sync),
           ),
