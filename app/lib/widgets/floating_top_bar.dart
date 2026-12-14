@@ -121,7 +121,30 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
         Expanded(
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 14),
-            child: EcgLine(color: Theme.of(context).colorScheme.primary),
+            child: label == null
+                // Home: the slogan in small digital letters under the line.
+                ? Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      EcgLine(
+                        color: Theme.of(context).colorScheme.primary,
+                        height: 22,
+                      ),
+                      const SizedBox(height: 3),
+                      Text(
+                        'ace your exit exam',
+                        key: const ValueKey('slogan'),
+                        maxLines: 1,
+                        style: TextStyle(
+                          fontFamily: 'DSEG14',
+                          fontSize: 8.5,
+                          letterSpacing: 0.8,
+                          color: Theme.of(context).colorScheme.primary,
+                        ),
+                      ),
+                    ],
+                  )
+                : EcgLine(color: Theme.of(context).colorScheme.primary),
           ),
         ),
       ],
