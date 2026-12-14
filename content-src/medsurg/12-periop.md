@@ -6,7 +6,7 @@ sources: none
 ### note ms2-preop: Preoperative preparation
 links: ms2-postop
 
-A trauma patient is scheduled for emergency surgery, and the nurse begins preparing him. The first step is confirming that informed consent has been signed, before any premedication. {Notes p.58}
+A trauma patient is scheduled for emergency surgery, and the nurse begins preparing him. The first step is confirming that informed consent has been signed, before any premedication.
 
 #### Preparing the patient
 
@@ -17,26 +17,25 @@ A trauma patient is scheduled for emergency surgery, and the nurse begins prepar
 5. The patient voids before premedication. Prepare the skin as the protocol says (clip, do not shave).
 6. After premedication, put the bed rails up and do not let the patient walk (sedation, fall risk).
 7. Complete the preoperative checklist before transfer.
-{Notes p.58}
 
 #### Preoperative teaching
 
-Deep breathing, coughing (splinting the incision with a pillow), incentive spirometry, leg exercises and early walking. {Notes p.58}
+Deep breathing, coughing (splinting the incision with a pillow), incentive spirometry, leg exercises and early walking.
 
 #### In the operating theatre
 
-The surgical safety checklist (sign in, time out, sign out) ensures the right patient, right site and right procedure. {Notes p.58}
+The surgical safety checklist (sign in, time out, sign out) ensures the right patient, right site and right procedure.
 
-Count sponges, needles and instruments, position the patient safely to protect nerves and skin, and keep strict asepsis. {Notes p.58}
+Count sponges, needles and instruments, position the patient safely to protect nerves and skin, and keep strict asepsis.
 
-! Confirm signed consent before premedication. After premedication: rails up, no walking. {Notes p.58}
+! Confirm signed consent before premedication. After premedication: rails up, no walking.
 
 ## After surgery
 
 ### note ms2-postop: Postoperative care and complications
 links: ms2-preop, ms2-postop-fluid-pain
 
-A patient arrives in the recovery room (PACU), still drowsy after a general anaesthetic. The first priority is the airway. {Notes p.58}
+A patient arrives in the recovery room (PACU), still drowsy after a general anaesthetic. The first priority is the airway.
 
 #### In the recovery room
 
@@ -46,7 +45,6 @@ A patient arrives in the recovery room (PACU), still drowsy after a general anae
 - Check the dressing, drains, IV, urine output and pain level.
 - Give pain relief on time, because pain prevents deep breathing and walking.
 - Encourage deep breathing, coughing and incentive spirometry every hour while awake, and early walking.
-{Notes p.58}
 
 #### When complications appear
 
@@ -55,47 +53,44 @@ A patient arrives in the recovery room (PACU), still drowsy after a general anae
 - Days 2–3: paralytic ileus (distension, no bowel sounds): nil by mouth and an NG tube.
 - Days 3–5: wound infection (redness, pus, fever).
 - Days 5–10: DVT (calf pain, swelling), and wound dehiscence or evisceration.
-{Notes p.58}
 
 #### Dehiscence and evisceration
 
-Stay with the patient, cover the organs with sterile saline-soaked gauze, place the patient in low Fowler with the knees bent, call the surgeon, and keep the patient nil by mouth. Do not push the organs back. {Notes p.59}
+Stay with the patient, cover the organs with sterile saline-soaked gauze, place the patient in low Fowler with the knees bent, call the surgeon, and keep the patient nil by mouth. Do not push the organs back.
 
-! Recovery room: airway first. Evisceration: cover with sterile saline gauze, never push organs back. {Notes p.59}
+! Recovery room: airway first. Evisceration: cover with sterile saline gauze, never push organs back.
 
 ### note ms2-postop-fluid-pain: Postoperative fluid and pain management
 links: ms2-postop
 
-Four hours after abdominal surgery, a patient's urine output is 20 ml an hour, his pulse is 118 and his blood pressure is 90/60. These signs suggest bleeding and hypovolaemic shock. {Notes p.59}
+Four hours after abdominal surgery, a patient's urine output is 20 ml an hour, his pulse is 118 and his blood pressure is 90/60. These signs suggest bleeding and hypovolaemic shock.
 
 #### Fluids
 
-Adult urine output should be at least 30 ml an hour (0.5 ml/kg an hour). {Notes p.59}
+Adult urine output should be at least 30 ml an hour (0.5 ml/kg an hour).
 
-A fast pulse, a falling blood pressure, low urine output and cold, clammy skin mean hypovolaemic shock or bleeding. {Notes p.59}
+A fast pulse, a falling blood pressure, low urine output and cold, clammy skin mean hypovolaemic shock or bleeding.
 
 - Check the dressing and drains for bleeding, and report.
 - Increase IV fluids as ordered and give oxygen.
 - Keep a strict intake and output, weigh daily, and watch the electrolytes.
-{Notes p.59}
 
-Restlessness after surgery may be hypoxia or bleeding, not just pain. Check the SpO2 and vital signs first. {Notes p.59}
+Restlessness after surgery may be hypoxia or bleeding, not just pain. Check the SpO2 and vital signs first.
 
 #### Pain
 
 - Assess with a pain scale, and give analgesics before the pain becomes severe and before activity.
 - With opioids, watch the respiratory rate and sedation; naloxone reverses them.
 - Non-drug measures: positioning, splinting the incision, and relaxation.
-{Notes p.59}
 
-! Postoperative urine below 30 ml an hour with a fast pulse = think bleeding. Restlessness may be hypoxia. {Notes p.59}
+! Postoperative urine below 30 ml an hour with a fast pulse = think bleeding. Restlessness may be hypoxia.
 
 ## Trauma
 
 ### note ms2-trauma: Trauma priorities: ABCDE
 links: ms2-postop-fluid-pain
 
-A motorcycle crash victim arrives with noisy breathing, bleeding from the thigh, and an open fracture of the leg. The noisy breathing comes first; the fracture can wait. {Notes p.59}
+A motorcycle crash victim arrives with noisy breathing, bleeding from the thigh, and an open fracture of the leg. The noisy breathing comes first; the fracture can wait.
 
 #### The primary survey (ATLS), in order
 
@@ -104,10 +99,9 @@ A motorcycle crash victim arrives with noisy breathing, bleeding from the thigh,
 - C: Circulation with bleeding control: direct pressure, 2 large-bore IV lines, and fluids or blood.
 - D: Disability: GCS and pupils.
 - E: Exposure: undress fully to find injuries, then prevent hypothermia.
-{Notes p.60}
 
-Then comes the secondary survey: a head-to-toe examination and the history. {Notes p.60}
+Then comes the secondary survey: a head-to-toe examination and the history.
 
-Do not focus on an obvious fracture before the airway and breathing. Massive external bleeding is controlled immediately with direct pressure. {Notes p.60}
+Do not focus on an obvious fracture before the airway and breathing. Massive external bleeding is controlled immediately with direct pressure.
 
-! Trauma: A, B, C, D, E in order. The obvious fracture waits. {Notes p.60}
+! Trauma: A, B, C, D, E in order. The obvious fracture waits.

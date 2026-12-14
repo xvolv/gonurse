@@ -1,15 +1,9 @@
 {
  "course": "Leadership, Management, Ethics & Nursing Education",
- "version": 2,
- "updated": "2026-12-14",
+ "version": 3,
+ "updated": "2026-12-13",
  "language": "en",
- "sources": {
-  "Notes p.": {
-   "file": "Leadership_Ethics_Education_Notes.pdf",
-   "pages": 21,
-   "kind": "page"
-  }
- },
+ "sources": {},
  "units": [
   {
    "id": "le-mgmt",
@@ -31,8 +25,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A health centre's annual plan was well written, but it failed because the head could not mobilise the staff, drugs and money to carry it out. The planning was fine; the organising failed.",
-         "ref": "Notes p.1"
+         "text": "A health centre's annual plan was well written, but it failed because the head could not mobilise the staff, drugs and money to carry it out. The planning was fine; the organising failed."
         },
         {
          "type": "h",
@@ -46,18 +39,15 @@
           "Staffing: getting, placing and keeping the right number and kind of staff.",
           "Directing (leading): guiding, motivating, supervising and communicating with staff.",
           "Controlling: comparing performance with standards and correcting the gaps."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "p",
-         "text": "Gulick's POSDCORB lists Planning, Organising, Staffing, Directing, COordinating, Reporting and Budgeting.",
-         "ref": "Notes p.1"
+         "text": "Gulick's POSDCORB lists Planning, Organising, Staffing, Directing, COordinating, Reporting and Budgeting."
         },
         {
          "type": "p",
-         "text": "Planning is the first and basic function; all the others depend on it. Controlling is not punishment: it is measuring, comparing and correcting.",
-         "ref": "Notes p.1"
+         "text": "Planning is the first and basic function; all the others depend on it. Controlling is not punishment: it is measuring, comparing and correcting."
         },
         {
          "type": "h",
@@ -71,13 +61,11 @@
           "Too few or the wrong staff on the ward: staffing failed.",
           "Staff unmotivated, no supervision, unclear instructions: directing failed.",
           "Nobody checked results against targets, and errors repeat: controlling failed."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "key",
-         "text": "Planning comes first. Controlling = measure, compare, correct.",
-         "ref": "Notes p.1"
+         "text": "Planning comes first. Controlling = measure, compare, correct."
         }
        ]
       }
@@ -100,8 +88,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse manager collected data on her ward, listed the problems, and ranked them by how serious and how frequent they are. Her next step is to set objectives.",
-         "ref": "Notes p.1"
+         "text": "A nurse manager collected data on her ward, listed the problems, and ranked them by how serious and how frequent they are. Her next step is to set objectives."
         },
         {
          "type": "h",
@@ -118,28 +105,23 @@
           "Action plan: list the activities, people, time and resources.",
           "Implementation.",
           "Monitoring and evaluation."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "Objectives come right after prioritisation, because you set objectives only for the problems you chose. Good objectives are SMART: Specific, Measurable, Achievable, Realistic and Time-bound.",
-         "ref": "Notes p.2"
+         "text": "Objectives come right after prioritisation, because you set objectives only for the problems you chose. Good objectives are SMART: Specific, Measurable, Achievable, Realistic and Time-bound."
         },
         {
          "type": "p",
-         "text": "Do not jump to the action plan before the objectives and strategies exist.",
-         "ref": "Notes p.2"
+         "text": "Do not jump to the action plan before the objectives and strategies exist."
         },
         {
          "type": "p",
-         "text": "Monitoring is continuous during the work; evaluation judges the results at set points.",
-         "ref": "Notes p.2"
+         "text": "Monitoring is continuous during the work; evaluation judges the results at set points."
         },
         {
          "type": "key",
-         "text": "After prioritisation comes setting objectives.",
-         "ref": "Notes p.2"
+         "text": "After prioritisation comes setting objectives."
         }
        ]
       },
@@ -156,8 +138,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "The community keeps asking the health centre head to solve drug stock-outs, and the head ranks this problem high. The criterion she is using is community concern.",
-         "ref": "Notes p.2"
+         "text": "The community keeps asking the health centre head to solve drug stock-outs, and the head ranks this problem high. The criterion she is using is community concern."
         },
         {
          "type": "h",
@@ -171,13 +152,11 @@
           "Feasibility: whether it can be solved with the resources and technology available.",
           "Community concern: how much the community worries about it or demands a solution.",
           "Government concern: whether it is a national or government priority or policy issue."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "Each problem is scored on each criterion, and the one with the highest total is tackled first.",
-         "ref": "Notes p.2"
+         "text": "Each problem is scored on each criterion, and the one with the highest total is tackled first."
         },
         {
          "type": "h",
@@ -191,13 +170,11 @@
           "\"Causes many deaths\": severity.",
           "\"Can be solved with what we have\": feasibility.",
           "\"The Ministry has made it a priority\": government concern."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "key",
-         "text": "Magnitude = how many; severity = how serious; feasibility = can we solve it.",
-         "ref": "Notes p.2"
+         "text": "Magnitude = how many; severity = how serious; feasibility = can we solve it."
         }
        ]
       },
@@ -214,8 +191,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A ward action plan lists the activities, the people responsible and the resources needed, but the supervisor says it is incomplete. It has no time frame, so no one knows when anything is due, and it cannot be monitored.",
-         "ref": "Notes p.3"
+         "text": "A ward action plan lists the activities, the people responsible and the resources needed, but the supervisor says it is incomplete. It has no time frame, so no one knows when anything is due, and it cannot be monitored."
         },
         {
          "type": "h",
@@ -229,23 +205,19 @@
           "Time frame: when it starts and ends.",
           "Resources and budget: what is needed and how much it costs.",
           "Indicator (expected output): how progress or success will be measured."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "p",
-         "text": "A Gantt chart shows the activities against time.",
-         "ref": "Notes p.3"
+         "text": "A Gantt chart shows the activities against time."
         },
         {
          "type": "p",
-         "text": "Objectives are written before the action plan; in this type of question they are not one of its columns.",
-         "ref": "Notes p.3"
+         "text": "Objectives are written before the action plan; in this type of question they are not one of its columns."
         },
         {
          "type": "key",
-         "text": "An action plan without a time frame cannot be monitored.",
-         "ref": "Notes p.3"
+         "text": "An action plan without a time frame cannot be monitored."
         }
        ]
       }
@@ -267,8 +239,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "During a cardiac arrest, the head nurse gives quick orders and expects them to be followed at once without discussion. This is autocratic leadership, and in an emergency it fits.",
-         "ref": "Notes p.3"
+         "text": "During a cardiac arrest, the head nurse gives quick orders and expects them to be followed at once without discussion. This is autocratic leadership, and in an emergency it fits."
         },
         {
          "type": "h",
@@ -284,8 +255,7 @@
           "Transactional: the leader rewards good work and corrects poor work, as an exchange.",
           "Situational (Hersey-Blanchard): the leader changes style to fit the staff's readiness and the situation.",
           "Bureaucratic: the leader strictly follows rules and policies."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "h",
@@ -297,18 +267,15 @@
           "An emergency, or new untrained staff: autocratic.",
           "Experienced, motivated professionals: democratic or laissez-faire can work.",
           "Laissez-faire with an untrained team leads to confusion and low productivity."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "p",
-         "text": "No single style is best in every case; that is the idea behind situational leadership.",
-         "ref": "Notes p.3"
+         "text": "No single style is best in every case; that is the idea behind situational leadership."
         },
         {
          "type": "key",
-         "text": "Emergency = autocratic. No style is best everywhere (situational leadership).",
-         "ref": "Notes p.3"
+         "text": "Emergency = autocratic. No style is best everywhere (situational leadership)."
         }
        ]
       },
@@ -325,8 +292,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A ward manager sets priorities, assigns staff, sets schedules, distributes materials and prepares the budget. In all of these she is deciding who gets what: the resource allocator role.",
-         "ref": "Notes p.4"
+         "text": "A ward manager sets priorities, assigns staff, sets schedules, distributes materials and prepares the budget. In all of these she is deciding who gets what: the resource allocator role."
         },
         {
          "type": "h",
@@ -338,8 +304,7 @@
           "Interpersonal roles: figurehead, leader, liaison.",
           "Informational roles: monitor, disseminator, spokesperson.",
           "Decisional roles: entrepreneur, disturbance handler, resource allocator, negotiator."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "h",
@@ -358,18 +323,15 @@
           "Handles crises, strikes, conflicts and sudden problems: disturbance handler.",
           "Decides who gets what (staff, time, money, materials, schedules): resource allocator.",
           "Bargains with unions, suppliers or other departments: negotiator."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "The disseminator passes information inside the unit; the spokesperson speaks outside it.",
-         "ref": "Notes p.4"
+         "text": "The disseminator passes information inside the unit; the spokesperson speaks outside it."
         },
         {
          "type": "key",
-         "text": "Disseminator = inside the unit; spokesperson = outside it.",
-         "ref": "Notes p.4"
+         "text": "Disseminator = inside the unit; spokesperson = outside it."
         }
        ]
       },
@@ -386,8 +348,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nursing director supports her staff to prepare for promotion to higher posts. In Herzberg's theory, promotion is advancement, a motivator.",
-         "ref": "Notes p.4"
+         "text": "A nursing director supports her staff to prepare for promotion to higher posts. In Herzberg's theory, promotion is advancement, a motivator."
         },
         {
          "type": "h",
@@ -395,36 +356,30 @@
         },
         {
          "type": "p",
-         "text": "Maslow (from bottom to top): physiological → safety → love and belonging → esteem → self-actualisation. Lower needs come first.",
-         "ref": "Notes p.4"
+         "text": "Maslow (from bottom to top): physiological → safety → love and belonging → esteem → self-actualisation. Lower needs come first."
         },
         {
          "type": "p",
-         "text": "Herzberg:",
-         "ref": "Notes p.4"
+         "text": "Herzberg:"
         },
         {
          "type": "list",
          "items": [
           "Hygiene factors prevent dissatisfaction: salary, policy, supervision, working conditions, relationships and job security.",
           "Motivators create satisfaction: achievement, recognition, the work itself, responsibility, advancement and growth."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "McGregor: Theory X assumes staff are lazy, avoid work and need close control. Theory Y assumes staff like work, direct themselves and seek responsibility.",
-         "ref": "Notes p.4"
+         "text": "McGregor: Theory X assumes staff are lazy, avoid work and need close control. Theory Y assumes staff like work, direct themselves and seek responsibility."
         },
         {
          "type": "p",
-         "text": "McClelland: the needs for achievement, affiliation and power.",
-         "ref": "Notes p.4"
+         "text": "McClelland: the needs for achievement, affiliation and power."
         },
         {
          "type": "p",
-         "text": "Vroom's expectancy theory: effort leads to performance (expectancy), performance leads to reward (instrumentality), and the reward is valued (valence).",
-         "ref": "Notes p.4"
+         "text": "Vroom's expectancy theory: effort leads to performance (expectancy), performance leads to reward (instrumentality), and the reward is valued (valence)."
         },
         {
          "type": "h",
@@ -437,18 +392,15 @@
           "Praise, a certificate, a best-nurse award: recognition.",
           "A better salary or room: a hygiene factor. It removes dissatisfaction but does not motivate.",
           "A manager who supervises closely, assuming staff avoid work: Theory X."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "Salary is a hygiene factor in Herzberg's theory, not a motivator.",
-         "ref": "Notes p.4"
+         "text": "Salary is a hygiene factor in Herzberg's theory, not a motivator."
         },
         {
          "type": "key",
-         "text": "Herzberg: salary is hygiene; recognition and advancement are motivators.",
-         "ref": "Notes p.4"
+         "text": "Herzberg: salary is hygiene; recognition and advancement are motivators."
         }
        ]
       }
@@ -470,8 +422,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "The head reviewed the applicants' files, gave a written exam, interviewed them and chose the best candidate. This is selection.",
-         "ref": "Notes p.5"
+         "text": "The head reviewed the applicants' files, gave a written exam, interviewed them and chose the best candidate. This is selection."
         },
         {
          "type": "h",
@@ -487,8 +438,7 @@
           "Staff development: training, CPD and in-service education.",
           "Performance appraisal: judging staff work against standards from time to time, and giving feedback.",
           "Retention: keeping good staff (motivation, fair pay, a good environment)."
-         ],
-         "ref": "Notes p.5"
+         ]
         },
         {
          "type": "h",
@@ -501,18 +451,15 @@
           "Exam, interview and choosing: selection.",
           "A first-week tour with policies explained: orientation.",
           "The head rates each nurse's work every 6 months: performance appraisal."
-         ],
-         "ref": "Notes p.5"
+         ]
         },
         {
          "type": "p",
-         "text": "Recruitment brings people in to apply; selection picks among them.",
-         "ref": "Notes p.5"
+         "text": "Recruitment brings people in to apply; selection picks among them."
         },
         {
          "type": "key",
-         "text": "Recruitment attracts applicants; selection chooses among them.",
-         "ref": "Notes p.5"
+         "text": "Recruitment attracts applicants; selection chooses among them."
         }
        ]
       },
@@ -529,8 +476,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A busy registered nurse asks a trained nurse aide to take the vital signs of stable patients, explains what to report, and checks back later. She has delegated correctly.",
-         "ref": "Notes p.5"
+         "text": "A busy registered nurse asks a trained nurse aide to take the vital signs of stable patients, explains what to report, and checks back later. She has delegated correctly."
         },
         {
          "type": "h",
@@ -538,23 +484,19 @@
         },
         {
          "type": "p",
-         "text": "The five rights of delegation: right task, right circumstance, right person, right direction or communication, and right supervision.",
-         "ref": "Notes p.5"
+         "text": "The five rights of delegation: right task, right circumstance, right person, right direction or communication, and right supervision."
         },
         {
          "type": "p",
-         "text": "Delegate routine, predictable tasks for stable patients. Do not delegate assessment, nursing diagnosis, care planning, evaluation, or the care of unstable patients.",
-         "ref": "Notes p.5"
+         "text": "Delegate routine, predictable tasks for stable patients. Do not delegate assessment, nursing diagnosis, care planning, evaluation, or the care of unstable patients."
         },
         {
          "type": "p",
-         "text": "The person who delegates stays accountable for the outcome; the delegate is responsible for doing the task correctly. Delegation moves the task, not the accountability.",
-         "ref": "Notes p.6"
+         "text": "The person who delegates stays accountable for the outcome; the delegate is responsible for doing the task correctly. Delegation moves the task, not the accountability."
         },
         {
          "type": "p",
-         "text": "Checking back on the aide's work is the right supervision.",
-         "ref": "Notes p.6"
+         "text": "Checking back on the aide's work is the right supervision."
         },
         {
          "type": "h",
@@ -562,13 +504,11 @@
         },
         {
          "type": "p",
-         "text": "Set priorities, make a daily plan, group activities together, avoid interruptions, and delegate.",
-         "ref": "Notes p.6"
+         "text": "Set priorities, make a daily plan, group activities together, avoid interruptions, and delegate."
         },
         {
          "type": "key",
-         "text": "Delegation moves the task, not the accountability. Never delegate assessment or unstable patients.",
-         "ref": "Notes p.6"
+         "text": "Delegation moves the task, not the accountability. Never delegate assessment or unstable patients."
         }
        ]
       }
@@ -590,8 +530,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Two nurses argue over who gets the weekend off. The head nurse meets both, explores what each one needs, and finds a schedule that fully satisfies both. This is collaborating, a win-win solution.",
-         "ref": "Notes p.6"
+         "text": "Two nurses argue over who gets the weekend off. The head nurse meets both, explores what each one needs, and finds a schedule that fully satisfies both. This is collaborating, a win-win solution."
         },
         {
          "type": "h",
@@ -605,18 +544,15 @@
           "Competing: push your own view using power (win-lose).",
           "Compromising: each side gives up something (a partial win for both).",
           "Collaborating: work together for a solution that fully meets both sides' needs (win-win)."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "p",
-         "text": "Collaborating is best for long-term solutions but takes time. Competing fits emergencies.",
-         "ref": "Notes p.6"
+         "text": "Collaborating is best for long-term solutions but takes time. Competing fits emergencies."
         },
         {
          "type": "p",
-         "text": "Common sources of conflict: scarce resources, unclear roles, different values, poor communication and heavy workload.",
-         "ref": "Notes p.6"
+         "text": "Common sources of conflict: scarce resources, unclear roles, different values, poor communication and heavy workload."
         },
         {
          "type": "h",
@@ -629,13 +565,11 @@
           "\"Both fully satisfied, problem solved together\": collaborating.",
           "\"The manager uses authority to decide\": competing.",
           "\"The issue is left for later\": avoiding."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "key",
-         "text": "Both partly satisfied = compromising; both fully satisfied = collaborating.",
-         "ref": "Notes p.6"
+         "text": "Both partly satisfied = compromising; both fully satisfied = collaborating."
         }
        ]
       },
@@ -652,8 +586,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "New members have joined a team. Some refuse to give quality services to the standard and resist every suggestion. These members are playing the blocker role.",
-         "ref": "Notes p.7"
+         "text": "New members have joined a team. Some refuse to give quality services to the standard and resist every suggestion. These members are playing the blocker role."
         },
         {
          "type": "h",
@@ -667,8 +600,7 @@
           "Norming: rules are agreed, cooperation and cohesion grow.",
           "Performing: the team works well and reaches its goals.",
           "Adjourning: the task is complete and the team ends."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "h",
@@ -676,18 +608,15 @@
         },
         {
          "type": "p",
-         "text": "Task roles help get the work done: initiator, information seeker, opinion giver, coordinator, evaluator, energiser and recorder.",
-         "ref": "Notes p.7"
+         "text": "Task roles help get the work done: initiator, information seeker, opinion giver, coordinator, evaluator, energiser and recorder."
         },
         {
          "type": "p",
-         "text": "Maintenance roles keep relationships healthy: encourager, harmoniser, compromiser, gatekeeper and follower.",
-         "ref": "Notes p.7"
+         "text": "Maintenance roles keep relationships healthy: encourager, harmoniser, compromiser, gatekeeper and follower."
         },
         {
          "type": "p",
-         "text": "Individual (blocking) roles harm the group: aggressor, blocker, recognition seeker, dominator, playboy and help seeker.",
-         "ref": "Notes p.7"
+         "text": "Individual (blocking) roles harm the group: aggressor, blocker, recognition seeker, dominator, playboy and help seeker."
         },
         {
          "type": "h",
@@ -701,13 +630,11 @@
           "Boasts and seeks attention: recognition seeker.",
           "Makes peace between members: harmoniser.",
           "Makes sure quiet members get a chance to talk: gatekeeper."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "key",
-         "text": "Tuckman: forming, storming, norming, performing, adjourning.",
-         "ref": "Notes p.6"
+         "text": "Tuckman: forming, storming, norming, performing, adjourning."
         }
        ]
       }
@@ -727,8 +654,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A ward wants to introduce a new documentation system. The manager first explains why the old way is failing, so that staff feel the need to change. She is unfreezing, the first stage of Lewin's change theory.",
-         "ref": "Notes p.7"
+         "text": "A ward wants to introduce a new documentation system. The manager first explains why the old way is failing, so that staff feel the need to change. She is unfreezing, the first stage of Lewin's change theory."
         },
         {
          "type": "h",
@@ -740,18 +666,15 @@
           "Unfreezing: create awareness that change is needed, and reduce resistance.",
           "Changing (moving): the new method is introduced, taught and tried.",
           "Refreezing: the new method becomes routine (through policy and reinforcement)."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "p",
-         "text": "Driving forces push change; restraining forces resist it.",
-         "ref": "Notes p.7"
+         "text": "Driving forces push change; restraining forces resist it."
         },
         {
          "type": "p",
-         "text": "Resistance comes from fear of the unknown, loss of status, habit and poor communication. Reduce it by involving staff and explaining the benefits.",
-         "ref": "Notes p.7"
+         "text": "Resistance comes from fear of the unknown, loss of status, habit and poor communication. Reduce it by involving staff and explaining the benefits."
         },
         {
          "type": "h",
@@ -759,8 +682,7 @@
         },
         {
          "type": "p",
-         "text": "Define the problem → gather information → list the options → weigh the options → choose → implement → evaluate.",
-         "ref": "Notes p.7"
+         "text": "Define the problem → gather information → list the options → weigh the options → choose → implement → evaluate."
         },
         {
          "type": "h",
@@ -768,8 +690,7 @@
         },
         {
          "type": "p",
-         "text": "Strengths and Weaknesses are internal; Opportunities and Threats are external.",
-         "ref": "Notes p.7"
+         "text": "Strengths and Weaknesses are internal; Opportunities and Threats are external."
         },
         {
          "type": "list",
@@ -778,13 +699,11 @@
           "A shortage of equipment: a weakness.",
           "An NGO offering support: an opportunity.",
           "Rising drug prices: a threat."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "key",
-         "text": "Lewin: unfreeze, change, refreeze. SWOT: S and W inside, O and T outside.",
-         "ref": "Notes p.7"
+         "text": "Lewin: unfreeze, change, refreeze. SWOT: S and W inside, O and T outside."
         }
        ]
       }
@@ -804,8 +723,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Newly received materials are recorded, labelled by group, and put in their proper place in the store. This is the storing step of supply management.",
-         "ref": "Notes p.8"
+         "text": "Newly received materials are recorded, labelled by group, and put in their proper place in the store. This is the storing step of supply management."
         },
         {
          "type": "h",
@@ -813,16 +731,14 @@
         },
         {
          "type": "p",
-         "text": "Selection → quantification → procurement → receiving → storing → distribution → use → disposal.",
-         "ref": "Notes p.8"
+         "text": "Selection → quantification → procurement → receiving → storing → distribution → use → disposal."
         },
         {
          "type": "list",
          "items": [
           "Receiving: check the quantity, quality and expiry against the order.",
           "Storing: record, label or group, and place items properly, keeping them safe and dry."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "h",
@@ -837,8 +753,7 @@
           "IPLS: the Integrated Pharmaceutical Logistics System of Ethiopia.",
           "Stock-out: an item is not available when needed. Prevent it with regular inventory and timely reordering.",
           "EOQ (economic order quantity): the order size that keeps the ordering and holding costs lowest."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "h",
@@ -846,13 +761,11 @@
         },
         {
          "type": "p",
-         "text": "Store items off the floor, away from walls and out of direct sunlight, with heavy items low. Count stock (physical inventory) regularly and compare it with the bin card.",
-         "ref": "Notes p.8"
+         "text": "Store items off the floor, away from walls and out of direct sunlight, with heavy items low. Count stock (physical inventory) regularly and compare it with the bin card."
         },
         {
          "type": "key",
-         "text": "FEFO (first expiry, first out) is preferred for drugs.",
-         "ref": "Notes p.8"
+         "text": "FEFO (first expiry, first out) is preferred for drugs."
         }
        ]
       },
@@ -867,8 +780,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse manager prepares next year's money plan, starting from zero and justifying every item. This is a zero-based budget.",
-         "ref": "Notes p.8"
+         "text": "A nurse manager prepares next year's money plan, starting from zero and justifying every item. This is a zero-based budget."
         },
         {
          "type": "h",
@@ -876,8 +788,7 @@
         },
         {
          "type": "p",
-         "text": "A budget is a financial plan for a set period, usually one year.",
-         "ref": "Notes p.8"
+         "text": "A budget is a financial plan for a set period, usually one year."
         },
         {
          "type": "list",
@@ -887,8 +798,7 @@
           "Personnel budget: salaries and benefits, usually the biggest part in nursing.",
           "Incremental budget: last year's figure plus a percentage.",
           "Zero-based budget: start from zero and justify every item."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "h",
@@ -901,13 +811,11 @@
           "Upward: from staff to manager (reports, complaints).",
           "Lateral (horizontal): between equals or departments.",
           "Grapevine: informal, fast and often inaccurate."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "key",
-         "text": "Zero-based budget: start from zero and justify every item.",
-         "ref": "Notes p.8"
+         "text": "Zero-based budget: start from zero and justify every item."
         }
        ]
       }
@@ -935,8 +843,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A hysterectomy was done to save a woman's life, although she wanted more children. The action was taken for her good: beneficence.",
-         "ref": "Notes p.10"
+         "text": "A hysterectomy was done to save a woman's life, although she wanted more children. The action was taken for her good: beneficence."
         },
         {
          "type": "h",
@@ -952,13 +859,11 @@
           "Veracity: tell the truth.",
           "Fidelity: keep promises and be faithful to commitments.",
           "Confidentiality: keep patient information private."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Doing good is beneficence; avoiding harm is non-maleficence.",
-         "ref": "Notes p.10"
+         "text": "Doing good is beneficence; avoiding harm is non-maleficence."
         },
         {
          "type": "h",
@@ -973,13 +878,11 @@
           "The same care regardless of wealth, ethnicity or religion: justice.",
           "The nurse comes back as promised: fidelity.",
           "The nurse answers honestly about the diagnosis: veracity."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "key",
-         "text": "Beneficence = doing good; non-maleficence = avoiding harm.",
-         "ref": "Notes p.10"
+         "text": "Beneficence = doing good; non-maleficence = avoiding harm."
         }
        ]
       },
@@ -997,8 +900,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A competent patient refuses a blood transfusion for religious reasons, and the family begs the nurse to give it. The patient's autonomy conflicts with what others see as her good.",
-         "ref": "Notes p.10"
+         "text": "A competent patient refuses a blood transfusion for religious reasons, and the family begs the nurse to give it. The patient's autonomy conflicts with what others see as her good."
         },
         {
          "type": "h",
@@ -1006,13 +908,11 @@
         },
         {
          "type": "p",
-         "text": "An ethical dilemma is when two or more morally acceptable choices conflict, and no option is fully right.",
-         "ref": "Notes p.10"
+         "text": "An ethical dilemma is when two or more morally acceptable choices conflict, and no option is fully right."
         },
         {
          "type": "p",
-         "text": "Moral distress is when the nurse knows the right action but is blocked from doing it.",
-         "ref": "Notes p.10"
+         "text": "Moral distress is when the nurse knows the right action but is blocked from doing it."
         },
         {
          "type": "h",
@@ -1023,13 +923,11 @@
          "items": [
           "The patient's wish against the family's wish: autonomy against beneficence.",
           "Telling the truth may cause distress: veracity against non-maleficence."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "A competent adult's informed refusal is respected, even if others disagree.",
-         "ref": "Notes p.10"
+         "text": "A competent adult's informed refusal is respected, even if others disagree."
         },
         {
          "type": "h",
@@ -1045,13 +943,11 @@
           "Weigh the options against the principles.",
           "Decide and act.",
           "Evaluate."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "key",
-         "text": "A competent adult's informed refusal is respected.",
-         "ref": "Notes p.10"
+         "text": "A competent adult's informed refusal is respected."
         }
        ]
       }
@@ -1073,8 +969,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Before surgery, the nurse finds that the patient has signed the form but cannot say what operation he will have. His consent is not informed, and the procedure must not go ahead until he understands.",
-         "ref": "Notes p.11"
+         "text": "Before surgery, the nurse finds that the patient has signed the form but cannot say what operation he will have. His consent is not informed, and the procedure must not go ahead until he understands."
         },
         {
          "type": "h",
@@ -1088,18 +983,15 @@
           "Capacity: the patient is competent.",
           "Voluntariness: there is no pressure.",
           "Authorisation: the patient agrees."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "p",
-         "text": "The information covers the procedure, its benefits, risks and alternatives, and the right to refuse.",
-         "ref": "Notes p.11"
+         "text": "The information covers the procedure, its benefits, risks and alternatives, and the right to refuse."
         },
         {
          "type": "p",
-         "text": "The person doing the procedure explains it. The nurse may witness the signature and checks that the patient understood.",
-         "ref": "Notes p.11"
+         "text": "The person doing the procedure explains it. The nurse may witness the signature and checks that the patient understood."
         },
         {
          "type": "h",
@@ -1111,13 +1003,11 @@
           "Minors: a parent or legal guardian consents (adulthood is at 18 in Ethiopia).",
           "An unconscious patient in a life-threatening emergency: implied consent; treat to save life.",
           "A mentally incompetent adult: the legal guardian or next of kin."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "p",
-         "text": "Consent can be withdrawn at any time.",
-         "ref": "Notes p.11"
+         "text": "Consent can be withdrawn at any time."
         },
         {
          "type": "h",
@@ -1128,13 +1018,11 @@
          "items": [
           "If the patient does not understand, stop and inform the person doing the procedure before it goes ahead.",
           "Consent must be taken before the patient is sedated."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "key",
-         "text": "Signed but does not understand = not informed consent. Stop and inform the person doing the procedure.",
-         "ref": "Notes p.11"
+         "text": "Signed but does not understand = not informed consent. Stop and inform the person doing the procedure."
         }
        ]
       },
@@ -1151,8 +1039,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse forgot to raise the side rails for a sedated patient, who fell and broke a hip. This is negligence by a professional in her professional duty: malpractice.",
-         "ref": "Notes p.11"
+         "text": "A nurse forgot to raise the side rails for a sedated patient, who fell and broke a hip. This is negligence by a professional in her professional duty: malpractice."
         },
         {
          "type": "h",
@@ -1168,13 +1055,11 @@
           "False imprisonment: keeping a person against their will without legal right (unneeded restraint, blocking discharge).",
           "Defamation: a false statement that harms someone's reputation. Libel is written; slander is spoken.",
           "Invasion of privacy: sharing patient information without permission."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "p",
-         "text": "To prove negligence, four elements are needed: duty → breach of duty → causation → damage (harm).",
-         "ref": "Notes p.11"
+         "text": "To prove negligence, four elements are needed: duty → breach of duty → causation → damage (harm)."
         },
         {
          "type": "h",
@@ -1186,18 +1071,15 @@
           "\"I will inject you if you don't keep quiet\": assault.",
           "An injection given after the patient refused: battery.",
           "A patient tied to the bed without an order or a need: false imprisonment."
-         ],
-         "ref": "Notes p.12"
+         ]
         },
         {
          "type": "p",
-         "text": "Documentation is a legal record: \"not documented = not done\". Write facts and the time, sign, and never erase.",
-         "ref": "Notes p.12"
+         "text": "Documentation is a legal record: \"not documented = not done\". Write facts and the time, sign, and never erase."
         },
         {
          "type": "key",
-         "text": "Assault = a threat; battery = actual touching without consent.",
-         "ref": "Notes p.11"
+         "text": "Assault = a threat; battery = actual touching without consent."
         }
        ]
       }
@@ -1219,8 +1101,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A busy physician asks a nurse to perform a procedure she has never been trained or authorised to do. A physician's order does not extend the nurse's legal scope, so she should refuse.",
-         "ref": "Notes p.12"
+         "text": "A busy physician asks a nurse to perform a procedure she has never been trained or authorised to do. A physician's order does not extend the nurse's legal scope, so she should refuse."
         },
         {
          "type": "h",
@@ -1228,13 +1109,11 @@
         },
         {
          "type": "p",
-         "text": "Scope of practice is what a nurse is legally allowed to do, based on her education and licence.",
-         "ref": "Notes p.12"
+         "text": "Scope of practice is what a nurse is legally allowed to do, based on her education and licence."
         },
         {
          "type": "p",
-         "text": "A code of ethics sets out the professional values that guide conduct towards patients, colleagues, the profession and society. The ICN code is the global model.",
-         "ref": "Notes p.12"
+         "text": "A code of ethics sets out the professional values that guide conduct towards patients, colleagues, the profession and society. The ICN code is the global model."
         },
         {
          "type": "h",
@@ -1242,18 +1121,15 @@
         },
         {
          "type": "p",
-         "text": "Health professionals must be registered and licensed by the health regulatory body (the federal Ministry of Health or a regional health bureau) before they practise.",
-         "ref": "Notes p.12"
+         "text": "Health professionals must be registered and licensed by the health regulatory body (the federal Ministry of Health or a regional health bureau) before they practise."
         },
         {
          "type": "p",
-         "text": "The licence is renewed periodically, and renewal is linked to continuing professional development (CPD).",
-         "ref": "Notes p.12"
+         "text": "The licence is renewed periodically, and renewal is linked to continuing professional development (CPD)."
         },
         {
          "type": "p",
-         "text": "Practising outside the scope, or without a valid licence, is professional misconduct and carries legal risk.",
-         "ref": "Notes p.12"
+         "text": "Practising outside the scope, or without a valid licence, is professional misconduct and carries legal risk."
         },
         {
          "type": "h",
@@ -1261,13 +1137,11 @@
         },
         {
          "type": "p",
-         "text": "Refuse tasks outside your scope, explain why, and find a qualified person. Keep your competence current through CPD.",
-         "ref": "Notes p.12"
+         "text": "Refuse tasks outside your scope, explain why, and find a qualified person. Keep your competence current through CPD."
         },
         {
          "type": "key",
-         "text": "A physician's order does not extend the nurse's scope of practice.",
-         "ref": "Notes p.12"
+         "text": "A physician's order does not extend the nurse's scope of practice."
         }
        ]
       },
@@ -1285,8 +1159,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse repeatedly sees a colleague stealing opioids from the ward, and talking to the colleague did not help. She must report it through the chain of command.",
-         "ref": "Notes p.13"
+         "text": "A nurse repeatedly sees a colleague stealing opioids from the ward, and talking to the colleague did not help. She must report it through the chain of command."
         },
         {
          "type": "h",
@@ -1299,18 +1172,15 @@
           "Responsibility: the duty to carry out assigned work.",
           "Advocacy: speaking and acting to protect the patient's rights and interests.",
           "Whistle-blowing: reporting unsafe, illegal or unethical practice to someone who can act on it."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "p",
-         "text": "Report through the chain of command first: the nurse in charge → the nursing director → a higher authority.",
-         "ref": "Notes p.13"
+         "text": "Report through the chain of command first: the nurse in charge → the nursing director → a higher authority."
         },
         {
          "type": "p",
-         "text": "Ignoring unsafe practice to protect a friend breaks the duty to patients.",
-         "ref": "Notes p.13"
+         "text": "Ignoring unsafe practice to protect a friend breaks the duty to patients."
         },
         {
          "type": "h",
@@ -1321,18 +1191,15 @@
          "items": [
           "A nurse questions a wrong drug order before giving it: advocacy and accountability.",
           "A nurse admits her own error: accountability."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "p",
-         "text": "Professional behaviour includes competence, honesty, respect, punctuality, a proper uniform, confidentiality and lifelong learning.",
-         "ref": "Notes p.13"
+         "text": "Professional behaviour includes competence, honesty, respect, punctuality, a proper uniform, confidentiality and lifelong learning."
         },
         {
          "type": "key",
-         "text": "Report unsafe practice through the chain of command; never cover for a colleague.",
-         "ref": "Notes p.13"
+         "text": "Report unsafe practice through the chain of command; never cover for a colleague."
         }
        ]
       }
@@ -1354,8 +1221,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After discharge, a mother is kept in the ward because she cannot pay the bill. This is detention in the facility, a form of disrespectful care.",
-         "ref": "Notes p.13"
+         "text": "After discharge, a mother is kept in the ward because she cannot pay the bill. This is detention in the facility, a form of disrespectful care."
         },
         {
          "type": "h",
@@ -1363,8 +1229,7 @@
         },
         {
          "type": "p",
-         "text": "CRC is the Compassionate, Respectful and Caring health workforce initiative of the Ethiopian Ministry of Health.",
-         "ref": "Notes p.13"
+         "text": "CRC is the Compassionate, Respectful and Caring health workforce initiative of the Ethiopian Ministry of Health."
         },
         {
          "type": "list",
@@ -1372,8 +1237,7 @@
           "Compassion: feeling the patient's suffering and acting to relieve it.",
           "Empathy: understanding the patient's feelings from their point of view.",
           "Respect: treating every patient with dignity, privacy and courtesy."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "h",
@@ -1389,8 +1253,7 @@
           "Discrimination: based on age, ethnicity, HIV status or wealth.",
           "Abandonment or denial of care: left alone or neglected, for example during labour.",
           "Detention in the facility: kept after discharge because of failure to pay."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "h",
@@ -1402,13 +1265,11 @@
           "A nurse helps students understand patients' feelings: empathy.",
           "A patient examined with the curtains open: non-confidential care.",
           "\"You did not shout like this when you got pregnant\": non-dignified care."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "key",
-         "text": "Keeping a patient for failure to pay = detention, a form of disrespect.",
-         "ref": "Notes p.13"
+         "text": "Keeping a patient for failure to pay = detention, a form of disrespect."
         }
        ]
       }
@@ -1436,8 +1297,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A tutor asks experienced nurses at a workshop to share their own cases and to choose the problems they face every day for discussion. She is using the principles of adult learning.",
-         "ref": "Notes p.15"
+         "text": "A tutor asks experienced nurses at a workshop to share their own cases and to choose the problems they face every day for discussion. She is using the principles of adult learning."
         },
         {
          "type": "h",
@@ -1445,8 +1305,7 @@
         },
         {
          "type": "p",
-         "text": "Andragogy (Knowles) is the art and science of helping adults learn. Pedagogy is teaching children.",
-         "ref": "Notes p.15"
+         "text": "Andragogy (Knowles) is the art and science of helping adults learn. Pedagogy is teaching children."
         },
         {
          "type": "list",
@@ -1456,8 +1315,7 @@
           "Adults are ready to learn what they need for their roles.",
           "Adults are problem-centred: they want to use what they learn straight away.",
           "Adults are mostly motivated from within, and need to know why they are learning something."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "h",
@@ -1465,8 +1323,7 @@
         },
         {
          "type": "p",
-         "text": "Go from simple to complex, and from known to unknown. Active participation and feedback improve learning.",
-         "ref": "Notes p.15"
+         "text": "Go from simple to complex, and from known to unknown. Active participation and feedback improve learning."
         },
         {
          "type": "h",
@@ -1477,13 +1334,11 @@
          "items": [
           "Learners use their own work experience: the experience principle.",
           "Content tied to a current job problem: problem-centred learning and readiness."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "key",
-         "text": "Adults are self-directed, use their experience, and are problem-centred.",
-         "ref": "Notes p.15"
+         "text": "Adults are self-directed, use their experience, and are problem-centred."
         }
        ]
       },
@@ -1500,8 +1355,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An objective reads: \"At the end of the session the student will insert a urinary catheter using sterile technique.\" Inserting a catheter is a physical skill, so this objective is in the psychomotor domain.",
-         "ref": "Notes p.15"
+         "text": "An objective reads: \"At the end of the session the student will insert a urinary catheter using sterile technique.\" Inserting a catheter is a physical skill, so this objective is in the psychomotor domain."
         },
         {
          "type": "h",
@@ -1513,8 +1367,7 @@
           "Cognitive: knowledge and thinking.",
           "Affective: attitudes, values and feelings.",
           "Psychomotor: physical skills."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "h",
@@ -1522,18 +1375,15 @@
         },
         {
          "type": "p",
-         "text": "Bloom's cognitive levels (revised, from low to high): remember → understand → apply → analyse → evaluate → create. The original names were knowledge → comprehension → application → analysis → synthesis → evaluation.",
-         "ref": "Notes p.15"
+         "text": "Bloom's cognitive levels (revised, from low to high): remember → understand → apply → analyse → evaluate → create. The original names were knowledge → comprehension → application → analysis → synthesis → evaluation."
         },
         {
          "type": "p",
-         "text": "Affective levels: receiving → responding → valuing → organising → characterising.",
-         "ref": "Notes p.15"
+         "text": "Affective levels: receiving → responding → valuing → organising → characterising."
         },
         {
          "type": "p",
-         "text": "Psychomotor levels (Simpson): perception → set → guided response → mechanism → complex overt response → adaptation → origination.",
-         "ref": "Notes p.15"
+         "text": "Psychomotor levels (Simpson): perception → set → guided response → mechanism → complex overt response → adaptation → origination."
         },
         {
          "type": "h",
@@ -1550,13 +1400,11 @@
           "Design, construct, develop a plan: create.",
           "Value, accept, show respect: affective.",
           "Insert, perform, bathe, give an injection: psychomotor."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "key",
-         "text": "Cognitive = knowledge; affective = attitudes; psychomotor = skills.",
-         "ref": "Notes p.15"
+         "text": "Cognitive = knowledge; affective = attitudes; psychomotor = skills."
         }
        ]
       },
@@ -1573,8 +1421,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A tutor writes: \"Given a mannequin, the student will take blood pressure with no error.\" A colleague asks which part is the condition. It is \"given a mannequin\".",
-         "ref": "Notes p.16"
+         "text": "A tutor writes: \"Given a mannequin, the student will take blood pressure with no error.\" A colleague asks which part is the condition. It is \"given a mannequin\"."
         },
         {
          "type": "h",
@@ -1587,28 +1434,23 @@
           "B = Behaviour: an observable action verb (take blood pressure).",
           "C = Condition: the circumstances or materials given (given a mannequin).",
           "D = Degree: the standard of acceptable performance (with no error, within 5 minutes)."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "p",
-         "text": "\"With 100% accuracy\" is the degree, not the condition.",
-         "ref": "Notes p.16"
+         "text": "\"With 100% accuracy\" is the degree, not the condition."
         },
         {
          "type": "p",
-         "text": "Use measurable verbs such as list, demonstrate and calculate. Avoid vague verbs such as know, understand and appreciate.",
-         "ref": "Notes p.16"
+         "text": "Use measurable verbs such as list, demonstrate and calculate. Avoid vague verbs such as know, understand and appreciate."
         },
         {
          "type": "p",
-         "text": "Objectives describe what the learner does, not what the teacher does.",
-         "ref": "Notes p.16"
+         "text": "Objectives describe what the learner does, not what the teacher does."
         },
         {
          "type": "key",
-         "text": "Condition = what is given; degree = how well it must be done.",
-         "ref": "Notes p.16"
+         "text": "Condition = what is given; degree = how well it must be done."
         }
        ]
       }
@@ -1631,8 +1473,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An instructor shows catheterisation step by step, then each student performs the procedure while she watches. She is using demonstration and return demonstration.",
-         "ref": "Notes p.16"
+         "text": "An instructor shows catheterisation step by step, then each student performs the procedure while she watches. She is using demonstration and return demonstration."
         },
         {
          "type": "h",
@@ -1649,8 +1490,7 @@
           "Simulation: realistic practice on mannequins or scenarios, without risk to patients.",
           "Group discussion: sharing ideas and opinions in small groups.",
           "Problem-based learning: students work through a problem and find the knowledge themselves, while the teacher facilitates."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "h",
@@ -1662,13 +1502,11 @@
           "Psychomotor skills: demonstration and return demonstration.",
           "Attitudes and communication: role play.",
           "Clinical reasoning: case study or problem-based learning."
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "key",
-         "text": "Skills: demonstration and return demonstration. Communication: role play.",
-         "ref": "Notes p.16"
+         "text": "Skills: demonstration and return demonstration. Communication: role play."
         }
        ]
       },
@@ -1685,8 +1523,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A new graduate nurse is paired one-to-one with an experienced staff nurse for her first months on the ward. This is preceptorship.",
-         "ref": "Notes p.17"
+         "text": "A new graduate nurse is paired one-to-one with an experienced staff nurse for her first months on the ward. This is preceptorship."
         },
         {
          "type": "h",
@@ -1699,23 +1536,19 @@
           "Mentorship: a longer-term relationship for career and personal growth.",
           "Clinical conference: in the pre-conference, plan the day's care; in the post-conference, discuss the experiences and learning.",
           "Bedside teaching: teaching at the patient's side with real cases."
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "p",
-         "text": "The clinical teacher is a role model, supervisor and evaluator, and gives timely feedback.",
-         "ref": "Notes p.17"
+         "text": "The clinical teacher is a role model, supervisor and evaluator, and gives timely feedback."
         },
         {
          "type": "p",
-         "text": "A preceptor gives short-term skill orientation; a mentor gives long-term guidance.",
-         "ref": "Notes p.17"
+         "text": "A preceptor gives short-term skill orientation; a mentor gives long-term guidance."
         },
         {
          "type": "key",
-         "text": "Preceptor = short-term, one-to-one; mentor = long-term guidance.",
-         "ref": "Notes p.17"
+         "text": "Preceptor = short-term, one-to-one; mentor = long-term guidance."
         }
        ]
       }
@@ -1735,8 +1568,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A course syllabus states that students will be evaluated by oral, written and practical examinations. This part of the syllabus is the assessment method.",
-         "ref": "Notes p.17"
+         "text": "A course syllabus states that students will be evaluated by oral, written and practical examinations. This part of the syllabus is the assessment method."
         },
         {
          "type": "h",
@@ -1744,13 +1576,11 @@
         },
         {
          "type": "p",
-         "text": "A curriculum is the whole planned programme of a school or department. Its components: philosophy → objectives → content → learning experiences (methods) → evaluation.",
-         "ref": "Notes p.17"
+         "text": "A curriculum is the whole planned programme of a school or department. Its components: philosophy → objectives → content → learning experiences (methods) → evaluation."
         },
         {
          "type": "p",
-         "text": "A syllabus is the plan for one course. Its components: course description → objectives → content and schedule → teaching methods → assessment methods → references.",
-         "ref": "Notes p.17"
+         "text": "A syllabus is the plan for one course. Its components: course description → objectives → content and schedule → teaching methods → assessment methods → references."
         },
         {
          "type": "h",
@@ -1762,8 +1592,7 @@
           "Tyler: objectives, learning experiences, organisation and evaluation (objective-based and linear).",
           "Taba: grassroots; teachers build the curriculum from the bottom up.",
           "Wheeler: cyclical; evaluation feeds back into the objectives."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "h",
@@ -1776,13 +1605,11 @@
           "\"Lecture, demonstration, group work\": teaching method.",
           "A short summary of what the course is about: course description.",
           "Beliefs about nursing, people and education: philosophy."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "key",
-         "text": "Curriculum = the whole programme; syllabus = one course.",
-         "ref": "Notes p.17"
+         "text": "Curriculum = the whole programme; syllabus = one course."
         }
        ]
       }
@@ -1802,8 +1629,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nursing school curriculum is evaluated every 5 years for accreditation. This is summative evaluation: a judgement of the programme's worth.",
-         "ref": "Notes p.18"
+         "text": "A nursing school curriculum is evaluated every 5 years for accreditation. This is summative evaluation: a judgement of the programme's worth."
         },
         {
          "type": "h",
@@ -1815,8 +1641,7 @@
           "Diagnostic: before teaching; finds the learners' baseline and weak areas (a pretest).",
           "Formative: during teaching; gives feedback to improve (quizzes, practice). It is not mainly for grades. A mid-course quiz given for feedback is formative, even if it is marked.",
           "Summative: at the end; judges final achievement or the worth of a programme (final exam, accreditation review)."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "h",
@@ -1824,8 +1649,7 @@
         },
         {
          "type": "p",
-         "text": "Validity: the test measures what it is meant to measure. Reliability: the test gives consistent results when it is repeated. A test can be reliable without being valid, but a valid test must also be reliable.",
-         "ref": "Notes p.18"
+         "text": "Validity: the test measures what it is meant to measure. Reliability: the test gives consistent results when it is repeated. A test can be reliable without being valid, but a valid test must also be reliable."
         },
         {
          "type": "h",
@@ -1839,13 +1663,11 @@
           "Checklist: yes or no, was each step done.",
           "Rating scale: how well each item was done (graded levels).",
           "Portfolio: a collection of the learner's work over time."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "key",
-         "text": "Formative = during, for feedback; summative = at the end, for judgement.",
-         "ref": "Notes p.18"
+         "text": "Formative = during, for feedback; summative = at the end, for judgement."
         }
        ]
       }
@@ -1867,8 +1689,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A newly diagnosed diabetic is to be taught insulin injection. The nurse first asks what he already knows and whether he is ready to learn. Assessment comes before teaching.",
-         "ref": "Notes p.19"
+         "text": "A newly diagnosed diabetic is to be taught insulin injection. The nurse first asks what he already knows and whether he is ready to learn. Assessment comes before teaching."
         },
         {
          "type": "h",
@@ -1876,8 +1697,7 @@
         },
         {
          "type": "p",
-         "text": "Assess learning needs → nursing diagnosis (knowledge deficit) → plan (objectives, content, method) → implement the teaching → evaluate the learning.",
-         "ref": "Notes p.19"
+         "text": "Assess learning needs → nursing diagnosis (knowledge deficit) → plan (objectives, content, method) → implement the teaching → evaluate the learning."
         },
         {
          "type": "h",
@@ -1888,8 +1708,7 @@
          "items": [
           "Readiness: pain, anxiety and fatigue block learning. If the pain or anxiety is severe, relieve it first and teach later.",
           "Literacy, language, culture and preferred learning style."
-         ],
-         "ref": "Notes p.19"
+         ]
         },
         {
          "type": "h",
@@ -1897,18 +1716,15 @@
         },
         {
          "type": "p",
-         "text": "Use simple words and small amounts at a time, and involve the family.",
-         "ref": "Notes p.19"
+         "text": "Use simple words and small amounts at a time, and involve the family."
         },
         {
          "type": "p",
-         "text": "Teach-back: the patient explains or shows in their own words, to confirm understanding. The best evidence that a skill has been learned is the patient performing a correct return demonstration.",
-         "ref": "Notes p.19"
+         "text": "Teach-back: the patient explains or shows in their own words, to confirm understanding. The best evidence that a skill has been learned is the patient performing a correct return demonstration."
         },
         {
          "type": "key",
-         "text": "Severe pain or anxiety: relieve it first, teach later. Confirm with teach-back.",
-         "ref": "Notes p.19"
+         "text": "Severe pain or anxiety: relieve it first, teach later. Confirm with teach-back."
         }
        ]
       }
@@ -1936,8 +1752,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A ward team notices high post-operative infection rates. They try a new hand-hygiene reminder for one month, measure infections, and then decide whether to keep it. They are using the PDSA cycle.",
-         "ref": "Notes p.20"
+         "text": "A ward team notices high post-operative infection rates. They try a new hand-hygiene reminder for one month, measure infections, and then decide whether to keep it. They are using the PDSA cycle."
         },
         {
          "type": "h",
@@ -1950,8 +1765,7 @@
           "Do: test the change on a small scale.",
           "Study: analyse the data and compare it with the prediction.",
           "Act: adopt, adapt or abandon the change, and start the next cycle."
-         ],
-         "ref": "Notes p.20"
+         ]
         },
         {
          "type": "h",
@@ -1959,13 +1773,11 @@
         },
         {
          "type": "p",
-         "text": "Quality assurance (QA) checks compliance with standards and finds who fell short; it is like an inspection.",
-         "ref": "Notes p.20"
+         "text": "Quality assurance (QA) checks compliance with standards and finds who fell short; it is like an inspection."
         },
         {
          "type": "p",
-         "text": "Quality improvement (QI) is continuous, team-based improvement of systems and processes.",
-         "ref": "Notes p.20"
+         "text": "Quality improvement (QI) is continuous, team-based improvement of systems and processes."
         },
         {
          "type": "h",
@@ -1977,13 +1789,11 @@
           "Structure: the resources and setting, such as staff numbers, equipment, buildings and policies.",
           "Process: what is done, such as care activities, following protocols and hand washing.",
           "Outcome: the results, such as infection rate, mortality and patient satisfaction."
-         ],
-         "ref": "Notes p.20"
+         ]
         },
         {
          "type": "p",
-         "text": "Recognising them:",
-         "ref": "Notes p.20"
+         "text": "Recognising them:"
         },
         {
          "type": "list",
@@ -1991,13 +1801,11 @@
           "The nurse–patient ratio, or whether gloves are available: structure.",
           "The percentage of nurses who check ID before giving drugs: process.",
           "The fall rate or readmission rate: outcome."
-         ],
-         "ref": "Notes p.20"
+         ]
         },
         {
          "type": "key",
-         "text": "PDSA: Plan, Do, Study, Act. Donabedian: structure, process, outcome.",
-         "ref": "Notes p.20"
+         "text": "PDSA: Plan, Do, Study, Act. Donabedian: structure, process, outcome."
         }
        ]
       }
@@ -2020,8 +1828,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse gives the wrong medication, and the patient develops a minor complication. Her first duty is to the patient, then to report.",
-         "ref": "Notes p.20"
+         "text": "A nurse gives the wrong medication, and the patient develops a minor complication. Her first duty is to the patient, then to report."
         },
         {
          "type": "h",
@@ -2033,18 +1840,15 @@
           "First, assess and stabilise the patient (vital signs, check for harm).",
           "Then report to the nurse in charge or nursing director, and to the physician.",
           "Then complete an incident report, and document the facts in the chart."
-         ],
-         "ref": "Notes p.20"
+         ]
         },
         {
          "type": "p",
-         "text": "An incident report is used for learning and improving the system, not for blame. It is not mentioned in the patient's chart.",
-         "ref": "Notes p.20"
+         "text": "An incident report is used for learning and improving the system, not for blame. It is not mentioned in the patient's chart."
         },
         {
          "type": "p",
-         "text": "Never hide or alter records after an error. Hiding a minor error because \"no harm occurred\" is wrong: all errors and near misses are reported.",
-         "ref": "Notes p.21"
+         "text": "Never hide or alter records after an error. Hiding a minor error because \"no harm occurred\" is wrong: all errors and near misses are reported."
         },
         {
          "type": "h",
@@ -2057,18 +1861,15 @@
           "Adverse event: harm caused by care, not by the disease.",
           "Sentinel event: an unexpected death or serious harm. It needs a root cause analysis.",
           "Just culture: staff report errors openly; system faults are fixed, and reckless acts are dealt with."
-         ],
-         "ref": "Notes p.20"
+         ]
         },
         {
          "type": "p",
-         "text": "Prevent drug errors with the rights of medication administration and two patient identifiers.",
-         "ref": "Notes p.21"
+         "text": "Prevent drug errors with the rights of medication administration and two patient identifiers."
         },
         {
          "type": "key",
-         "text": "After an error: assess the patient first, then report, then the incident report.",
-         "ref": "Notes p.20"
+         "text": "After an error: assess the patient first, then report, then the incident report."
         }
        ]
       }

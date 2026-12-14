@@ -1,15 +1,9 @@
 {
  "course": "Psychiatric & Mental Health Nursing",
- "version": 2,
- "updated": "2026-12-14",
+ "version": 3,
+ "updated": "2026-12-13",
  "language": "en",
- "sources": {
-  "Notes p.": {
-   "file": "Psychiatry_Notes.pdf",
-   "pages": 22,
-   "kind": "page"
-  }
- },
+ "sources": {},
  "units": [
   {
    "id": "ps-found",
@@ -32,8 +26,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A newly admitted woman sits alone and says, \"Nobody cares what happens to me.\" How the nurse answers matters. The most therapeutic response focuses on the patient's feelings and invites her to say more.",
-         "ref": "Notes p.1"
+         "text": "A newly admitted woman sits alone and says, \"Nobody cares what happens to me.\" How the nurse answers matters. The most therapeutic response focuses on the patient's feelings and invites her to say more."
         },
         {
          "type": "h",
@@ -54,8 +47,7 @@
           "Presenting reality: \"I don't hear voices, but I know they are real to you.\"",
           "Voicing doubt: \"That seems hard to believe.\" This gently questions a false idea.",
           "Summarising: reviewing the main points at the end of a talk."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "h",
@@ -63,18 +55,15 @@
         },
         {
          "type": "p",
-         "text": "Sit at the patient's level, keep good eye contact (as far as is culturally acceptable), and use a calm tone.",
-         "ref": "Notes p.1"
+         "text": "Sit at the patient's level, keep good eye contact (as far as is culturally acceptable), and use a calm tone."
         },
         {
          "type": "p",
-         "text": "A statement like \"Nobody cares\" may hide thoughts of suicide. Ask directly about thoughts of suicide as well.",
-         "ref": "Notes p.1"
+         "text": "A statement like \"Nobody cares\" may hide thoughts of suicide. Ask directly about thoughts of suicide as well."
         },
         {
          "type": "key",
-         "text": "The best answer focuses on the patient's feelings and invites her to say more.",
-         "ref": "Notes p.1"
+         "text": "The best answer focuses on the patient's feelings and invites her to say more."
         }
        ]
       },
@@ -91,8 +80,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient about to have ECT says, \"I'm scared I will die.\" The nurse answers, \"Don't worry, everything will be fine.\" This sounds kind, but it stops the patient from talking about her fear. In exam questions, any option that stops the patient from talking about feelings is a wrong answer.",
-         "ref": "Notes p.1"
+         "text": "A patient about to have ECT says, \"I'm scared I will die.\" The nurse answers, \"Don't worry, everything will be fine.\" This sounds kind, but it stops the patient from talking about her fear. In exam questions, any option that stops the patient from talking about feelings is a wrong answer."
         },
         {
          "type": "h",
@@ -111,8 +99,7 @@
           "Arguing with a delusion, or agreeing with it. Both are wrong.",
           "Closed yes/no questions when you want the patient to talk.",
           "Talking about yourself too much (excessive self-disclosure), which moves the focus away from the patient."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "h",
@@ -120,13 +107,11 @@
         },
         {
          "type": "p",
-         "text": "Replace the block with a response that focuses on feelings: \"You are afraid. Tell me what worries you about the treatment.\"",
-         "ref": "Notes p.2"
+         "text": "Replace the block with a response that focuses on feelings: \"You are afraid. Tell me what worries you about the treatment.\""
         },
         {
          "type": "key",
-         "text": "\"Don't worry, everything will be fine\" is false reassurance, a block.",
-         "ref": "Notes p.1"
+         "text": "\"Don't worry, everything will be fine\" is false reassurance, a block."
         }
        ]
       }
@@ -148,8 +133,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "At their first meeting, a nurse introduces herself, agrees to meet the patient every day at 10 a.m. for 30 minutes, and explains when their meetings will end. She is in the orientation phase of the nurse–patient relationship.",
-         "ref": "Notes p.2"
+         "text": "At their first meeting, a nurse introduces herself, agrees to meet the patient every day at 10 a.m. for 30 minutes, and explains when their meetings will end. She is in the orientation phase of the nurse–patient relationship."
         },
         {
          "type": "h",
@@ -162,18 +146,15 @@
           "Orientation phase: introduce yourself, build trust, set the contract (time, place, length and goals), explain confidentiality and its limits, and set the termination date.",
           "Working phase: the patient explores problems and learns coping skills. Resistance and transference appear in this phase.",
           "Termination phase: review progress and discuss feelings about ending. The patient may regress or become angry."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "Planning for termination starts in the orientation phase.",
-         "ref": "Notes p.2"
+         "text": "Planning for termination starts in the orientation phase."
         },
         {
          "type": "p",
-         "text": "In the orientation phase the patient may test the nurse by being late, silent or rude. Stay consistent and keep your promises.",
-         "ref": "Notes p.2"
+         "text": "In the orientation phase the patient may test the nurse by being late, silent or rude. Stay consistent and keep your promises."
         },
         {
          "type": "h",
@@ -181,13 +162,11 @@
         },
         {
          "type": "p",
-         "text": "Transference: the patient reacts to the nurse as if she were an important person from the patient's past.",
-         "ref": "Notes p.2"
+         "text": "Transference: the patient reacts to the nurse as if she were an important person from the patient's past."
         },
         {
          "type": "p",
-         "text": "Countertransference: the nurse's own feelings towards the patient. The nurse discusses these with a supervisor.",
-         "ref": "Notes p.2"
+         "text": "Countertransference: the nurse's own feelings towards the patient. The nurse discusses these with a supervisor."
         },
         {
          "type": "h",
@@ -195,18 +174,15 @@
         },
         {
          "type": "p",
-         "text": "The milieu is the whole ward environment, used as treatment. It is safe and structured, with consistent rules. It includes community meetings and a daily routine, and patients take part in decisions and ward duties. Every interaction with every staff member is part of therapy.",
-         "ref": "Notes p.2"
+         "text": "The milieu is the whole ward environment, used as treatment. It is safe and structured, with consistent rules. It includes community meetings and a daily routine, and patients take part in decisions and ward duties. Every interaction with every staff member is part of therapy."
         },
         {
          "type": "p",
-         "text": "The relationship is professional, not social: no continuing friendship and no exchange of phone numbers after discharge.",
-         "ref": "Notes p.2"
+         "text": "The relationship is professional, not social: no continuing friendship and no exchange of phone numbers after discharge."
         },
         {
          "type": "key",
-         "text": "Planning for termination begins in the orientation phase.",
-         "ref": "Notes p.2"
+         "text": "Planning for termination begins in the orientation phase."
         }
        ]
       }
@@ -226,8 +202,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man is shouted at by his boss, then comes home and shouts at his wife. He has moved his anger to a safer target: this is displacement. Defence mechanisms are ways to reduce anxiety and are mostly unconscious. The exception is suppression, which is conscious.",
-         "ref": "Notes p.3"
+         "text": "A man is shouted at by his boss, then comes home and shouts at his wife. He has moved his anger to a safer target: this is displacement. Defence mechanisms are ways to reduce anxiety and are mostly unconscious. The exception is suppression, which is conscious."
         },
         {
          "type": "h",
@@ -252,13 +227,11 @@
           "Introjection: absorbing other people's values as one's own.",
           "Splitting: seeing people as all good or all bad. It is typical of borderline personality disorder.",
           "Conversion: anxiety turned into a physical symptom, such as sudden paralysis after trauma."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "key",
-         "text": "Repression is unconscious forgetting; suppression is a conscious choice not to think about it.",
-         "ref": "Notes p.3"
+         "text": "Repression is unconscious forgetting; suppression is a conscious choice not to think about it."
         }
        ]
       }
@@ -278,8 +251,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man with schizophrenia threatens to kill his neighbour and refuses admission. His family brings him to the hospital. Whether he can be admitted against his will, and what rights he keeps, are legal questions.",
-         "ref": "Notes p.3"
+         "text": "A man with schizophrenia threatens to kill his neighbour and refuses admission. His family brings him to the hospital. Whether he can be admitted against his will, and what rights he keeps, are legal questions."
         },
         {
          "type": "h",
@@ -287,28 +259,23 @@
         },
         {
          "type": "p",
-         "text": "Voluntary admission: the patient asks for or agrees to admission. He may ask to leave; staff can hold him only if he meets the criteria for involuntary admission.",
-         "ref": "Notes p.4"
+         "text": "Voluntary admission: the patient asks for or agrees to admission. He may ask to leave; staff can hold him only if he meets the criteria for involuntary admission."
         },
         {
          "type": "p",
-         "text": "Involuntary admission: a mental illness plus danger to self or others, or inability to care for basic needs. The patient is admitted without consent, through a legal process.",
-         "ref": "Notes p.4"
+         "text": "Involuntary admission: a mental illness plus danger to self or others, or inability to care for basic needs. The patient is admitted without consent, through a legal process."
         },
         {
          "type": "p",
-         "text": "Involuntary patients keep their rights: humane care, communication with family and a lawyer, refusing treatment except in an emergency, and care in the least restrictive environment.",
-         "ref": "Notes p.4"
+         "text": "Involuntary patients keep their rights: humane care, communication with family and a lawyer, refusing treatment except in an emergency, and care in the least restrictive environment."
         },
         {
          "type": "p",
-         "text": "Being admitted does not mean the patient is incompetent.",
-         "ref": "Notes p.4"
+         "text": "Being admitted does not mean the patient is incompetent."
         },
         {
          "type": "p",
-         "text": "Informed consent (for example for ECT) needs a competent patient, full information and a free choice. It can be withdrawn at any time.",
-         "ref": "Notes p.4"
+         "text": "Informed consent (for example for ECT) needs a competent patient, full information and a free choice. It can be withdrawn at any time."
         },
         {
          "type": "h",
@@ -316,28 +283,23 @@
         },
         {
          "type": "p",
-         "text": "Share information only with the treating team, or with the patient's consent.",
-         "ref": "Notes p.4"
+         "text": "Share information only with the treating team, or with the patient's consent."
         },
         {
          "type": "p",
-         "text": "Confidentiality is broken when the patient threatens a specific person (the duty to warn and protect), when child abuse is suspected, or under a court order.",
-         "ref": "Notes p.4"
+         "text": "Confidentiality is broken when the patient threatens a specific person (the duty to warn and protect), when child abuse is suspected, or under a court order."
         },
         {
          "type": "p",
-         "text": "If a patient tells the nurse a \"secret\" about suicide or homicide, the nurse cannot promise to keep it.",
-         "ref": "Notes p.4"
+         "text": "If a patient tells the nurse a \"secret\" about suicide or homicide, the nurse cannot promise to keep it."
         },
         {
          "type": "p",
-         "text": "Restraint, seclusion or medicine used as punishment or for staff convenience is never acceptable.",
-         "ref": "Notes p.4"
+         "text": "Restraint, seclusion or medicine used as punishment or for staff convenience is never acceptable."
         },
         {
          "type": "key",
-         "text": "The nurse cannot promise to keep a secret about suicide or homicide.",
-         "ref": "Notes p.4"
+         "text": "The nurse cannot promise to keep a secret about suicide or homicide."
         }
        ]
       }
@@ -359,8 +321,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman whose husband died in a road accident 3 days ago cannot sleep, cries, and says, \"I can't think. I don't know what to do.\" She is in crisis.",
-         "ref": "Notes p.4"
+         "text": "A woman whose husband died in a road accident 3 days ago cannot sleep, cries, and says, \"I can't think. I don't know what to do.\" She is in crisis."
         },
         {
          "type": "h",
@@ -368,8 +329,7 @@
         },
         {
          "type": "p",
-         "text": "A crisis happens when a person's usual ways of coping fail in the face of a stressful event. It brings high anxiety and disorganisation.",
-         "ref": "Notes p.4"
+         "text": "A crisis happens when a person's usual ways of coping fail in the face of a stressful event. It brings high anxiety and disorganisation."
         },
         {
          "type": "list",
@@ -377,13 +337,11 @@
           "Maturational crisis: a normal stage of life, such as adolescence or retirement.",
           "Situational crisis: an event such as losing a job, a death or a divorce.",
           "Adventitious crisis: a disaster, war or assault."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "A crisis is self-limiting: it resolves, well or badly, in about 4–6 weeks. The goal is to return the person to at least the level of functioning she had before the crisis.",
-         "ref": "Notes p.4"
+         "text": "A crisis is self-limiting: it resolves, well or badly, in about 4–6 weeks. The goal is to return the person to at least the level of functioning she had before the crisis."
         },
         {
          "type": "h",
@@ -398,13 +356,11 @@
           "Identify the event, how she sees it, her support people and how she has coped before.",
           "Mobilise support: family, friends, church or mosque, and the community (for example the idir).",
           "Plan small, concrete steps, and follow up."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "key",
-         "text": "Crisis resolves in about 4–6 weeks; the nurse is active and directive and focuses on the here and now.",
-         "ref": "Notes p.4"
+         "text": "Crisis resolves in about 4–6 weeks; the nurse is active and directive and focuses on the here and now."
         }
        ]
       }
@@ -432,8 +388,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 25-year-old man says the radio talks about him and that voices tell him he is a prophet. His speech jumps between unrelated ideas. To describe what is happening, the nurse uses the terms of the mental status exam.",
-         "ref": "Notes p.6"
+         "text": "A 25-year-old man says the radio talks about him and that voices tell him he is a prophet. His speech jumps between unrelated ideas. To describe what is happening, the nurse uses the terms of the mental status exam."
         },
         {
          "type": "h",
@@ -441,18 +396,15 @@
         },
         {
          "type": "p",
-         "text": "A hallucination is a false perception with no real stimulus, such as hearing voices in an empty room.",
-         "ref": "Notes p.6"
+         "text": "A hallucination is a false perception with no real stimulus, such as hearing voices in an empty room."
         },
         {
          "type": "p",
-         "text": "Auditory hallucinations are the most common type in schizophrenia. Visual or tactile hallucinations (such as insects on the skin) suggest delirium, alcohol withdrawal or drugs.",
-         "ref": "Notes p.6"
+         "text": "Auditory hallucinations are the most common type in schizophrenia. Visual or tactile hallucinations (such as insects on the skin) suggest delirium, alcohol withdrawal or drugs."
         },
         {
          "type": "p",
-         "text": "An illusion is a real stimulus that is misread, such as seeing a rope and thinking it is a snake.",
-         "ref": "Notes p.6"
+         "text": "An illusion is a real stimulus that is misread, such as seeing a rope and thinking it is a snake."
         },
         {
          "type": "h",
@@ -460,8 +412,7 @@
         },
         {
          "type": "p",
-         "text": "A delusion is a fixed false belief. Proof does not change it, and the person's culture does not share it.",
-         "ref": "Notes p.6"
+         "text": "A delusion is a fixed false belief. Proof does not change it, and the person's culture does not share it."
         },
         {
          "type": "list",
@@ -474,13 +425,11 @@
           "Somatic: a false belief about the body.",
           "Jealousy: the partner is unfaithful.",
           "Thought broadcasting, insertion and withdrawal: others can hear his thoughts, put thoughts in, or take them out."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "p",
-         "text": "Beliefs shared by the culture, such as the evil eye or spirit possession, are not delusions on their own.",
-         "ref": "Notes p.6"
+         "text": "Beliefs shared by the culture, such as the evil eye or spirit possession, are not delusions on their own."
         },
         {
          "type": "h",
@@ -499,8 +448,7 @@
           "Perseveration: repeating the same idea again and again.",
           "Thought blocking: stopping in the middle of a sentence.",
           "Concrete thinking: cannot explain proverbs and takes words literally."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "h",
@@ -508,13 +456,11 @@
         },
         {
          "type": "p",
-         "text": "Affect is the emotion that others can observe. It can be flat (none), blunted (reduced), inappropriate (laughing at sad news) or labile (changing fast).",
-         "ref": "Notes p.6"
+         "text": "Affect is the emotion that others can observe. It can be flat (none), blunted (reduced), inappropriate (laughing at sad news) or labile (changing fast)."
         },
         {
          "type": "key",
-         "text": "Hallucination = no real stimulus; illusion = a real stimulus misread. Flight of ideas = mania; loose associations = schizophrenia.",
-         "ref": "Notes p.6"
+         "text": "Hallucination = no real stimulus; illusion = a real stimulus misread. Flight of ideas = mania; loose associations = schizophrenia."
         }
        ]
       }
@@ -537,8 +483,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 22-year-old student has heard voices for 8 months, believes his neighbours are poisoning his food, has stopped bathing and barely speaks. His family first took him to holy water. This is the typical picture of schizophrenia.",
-         "ref": "Notes p.6"
+         "text": "A 22-year-old student has heard voices for 8 months, believes his neighbours are poisoning his food, has stopped bathing and barely speaks. His family first took him to holy water. This is the typical picture of schizophrenia."
         },
         {
          "type": "h",
@@ -546,23 +491,19 @@
         },
         {
          "type": "p",
-         "text": "Positive symptoms are things added to normal experience: hallucinations, delusions, disorganised speech, disorganised behaviour and catatonia.",
-         "ref": "Notes p.6"
+         "text": "Positive symptoms are things added to normal experience: hallucinations, delusions, disorganised speech, disorganised behaviour and catatonia."
         },
         {
          "type": "p",
-         "text": "Negative symptoms are things lost: flat affect, alogia (poverty of speech), avolition (no motivation), anhedonia and asociality.",
-         "ref": "Notes p.7"
+         "text": "Negative symptoms are things lost: flat affect, alogia (poverty of speech), avolition (no motivation), anhedonia and asociality."
         },
         {
          "type": "p",
-         "text": "Positive symptoms respond better to antipsychotics. Negative symptoms cause more long-term disability.",
-         "ref": "Notes p.7"
+         "text": "Positive symptoms respond better to antipsychotics. Negative symptoms cause more long-term disability."
         },
         {
          "type": "p",
-         "text": "Catatonia means stupor, mutism, posturing, waxy flexibility, or excited movement without purpose.",
-         "ref": "Notes p.7"
+         "text": "Catatonia means stupor, mutism, posturing, waxy flexibility, or excited movement without purpose."
         },
         {
          "type": "h",
@@ -576,13 +517,11 @@
           "Brief psychotic disorder: at least 1 day but less than 1 month, then full recovery. It often follows a severe stressor or childbirth.",
           "Delusional disorder: delusions for 1 month or more, while the person otherwise functions fairly well.",
           "Schizoaffective disorder: a mood episode plus psychosis, with psychosis for 2 weeks or more without mood symptoms."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "p",
-         "text": "The older subtypes (paranoid, disorganised, catatonic, undifferentiated and residual) were removed in DSM-5 but still appear in exam questions. The paranoid type has delusions of persecution and auditory hallucinations, with little disorganisation.",
-         "ref": "Notes p.7"
+         "text": "The older subtypes (paranoid, disorganised, catatonic, undifferentiated and residual) were removed in DSM-5 but still appear in exam questions. The paranoid type has delusions of persecution and auditory hallucinations, with little disorganisation."
         },
         {
          "type": "h",
@@ -594,13 +533,11 @@
           "For a patient who is hallucinating, ask what the voices say: command hallucinations telling him to harm someone are a danger. Present reality and keep the environment calm.",
           "Do not argue with delusions and do not agree with them. Focus on feelings and on real activities.",
           "Support adherence to medicine, involve the family, and reduce stigma."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "key",
-         "text": "Schizophrenia needs at least 6 months of illness; 1–6 months is schizophreniform; under 1 month is brief psychotic disorder.",
-         "ref": "Notes p.7"
+         "text": "Schizophrenia needs at least 6 months of illness; 1–6 months is schizophreniform; under 1 month is brief psychotic disorder."
         }
        ]
       }
@@ -622,13 +559,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Six hours after a haloperidol injection, a young man's neck twists to one side and his eyes roll upwards. He is frightened. This is acute dystonia, one of the extrapyramidal side effects (EPS) of antipsychotics.",
-         "ref": "Notes p.7"
+         "text": "Six hours after a haloperidol injection, a young man's neck twists to one side and his eyes roll upwards. He is frightened. This is acute dystonia, one of the extrapyramidal side effects (EPS) of antipsychotics."
         },
         {
          "type": "p",
-         "text": "EPS are most common with typical (first-generation) antipsychotics such as haloperidol and fluphenazine. Young men in the first days of treatment have the highest risk of acute dystonia.",
-         "ref": "Notes p.7"
+         "text": "EPS are most common with typical (first-generation) antipsychotics such as haloperidol and fluphenazine. Young men in the first days of treatment have the highest risk of acute dystonia."
         },
         {
          "type": "h",
@@ -636,33 +571,27 @@
         },
         {
          "type": "p",
-         "text": "Acute dystonia (hours to days): sudden muscle spasm, such as torticollis, oculogyric crisis (the eyes roll up), tongue protrusion or laryngospasm. Give an anticholinergic (benztropine or biperiden) or diphenhydramine IM or IV as ordered. Laryngospasm is an airway emergency.",
-         "ref": "Notes p.7"
+         "text": "Acute dystonia (hours to days): sudden muscle spasm, such as torticollis, oculogyric crisis (the eyes roll up), tongue protrusion or laryngospasm. Give an anticholinergic (benztropine or biperiden) or diphenhydramine IM or IV as ordered. Laryngospasm is an airway emergency."
         },
         {
          "type": "p",
-         "text": "Akathisia (days to weeks): an inner restlessness; the patient cannot sit still and paces. It is often mistaken for worsening agitation. Report it; the dose may be lowered, or propranolol or a benzodiazepine given as ordered.",
-         "ref": "Notes p.7"
+         "text": "Akathisia (days to weeks): an inner restlessness; the patient cannot sit still and paces. It is often mistaken for worsening agitation. Report it; the dose may be lowered, or propranolol or a benzodiazepine given as ordered."
         },
         {
          "type": "p",
-         "text": "Parkinsonism (weeks): tremor, rigidity, a shuffling gait, a mask-like face and drooling. It is treated with an anticholinergic such as trihexyphenidyl.",
-         "ref": "Notes p.7"
+         "text": "Parkinsonism (weeks): tremor, rigidity, a shuffling gait, a mask-like face and drooling. It is treated with an anticholinergic such as trihexyphenidyl."
         },
         {
          "type": "p",
-         "text": "Tardive dyskinesia (months to years): lip smacking, tongue thrusting, chewing movements and facial grimacing. It is often permanent. Anticholinergics do not help. Report it early and screen for it regularly (with the AIMS); the drug may be reduced or changed.",
-         "ref": "Notes p.8"
+         "text": "Tardive dyskinesia (months to years): lip smacking, tongue thrusting, chewing movements and facial grimacing. It is often permanent. Anticholinergics do not help. Report it early and screen for it regularly (with the AIMS); the drug may be reduced or changed."
         },
         {
          "type": "p",
-         "text": "A patient on haloperidol who paces restlessly may have akathisia. Think of it before giving more antipsychotic.",
-         "ref": "Notes p.8"
+         "text": "A patient on haloperidol who paces restlessly may have akathisia. Think of it before giving more antipsychotic."
         },
         {
          "type": "key",
-         "text": "Dystonia comes in hours, akathisia in days, parkinsonism in weeks, tardive dyskinesia in months to years, and it is often permanent.",
-         "ref": "Notes p.7"
+         "text": "Dystonia comes in hours, akathisia in days, parkinsonism in weeks, tardive dyskinesia in months to years, and it is often permanent."
         }
        ]
       },
@@ -680,8 +609,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Two days after starting haloperidol, a patient has a temperature of 40 °C, severe muscle rigidity, sweating, a fluctuating blood pressure, and confusion. This is neuroleptic malignant syndrome (NMS), the most dangerous reaction to antipsychotics.",
-         "ref": "Notes p.8"
+         "text": "Two days after starting haloperidol, a patient has a temperature of 40 °C, severe muscle rigidity, sweating, a fluctuating blood pressure, and confusion. This is neuroleptic malignant syndrome (NMS), the most dangerous reaction to antipsychotics."
         },
         {
          "type": "h",
@@ -689,33 +617,27 @@
         },
         {
          "type": "p",
-         "text": "Typical (first-generation) antipsychotics are haloperidol, chlorpromazine and fluphenazine. They treat positive symptoms and cause more EPS.",
-         "ref": "Notes p.8"
+         "text": "Typical (first-generation) antipsychotics are haloperidol, chlorpromazine and fluphenazine. They treat positive symptoms and cause more EPS."
         },
         {
          "type": "p",
-         "text": "Fluphenazine decanoate and haloperidol decanoate are long-acting depot injections, used for patients who do not take tablets regularly.",
-         "ref": "Notes p.8"
+         "text": "Fluphenazine decanoate and haloperidol decanoate are long-acting depot injections, used for patients who do not take tablets regularly."
         },
         {
          "type": "p",
-         "text": "Chlorpromazine causes sedation, orthostatic hypotension and photosensitivity, so teach sun protection.",
-         "ref": "Notes p.8"
+         "text": "Chlorpromazine causes sedation, orthostatic hypotension and photosensitivity, so teach sun protection."
         },
         {
          "type": "p",
-         "text": "Atypical (second-generation) antipsychotics are risperidone, olanzapine, quetiapine and clozapine. They cause fewer EPS, but they cause weight gain and raise glucose and lipids (metabolic syndrome).",
-         "ref": "Notes p.8"
+         "text": "Atypical (second-generation) antipsychotics are risperidone, olanzapine, quetiapine and clozapine. They cause fewer EPS, but they cause weight gain and raise glucose and lipids (metabolic syndrome)."
         },
         {
          "type": "p",
-         "text": "Anticholinergic effects (dry mouth, constipation, urinary retention, blurred vision) are managed with sips of water, fibre and fluids.",
-         "ref": "Notes p.8"
+         "text": "Anticholinergic effects (dry mouth, constipation, urinary retention, blurred vision) are managed with sips of water, fibre and fluids."
         },
         {
          "type": "p",
-         "text": "Antipsychotics take weeks to have their full effect. Teach patients not to stop them when they feel better.",
-         "ref": "Notes p.8"
+         "text": "Antipsychotics take weeks to have their full effect. Teach patients not to stop them when they feel better."
         },
         {
          "type": "h",
@@ -723,13 +645,11 @@
         },
         {
          "type": "p",
-         "text": "High fever, severe \"lead-pipe\" rigidity, confusion, an unstable blood pressure and pulse, and a high CK mean NMS.",
-         "ref": "Notes p.8"
+         "text": "High fever, severe \"lead-pipe\" rigidity, confusion, an unstable blood pressure and pulse, and a high CK mean NMS."
         },
         {
          "type": "p",
-         "text": "It is life-threatening. Stop the antipsychotic, notify the prescriber, cool the patient and give IV fluids. Dantrolene or bromocriptine is given as ordered.",
-         "ref": "Notes p.8"
+         "text": "It is life-threatening. Stop the antipsychotic, notify the prescriber, cool the patient and give IV fluids. Dantrolene or bromocriptine is given as ordered."
         },
         {
          "type": "h",
@@ -737,23 +657,19 @@
         },
         {
          "type": "p",
-         "text": "Clozapine is used for schizophrenia that has not responded to other antipsychotics.",
-         "ref": "Notes p.8"
+         "text": "Clozapine is used for schizophrenia that has not responded to other antipsychotics."
         },
         {
          "type": "p",
-         "text": "Its main danger is agranulocytosis, so the WBC and neutrophil count are checked before starting and regularly during treatment. If the patient has a sore throat, fever or mouth ulcers, hold the drug, report, and check the blood count.",
-         "ref": "Notes p.8"
+         "text": "Its main danger is agranulocytosis, so the WBC and neutrophil count are checked before starting and regularly during treatment. If the patient has a sore throat, fever or mouth ulcers, hold the drug, report, and check the blood count."
         },
         {
          "type": "p",
-         "text": "Its other effects are seizures, drooling, sedation and weight gain.",
-         "ref": "Notes p.8"
+         "text": "Its other effects are seizures, drooling, sedation and weight gain."
         },
         {
          "type": "key",
-         "text": "NMS = high fever + lead-pipe rigidity + confusion + unstable vital signs: stop the antipsychotic.",
-         "ref": "Notes p.8"
+         "text": "NMS = high fever + lead-pipe rigidity + confusion + unstable vital signs: stop the antipsychotic."
         }
        ]
       }
@@ -782,8 +698,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "For 3 weeks a 40-year-old woman has felt sad and lost interest in everything. She sleeps poorly, eats little, feels worthless and cannot concentrate. She has major depressive disorder.",
-         "ref": "Notes p.9"
+         "text": "For 3 weeks a 40-year-old woman has felt sad and lost interest in everything. She sleeps poorly, eats little, feels worthless and cannot concentrate. She has major depressive disorder."
         },
         {
          "type": "h",
@@ -791,13 +706,11 @@
         },
         {
          "type": "p",
-         "text": "Major depression needs 5 or more symptoms for at least 2 weeks, nearly every day. At least one of them must be depressed mood or loss of interest (anhedonia).",
-         "ref": "Notes p.9"
+         "text": "Major depression needs 5 or more symptoms for at least 2 weeks, nearly every day. At least one of them must be depressed mood or loss of interest (anhedonia)."
         },
         {
          "type": "p",
-         "text": "The symptoms can be remembered as SIG E CAPS:",
-         "ref": "Notes p.9"
+         "text": "The symptoms can be remembered as SIG E CAPS:"
         },
         {
          "type": "list",
@@ -810,13 +723,11 @@
           "Appetite or weight change",
           "Psychomotor slowing or agitation",
           "Suicidal thoughts"
-         ],
-         "ref": "Notes p.9"
+         ]
         },
         {
          "type": "p",
-         "text": "Persistent depressive disorder (dysthymia) is a milder depressed mood on most days for at least 2 years.",
-         "ref": "Notes p.9"
+         "text": "Persistent depressive disorder (dysthymia) is a milder depressed mood on most days for at least 2 years."
         },
         {
          "type": "h",
@@ -824,18 +735,15 @@
         },
         {
          "type": "p",
-         "text": "Slow speech, long pauses, poor hygiene and avoiding people show psychomotor retardation and withdrawal.",
-         "ref": "Notes p.9"
+         "text": "Slow speech, long pauses, poor hygiene and avoiding people show psychomotor retardation and withdrawal."
         },
         {
          "type": "p",
-         "text": "Many vague physical complaints, such as headache and body pain, are a common way for depression to present in Ethiopia.",
-         "ref": "Notes p.9"
+         "text": "Many vague physical complaints, such as headache and body pain, are a common way for depression to present in Ethiopia."
         },
         {
          "type": "p",
-         "text": "Normal grief after a death is not automatically depression. Strong guilt, worthlessness and suicidal thoughts point to depression.",
-         "ref": "Notes p.9"
+         "text": "Normal grief after a death is not automatically depression. Strong guilt, worthlessness and suicidal thoughts point to depression."
         },
         {
          "type": "h",
@@ -848,18 +756,15 @@
           "Use simple, direct sentences and give the patient time to answer. Spend short, frequent periods with her.",
           "Help with hygiene, nutrition and sleep, and offer simple activities that she can succeed at.",
           "Do not try to cheer her up and do not argue; accept her feelings."
-         ],
-         "ref": "Notes p.9"
+         ]
         },
         {
          "type": "p",
-         "text": "Treatment is antidepressants and psychotherapy (CBT), with ECT for severe or suicidal cases.",
-         "ref": "Notes p.9"
+         "text": "Treatment is antidepressants and psychotherapy (CBT), with ECT for severe or suicidal cases."
         },
         {
          "type": "key",
-         "text": "Major depression: 5 or more symptoms for at least 2 weeks, including low mood or loss of interest. Assess suicide risk first.",
-         "ref": "Notes p.9"
+         "text": "Major depression: 5 or more symptoms for at least 2 weeks, including low mood or loss of interest. Assess suicide risk first."
         }
        ]
       }
@@ -882,8 +787,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A depressed man started fluoxetine 2 weeks ago. Today he is suddenly calm and cheerful, and he has given his watch to his brother. These are warning signs that he may have decided to end his life.",
-         "ref": "Notes p.9"
+         "text": "A depressed man started fluoxetine 2 weeks ago. Today he is suddenly calm and cheerful, and he has given his watch to his brother. These are warning signs that he may have decided to end his life."
         },
         {
          "type": "h",
@@ -891,18 +795,15 @@
         },
         {
          "type": "p",
-         "text": "Ask directly: \"Are you thinking of killing yourself?\" Asking does not put the idea into the patient's head.",
-         "ref": "Notes p.9"
+         "text": "Ask directly: \"Are you thinking of killing yourself?\" Asking does not put the idea into the patient's head."
         },
         {
          "type": "p",
-         "text": "Assess his thoughts, plan, method, the means available, the timing, and any previous attempts.",
-         "ref": "Notes p.9"
+         "text": "Assess his thoughts, plan, method, the means available, the timing, and any previous attempts."
         },
         {
          "type": "p",
-         "text": "A specific plan, a lethal method and access to the means together give the highest risk. A previous attempt is the strongest single predictor of future suicide.",
-         "ref": "Notes p.9"
+         "text": "A specific plan, a lethal method and access to the means together give the highest risk. A previous attempt is the strongest single predictor of future suicide."
         },
         {
          "type": "h",
@@ -914,13 +815,11 @@
           "Sudden calm or happiness after deep depression may mean the decision to die has been made.",
           "Giving away possessions, saying goodbye and writing a will are warning signs.",
           "The risk rises when energy returns: in the first weeks of antidepressant treatment, early in recovery, and soon after discharge."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Groups at higher risk: men (more completed suicides), women (more attempts), older adults, people living alone, people who use alcohol or drugs, people with psychosis and command voices, people with chronic illness, and people who feel hopeless.",
-         "ref": "Notes p.10"
+         "text": "Groups at higher risk: men (more completed suicides), women (more attempts), older adults, people living alone, people who use alcohol or drugs, people with psychosis and command voices, people with chronic illness, and people who feel hopeless."
         },
         {
          "type": "h",
@@ -933,18 +832,15 @@
           "Remove dangerous items such as belts, shoelaces, sharps, glass and cords, and check that medicines are swallowed.",
           "Search belongings, and give a room near the nursing station.",
           "Increase observation at weekends, at shift changes and when staff are busy."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "A no-suicide contract does not replace observation.",
-         "ref": "Notes p.10"
+         "text": "A no-suicide contract does not replace observation."
         },
         {
          "type": "key",
-         "text": "Asking directly about suicide does not put the idea in the patient's head. A previous attempt is the strongest predictor.",
-         "ref": "Notes p.9"
+         "text": "Asking directly about suicide does not put the idea in the patient's head. A previous attempt is the strongest predictor."
         }
        ]
       }
@@ -966,8 +862,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man has not slept for 5 nights. He talks fast without stopping, has spent all his money on gifts, says he will become president, and is very irritable. He is in a manic episode.",
-         "ref": "Notes p.10"
+         "text": "A man has not slept for 5 nights. He talks fast without stopping, has spent all his money on gifts, says he will become president, and is very irritable. He is in a manic episode."
         },
         {
          "type": "h",
@@ -981,13 +876,11 @@
           "Bipolar I: at least one manic episode.",
           "Bipolar II: hypomania plus major depression, with no mania.",
           "Cyclothymia: mood swings that do not meet the full criteria, lasting at least 2 years."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Signs of mania include a decreased need for sleep, pressured speech, flight of ideas, grandiosity, distractibility, and risky spending and sex.",
-         "ref": "Notes p.10"
+         "text": "Signs of mania include a decreased need for sleep, pressured speech, flight of ideas, grandiosity, distractibility, and risky spending and sex."
         },
         {
          "type": "h",
@@ -1001,23 +894,19 @@
           "Give high-calorie finger foods and drinks that he can take while moving, and record his weight and intake.",
           "Offer simple physical activity, such as walking, instead of competitive games.",
           "Set firm, calm, consistent limits. Use short, clear sentences and do not argue."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Manipulation and testing of limits are common, so all staff apply the same rules.",
-         "ref": "Notes p.10"
+         "text": "Manipulation and testing of limits are common, so all staff apply the same rules."
         },
         {
          "type": "p",
-         "text": "Mood stabilisers are lithium, valproate and carbamazepine. Antipsychotics are used for acute mania.",
-         "ref": "Notes p.10"
+         "text": "Mood stabilisers are lithium, valproate and carbamazepine. Antipsychotics are used for acute mania."
         },
         {
          "type": "key",
-         "text": "Mania: low stimulation, finger foods, and the same firm limits from every staff member.",
-         "ref": "Notes p.10"
+         "text": "Mania: low stimulation, finger foods, and the same firm limits from every staff member."
         }
        ]
       },
@@ -1034,8 +923,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman on lithium has had vomiting and diarrhoea for 2 days, a coarse hand tremor and an unsteady walk. Fluid loss has pushed her lithium level up into the toxic range.",
-         "ref": "Notes p.11"
+         "text": "A woman on lithium has had vomiting and diarrhoea for 2 days, a coarse hand tremor and an unsteady walk. Fluid loss has pushed her lithium level up into the toxic range."
         },
         {
          "type": "h",
@@ -1043,13 +931,11 @@
         },
         {
          "type": "p",
-         "text": "The therapeutic level is about 0.6–1.2 mEq/L; in acute mania it may be kept up to about 1.5. The blood level is drawn about 12 hours after the last dose.",
-         "ref": "Notes p.11"
+         "text": "The therapeutic level is about 0.6–1.2 mEq/L; in acute mania it may be kept up to about 1.5. The blood level is drawn about 12 hours after the last dose."
         },
         {
          "type": "p",
-         "text": "Above 1.5 mEq/L is toxic:",
-         "ref": "Notes p.11"
+         "text": "Above 1.5 mEq/L is toxic:"
         },
         {
          "type": "list",
@@ -1057,8 +943,7 @@
           "1.5–2.0: vomiting, diarrhoea, coarse tremor, muscle weakness, unsteady gait and slurred speech.",
           "2.0–3.5: confusion, muscle twitching, marked ataxia and a very large urine output.",
           "Above 3.5: seizures, coma and death."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "h",
@@ -1066,18 +951,15 @@
         },
         {
          "type": "p",
-         "text": "Lithium and sodium compete in the kidney. Low sodium or dehydration makes the kidney keep lithium, which leads to toxicity.",
-         "ref": "Notes p.11"
+         "text": "Lithium and sodium compete in the kidney. Low sodium or dehydration makes the kidney keep lithium, which leads to toxicity."
         },
         {
          "type": "p",
-         "text": "Teach the patient to keep a normal salt intake and to drink about 2.5–3 L of fluid a day.",
-         "ref": "Notes p.11"
+         "text": "Teach the patient to keep a normal salt intake and to drink about 2.5–3 L of fluid a day."
         },
         {
          "type": "p",
-         "text": "Vomiting, diarrhoea, heavy sweating, fever, diuretics and NSAIDs all raise the lithium level.",
-         "ref": "Notes p.11"
+         "text": "Vomiting, diarrhoea, heavy sweating, fever, diuretics and NSAIDs all raise the lithium level."
         },
         {
          "type": "h",
@@ -1085,28 +967,23 @@
         },
         {
          "type": "p",
-         "text": "Early effects that are expected: a fine hand tremor, thirst, frequent urination and mild nausea.",
-         "ref": "Notes p.11"
+         "text": "Early effects that are expected: a fine hand tremor, thirst, frequent urination and mild nausea."
         },
         {
          "type": "p",
-         "text": "In the long term lithium causes hypothyroidism and kidney effects, so thyroid and kidney function are checked. It is avoided in pregnancy because it causes heart defects.",
-         "ref": "Notes p.11"
+         "text": "In the long term lithium causes hypothyroidism and kidney effects, so thyroid and kidney function are checked. It is avoided in pregnancy because it causes heart defects."
         },
         {
          "type": "p",
-         "text": "Lithium takes 1–3 weeks to work, so an antipsychotic or a benzodiazepine may be used in the meantime.",
-         "ref": "Notes p.11"
+         "text": "Lithium takes 1–3 weeks to work, so an antipsychotic or a benzodiazepine may be used in the meantime."
         },
         {
          "type": "p",
-         "text": "If signs of toxicity appear, withhold the dose, notify the prescriber and check the lithium level.",
-         "ref": "Notes p.11"
+         "text": "If signs of toxicity appear, withhold the dose, notify the prescriber and check the lithium level."
         },
         {
          "type": "key",
-         "text": "Fine tremor is expected; coarse tremor, vomiting and diarrhoea mean toxicity. Keep salt and fluids normal.",
-         "ref": "Notes p.11"
+         "text": "Fine tremor is expected; coarse tremor, vomiting and diarrhoea mean toxicity. Keep salt and fluids normal."
         }
        ]
       }
@@ -1129,13 +1006,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient taking amitriptyline is brought in after swallowing his whole month's supply. He has a fast, irregular pulse and is drowsy. Tricyclic overdose is one of the most dangerous overdoses, which is why the choice of antidepressant matters.",
-         "ref": "Notes p.11"
+         "text": "A patient taking amitriptyline is brought in after swallowing his whole month's supply. He has a fast, irregular pulse and is drowsy. Tricyclic overdose is one of the most dangerous overdoses, which is why the choice of antidepressant matters."
         },
         {
          "type": "p",
-         "text": "All antidepressants take about 2–4 weeks to improve mood, and the side effects come first. A patient who stops after 1 week because \"it doesn't work\" needs to be taught that it takes weeks. Do not stop an antidepressant suddenly, as this causes discontinuation symptoms; taper it as ordered.",
-         "ref": "Notes p.12"
+         "text": "All antidepressants take about 2–4 weeks to improve mood, and the side effects come first. A patient who stops after 1 week because \"it doesn't work\" needs to be taught that it takes weeks. Do not stop an antidepressant suddenly, as this causes discontinuation symptoms; taper it as ordered."
         },
         {
          "type": "h",
@@ -1143,18 +1018,15 @@
         },
         {
          "type": "p",
-         "text": "SSRIs (fluoxetine, sertraline) are first-line and safer in overdose. Side effects: nausea, headache, insomnia and sexual problems.",
-         "ref": "Notes p.11"
+         "text": "SSRIs (fluoxetine, sertraline) are first-line and safer in overdose. Side effects: nausea, headache, insomnia and sexual problems."
         },
         {
          "type": "p",
-         "text": "TCAs (amitriptyline, imipramine) cause anticholinergic effects, sedation and orthostatic hypotension. In overdose they cause heart arrhythmias, seizures and coma, and they are very lethal, so suicidal patients are given only small supplies.",
-         "ref": "Notes p.12"
+         "text": "TCAs (amitriptyline, imipramine) cause anticholinergic effects, sedation and orthostatic hypotension. In overdose they cause heart arrhythmias, seizures and coma, and they are very lethal, so suicidal patients are given only small supplies."
         },
         {
          "type": "p",
-         "text": "MAOIs (phenelzine) require avoiding foods with tyramine: aged cheese, cured or smoked meats, salami, red wine, beer, soy sauce and fermented foods. An MAOI together with tyramine causes a hypertensive crisis: a severe headache at the back of the head, a stiff neck, palpitations and a very high blood pressure.",
-         "ref": "Notes p.12"
+         "text": "MAOIs (phenelzine) require avoiding foods with tyramine: aged cheese, cured or smoked meats, salami, red wine, beer, soy sauce and fermented foods. An MAOI together with tyramine causes a hypertensive crisis: a severe headache at the back of the head, a stiff neck, palpitations and a very high blood pressure."
         },
         {
          "type": "h",
@@ -1162,23 +1034,19 @@
         },
         {
          "type": "p",
-         "text": "Too much serotonin, for example from an SSRI with an MAOI or from two serotonergic drugs, causes agitation, confusion, fever, sweating, tremor, muscle jerks, hyperreflexia and diarrhoea.",
-         "ref": "Notes p.12"
+         "text": "Too much serotonin, for example from an SSRI with an MAOI or from two serotonergic drugs, causes agitation, confusion, fever, sweating, tremor, muscle jerks, hyperreflexia and diarrhoea."
         },
         {
          "type": "p",
-         "text": "Stop the drug, notify the prescriber and give supportive care.",
-         "ref": "Notes p.12"
+         "text": "Stop the drug, notify the prescriber and give supportive care."
         },
         {
          "type": "p",
-         "text": "Leave a gap of at least 2 weeks (longer after fluoxetine) when switching to or from an MAOI.",
-         "ref": "Notes p.12"
+         "text": "Leave a gap of at least 2 weeks (longer after fluoxetine) when switching to or from an MAOI."
         },
         {
          "type": "key",
-         "text": "TCA overdose is very lethal: give suicidal patients small supplies. MAOIs + tyramine = hypertensive crisis.",
-         "ref": "Notes p.12"
+         "text": "TCA overdose is very lethal: give suicidal patients small supplies. MAOIs + tyramine = hypertensive crisis."
         }
        ]
       }
@@ -1201,8 +1069,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A severely depressed, actively suicidal woman who is not eating is scheduled for ECT tomorrow morning.",
-         "ref": "Notes p.12"
+         "text": "A severely depressed, actively suicidal woman who is not eating is scheduled for ECT tomorrow morning."
         },
         {
          "type": "h",
@@ -1210,13 +1077,11 @@
         },
         {
          "type": "p",
-         "text": "ECT is used for severe depression with a high suicide risk or refusal of food, for catatonia, and for mania or depression that has not responded to drugs.",
-         "ref": "Notes p.12"
+         "text": "ECT is used for severe depression with a high suicide risk or refusal of food, for catatonia, and for mania or depression that has not responded to drugs."
         },
         {
          "type": "p",
-         "text": "It is usually given 2–3 times a week, in a course of about 6–12 treatments. It is done under a short general anaesthetic with a muscle relaxant (succinylcholine), so only a small seizure is visible.",
-         "ref": "Notes p.12"
+         "text": "It is usually given 2–3 times a week, in a course of about 6–12 treatments. It is done under a short general anaesthetic with a muscle relaxant (succinylcholine), so only a small seizure is visible."
         },
         {
          "type": "h",
@@ -1224,28 +1089,23 @@
         },
         {
          "type": "p",
-         "text": "Before: written informed consent; nothing by mouth for 6–8 hours; the patient voids; dentures, glasses, jewellery and hairpins are removed; baseline vital signs are taken.",
-         "ref": "Notes p.12"
+         "text": "Before: written informed consent; nothing by mouth for 6–8 hours; the patient voids; dentures, glasses, jewellery and hairpins are removed; baseline vital signs are taken."
         },
         {
          "type": "p",
-         "text": "During: oxygen, airway support and monitoring. An anticholinergic (atropine) may be given to reduce secretions.",
-         "ref": "Notes p.12"
+         "text": "During: oxygen, airway support and monitoring. An anticholinergic (atropine) may be given to reduce secretions."
         },
         {
          "type": "p",
-         "text": "After: keep her lying on her side until she is awake, check vital signs and the airway, reorient her, and check the gag reflex before giving food or drink.",
-         "ref": "Notes p.12"
+         "text": "After: keep her lying on her side until she is awake, check vital signs and the airway, reorient her, and check the gag reflex before giving food or drink."
         },
         {
          "type": "p",
-         "text": "Confusion, headache and short-term memory loss after ECT are expected and usually temporary.",
-         "ref": "Notes p.12"
+         "text": "Confusion, headache and short-term memory loss after ECT are expected and usually temporary."
         },
         {
          "type": "key",
-         "text": "After ECT, check the gag reflex before food or drink; brief confusion and memory loss are expected.",
-         "ref": "Notes p.12"
+         "text": "After ECT, check the gag reflex before food or drink; brief confusion and memory loss are expected."
         }
        ]
       }
@@ -1273,8 +1133,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman suddenly has chest pain, palpitations, shortness of breath, trembling and a fear that she is dying. Her ECG is normal, and the attack peaked within 10 minutes. This is a panic attack.",
-         "ref": "Notes p.14"
+         "text": "A woman suddenly has chest pain, palpitations, shortness of breath, trembling and a fear that she is dying. Her ECG is normal, and the attack peaked within 10 minutes. This is a panic attack."
         },
         {
          "type": "h",
@@ -1287,8 +1146,7 @@
           "Moderate: narrowed focus; can learn with help.",
           "Severe: very narrowed focus; cannot learn.",
           "Panic: disorganised; cannot follow complex instructions."
-         ],
-         "ref": "Notes p.14"
+         ]
         },
         {
          "type": "h",
@@ -1296,23 +1154,19 @@
         },
         {
          "type": "p",
-         "text": "A panic attack is sudden intense fear with physical symptoms that peaks within minutes.",
-         "ref": "Notes p.14"
+         "text": "A panic attack is sudden intense fear with physical symptoms that peaks within minutes."
         },
         {
          "type": "p",
-         "text": "Panic disorder means repeated, unexpected attacks plus at least 1 month of worry about more attacks, or avoidance.",
-         "ref": "Notes p.14"
+         "text": "Panic disorder means repeated, unexpected attacks plus at least 1 month of worry about more attacks, or avoidance."
         },
         {
          "type": "p",
-         "text": "Agoraphobia is fear of places where escape is hard, such as crowds, buses and markets.",
-         "ref": "Notes p.14"
+         "text": "Agoraphobia is fear of places where escape is hard, such as crowds, buses and markets."
         },
         {
          "type": "p",
-         "text": "Generalised anxiety disorder (GAD) is excessive worry about many things, on more days than not, for at least 6 months. It comes with restlessness, fatigue, poor concentration, irritability, muscle tension and poor sleep.",
-         "ref": "Notes p.14"
+         "text": "Generalised anxiety disorder (GAD) is excessive worry about many things, on more days than not, for at least 6 months. It comes with restlessness, fatigue, poor concentration, irritability, muscle tension and poor sleep."
         },
         {
          "type": "h",
@@ -1320,18 +1174,15 @@
         },
         {
          "type": "p",
-         "text": "During a panic attack, stay with the patient, use a calm voice and short, simple directions, take her to a quiet place, and help her breathe slowly.",
-         "ref": "Notes p.14"
+         "text": "During a panic attack, stay with the patient, use a calm voice and short, simple directions, take her to a quiet place, and help her breathe slowly."
         },
         {
          "type": "p",
-         "text": "Teach coping skills only when anxiety is mild or moderate, not during the attack.",
-         "ref": "Notes p.14"
+         "text": "Teach coping skills only when anxiety is mild or moderate, not during the attack."
         },
         {
          "type": "p",
-         "text": "Long-term treatment is CBT, relaxation and SSRIs.",
-         "ref": "Notes p.14"
+         "text": "Long-term treatment is CBT, relaxation and SSRIs."
         },
         {
          "type": "h",
@@ -1339,23 +1190,19 @@
         },
         {
          "type": "p",
-         "text": "Benzodiazepines give fast relief, but they are used only short-term because of tolerance and dependence.",
-         "ref": "Notes p.14"
+         "text": "Benzodiazepines give fast relief, but they are used only short-term because of tolerance and dependence."
         },
         {
          "type": "p",
-         "text": "Teach: no alcohol (it adds to respiratory depression), care with driving, and do not stop suddenly, as this causes withdrawal and seizures. The antidote for an overdose is flumazenil.",
-         "ref": "Notes p.14"
+         "text": "Teach: no alcohol (it adds to respiratory depression), care with driving, and do not stop suddenly, as this causes withdrawal and seizures. The antidote for an overdose is flumazenil."
         },
         {
          "type": "p",
-         "text": "Buspirone causes no dependence, but it takes weeks to work.",
-         "ref": "Notes p.14"
+         "text": "Buspirone causes no dependence, but it takes weeks to work."
         },
         {
          "type": "key",
-         "text": "During panic: stay, speak calmly, give short directions. Teach coping only when anxiety is lower.",
-         "ref": "Notes p.14"
+         "text": "During panic: stay, speak calmly, give short directions. Teach coping only when anxiety is lower."
         }
        ]
       },
@@ -1372,8 +1219,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man washes his hands for hours every day because he fears germs. His hands are cracked and he is late for every activity. He has obsessive-compulsive disorder.",
-         "ref": "Notes p.14"
+         "text": "A man washes his hands for hours every day because he fears germs. His hands are cracked and he is late for every activity. He has obsessive-compulsive disorder."
         },
         {
          "type": "h",
@@ -1381,8 +1227,7 @@
         },
         {
          "type": "p",
-         "text": "A specific phobia is an intense, irrational fear of an object or situation, such as dogs or heights, leading to avoidance. It is treated with systematic desensitisation or gradual exposure.",
-         "ref": "Notes p.14"
+         "text": "A specific phobia is an intense, irrational fear of an object or situation, such as dogs or heights, leading to avoidance. It is treated with systematic desensitisation or gradual exposure."
         },
         {
          "type": "h",
@@ -1390,18 +1235,15 @@
         },
         {
          "type": "p",
-         "text": "OCD has obsessions (unwanted, repeated thoughts) and compulsions (rituals done to reduce the anxiety). The patient knows they are excessive.",
-         "ref": "Notes p.14"
+         "text": "OCD has obsessions (unwanted, repeated thoughts) and compulsions (rituals done to reduce the anxiety). The patient knows they are excessive."
         },
         {
          "type": "p",
-         "text": "It is treated with exposure and response prevention (a form of CBT) and SSRIs.",
-         "ref": "Notes p.14"
+         "text": "It is treated with exposure and response prevention (a form of CBT) and SSRIs."
         },
         {
          "type": "p",
-         "text": "Do not stop the rituals suddenly, because the anxiety will rise. Allow time for the ritual, then slowly limit it together with the patient. Build a structured daily schedule, and care for skin damaged by washing.",
-         "ref": "Notes p.15"
+         "text": "Do not stop the rituals suddenly, because the anxiety will rise. Allow time for the ritual, then slowly limit it together with the patient. Build a structured daily schedule, and care for skin damaged by washing."
         },
         {
          "type": "h",
@@ -1409,23 +1251,19 @@
         },
         {
          "type": "p",
-         "text": "Post-traumatic stress disorder follows a traumatic event. It causes intrusive memories, flashbacks, nightmares, avoidance, a negative mood, and being on edge and easily startled, lasting more than 1 month.",
-         "ref": "Notes p.14"
+         "text": "Post-traumatic stress disorder follows a traumatic event. It causes intrusive memories, flashbacks, nightmares, avoidance, a negative mood, and being on edge and easily startled, lasting more than 1 month."
         },
         {
          "type": "p",
-         "text": "Acute stress disorder is the same picture from 3 days to 1 month after the trauma.",
-         "ref": "Notes p.14"
+         "text": "Acute stress disorder is the same picture from 3 days to 1 month after the trauma."
         },
         {
          "type": "p",
-         "text": "PTSD is treated with trauma-focused CBT, SSRIs, safety and support. Provide a calm, predictable environment, let the patient talk at his own pace, and screen for alcohol use and suicide.",
-         "ref": "Notes p.15"
+         "text": "PTSD is treated with trauma-focused CBT, SSRIs, safety and support. Provide a calm, predictable environment, let the patient talk at his own pace, and screen for alcohol use and suicide."
         },
         {
          "type": "key",
-         "text": "OCD: never stop rituals suddenly; limit them slowly with the patient. PTSD lasts more than 1 month.",
-         "ref": "Notes p.15"
+         "text": "OCD: never stop rituals suddenly; limit them slowly with the patient. PTSD lasts more than 1 month."
         }
        ]
       }
@@ -1447,8 +1285,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After seeing her brother killed, a young woman suddenly cannot move her legs. The neurological examination is normal, and she seems calm about it. This is conversion disorder.",
-         "ref": "Notes p.15"
+         "text": "After seeing her brother killed, a young woman suddenly cannot move her legs. The neurological examination is normal, and she seems calm about it. This is conversion disorder."
         },
         {
          "type": "h",
@@ -1456,33 +1293,27 @@
         },
         {
          "type": "p",
-         "text": "Conversion (functional neurological symptom) disorder: paralysis, blindness, loss of voice or non-epileptic seizures that do not fit any medical disease, often after a stressor.",
-         "ref": "Notes p.15"
+         "text": "Conversion (functional neurological symptom) disorder: paralysis, blindness, loss of voice or non-epileptic seizures that do not fit any medical disease, often after a stressor."
         },
         {
          "type": "p",
-         "text": "La belle indifférence is a calm lack of concern about a serious symptom.",
-         "ref": "Notes p.15"
+         "text": "La belle indifférence is a calm lack of concern about a serious symptom."
         },
         {
          "type": "p",
-         "text": "Primary gain is the relief of anxiety. Secondary gain is attention or avoiding duties.",
-         "ref": "Notes p.15"
+         "text": "Primary gain is the relief of anxiety. Secondary gain is attention or avoiding duties."
         },
         {
          "type": "p",
-         "text": "Somatic symptom disorder: one or more distressing body symptoms, with excessive worry and time spent on them, usually for 6 months or more.",
-         "ref": "Notes p.15"
+         "text": "Somatic symptom disorder: one or more distressing body symptoms, with excessive worry and time spent on them, usually for 6 months or more."
         },
         {
          "type": "p",
-         "text": "Illness anxiety disorder: fear of having a serious illness, with few or no symptoms.",
-         "ref": "Notes p.15"
+         "text": "Illness anxiety disorder: fear of having a serious illness, with few or no symptoms."
         },
         {
          "type": "p",
-         "text": "The symptoms are not faked. Faking symptoms for an outside reward (money, avoiding court) is malingering. Faking illness in order to be a patient is factitious disorder.",
-         "ref": "Notes p.15"
+         "text": "The symptoms are not faked. Faking symptoms for an outside reward (money, avoiding court) is malingering. Faking illness in order to be a patient is factitious disorder."
         },
         {
          "type": "h",
@@ -1495,13 +1326,11 @@
           "Do not say \"it's all in your head\", and do not argue that the symptom is not real.",
           "Give little attention to the symptom, and give attention to the patient and her feelings.",
           "Help her link stress to her symptoms and learn other ways of coping, and avoid repeated tests."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "key",
-         "text": "Somatic symptoms are not faked. Faking for a reward is malingering.",
-         "ref": "Notes p.15"
+         "text": "Somatic symptoms are not faked. Faking for a reward is malingering."
         }
        ]
       }
@@ -1523,8 +1352,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman with cuts on her wrists tells the night nurse, \"You are the only one who understands me; the day nurses are horrible.\" Last week she praised the day nurses. This is splitting, typical of borderline personality disorder.",
-         "ref": "Notes p.16"
+         "text": "A woman with cuts on her wrists tells the night nurse, \"You are the only one who understands me; the day nurses are horrible.\" Last week she praised the day nurses. This is splitting, typical of borderline personality disorder."
         },
         {
          "type": "h",
@@ -1536,8 +1364,7 @@
           "Cluster A (odd): paranoid, schizoid, schizotypal.",
           "Cluster B (dramatic): antisocial, borderline, histrionic, narcissistic.",
           "Cluster C (anxious): avoidant, dependent, obsessive-compulsive."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "h",
@@ -1545,18 +1372,15 @@
         },
         {
          "type": "p",
-         "text": "Borderline: unstable relationships and mood, fear of abandonment, impulsivity, self-harm, chronic emptiness and splitting.",
-         "ref": "Notes p.16"
+         "text": "Borderline: unstable relationships and mood, fear of abandonment, impulsivity, self-harm, chronic emptiness and splitting."
         },
         {
          "type": "p",
-         "text": "Antisocial: ignores the rights of others, lies, manipulates, and feels no guilt or remorse. The person is 18 or older and had conduct problems before age 15.",
-         "ref": "Notes p.16"
+         "text": "Antisocial: ignores the rights of others, lies, manipulates, and feels no guilt or remorse. The person is 18 or older and had conduct problems before age 15."
         },
         {
          "type": "p",
-         "text": "Splitting and manipulation divide the staff against each other.",
-         "ref": "Notes p.16"
+         "text": "Splitting and manipulation divide the staff against each other."
         },
         {
          "type": "h",
@@ -1570,18 +1394,15 @@
           "For self-harm, safety comes first. Give care calmly, without extra attention that rewards the act.",
           "Help the patient name feelings and use other ways of coping (DBT skills in borderline disorder).",
           "With antisocial patients, be firm, do not accept flattery or special requests, and check facts."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "p",
-         "text": "Accepting praise and agreeing that the other staff are bad reinforces splitting. Bending the rules \"just this once\" invites more manipulation.",
-         "ref": "Notes p.16"
+         "text": "Accepting praise and agreeing that the other staff are bad reinforces splitting. Bending the rules \"just this once\" invites more manipulation."
         },
         {
          "type": "key",
-         "text": "Borderline splitting: all staff keep the same limits; never agree that other staff are bad.",
-         "ref": "Notes p.16"
+         "text": "Borderline splitting: all staff keep the same limits; never agree that other staff are bad."
         }
        ]
       }
@@ -1601,8 +1422,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 17-year-old girl with a BMI of 15 says she is fat. She has fine body hair, a pulse of 48 and feels cold, and she exercises for hours every day. She has anorexia nervosa.",
-         "ref": "Notes p.16"
+         "text": "A 17-year-old girl with a BMI of 15 says she is fat. She has fine body hair, a pulse of 48 and feels cold, and she exercises for hours every day. She has anorexia nervosa."
         },
         {
          "type": "h",
@@ -1610,18 +1430,15 @@
         },
         {
          "type": "p",
-         "text": "Anorexia nervosa: restricted eating leading to very low weight, intense fear of gaining weight, and a distorted body image. Signs: bradycardia, hypotension, hypothermia, lanugo (fine body hair), dry skin, constipation and missed periods.",
-         "ref": "Notes p.16"
+         "text": "Anorexia nervosa: restricted eating leading to very low weight, intense fear of gaining weight, and a distorted body image. Signs: bradycardia, hypotension, hypothermia, lanugo (fine body hair), dry skin, constipation and missed periods."
         },
         {
          "type": "p",
-         "text": "Bulimia nervosa: binge eating with compensation (vomiting, laxatives, diuretics, fasting or exercise) at least once a week for 3 months. The weight is often normal. Signs: dental erosion, swollen parotid glands, calluses on the knuckles (Russell's sign) and low potassium.",
-         "ref": "Notes p.16"
+         "text": "Bulimia nervosa: binge eating with compensation (vomiting, laxatives, diuretics, fasting or exercise) at least once a week for 3 months. The weight is often normal. Signs: dental erosion, swollen parotid glands, calluses on the knuckles (Russell's sign) and low potassium."
         },
         {
          "type": "p",
-         "text": "Binge eating disorder is bingeing without compensation.",
-         "ref": "Notes p.16"
+         "text": "Binge eating disorder is bingeing without compensation."
         },
         {
          "type": "h",
@@ -1629,8 +1446,7 @@
         },
         {
          "type": "p",
-         "text": "Feeding a starved patient too fast makes phosphate, potassium and magnesium fall, which can cause heart failure and arrhythmias. Start feeding slowly, increase it gradually, and monitor electrolytes and the heart.",
-         "ref": "Notes p.16"
+         "text": "Feeding a starved patient too fast makes phosphate, potassium and magnesium fall, which can cause heart failure and arrhythmias. Start feeding slowly, increase it gradually, and monitor electrolytes and the heart."
         },
         {
          "type": "h",
@@ -1643,18 +1459,15 @@
           "Supervise meals and observe the patient for 1–2 hours afterwards, with no bathroom visits alone.",
           "Weigh her at the same time, on the same scale, in the same clothes, with her back to the scale.",
           "Do not bargain or argue about food; focus on feelings, not weight."
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "p",
-         "text": "Treatment includes nutritional rehabilitation, CBT and family therapy.",
-         "ref": "Notes p.17"
+         "text": "Treatment includes nutritional rehabilitation, CBT and family therapy."
         },
         {
          "type": "key",
-         "text": "Refeeding too fast drops phosphate, potassium and magnesium: start slowly and monitor.",
-         "ref": "Notes p.16"
+         "text": "Refeeding too fast drops phosphate, potassium and magnesium: start slowly and monitor."
         }
        ]
       }
@@ -1683,8 +1496,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Two days after surgery, a man who drinks araki every day is sweating, shaking and confused. He picks at the bedsheets and says insects are crawling on the wall. He is in alcohol withdrawal, and it has reached delirium tremens.",
-         "ref": "Notes p.18"
+         "text": "Two days after surgery, a man who drinks araki every day is sweating, shaking and confused. He picks at the bedsheets and says insects are crawling on the wall. He is in alcohol withdrawal, and it has reached delirium tremens."
         },
         {
          "type": "h",
@@ -1696,8 +1508,7 @@
           "6–24 hours after the last drink: tremor, sweating, anxiety, nausea, insomnia, a fast pulse and high blood pressure.",
           "12–48 hours: withdrawal seizures, and alcoholic hallucinosis (hallucinations while consciousness stays clear).",
           "48–72 hours (sometimes later): delirium tremens, with confusion, disorientation, visual and tactile hallucinations, fever and severe autonomic instability. It is a medical emergency."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "h",
@@ -1709,8 +1520,7 @@
           "Give a benzodiazepine (diazepam or chlordiazepoxide) as ordered to control the withdrawal.",
           "Check vital signs often, take seizure precautions, keep the room quiet and well lit, reorient the patient, and manage fluids and electrolytes.",
           "Give thiamine before glucose: glucose without thiamine can trigger Wernicke encephalopathy."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "h",
@@ -1718,13 +1528,11 @@
         },
         {
          "type": "p",
-         "text": "Wernicke encephalopathy is caused by thiamine deficiency. It gives confusion, ataxia and eye problems (nystagmus, paralysis of eye muscles). It needs urgent thiamine and is reversible.",
-         "ref": "Notes p.18"
+         "text": "Wernicke encephalopathy is caused by thiamine deficiency. It gives confusion, ataxia and eye problems (nystagmus, paralysis of eye muscles). It needs urgent thiamine and is reversible."
         },
         {
          "type": "p",
-         "text": "Korsakoff syndrome is severe memory loss with confabulation (making up stories to fill the gaps). It is often permanent.",
-         "ref": "Notes p.18"
+         "text": "Korsakoff syndrome is severe memory loss with confabulation (making up stories to fill the gaps). It is often permanent."
         },
         {
          "type": "h",
@@ -1732,23 +1540,19 @@
         },
         {
          "type": "p",
-         "text": "The CAGE questions: have you felt you should Cut down? Have people Annoyed you by criticising your drinking? Have you felt Guilty about drinking? Have you needed an Eye-opener in the morning? Two or more \"yes\" answers mean a likely alcohol problem.",
-         "ref": "Notes p.18"
+         "text": "The CAGE questions: have you felt you should Cut down? Have people Annoyed you by criticising your drinking? Have you felt Guilty about drinking? Have you needed an Eye-opener in the morning? Two or more \"yes\" answers mean a likely alcohol problem."
         },
         {
          "type": "p",
-         "text": "A patient on disulfiram must take no alcohol at all, including the alcohol in mouthwash and cough syrup, or he will have severe flushing, vomiting and palpitations.",
-         "ref": "Notes p.18"
+         "text": "A patient on disulfiram must take no alcohol at all, including the alcohol in mouthwash and cough syrup, or he will have severe flushing, vomiting and palpitations."
         },
         {
          "type": "p",
-         "text": "Denial and rationalisation are common defences in alcohol use.",
-         "ref": "Notes p.18"
+         "text": "Denial and rationalisation are common defences in alcohol use."
         },
         {
          "type": "key",
-         "text": "Give thiamine before glucose. Delirium tremens appears 48–72 hours after the last drink.",
-         "ref": "Notes p.18"
+         "text": "Give thiamine before glucose. Delirium tremens appears 48–72 hours after the last drink."
         }
        ]
       }
@@ -1770,8 +1574,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 24-year-old man who chews khat for long hours every day has stopped sleeping, believes people are plotting to kill him, and has lost weight. Heavy khat use has caused psychosis.",
-         "ref": "Notes p.18"
+         "text": "A 24-year-old man who chews khat for long hours every day has stopped sleeping, believes people are plotting to kill him, and has lost weight. Heavy khat use has caused psychosis."
         },
         {
          "type": "h",
@@ -1779,23 +1582,19 @@
         },
         {
          "type": "p",
-         "text": "Khat contains cathinone, a stimulant similar to amphetamine.",
-         "ref": "Notes p.18"
+         "text": "Khat contains cathinone, a stimulant similar to amphetamine."
         },
         {
          "type": "p",
-         "text": "Its effects are alertness, euphoria, talkativeness, insomnia, poor appetite, constipation, a fast pulse and high blood pressure. Heavy use causes anxiety, paranoia and psychosis (persecutory delusions and hallucinations).",
-         "ref": "Notes p.18"
+         "text": "Its effects are alertness, euphoria, talkativeness, insomnia, poor appetite, constipation, a fast pulse and high blood pressure. Heavy use causes anxiety, paranoia and psychosis (persecutory delusions and hallucinations)."
         },
         {
          "type": "p",
-         "text": "Stopping khat brings low mood, tiredness, sleepiness, nightmares and craving.",
-         "ref": "Notes p.19"
+         "text": "Stopping khat brings low mood, tiredness, sleepiness, nightmares and craving."
         },
         {
          "type": "p",
-         "text": "Alcohol or sedatives are often used to \"come down\" after khat, so screen for both.",
-         "ref": "Notes p.19"
+         "text": "Alcohol or sedatives are often used to \"come down\" after khat, so screen for both."
         },
         {
          "type": "h",
@@ -1803,13 +1602,11 @@
         },
         {
          "type": "p",
-         "text": "Opioid intoxication (heroin, morphine, pethidine) causes pinpoint pupils, drowsiness and slow breathing, and it can be fatal. For an overdose, support the airway and breathing and give naloxone as ordered.",
-         "ref": "Notes p.19"
+         "text": "Opioid intoxication (heroin, morphine, pethidine) causes pinpoint pupils, drowsiness and slow breathing, and it can be fatal. For an overdose, support the airway and breathing and give naloxone as ordered."
         },
         {
          "type": "p",
-         "text": "Opioid withdrawal causes dilated pupils, yawning, a runny nose and eyes, goose bumps, diarrhoea, muscle aches and craving. It is very uncomfortable but rarely life-threatening.",
-         "ref": "Notes p.19"
+         "text": "Opioid withdrawal causes dilated pupils, yawning, a runny nose and eyes, goose bumps, diarrhoea, muscle aches and craving. It is very uncomfortable but rarely life-threatening."
         },
         {
          "type": "h",
@@ -1817,18 +1614,15 @@
         },
         {
          "type": "p",
-         "text": "For psychosis with khat: safety, a calm environment, an antipsychotic as ordered, and stopping khat. Screen for depression after he stops.",
-         "ref": "Notes p.19"
+         "text": "For psychosis with khat: safety, a calm environment, an antipsychotic as ordered, and stopping khat. Screen for depression after he stops."
         },
         {
          "type": "p",
-         "text": "Use motivational, non-judgemental talk, involve the family, and give a brief intervention (mhGAP).",
-         "ref": "Notes p.19"
+         "text": "Use motivational, non-judgemental talk, involve the family, and give a brief intervention (mhGAP)."
         },
         {
          "type": "key",
-         "text": "Pinpoint pupils = opioid intoxication. Dilated pupils with yawning and a runny nose = opioid withdrawal.",
-         "ref": "Notes p.19"
+         "text": "Pinpoint pupils = opioid intoxication. Dilated pupils with yawning and a runny nose = opioid withdrawal."
         }
        ]
       }
@@ -1856,8 +1650,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 78-year-old woman with a urinary tract infection became confused and agitated overnight. This morning she is drowsy, then alert again. She was normal last week. This is delirium, not dementia.",
-         "ref": "Notes p.20"
+         "text": "A 78-year-old woman with a urinary tract infection became confused and agitated overnight. This morning she is drowsy, then alert again. She was normal last week. This is delirium, not dementia."
         },
         {
          "type": "h",
@@ -1865,18 +1658,15 @@
         },
         {
          "type": "p",
-         "text": "Delirium starts suddenly (over hours to days) and fluctuates, getting worse at night. Attention is poor, the level of consciousness is altered, and visual hallucinations are common.",
-         "ref": "Notes p.20"
+         "text": "Delirium starts suddenly (over hours to days) and fluctuates, getting worse at night. Attention is poor, the level of consciousness is altered, and visual hallucinations are common."
         },
         {
          "type": "p",
-         "text": "Its causes include infection, drugs, hypoxia, dehydration, electrolyte problems, alcohol withdrawal and surgery.",
-         "ref": "Notes p.20"
+         "text": "Its causes include infection, drugs, hypoxia, dehydration, electrolyte problems, alcohol withdrawal and surgery."
         },
         {
          "type": "p",
-         "text": "Delirium is usually reversible: find and treat the cause. It is a medical emergency.",
-         "ref": "Notes p.20"
+         "text": "Delirium is usually reversible: find and treat the cause. It is a medical emergency."
         },
         {
          "type": "h",
@@ -1884,18 +1674,15 @@
         },
         {
          "type": "p",
-         "text": "Dementia is slow and progressive, and consciousness stays clear. Memory is lost first (recent memory), then language, judgement and self-care.",
-         "ref": "Notes p.20"
+         "text": "Dementia is slow and progressive, and consciousness stays clear. Memory is lost first (recent memory), then language, judgement and self-care."
         },
         {
          "type": "p",
-         "text": "Alzheimer disease is the most common cause of dementia and is usually irreversible.",
-         "ref": "Notes p.20"
+         "text": "Alzheimer disease is the most common cause of dementia and is usually irreversible."
         },
         {
          "type": "p",
-         "text": "Sundowning, confusion and agitation that get worse in the late afternoon and evening, is seen in dementia.",
-         "ref": "Notes p.20"
+         "text": "Sundowning, confusion and agitation that get worse in the late afternoon and evening, is seen in dementia."
         },
         {
          "type": "h",
@@ -1908,13 +1695,11 @@
           "Dementia: keep a fixed routine, give simple one-step instructions, label rooms, guard against wandering and falls, and use reminiscence.",
           "In dementia, do not argue or test memory again and again; redirect the patient if she is upset.",
           "Avoid restraints whenever possible, as they increase agitation and injury."
-         ],
-         "ref": "Notes p.20"
+         ]
         },
         {
          "type": "key",
-         "text": "Delirium is sudden, fluctuating and usually reversible; dementia is slow, progressive, with clear consciousness.",
-         "ref": "Notes p.20"
+         "text": "Delirium is sudden, fluctuating and usually reversible; dementia is slow, progressive, with clear consciousness."
         }
        ]
       }
@@ -1934,8 +1719,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 7-year-old boy cannot stay in his seat, interrupts others, loses his books, and is in trouble both at school and at home. He may have ADHD.",
-         "ref": "Notes p.20"
+         "text": "A 7-year-old boy cannot stay in his seat, interrupts others, loses his books, and is in trouble both at school and at home. He may have ADHD."
         },
         {
          "type": "h",
@@ -1943,13 +1727,11 @@
         },
         {
          "type": "p",
-         "text": "ADHD means inattention and/or hyperactivity-impulsivity, with several symptoms before age 12, in 2 or more settings (such as home and school), for at least 6 months.",
-         "ref": "Notes p.20"
+         "text": "ADHD means inattention and/or hyperactivity-impulsivity, with several symptoms before age 12, in 2 or more settings (such as home and school), for at least 6 months."
         },
         {
          "type": "p",
-         "text": "It is treated with behaviour management, parent training and a stimulant (methylphenidate). Methylphenidate causes poor appetite, insomnia and slowed growth, so give it in the morning and monitor weight and height.",
-         "ref": "Notes p.20"
+         "text": "It is treated with behaviour management, parent training and a stimulant (methylphenidate). Methylphenidate causes poor appetite, insomnia and slowed growth, so give it in the morning and monitor weight and height."
         },
         {
          "type": "h",
@@ -1957,13 +1739,11 @@
         },
         {
          "type": "p",
-         "text": "Autism begins in early childhood. It causes poor social communication (eye contact, play, speech) together with restricted, repetitive behaviour and a strong need for sameness.",
-         "ref": "Notes p.20"
+         "text": "Autism begins in early childhood. It causes poor social communication (eye contact, play, speech) together with restricted, repetitive behaviour and a strong need for sameness."
         },
         {
          "type": "p",
-         "text": "Care: keep routines consistent, prepare the child for changes, use simple and clear language, and protect him from self-injury.",
-         "ref": "Notes p.20"
+         "text": "Care: keep routines consistent, prepare the child for changes, use simple and clear language, and protect him from self-injury."
         },
         {
          "type": "h",
@@ -1976,18 +1756,15 @@
           "Moderate: about 35–50. Can learn to about grade 2, with self-care under supervision.",
           "Severe: about 20–35. Basic self-care with training; needs close supervision.",
           "Profound: below about 20. Needs constant care."
-         ],
-         "ref": "Notes p.21"
+         ]
         },
         {
          "type": "p",
-         "text": "The diagnosis also needs low adaptive functioning that starts in childhood. DSM-5 grades severity by adaptive functioning.",
-         "ref": "Notes p.21"
+         "text": "The diagnosis also needs low adaptive functioning that starts in childhood. DSM-5 grades severity by adaptive functioning."
         },
         {
          "type": "key",
-         "text": "ADHD: symptoms before age 12, in 2 or more settings, for at least 6 months. Give methylphenidate in the morning.",
-         "ref": "Notes p.20"
+         "text": "ADHD: symptoms before age 12, in 2 or more settings, for at least 6 months. Give methylphenidate in the morning."
         }
        ]
       }
@@ -2007,8 +1784,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A young woman with repeated seizures was kept at holy water for months. Her family fears epilepsy is contagious and keeps her away from other people. Teaching the family is a large part of her care.",
-         "ref": "Notes p.21"
+         "text": "A young woman with repeated seizures was kept at holy water for months. Her family fears epilepsy is contagious and keeps her away from other people. Teaching the family is a large part of her care."
         },
         {
          "type": "h",
@@ -2016,28 +1792,23 @@
         },
         {
          "type": "p",
-         "text": "Epilepsy is one of the mhGAP priority conditions managed by mental health services in Ethiopia.",
-         "ref": "Notes p.21"
+         "text": "Epilepsy is one of the mhGAP priority conditions managed by mental health services in Ethiopia."
         },
         {
          "type": "p",
-         "text": "Epilepsy is a brain disorder. It is not contagious and not caused by evil spirits.",
-         "ref": "Notes p.21"
+         "text": "Epilepsy is a brain disorder. It is not contagious and not caused by evil spirits."
         },
         {
          "type": "p",
-         "text": "Status epilepticus is a seizure lasting 5 minutes or more, or repeated seizures without recovery in between. It is an emergency.",
-         "ref": "Notes p.21"
+         "text": "Status epilepticus is a seizure lasting 5 minutes or more, or repeated seizures without recovery in between. It is an emergency."
         },
         {
          "type": "p",
-         "text": "Common drugs are phenobarbital, carbamazepine, phenytoin and valproate. They are taken every day and must not be stopped suddenly. Avoid valproate in women who may become pregnant.",
-         "ref": "Notes p.21"
+         "text": "Common drugs are phenobarbital, carbamazepine, phenytoin and valproate. They are taken every day and must not be stopped suddenly. Avoid valproate in women who may become pregnant."
         },
         {
          "type": "p",
-         "text": "Depression, anxiety and psychosis are more common in people with epilepsy.",
-         "ref": "Notes p.21"
+         "text": "Depression, anxiety and psychosis are more common in people with epilepsy."
         },
         {
          "type": "h",
@@ -2045,13 +1816,11 @@
         },
         {
          "type": "p",
-         "text": "During: protect the head, loosen tight clothes, turn her on her side, put nothing in the mouth, do not hold her down, and time the seizure.",
-         "ref": "Notes p.21"
+         "text": "During: protect the head, loosen tight clothes, turn her on her side, put nothing in the mouth, do not hold her down, and time the seizure."
         },
         {
          "type": "p",
-         "text": "After: put her in the recovery position, check the airway, let her rest, and record what happened.",
-         "ref": "Notes p.21"
+         "text": "After: put her in the recovery position, check the airway, let her rest, and record what happened."
         },
         {
          "type": "h",
@@ -2059,13 +1828,11 @@
         },
         {
          "type": "p",
-         "text": "Teach adherence to the medicine. She should avoid fire, open water and heights when alone. Work to reduce stigma. Holy water can be used alongside the medicine, but not instead of it.",
-         "ref": "Notes p.21"
+         "text": "Teach adherence to the medicine. She should avoid fire, open water and heights when alone. Work to reduce stigma. Holy water can be used alongside the medicine, but not instead of it."
         },
         {
          "type": "key",
-         "text": "Epilepsy is not contagious. Status epilepticus = 5 minutes or more, or repeated seizures without recovery.",
-         "ref": "Notes p.21"
+         "text": "Epilepsy is not contagious. Status epilepticus = 5 minutes or more, or repeated seizures without recovery."
         }
        ]
       }
@@ -2087,13 +1854,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient is pacing, clenching his fists, shouting and staring at another patient who took his chair. These are early warning signs of violence. The nurse acts now, before violence happens.",
-         "ref": "Notes p.22"
+         "text": "A patient is pacing, clenching his fists, shouting and staring at another patient who took his chair. These are early warning signs of violence. The nurse acts now, before violence happens."
         },
         {
          "type": "p",
-         "text": "Early warning signs include pacing, clenched fists, a loud voice, staring, a tense face and threats.",
-         "ref": "Notes p.22"
+         "text": "Early warning signs include pacing, clenched fists, a loud voice, staring, a tense face and threats."
         },
         {
          "type": "h",
@@ -2107,8 +1872,7 @@
           "Remove other patients, and objects that could be used as weapons.",
           "Acknowledge his feelings and offer choices: \"Would you like to talk in your room or take your medicine?\" Offer PRN medication as ordered.",
           "If violence is about to happen, call for enough trained staff before acting."
-         ],
-         "ref": "Notes p.22"
+         ]
         },
         {
          "type": "h",
@@ -2116,8 +1880,7 @@
         },
         {
          "type": "p",
-         "text": "Restraint is a last resort, used only to prevent harm after less restrictive measures have failed. It needs a doctor's order (or follows hospital policy in an emergency). It is never used as punishment or for staff convenience.",
-         "ref": "Notes p.22"
+         "text": "Restraint is a last resort, used only to prevent harm after less restrictive measures have failed. It needs a doctor's order (or follows hospital policy in an emergency). It is never used as punishment or for staff convenience."
         },
         {
          "type": "list",
@@ -2125,13 +1888,11 @@
           "Check the patient at least every 15 minutes: breathing, circulation and skin. Offer fluids, food and toileting, and take vital signs.",
           "Explain to him why he is restrained and what is needed for release. Release him as soon as he is calm.",
           "Document the behaviour, the measures tried, the time, the checks and the release."
-         ],
-         "ref": "Notes p.22"
+         ]
         },
         {
          "type": "key",
-         "text": "Restraint is the last resort, never a punishment; check at least every 15 minutes.",
-         "ref": "Notes p.22"
+         "text": "Restraint is the last resort, never a punishment; check at least every 15 minutes."
         }
        ]
       }

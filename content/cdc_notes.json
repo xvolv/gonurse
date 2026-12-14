@@ -1,15 +1,9 @@
 {
  "course": "Communicable Disease Control",
- "version": 2,
- "updated": "2026-12-14",
+ "version": 3,
+ "updated": "2026-12-13",
  "language": "en",
- "sources": {
-  "Notes p.": {
-   "file": "Communicable_Disease_Control_Notes.pdf",
-   "pages": 19,
-   "kind": "page"
-  }
- },
+ "sources": {},
  "units": [
   {
    "id": "cd-basics",
@@ -32,8 +26,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse goes from a patient with diarrhoea to a newborn without washing her hands, and the newborn later gets the same infection. Her hands carried the germs: the mode of transmission.",
-         "ref": "Notes p.1"
+         "text": "A nurse goes from a patient with diarrhoea to a newborn without washing her hands, and the newborn later gets the same infection. Her hands carried the germs: the mode of transmission."
         },
         {
          "type": "h",
@@ -41,13 +34,11 @@
         },
         {
          "type": "p",
-         "text": "Infectious agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host.",
-         "ref": "Notes p.1"
+         "text": "Infectious agent → reservoir → portal of exit → mode of transmission → portal of entry → susceptible host."
         },
         {
          "type": "p",
-         "text": "Breaking any link stops the infection.",
-         "ref": "Notes p.1"
+         "text": "Breaking any link stops the infection."
         },
         {
          "type": "list",
@@ -55,8 +46,7 @@
           "Hand hygiene breaks the mode of transmission, which is the easiest link to break.",
           "Vaccination works on the susceptible host.",
           "Treating cases removes the reservoir."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "h",
@@ -70,8 +60,7 @@
           "Airborne: tiny particles that stay in the air a long time and travel far (TB, measles, chickenpox).",
           "Vehicle: water, food, blood, or objects (fomites) (cholera, typhoid, hepatitis A, HBV).",
           "Vector: insects. Mosquitoes (malaria, yellow fever), sandflies (leishmaniasis), lice (relapsing fever, typhus), flies (trachoma)."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "h",
@@ -83,8 +72,7 @@
           "Standard precautions for every patient: hand hygiene, gloves for body fluids, safe sharps and safe waste.",
           "Droplet: a surgical mask, and a separate room or at least 1 m between patients.",
           "Airborne: an N95 respirator for staff, a well-ventilated or negative-pressure room, and a mask on the patient."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "h",
@@ -92,18 +80,15 @@
         },
         {
          "type": "p",
-         "text": "Isolation separates sick people. Quarantine restricts well people who have been exposed.",
-         "ref": "Notes p.1"
+         "text": "Isolation separates sick people. Quarantine restricts well people who have been exposed."
         },
         {
          "type": "p",
-         "text": "A carrier has no symptoms but can spread the infection, for example a food handler who carries typhoid.",
-         "ref": "Notes p.1"
+         "text": "A carrier has no symptoms but can spread the infection, for example a food handler who carries typhoid."
         },
         {
          "type": "key",
-         "text": "Isolation = the sick; quarantine = the exposed but well. Hand hygiene is the easiest link to break.",
-         "ref": "Notes p.1"
+         "text": "Isolation = the sick; quarantine = the exposed but well. Hand hygiene is the easiest link to break."
         }
        ]
       }
@@ -132,8 +117,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 35-year-old man has had a cough for 3 weeks, with evening fever, night sweats and weight loss. His 3-year-old child lives with him. The man has presumptive TB, and his child is a contact who needs screening.",
-         "ref": "Notes p.2"
+         "text": "A 35-year-old man has had a cough for 3 weeks, with evening fever, night sweats and weight loss. His 3-year-old child lives with him. The man has presumptive TB, and his child is a contact who needs screening."
         },
         {
          "type": "h",
@@ -141,23 +125,19 @@
         },
         {
          "type": "p",
-         "text": "Presumptive TB means a cough for 2 weeks or more (any cough in people living with HIV), fever, night sweats or weight loss.",
-         "ref": "Notes p.2"
+         "text": "Presumptive TB means a cough for 2 weeks or more (any cough in people living with HIV), fever, night sweats or weight loss."
         },
         {
          "type": "p",
-         "text": "The first test is GeneXpert MTB/RIF on sputum. It detects TB and also rifampicin resistance. Smear microscopy and chest X-ray are also used, and children are often diagnosed clinically.",
-         "ref": "Notes p.2"
+         "text": "The first test is GeneXpert MTB/RIF on sputum. It detects TB and also rifampicin resistance. Smear microscopy and chest X-ray are also used, and children are often diagnosed clinically."
         },
         {
          "type": "p",
-         "text": "Patients with bacteriologically confirmed pulmonary TB are the most infectious.",
-         "ref": "Notes p.2"
+         "text": "Patients with bacteriologically confirmed pulmonary TB are the most infectious."
         },
         {
          "type": "p",
-         "text": "In people living with HIV, any cough, fever, night sweats or weight loss needs evaluation for TB.",
-         "ref": "Notes p.2"
+         "text": "In people living with HIV, any cough, fever, night sweats or weight loss needs evaluation for TB."
         },
         {
          "type": "h",
@@ -169,8 +149,7 @@
           "Collect sputum early in the morning, from a deep cough, outside or in a well-ventilated area.",
           "Teach cough etiquette, put a mask on the patient, and open windows.",
           "Screen all household contacts for TB symptoms."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "h",
@@ -178,18 +157,15 @@
         },
         {
          "type": "p",
-         "text": "A contact who has no active TB and is in a risk group (children under 5, people living with HIV) gets TB preventive treatment (TPT). Examples: 3HP (isoniazid plus rifapentine weekly for 12 weeks) or isoniazid for 6 months (6H).",
-         "ref": "Notes p.2"
+         "text": "A contact who has no active TB and is in a risk group (children under 5, people living with HIV) gets TB preventive treatment (TPT). Examples: 3HP (isoniazid plus rifapentine weekly for 12 weeks) or isoniazid for 6 months (6H)."
         },
         {
          "type": "p",
-         "text": "Always rule out active TB before giving TPT. Giving isoniazid alone to someone with active TB causes drug resistance.",
-         "ref": "Notes p.2"
+         "text": "Always rule out active TB before giving TPT. Giving isoniazid alone to someone with active TB causes drug resistance."
         },
         {
          "type": "key",
-         "text": "GeneXpert detects TB and rifampicin resistance. Rule out active TB before preventive treatment.",
-         "ref": "Notes p.2"
+         "text": "GeneXpert detects TB and rifampicin resistance. Rule out active TB before preventive treatment."
         }
        ]
       },
@@ -206,8 +182,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman who has been on TB treatment for 3 weeks says her urine is orange and her feet feel numb and tingling. The first is harmless; the second needs vitamin B6.",
-         "ref": "Notes p.2"
+         "text": "A woman who has been on TB treatment for 3 weeks says her urine is orange and her feet feel numb and tingling. The first is harmless; the second needs vitamin B6."
         },
         {
          "type": "h",
@@ -215,26 +190,22 @@
         },
         {
          "type": "p",
-         "text": "New drug-sensitive TB is treated with 2RHZE/4RH, 6 months in total.",
-         "ref": "Notes p.2"
+         "text": "New drug-sensitive TB is treated with 2RHZE/4RH, 6 months in total."
         },
         {
          "type": "list",
          "items": [
           "Intensive phase, 2 months: rifampicin (R), isoniazid (H), pyrazinamide (Z) and ethambutol (E).",
           "Continuation phase, 4 months: R and H."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "The drugs are taken every day under direct observation (DOT).",
-         "ref": "Notes p.2"
+         "text": "The drugs are taken every day under direct observation (DOT)."
         },
         {
          "type": "p",
-         "text": "Feeling better at month 2 does not mean cure: the full 6 months must be completed. Missing treatment for 2 months or more in a row is called lost to follow-up.",
-         "ref": "Notes p.3"
+         "text": "Feeling better at month 2 does not mean cure: the full 6 months must be completed. Missing treatment for 2 months or more in a row is called lost to follow-up."
         },
         {
          "type": "h",
@@ -248,18 +219,15 @@
           "Blurred vision or trouble telling red from green: optic neuritis from ethambutol. Stop E and refer.",
           "Joint pain: from pyrazinamide (high uric acid).",
           "Jaundice, vomiting and right upper quadrant pain: hepatitis (from R, H or Z). Stop the drugs and refer urgently."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "Rifampicin reduces the effect of contraceptive pills and implants, so advise condoms, an IUCD or DMPA.",
-         "ref": "Notes p.3"
+         "text": "Rifampicin reduces the effect of contraceptive pills and implants, so advise condoms, an IUCD or DMPA."
         },
         {
          "type": "key",
-         "text": "2RHZE/4RH for 6 months. Orange urine is harmless; numb feet need vitamin B6; jaundice means stop and refer.",
-         "ref": "Notes p.2"
+         "text": "2RHZE/4RH for 6 months. Orange urine is harmless; numb feet need vitamin B6; jaundice means stop and refer."
         }
        ]
       }
@@ -282,8 +250,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A young man asks for an HIV test after unprotected sex, and his first rapid test is reactive. One reactive test is not enough to call him positive.",
-         "ref": "Notes p.3"
+         "text": "A young man asks for an HIV test after unprotected sex, and his first rapid test is reactive. One reactive test is not enough to call him positive."
         },
         {
          "type": "h",
@@ -291,13 +258,11 @@
         },
         {
          "type": "p",
-         "text": "HIV spreads through sex, blood (needles, transfusion) and from mother to child (in pregnancy, at delivery and through breastfeeding).",
-         "ref": "Notes p.3"
+         "text": "HIV spreads through sex, blood (needles, transfusion) and from mother to child (in pregnancy, at delivery and through breastfeeding)."
         },
         {
          "type": "p",
-         "text": "It does not spread by hugging, sharing food or cups, mosquito bites or toilets.",
-         "ref": "Notes p.3"
+         "text": "It does not spread by hugging, sharing food or cups, mosquito bites or toilets."
         },
         {
          "type": "h",
@@ -305,8 +270,7 @@
         },
         {
          "type": "p",
-         "text": "Rapid testing follows the national serial algorithm:",
-         "ref": "Notes p.3"
+         "text": "Rapid testing follows the national serial algorithm:"
         },
         {
          "type": "list",
@@ -314,18 +278,15 @@
           "A non-reactive first test: HIV negative.",
           "A reactive first test: do the next tests in order. If all are reactive: HIV positive.",
           "Discordant results: follow the algorithm (inconclusive means retest)."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "p",
-         "text": "In the window period, a recent infection may test negative, so retest after a recent exposure. Retest to confirm before starting ART.",
-         "ref": "Notes p.3"
+         "text": "In the window period, a recent infection may test negative, so retest after a recent exposure. Retest to confirm before starting ART."
         },
         {
          "type": "p",
-         "text": "Infants of HIV-positive mothers are tested with DNA PCR (dried blood spot) from 6 weeks, because antibody tests are not reliable under 18 months.",
-         "ref": "Notes p.3"
+         "text": "Infants of HIV-positive mothers are tested with DNA PCR (dried blood spot) from 6 weeks, because antibody tests are not reliable under 18 months."
         },
         {
          "type": "h",
@@ -338,13 +299,11 @@
           "Stage 2: weight loss under 10%, repeated respiratory infections, herpes zoster, mouth ulcers, an itchy papular rash.",
           "Stage 3: weight loss over 10%, diarrhoea for over 1 month, fever for over 1 month, oral thrush, oral hairy leukoplakia, pulmonary TB, severe bacterial infections.",
           "Stage 4 (AIDS): wasting, PCP, extrapulmonary TB, Kaposi sarcoma, oesophageal candidiasis, cryptococcal meningitis, brain toxoplasmosis."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "key",
-         "text": "One reactive rapid test is not a diagnosis: follow the algorithm. Infants under 18 months: DNA PCR.",
-         "ref": "Notes p.3"
+         "text": "One reactive rapid test is not a diagnosis: follow the algorithm. Infants under 18 months: DNA PCR."
         }
        ]
       },
@@ -362,8 +321,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A newly diagnosed HIV-positive woman with no symptoms asks whether she must wait for her CD4 result before starting treatment. She does not: everyone with HIV starts ART.",
-         "ref": "Notes p.3"
+         "text": "A newly diagnosed HIV-positive woman with no symptoms asks whether she must wait for her CD4 result before starting treatment. She does not: everyone with HIV starts ART."
         },
         {
          "type": "h",
@@ -371,8 +329,7 @@
         },
         {
          "type": "p",
-         "text": "Test and treat: start ART for everyone with HIV, whatever the CD4 or stage, ideally on the same day or within 7 days after readiness counselling.",
-         "ref": "Notes p.4"
+         "text": "Test and treat: start ART for everyone with HIV, whatever the CD4 or stage, ideally on the same day or within 7 days after readiness counselling."
         },
         {
          "type": "list",
@@ -380,13 +337,11 @@
           "Adult first line: TLD = tenofovir (TDF) + lamivudine (3TC) + dolutegravir (DTG), one tablet daily.",
           "Children: a dolutegravir-based regimen as the national guideline says.",
           "Pregnant and breastfeeding women start lifelong ART (PMTCT)."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "Monitor with viral load. A high viral load means enhanced adherence counselling, then a repeat test.",
-         "ref": "Notes p.4"
+         "text": "Monitor with viral load. A high viral load means enhanced adherence counselling, then a repeat test."
         },
         {
          "type": "h",
@@ -394,13 +349,11 @@
         },
         {
          "type": "p",
-         "text": "Missing doses lets the virus multiply and become resistant. Good adherence (95% or more of doses) keeps the viral load suppressed and stops transmission.",
-         "ref": "Notes p.4"
+         "text": "Missing doses lets the virus multiply and become resistant. Good adherence (95% or more of doses) keeps the viral load suppressed and stops transmission."
         },
         {
          "type": "p",
-         "text": "An undetectable viral load does not mean cure: ART is lifelong.",
-         "ref": "Notes p.4"
+         "text": "An undetectable viral load does not mean cure: ART is lifelong."
         },
         {
          "type": "h",
@@ -408,18 +361,15 @@
         },
         {
          "type": "p",
-         "text": "Cotrimoxazole preventive therapy (CPT) prevents PCP, toxoplasmosis, and some diarrhoea and malaria. It is given to adults with advanced disease (stage 3–4 or a low CD4), and to HIV-exposed infants from 6 weeks until HIV is ruled out after breastfeeding stops.",
-         "ref": "Notes p.4"
+         "text": "Cotrimoxazole preventive therapy (CPT) prevents PCP, toxoplasmosis, and some diarrhoea and malaria. It is given to adults with advanced disease (stage 3–4 or a low CD4), and to HIV-exposed infants from 6 weeks until HIV is ruled out after breastfeeding stops."
         },
         {
          "type": "p",
-         "text": "People living with HIV who do not have active TB get TB preventive treatment. Screen for TB at every visit.",
-         "ref": "Notes p.4"
+         "text": "People living with HIV who do not have active TB get TB preventive treatment. Screen for TB at every visit."
         },
         {
          "type": "key",
-         "text": "Test and treat: ART for everyone with HIV, whatever the CD4. First line is TLD.",
-         "ref": "Notes p.4"
+         "text": "Test and treat: ART for everyone with HIV, whatever the CD4. First line is TLD."
         }
        ]
       },
@@ -437,8 +387,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "During a delivery, a midwife is splashed in the eye with amniotic fluid from an HIV-positive mother. Amniotic fluid is infectious, so she needs first aid and PEP.",
-         "ref": "Notes p.4"
+         "text": "During a delivery, a midwife is splashed in the eye with amniotic fluid from an HIV-positive mother. Amniotic fluid is infectious, so she needs first aid and PEP."
         },
         {
          "type": "h",
@@ -453,13 +402,11 @@
           "Start PEP as soon as possible: 3 drugs (TDF + 3TC + DTG) for 28 days.",
           "Give hepatitis B vaccine if the worker is not immune, and do follow-up HIV testing.",
           "During follow-up, use condoms and do not donate blood."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "Start PEP ideally within 2 hours, and no later than 72 hours. For a high-risk exposure, do not wait for the source's test result; PEP can be stopped later if the source is negative.",
-         "ref": "Notes p.4"
+         "text": "Start PEP ideally within 2 hours, and no later than 72 hours. For a high-risk exposure, do not wait for the source's test result; PEP can be stopped later if the source is negative."
         },
         {
          "type": "h",
@@ -467,23 +414,19 @@
         },
         {
          "type": "p",
-         "text": "After a needle-stick from an HIV-positive source the risk is about 0.3%. For HBV it is much higher: up to about 30% in an unvaccinated worker.",
-         "ref": "Notes p.4"
+         "text": "After a needle-stick from an HIV-positive source the risk is about 0.3%. For HBV it is much higher: up to about 30% in an unvaccinated worker."
         },
         {
          "type": "p",
-         "text": "Infectious fluids: blood, semen, vaginal fluid, and amniotic, CSF, pleural, peritoneal, pericardial and synovial fluids.",
-         "ref": "Notes p.4"
+         "text": "Infectious fluids: blood, semen, vaginal fluid, and amniotic, CSF, pleural, peritoneal, pericardial and synovial fluids."
         },
         {
          "type": "p",
-         "text": "Not infectious unless they contain blood: urine, faeces, saliva, tears, sweat and vomit.",
-         "ref": "Notes p.4"
+         "text": "Not infectious unless they contain blood: urine, faeces, saliva, tears, sweat and vomit."
         },
         {
          "type": "key",
-         "text": "PEP within 2 hours ideally, no later than 72 hours, for 28 days.",
-         "ref": "Notes p.4"
+         "text": "PEP within 2 hours ideally, no later than 72 hours, for 28 days."
         }
        ]
       }
@@ -505,13 +448,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 24-year-old man has had pus from the urethra and burning on urination for 3 days. With the syndromic approach, he is treated at this first visit, without waiting for lab tests.",
-         "ref": "Notes p.5"
+         "text": "A 24-year-old man has had pus from the urethra and burning on urination for 3 days. With the syndromic approach, he is treated at this first visit, without waiting for lab tests."
         },
         {
          "type": "p",
-         "text": "The syndromic approach treats the common causes of a syndrome at the first visit.",
-         "ref": "Notes p.5"
+         "text": "The syndromic approach treats the common causes of a syndrome at the first visit."
         },
         {
          "type": "h",
@@ -524,13 +465,11 @@
           "Vaginal discharge: treat vaginitis (trichomonas and bacterial vaginosis with metronidazole; candida with clotrimazole or fluconazole). Add treatment for gonorrhoea and chlamydia if the risk assessment or speculum examination suggests cervicitis.",
           "Genital ulcer: treat syphilis (benzathine penicillin) and chancroid. Vesicles or a recurrent ulcer suggest herpes (acyclovir).",
           "Lower abdominal pain in a woman with cervical motion tenderness: PID. Give ceftriaxone, doxycycline and metronidazole. If she is pregnant, very ill, has an abscess, or does not improve, refer or admit."
-         ],
-         "ref": "Notes p.5"
+         ]
         },
         {
          "type": "p",
-         "text": "Doxycycline is avoided in pregnancy; azithromycin or erythromycin is used instead.",
-         "ref": "Notes p.5"
+         "text": "Doxycycline is avoided in pregnancy; azithromycin or erythromycin is used instead."
         },
         {
          "type": "h",
@@ -538,18 +477,15 @@
         },
         {
          "type": "p",
-         "text": "Compliance (take all the drugs), Counselling, Condoms, and Contact treatment (notify and treat partners). Treating the client without the partner leads to reinfection (\"ping-pong\").",
-         "ref": "Notes p.5"
+         "text": "Compliance (take all the drugs), Counselling, Condoms, and Contact treatment (notify and treat partners). Treating the client without the partner leads to reinfection (\"ping-pong\")."
         },
         {
          "type": "p",
-         "text": "Offer HIV and syphilis testing.",
-         "ref": "Notes p.5"
+         "text": "Offer HIV and syphilis testing."
         },
         {
          "type": "key",
-         "text": "Syndromic management: treat at the first visit, and treat the partner too.",
-         "ref": "Notes p.5"
+         "text": "Syndromic management: treat at the first visit, and treat the partner too."
         }
        ]
       },
@@ -566,8 +502,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A pregnant woman at her first ANC visit has a reactive syphilis rapid test, but no symptoms. She and her partner are treated the same day, to prevent congenital syphilis.",
-         "ref": "Notes p.6"
+         "text": "A pregnant woman at her first ANC visit has a reactive syphilis rapid test, but no symptoms. She and her partner are treated the same day, to prevent congenital syphilis."
         },
         {
          "type": "h",
@@ -581,13 +516,11 @@
           "Latent: no symptoms, only a positive blood test.",
           "Tertiary: gummas, and damage to the heart (aorta) and brain (neurosyphilis).",
           "Congenital syphilis: stillbirth, abortion, and in the newborn a rash, snuffles and bone lesions."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "p",
-         "text": "The syphilis chancre is painless; the chancroid ulcer is painful. A painless ulcer is still dangerous.",
-         "ref": "Notes p.6"
+         "text": "The syphilis chancre is painless; the chancroid ulcer is painful. A painless ulcer is still dangerous."
         },
         {
          "type": "h",
@@ -598,8 +531,7 @@
          "items": [
           "Early syphilis (primary, secondary, early latent): benzathine penicillin 2.4 million IU IM, single dose.",
           "Late latent or unknown duration: 2.4 million IU IM weekly for 3 weeks."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "h",
@@ -607,18 +539,15 @@
         },
         {
          "type": "p",
-         "text": "Screen all pregnant women at the first ANC visit (dual HIV/syphilis rapid test), and treat the woman and her partner the same day.",
-         "ref": "Notes p.6"
+         "text": "Screen all pregnant women at the first ANC visit (dual HIV/syphilis rapid test), and treat the woman and her partner the same day."
         },
         {
          "type": "p",
-         "text": "Fever, chills and headache within hours of the first dose are the Jarisch-Herxheimer reaction, which settles by itself.",
-         "ref": "Notes p.6"
+         "text": "Fever, chills and headache within hours of the first dose are the Jarisch-Herxheimer reaction, which settles by itself."
         },
         {
          "type": "key",
-         "text": "Reactive syphilis test in pregnancy: treat her and her partner the same day.",
-         "ref": "Notes p.6"
+         "text": "Reactive syphilis test in pregnancy: treat her and her partner the same day."
         }
        ]
       }
@@ -646,8 +575,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A farmer from a lowland area has fever, chills and headache. The RDT shows Plasmodium falciparum. He is alert, can drink, and has no danger signs, so he has uncomplicated malaria.",
-         "ref": "Notes p.7"
+         "text": "A farmer from a lowland area has fever, chills and headache. The RDT shows Plasmodium falciparum. He is alert, can drink, and has no danger signs, so he has uncomplicated malaria."
         },
         {
          "type": "h",
@@ -655,13 +583,11 @@
         },
         {
          "type": "p",
-         "text": "Ethiopia has P. falciparum (the most common, and the cause of severe disease) and P. vivax (which relapses from a liver stage).",
-         "ref": "Notes p.7"
+         "text": "Ethiopia has P. falciparum (the most common, and the cause of severe disease) and P. vivax (which relapses from a liver stage)."
         },
         {
          "type": "p",
-         "text": "Confirm with an RDT or microscopy before treating.",
-         "ref": "Notes p.7"
+         "text": "Confirm with an RDT or microscopy before treating."
         },
         {
          "type": "h",
@@ -673,23 +599,19 @@
           "Uncomplicated P. falciparum: artemether-lumefantrine (AL) for 3 days, plus a single low dose of primaquine (which kills gametocytes and stops the spread).",
           "P. vivax: chloroquine for 3 days, plus primaquine daily for 14 days (which kills the liver hypnozoites and prevents relapse).",
           "Mixed infection: AL plus 14-day primaquine."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "p",
-         "text": "Without 14-day primaquine, vivax comes back weeks later. This is a relapse, not a new infection.",
-         "ref": "Notes p.7"
+         "text": "Without 14-day primaquine, vivax comes back weeks later. This is a relapse, not a new infection."
         },
         {
          "type": "p",
-         "text": "Primaquine is not given in pregnancy or to infants under 6 months, and is avoided in severe G6PD deficiency.",
-         "ref": "Notes p.7"
+         "text": "Primaquine is not given in pregnancy or to infants under 6 months, and is avoided in severe G6PD deficiency."
         },
         {
          "type": "p",
-         "text": "Any danger sign means severe malaria, and oral treatment must not be given.",
-         "ref": "Notes p.7"
+         "text": "Any danger sign means severe malaria, and oral treatment must not be given."
         },
         {
          "type": "h",
@@ -697,18 +619,15 @@
         },
         {
          "type": "p",
-         "text": "Give AL with fatty food or milk, which improves absorption. If the patient vomits within 30 minutes, repeat the dose.",
-         "ref": "Notes p.7"
+         "text": "Give AL with fatty food or milk, which improves absorption. If the patient vomits within 30 minutes, repeat the dose."
         },
         {
          "type": "p",
-         "text": "Counsel the patient to finish all the doses and to come back if danger signs appear.",
-         "ref": "Notes p.7"
+         "text": "Counsel the patient to finish all the doses and to come back if danger signs appear."
         },
         {
          "type": "key",
-         "text": "Falciparum: AL for 3 days + single-dose primaquine. Vivax: chloroquine + 14 days of primaquine.",
-         "ref": "Notes p.7"
+         "text": "Falciparum: AL for 3 days + single-dose primaquine. Vivax: chloroquine + 14 days of primaquine."
         }
        ]
       },
@@ -725,8 +644,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 5-year-old with falciparum malaria is now confused, has had two convulsions, and cannot drink. She has severe malaria and needs parenteral artesunate.",
-         "ref": "Notes p.7"
+         "text": "A 5-year-old with falciparum malaria is now confused, has had two convulsions, and cannot drink. She has severe malaria and needs parenteral artesunate."
         },
         {
          "type": "h",
@@ -734,8 +652,7 @@
         },
         {
          "type": "p",
-         "text": "Impaired consciousness, convulsions, prostration (cannot sit or stand), inability to drink, repeated vomiting, respiratory distress, severe anaemia, hypoglycaemia, jaundice, dark urine, bleeding and shock.",
-         "ref": "Notes p.7"
+         "text": "Impaired consciousness, convulsions, prostration (cannot sit or stand), inability to drink, repeated vomiting, respiratory distress, severe anaemia, hypoglycaemia, jaundice, dark urine, bleeding and shock."
         },
         {
          "type": "h",
@@ -746,18 +663,15 @@
          "items": [
           "Give IV or IM artesunate: 2.4 mg/kg at 0, 12 and 24 hours, then once daily until the patient can take oral drugs. Children under 20 kg get 3 mg/kg.",
           "Then complete a full 3-day course of AL."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "p",
-         "text": "At a health post or before referral, give rectal artesunate (young children) or IM artesunate, then refer urgently.",
-         "ref": "Notes p.7"
+         "text": "At a health post or before referral, give rectal artesunate (young children) or IM artesunate, then refer urgently."
         },
         {
          "type": "p",
-         "text": "Check for and treat hypoglycaemia, manage convulsions, lay an unconscious child on her side, and monitor fluids.",
-         "ref": "Notes p.7"
+         "text": "Check for and treat hypoglycaemia, manage convulsions, lay an unconscious child on her side, and monitor fluids."
         },
         {
          "type": "h",
@@ -769,18 +683,15 @@
           "LLINs: everyone sleeps under one every night, especially children under 5 and pregnant women.",
           "IRS: indoor residual spraying of house walls. Do not plaster or wash the walls after spraying.",
           "Environmental management: drain or fill stagnant water."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "p",
-         "text": "Anopheles mosquitoes bite mainly from dusk to dawn.",
-         "ref": "Notes p.8"
+         "text": "Anopheles mosquitoes bite mainly from dusk to dawn."
         },
         {
          "type": "key",
-         "text": "Severe malaria: IV or IM artesunate, then a full course of AL.",
-         "ref": "Notes p.7"
+         "text": "Severe malaria: IV or IM artesunate, then a full course of AL."
         }
        ]
       }
@@ -802,8 +713,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A seasonal farm worker returning from the Metema/Humera lowlands has had fever for 1 month, with weight loss and a large spleen. A long fever with a big spleen in a lowland migrant worker suggests kala-azar, not only malaria.",
-         "ref": "Notes p.8"
+         "text": "A seasonal farm worker returning from the Metema/Humera lowlands has had fever for 1 month, with weight loss and a large spleen. A long fever with a big spleen in a lowland migrant worker suggests kala-azar, not only malaria."
         },
         {
          "type": "h",
@@ -811,28 +721,23 @@
         },
         {
          "type": "p",
-         "text": "Leishmaniasis is spread by sandfly bites.",
-         "ref": "Notes p.8"
+         "text": "Leishmaniasis is spread by sandfly bites."
         },
         {
          "type": "p",
-         "text": "Visceral leishmaniasis occurs in the lowlands (north-west and south). It causes a long fever, a big spleen (and liver), weight loss, anaemia and low blood counts.",
-         "ref": "Notes p.8"
+         "text": "Visceral leishmaniasis occurs in the lowlands (north-west and south). It causes a long fever, a big spleen (and liver), weight loss, anaemia and low blood counts."
         },
         {
          "type": "p",
-         "text": "Diagnosis: the rK39 rapid test in a patient with matching signs, or a tissue aspirate (spleen or bone marrow).",
-         "ref": "Notes p.8"
+         "text": "Diagnosis: the rK39 rapid test in a patient with matching signs, or a tissue aspirate (spleen or bone marrow)."
         },
         {
          "type": "p",
-         "text": "Treatment of primary VL: sodium stibogluconate (SSG) plus paromomycin daily for 17 days. Liposomal amphotericin B (AmBisome) is used for HIV co-infection, pregnancy, severe illness or relapse.",
-         "ref": "Notes p.8"
+         "text": "Treatment of primary VL: sodium stibogluconate (SSG) plus paromomycin daily for 17 days. Liposomal amphotericin B (AmBisome) is used for HIV co-infection, pregnancy, severe illness or relapse."
         },
         {
          "type": "p",
-         "text": "SSG can affect the heart and pancreas, so monitor the patient. Screen all VL patients for HIV.",
-         "ref": "Notes p.8"
+         "text": "SSG can affect the heart and pancreas, so monitor the patient. Screen all VL patients for HIV."
         },
         {
          "type": "h",
@@ -840,8 +745,7 @@
         },
         {
          "type": "p",
-         "text": "Cutaneous leishmaniasis occurs in the highlands, where the rock hyrax is the reservoir. It causes painless nodules or ulcers on the face and limbs. Treatments include cryotherapy and SSG injected into the lesion.",
-         "ref": "Notes p.8"
+         "text": "Cutaneous leishmaniasis occurs in the highlands, where the rock hyrax is the reservoir. It causes painless nodules or ulcers on the face and limbs. Treatments include cryotherapy and SSG injected into the lesion."
         },
         {
          "type": "h",
@@ -849,13 +753,11 @@
         },
         {
          "type": "p",
-         "text": "LLINs (which also block sandflies), not sleeping outside near termite mounds and acacia trees, and insect repellent.",
-         "ref": "Notes p.8"
+         "text": "LLINs (which also block sandflies), not sleeping outside near termite mounds and acacia trees, and insect repellent."
         },
         {
          "type": "key",
-         "text": "Long fever + big spleen in a lowland worker: think kala-azar. Treat with SSG + paromomycin for 17 days.",
-         "ref": "Notes p.8"
+         "text": "Long fever + big spleen in a lowland worker: think kala-azar. Treat with SSG + paromomycin for 17 days."
         }
        ]
       },
@@ -870,13 +772,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Several prisoners in a crowded cell develop high fever and headache, and body lice are seen in their clothes. Both relapsing fever and typhus are spread by the body louse.",
-         "ref": "Notes p.8"
+         "text": "Several prisoners in a crowded cell develop high fever and headache, and body lice are seen in their clothes. Both relapsing fever and typhus are spread by the body louse."
         },
         {
          "type": "p",
-         "text": "These diseases are common with crowding, poor hygiene and the cold season, in prisons and camps, and among homeless people and migrant workers.",
-         "ref": "Notes p.9"
+         "text": "These diseases are common with crowding, poor hygiene and the cold season, in prisons and camps, and among homeless people and migrant workers."
         },
         {
          "type": "h",
@@ -884,13 +784,11 @@
         },
         {
          "type": "p",
-         "text": "Louse-borne relapsing fever (Borrelia recurrentis): sudden high fever, headache and body pain. The fever comes back after a few days without fever. Diagnosis: spirochaetes on a blood film taken during the fever. Treatment: tetracycline or doxycycline, or penicillin.",
-         "ref": "Notes p.9"
+         "text": "Louse-borne relapsing fever (Borrelia recurrentis): sudden high fever, headache and body pain. The fever comes back after a few days without fever. Diagnosis: spirochaetes on a blood film taken during the fever. Treatment: tetracycline or doxycycline, or penicillin."
         },
         {
          "type": "p",
-         "text": "Epidemic typhus (Rickettsia prowazekii): fever, severe headache, and a rash that starts on the trunk and spreads outwards, usually sparing the face, palms and soles. Treatment: doxycycline.",
-         "ref": "Notes p.9"
+         "text": "Epidemic typhus (Rickettsia prowazekii): fever, severe headache, and a rash that starts on the trunk and spreads outwards, usually sparing the face, palms and soles. Treatment: doxycycline."
         },
         {
          "type": "h",
@@ -898,23 +796,19 @@
         },
         {
          "type": "p",
-         "text": "After the first antibiotic dose for relapsing fever, watch closely for the Jarisch-Herxheimer reaction (rigors and high fever, then low blood pressure). Monitor vital signs and give fluids.",
-         "ref": "Notes p.9"
+         "text": "After the first antibiotic dose for relapsing fever, watch closely for the Jarisch-Herxheimer reaction (rigors and high fever, then low blood pressure). Monitor vital signs and give fluids."
         },
         {
          "type": "p",
-         "text": "Delouse: wash clothes and bedding in hot water, iron the seams, use insecticide powder, and bathe. Treating the patient without delousing contacts and clothes lets the outbreak continue.",
-         "ref": "Notes p.9"
+         "text": "Delouse: wash clothes and bedding in hot water, iron the seams, use insecticide powder, and bathe. Treating the patient without delousing contacts and clothes lets the outbreak continue."
         },
         {
          "type": "p",
-         "text": "Both are weekly reportable diseases.",
-         "ref": "Notes p.9"
+         "text": "Both are weekly reportable diseases."
         },
         {
          "type": "key",
-         "text": "Relapsing fever: watch for the Jarisch-Herxheimer reaction after the first dose. Always delouse.",
-         "ref": "Notes p.9"
+         "text": "Relapsing fever: watch for the Jarisch-Herxheimer reaction after the first dose. Always delouse."
         }
        ]
       },
@@ -929,8 +823,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "In South Omo, a man has fever, then jaundice, bleeding gums and black vomit. Fever, jaundice and bleeding in an outbreak area suggest yellow fever, not only hepatitis or malaria.",
-         "ref": "Notes p.9"
+         "text": "In South Omo, a man has fever, then jaundice, bleeding gums and black vomit. Fever, jaundice and bleeding in an outbreak area suggest yellow fever, not only hepatitis or malaria."
         },
         {
          "type": "h",
@@ -938,18 +831,15 @@
         },
         {
          "type": "p",
-         "text": "Yellow fever is a virus spread by Aedes mosquitoes, which bite during the day.",
-         "ref": "Notes p.9"
+         "text": "Yellow fever is a virus spread by Aedes mosquitoes, which bite during the day."
         },
         {
          "type": "p",
-         "text": "It starts with fever, headache and muscle pain. Some people go on to a toxic phase with jaundice, bleeding and kidney failure, and a high death rate.",
-         "ref": "Notes p.9"
+         "text": "It starts with fever, headache and muscle pain. Some people go on to a toxic phase with jaundice, bleeding and kidney failure, and a high death rate."
         },
         {
          "type": "p",
-         "text": "There is no specific antiviral, so treatment is supportive.",
-         "ref": "Notes p.9"
+         "text": "There is no specific antiviral, so treatment is supportive."
         },
         {
          "type": "h",
@@ -957,18 +847,15 @@
         },
         {
          "type": "p",
-         "text": "A single dose of yellow fever vaccine gives lifelong protection. It is a live vaccine, so it is not given to infants under 6 months or to severely immunosuppressed people. Mosquito control and avoiding bites also prevent it.",
-         "ref": "Notes p.9"
+         "text": "A single dose of yellow fever vaccine gives lifelong protection. It is a live vaccine, so it is not given to infants under 6 months or to severely immunosuppressed people. Mosquito control and avoiding bites also prevent it."
         },
         {
          "type": "p",
-         "text": "Yellow fever is immediately reportable: report a single suspected case at once and collect a blood sample. One confirmed case is an outbreak, and leads to a mass vaccination campaign in the area.",
-         "ref": "Notes p.9"
+         "text": "Yellow fever is immediately reportable: report a single suspected case at once and collect a blood sample. One confirmed case is an outbreak, and leads to a mass vaccination campaign in the area."
         },
         {
          "type": "key",
-         "text": "One confirmed yellow fever case = an outbreak. One vaccine dose protects for life.",
-         "ref": "Notes p.9"
+         "text": "One confirmed yellow fever case = an outbreak. One vaccine dose protects for life."
         }
        ]
       }
@@ -996,8 +883,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A school child who walks barefoot is pale and tired. The stool examination shows hookworm eggs, and the haemoglobin is low. The hookworm larvae entered through his bare feet and now cause blood loss.",
-         "ref": "Notes p.10"
+         "text": "A school child who walks barefoot is pale and tired. The stool examination shows hookworm eggs, and the haemoglobin is low. The hookworm larvae entered through his bare feet and now cause blood loss."
         },
         {
          "type": "h",
@@ -1013,13 +899,11 @@
           "Enterobius (pinworm): anal itching at night. Diagnose with the tape test, and treat the whole family.",
           "Taenia saginata: from raw beef (kurt, kitfo); segments appear in the stool.",
           "Taenia solium: from raw pork. Its eggs cause cysticercosis (cysts in the brain, causing seizures)."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Tapeworms are treated with praziquantel (or niclosamide).",
-         "ref": "Notes p.10"
+         "text": "Tapeworms are treated with praziquantel (or niclosamide)."
         },
         {
          "type": "h",
@@ -1031,18 +915,15 @@
           "Ascaris, hookworm, whipworm and pinworm: albendazole as a single dose (400 mg; 200 mg for children aged 12–23 months), or mebendazole.",
           "Hookworm anaemia: deworm and give iron.",
           "Avoid albendazole and mebendazole in the first trimester."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Prevention: latrines, wearing shoes, washing hands, washing vegetables, and cooking meat well.",
-         "ref": "Notes p.10"
+         "text": "Prevention: latrines, wearing shoes, washing hands, washing vegetables, and cooking meat well."
         },
         {
          "type": "key",
-         "text": "Hookworm enters through bare feet and causes anaemia: deworm and give iron.",
-         "ref": "Notes p.10"
+         "text": "Hookworm enters through bare feet and causes anaemia: deworm and give iron."
         }
        ]
       },
@@ -1059,13 +940,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A child who ate uncooked vegetables has bulky, foul, greasy stools, flatulence and abdominal cramps, with parasites in the stool. Fatty, foul stools without blood point to Giardia.",
-         "ref": "Notes p.10"
+         "text": "A child who ate uncooked vegetables has bulky, foul, greasy stools, flatulence and abdominal cramps, with parasites in the stool. Fatty, foul stools without blood point to Giardia."
         },
         {
          "type": "p",
-         "text": "Both Giardia and amoeba spread by the faecal-oral route, through water and food contaminated with cysts. Both are diagnosed by stool microscopy (cysts or trophozoites), and both are treated with metronidazole (or tinidazole).",
-         "ref": "Notes p.10"
+         "text": "Both Giardia and amoeba spread by the faecal-oral route, through water and food contaminated with cysts. Both are diagnosed by stool microscopy (cysts or trophozoites), and both are treated with metronidazole (or tinidazole)."
         },
         {
          "type": "h",
@@ -1073,13 +952,11 @@
         },
         {
          "type": "p",
-         "text": "Giardia lamblia: bulky, pale, foul-smelling fatty stools, flatulence and bloating, with no blood. It causes malabsorption and weight loss.",
-         "ref": "Notes p.10"
+         "text": "Giardia lamblia: bulky, pale, foul-smelling fatty stools, flatulence and bloating, with no blood. It causes malabsorption and weight loss."
         },
         {
          "type": "p",
-         "text": "Entamoeba histolytica: bloody mucoid stools (amoebic dysentery) and abdominal pain. It can spread to the liver and cause a liver abscess (fever, a painful enlarged liver, right upper quadrant pain).",
-         "ref": "Notes p.10"
+         "text": "Entamoeba histolytica: bloody mucoid stools (amoebic dysentery) and abdominal pain. It can spread to the liver and cause a liver abscess (fever, a painful enlarged liver, right upper quadrant pain)."
         },
         {
          "type": "list",
@@ -1087,8 +964,7 @@
           "Fatty, foul, bulky, no blood: Giardia.",
           "Blood and mucus: amoeba or Shigella.",
           "Right upper quadrant pain + fever + a history of dysentery: amoebic liver abscess."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "h",
@@ -1096,18 +972,15 @@
         },
         {
          "type": "p",
-         "text": "Boil or treat water, wash hands after the toilet and before food, and wash or cook vegetables.",
-         "ref": "Notes p.11"
+         "text": "Boil or treat water, wash hands after the toilet and before food, and wash or cook vegetables."
         },
         {
          "type": "p",
-         "text": "Avoid alcohol while taking metronidazole, because it causes severe vomiting.",
-         "ref": "Notes p.11"
+         "text": "Avoid alcohol while taking metronidazole, because it causes severe vomiting."
         },
         {
          "type": "key",
-         "text": "Giardia: fatty stools without blood. Amoeba: bloody mucoid stools and liver abscess. Both: metronidazole.",
-         "ref": "Notes p.10"
+         "text": "Giardia: fatty stools without blood. Amoeba: bloody mucoid stools and liver abscess. Both: metronidazole."
         }
        ]
       },
@@ -1124,8 +997,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A boy who often swims in a river has blood at the end of urination. He has urinary schistosomiasis.",
-         "ref": "Notes p.11"
+         "text": "A boy who often swims in a river has blood at the end of urination. He has urinary schistosomiasis."
         },
         {
          "type": "h",
@@ -1133,8 +1005,7 @@
         },
         {
          "type": "p",
-         "text": "Cercariae released from freshwater snails go through the skin during swimming, bathing, washing or irrigation work.",
-         "ref": "Notes p.11"
+         "text": "Cercariae released from freshwater snails go through the skin during swimming, bathing, washing or irrigation work."
         },
         {
          "type": "h",
@@ -1142,13 +1013,11 @@
         },
         {
          "type": "p",
-         "text": "S. haematobium (urinary): blood at the end of urination (terminal haematuria), with long-term bladder damage and bladder cancer. Eggs are found in the urine.",
-         "ref": "Notes p.11"
+         "text": "S. haematobium (urinary): blood at the end of urination (terminal haematuria), with long-term bladder damage and bladder cancer. Eggs are found in the urine."
         },
         {
          "type": "p",
-         "text": "S. mansoni (intestinal, the most common in Ethiopia): abdominal pain, bloody diarrhoea, liver fibrosis, a big spleen, portal hypertension and vomiting of blood. Eggs are found in the stool.",
-         "ref": "Notes p.11"
+         "text": "S. mansoni (intestinal, the most common in Ethiopia): abdominal pain, bloody diarrhoea, liver fibrosis, a big spleen, portal hypertension and vomiting of blood. Eggs are found in the stool."
         },
         {
          "type": "h",
@@ -1156,23 +1025,19 @@
         },
         {
          "type": "p",
-         "text": "Treatment is praziquantel 40 mg/kg as a single dose. In endemic areas, school children receive mass drug administration with praziquantel.",
-         "ref": "Notes p.11"
+         "text": "Treatment is praziquantel 40 mg/kg as a single dose. In endemic areas, school children receive mass drug administration with praziquantel."
         },
         {
          "type": "p",
-         "text": "Albendazole does not treat schistosomes.",
-         "ref": "Notes p.11"
+         "text": "Albendazole does not treat schistosomes."
         },
         {
          "type": "p",
-         "text": "Prevention: avoid contact with infected fresh water, use latrines (no urinating or defecating in water), provide safe water, and control snails.",
-         "ref": "Notes p.11"
+         "text": "Prevention: avoid contact with infected fresh water, use latrines (no urinating or defecating in water), provide safe water, and control snails."
         },
         {
          "type": "key",
-         "text": "River swimming + blood in urine = S. haematobium: praziquantel, not albendazole.",
-         "ref": "Notes p.11"
+         "text": "River swimming + blood in urine = S. haematobium: praziquantel, not albendazole."
         }
        ]
       }
@@ -1194,8 +1059,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "In the rainy season, an adult has sudden, profuse, painless watery stools like rice water, with vomiting, sunken eyes and a weak pulse. This is cholera, and fluid is what saves his life.",
-         "ref": "Notes p.11"
+         "text": "In the rainy season, an adult has sudden, profuse, painless watery stools like rice water, with vomiting, sunken eyes and a weak pulse. This is cholera, and fluid is what saves his life."
         },
         {
          "type": "h",
@@ -1203,18 +1067,15 @@
         },
         {
          "type": "p",
-         "text": "Cholera is caused by Vibrio cholerae and spreads through contaminated water and food.",
-         "ref": "Notes p.11"
+         "text": "Cholera is caused by Vibrio cholerae and spreads through contaminated water and food."
         },
         {
          "type": "p",
-         "text": "It causes profuse, painless, watery \"rice-water\" stools, vomiting, and rapid severe dehydration and shock, usually without fever.",
-         "ref": "Notes p.11"
+         "text": "It causes profuse, painless, watery \"rice-water\" stools, vomiting, and rapid severe dehydration and shock, usually without fever."
         },
         {
          "type": "p",
-         "text": "Cholera is immediately reportable. It is confirmed by stool culture (an RDT can be used for screening), and patients are treated in a Cholera Treatment Centre (CTC) or Unit (CTU).",
-         "ref": "Notes p.11"
+         "text": "Cholera is immediately reportable. It is confirmed by stool culture (an RDT can be used for screening), and patients are treated in a Cholera Treatment Centre (CTC) or Unit (CTU)."
         },
         {
          "type": "h",
@@ -1222,36 +1083,30 @@
         },
         {
          "type": "p",
-         "text": "Rehydration is the main treatment:",
-         "ref": "Notes p.12"
+         "text": "Rehydration is the main treatment:"
         },
         {
          "type": "list",
          "items": [
           "No or some dehydration: ORS.",
           "Severe dehydration: IV Ringer's lactate 100 ml/kg. For adults and children aged 1 year and over: 30 ml/kg in 30 minutes, then 70 ml/kg in 2½ hours. For infants: 30 ml/kg in 1 hour, then 70 ml/kg in 5 hours."
-         ],
-         "ref": "Notes p.12"
+         ]
         },
         {
          "type": "p",
-         "text": "Normal saline is acceptable if Ringer's lactate is not available, but Ringer's lactate is preferred.",
-         "ref": "Notes p.12"
+         "text": "Normal saline is acceptable if Ringer's lactate is not available, but Ringer's lactate is preferred."
         },
         {
          "type": "p",
-         "text": "Antibiotics are secondary. For severe dehydration, give doxycycline as a single dose to adults, and azithromycin to children and pregnant women. Give zinc to children under 5.",
-         "ref": "Notes p.12"
+         "text": "Antibiotics are secondary. For severe dehydration, give doxycycline as a single dose to adults, and azithromycin to children and pregnant women. Give zinc to children under 5."
         },
         {
          "type": "p",
-         "text": "Use chlorine at 0.05% for hand washing, and 0.5% for floors, excreta, beds and dead bodies.",
-         "ref": "Notes p.12"
+         "text": "Use chlorine at 0.05% for hand washing, and 0.5% for floors, excreta, beds and dead bodies."
         },
         {
          "type": "key",
-         "text": "Cholera: fluids save life. Ringer's lactate 100 ml/kg for severe dehydration.",
-         "ref": "Notes p.12"
+         "text": "Cholera: fluids save life. Ringer's lactate 100 ml/kg for severe dehydration."
         }
        ]
       },
@@ -1269,8 +1124,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A student has had a fever that rises day by day for a week, with headache, abdominal pain, and a pulse that is slow for the height of his fever. This pattern suggests typhoid.",
-         "ref": "Notes p.12"
+         "text": "A student has had a fever that rises day by day for a week, with headache, abdominal pain, and a pulse that is slow for the height of his fever. This pattern suggests typhoid."
         },
         {
          "type": "h",
@@ -1278,28 +1132,23 @@
         },
         {
          "type": "p",
-         "text": "Typhoid (Salmonella Typhi) spreads by the faecal-oral route, through food and water. It causes a fever that rises step by step, headache, abdominal pain, constipation or diarrhoea, relative bradycardia, and rose spots.",
-         "ref": "Notes p.12"
+         "text": "Typhoid (Salmonella Typhi) spreads by the faecal-oral route, through food and water. It causes a fever that rises step by step, headache, abdominal pain, constipation or diarrhoea, relative bradycardia, and rose spots."
         },
         {
          "type": "p",
-         "text": "In week 3, complications can occur: intestinal bleeding and perforation (sudden severe abdominal pain and a rigid abdomen), which needs surgery.",
-         "ref": "Notes p.12"
+         "text": "In week 3, complications can occur: intestinal bleeding and perforation (sudden severe abdominal pain and a rigid abdomen), which needs surgery."
         },
         {
          "type": "p",
-         "text": "Diagnosis: blood culture (best in week 1). The Widal test is unreliable.",
-         "ref": "Notes p.12"
+         "text": "Diagnosis: blood culture (best in week 1). The Widal test is unreliable."
         },
         {
          "type": "p",
-         "text": "Treatment: ciprofloxacin or azithromycin, and ceftriaxone for severe cases.",
-         "ref": "Notes p.12"
+         "text": "Treatment: ciprofloxacin or azithromycin, and ceftriaxone for severe cases."
         },
         {
          "type": "p",
-         "text": "Carriers (with bacteria in the gallbladder) must not work as food handlers until they are cleared.",
-         "ref": "Notes p.12"
+         "text": "Carriers (with bacteria in the gallbladder) must not work as food handlers until they are cleared."
         },
         {
          "type": "h",
@@ -1307,13 +1156,11 @@
         },
         {
          "type": "p",
-         "text": "Shigellosis (bacillary dysentery) causes bloody mucoid diarrhoea, fever, cramps and tenesmus. A very small dose infects, so it spreads from person to person in crowded places.",
-         "ref": "Notes p.12"
+         "text": "Shigellosis (bacillary dysentery) causes bloody mucoid diarrhoea, fever, cramps and tenesmus. A very small dose infects, so it spreads from person to person in crowded places."
         },
         {
          "type": "p",
-         "text": "Treatment: ORS, an antibiotic (ciprofloxacin first line), and zinc for children.",
-         "ref": "Notes p.12"
+         "text": "Treatment: ORS, an antibiotic (ciprofloxacin first line), and zinc for children."
         },
         {
          "type": "h",
@@ -1321,13 +1168,11 @@
         },
         {
          "type": "p",
-         "text": "Hand washing, safe water, food hygiene and latrines. Dysentery and typhoid are weekly reportable diseases.",
-         "ref": "Notes p.12"
+         "text": "Hand washing, safe water, food hygiene and latrines. Dysentery and typhoid are weekly reportable diseases."
         },
         {
          "type": "key",
-         "text": "Typhoid: blood culture in week 1; the Widal test is unreliable. Watch for perforation in week 3.",
-         "ref": "Notes p.12"
+         "text": "Typhoid: blood culture in week 1; the Widal test is unreliable. Watch for perforation in week 3."
         }
        ]
       }
@@ -1355,8 +1200,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An unvaccinated 2-year-old has fever, red eyes, a runny nose and a cough, then a red rash that starts behind the ears and on the face. This is measles.",
-         "ref": "Notes p.13"
+         "text": "An unvaccinated 2-year-old has fever, red eyes, a runny nose and a cough, then a red rash that starts behind the ears and on the face. This is measles."
         },
         {
          "type": "h",
@@ -1364,23 +1208,19 @@
         },
         {
          "type": "p",
-         "text": "Case definition: fever with a generalised maculopapular rash, plus a cough, a runny nose or red eyes.",
-         "ref": "Notes p.13"
+         "text": "Case definition: fever with a generalised maculopapular rash, plus a cough, a runny nose or red eyes."
         },
         {
          "type": "p",
-         "text": "Koplik spots (white spots inside the cheeks) appear before the rash.",
-         "ref": "Notes p.13"
+         "text": "Koplik spots (white spots inside the cheeks) appear before the rash."
         },
         {
          "type": "p",
-         "text": "Measles spreads through the air and is highly contagious.",
-         "ref": "Notes p.13"
+         "text": "Measles spreads through the air and is highly contagious."
         },
         {
          "type": "p",
-         "text": "Complications: pneumonia (the main cause of death), diarrhoea, malnutrition, eye damage and blindness, ear infection and encephalitis. Measles in a malnourished child carries a high risk of death and blindness.",
-         "ref": "Notes p.13"
+         "text": "Complications: pneumonia (the main cause of death), diarrhoea, malnutrition, eye damage and blindness, ear infection and encephalitis. Measles in a malnourished child carries a high risk of death and blindness."
         },
         {
          "type": "h",
@@ -1392,18 +1232,15 @@
           "Give vitamin A on day 1 and day 2, and a third dose 2–4 weeks later if there are eye signs. The dose is 50,000 IU under 6 months, 100,000 IU at 6–11 months, and 200,000 IU from 12 months.",
           "Isolate the child until 4 days after the rash starts. Keep the child fed and treat complications.",
           "Measles is immediately reportable: report it, collect blood for measles IgM, and vaccinate contacts."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "p",
-         "text": "Measles vaccine is given at 9 months and 15 months.",
-         "ref": "Notes p.13"
+         "text": "Measles vaccine is given at 9 months and 15 months."
         },
         {
          "type": "key",
-         "text": "Measles: always give vitamin A. Report immediately.",
-         "ref": "Notes p.13"
+         "text": "Measles: always give vitamin A. Report immediately."
         }
        ]
       },
@@ -1420,8 +1257,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 4-year-old suddenly cannot walk: his right leg is floppy and weak after a short fever. This is acute flaccid paralysis (AFP), and it must be reported immediately.",
-         "ref": "Notes p.13"
+         "text": "A 4-year-old suddenly cannot walk: his right leg is floppy and weak after a short fever. This is acute flaccid paralysis (AFP), and it must be reported immediately."
         },
         {
          "type": "h",
@@ -1429,23 +1265,19 @@
         },
         {
          "type": "p",
-         "text": "An AFP case is any child under 15 years with sudden floppy (flaccid) paralysis, or a person of any age in whom a clinician suspects polio.",
-         "ref": "Notes p.13"
+         "text": "An AFP case is any child under 15 years with sudden floppy (flaccid) paralysis, or a person of any age in whom a clinician suspects polio."
         },
         {
          "type": "p",
-         "text": "Every AFP case is immediately reportable, whatever the suspected cause (for example Guillain-Barré syndrome). Do not wait to confirm polio before reporting.",
-         "ref": "Notes p.13"
+         "text": "Every AFP case is immediately reportable, whatever the suspected cause (for example Guillain-Barré syndrome). Do not wait to confirm polio before reporting."
         },
         {
          "type": "p",
-         "text": "Spastic (stiff) paralysis is not AFP. Flaccid means floppy and weak, with reduced tone.",
-         "ref": "Notes p.13"
+         "text": "Spastic (stiff) paralysis is not AFP. Flaccid means floppy and weak, with reduced tone."
         },
         {
          "type": "p",
-         "text": "Polio spreads by the faecal-oral route, and most infections cause no symptoms. It is prevented by OPV (at birth, 6, 10 and 14 weeks), IPV (at 14 weeks) and campaigns.",
-         "ref": "Notes p.13"
+         "text": "Polio spreads by the faecal-oral route, and most infections cause no symptoms. It is prevented by OPV (at birth, 6, 10 and 14 weeks), IPV (at 14 weeks) and campaigns."
         },
         {
          "type": "h",
@@ -1458,13 +1290,11 @@
           "Collect 2 stool samples, at least 24 hours apart, within 14 days of the start of paralysis.",
           "Keep the stool in a reverse cold chain (+2 to +8 °C) and send it to the laboratory.",
           "Follow up at 60 days for residual paralysis."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "key",
-         "text": "AFP: report at once, 2 stool samples 24 hours apart within 14 days.",
-         "ref": "Notes p.13"
+         "text": "AFP: report at once, 2 stool samples 24 hours apart within 14 days."
         }
        ]
       },
@@ -1481,8 +1311,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 7-day-old baby born at home sucked well for 2 days, but now cannot suck, has a stiff body and spasms. His cord was cut with an unclean blade. He has neonatal tetanus.",
-         "ref": "Notes p.14"
+         "text": "A 7-day-old baby born at home sucked well for 2 days, but now cannot suck, has a stiff body and spasms. His cord was cut with an unclean blade. He has neonatal tetanus."
         },
         {
          "type": "h",
@@ -1490,23 +1319,19 @@
         },
         {
          "type": "p",
-         "text": "The baby sucks and cries normally for the first 2 days. Between day 3 and day 28 he becomes unable to suck, with stiffness and spasms. A baby who never sucked from birth does not have typical neonatal tetanus.",
-         "ref": "Notes p.14"
+         "text": "The baby sucks and cries normally for the first 2 days. Between day 3 and day 28 he becomes unable to suck, with stiffness and spasms. A baby who never sucked from birth does not have typical neonatal tetanus."
         },
         {
          "type": "p",
-         "text": "The cause is Clostridium tetani spores in an unclean cord or wound. Neonatal tetanus is immediately reportable.",
-         "ref": "Notes p.14"
+         "text": "The cause is Clostridium tetani spores in an unclean cord or wound. Neonatal tetanus is immediately reportable."
         },
         {
          "type": "p",
-         "text": "Care: a quiet, dark room with minimal handling (noise and light trigger spasms), tetanus immunoglobulin, an antibiotic, diazepam for spasms, feeding by NG tube, and cleaning the cord.",
-         "ref": "Notes p.14"
+         "text": "Care: a quiet, dark room with minimal handling (noise and light trigger spasms), tetanus immunoglobulin, an antibiotic, diazepam for spasms, feeding by NG tube, and cleaning the cord."
         },
         {
          "type": "p",
-         "text": "Prevention: Td vaccine for women (5 doses), clean delivery and clean cord care.",
-         "ref": "Notes p.14"
+         "text": "Prevention: Td vaccine for women (5 doses), clean delivery and clean cord care."
         },
         {
          "type": "h",
@@ -1514,8 +1339,7 @@
         },
         {
          "type": "p",
-         "text": "Sore throat, a grey membrane stuck to the tonsils and throat, a swollen \"bull neck\", airway obstruction, and heart damage (myocarditis). Treat with diphtheria antitoxin plus penicillin or erythromycin, with droplet isolation.",
-         "ref": "Notes p.14"
+         "text": "Sore throat, a grey membrane stuck to the tonsils and throat, a swollen \"bull neck\", airway obstruction, and heart damage (myocarditis). Treat with diphtheria antitoxin plus penicillin or erythromycin, with droplet isolation."
         },
         {
          "type": "h",
@@ -1523,18 +1347,15 @@
         },
         {
          "type": "p",
-         "text": "Weeks of bursts of coughing, a whoop, and vomiting after coughing, with apnoea in young infants. It is most contagious in the early (catarrhal) stage. Treat with azithromycin or erythromycin.",
-         "ref": "Notes p.14"
+         "text": "Weeks of bursts of coughing, a whoop, and vomiting after coughing, with apnoea in young infants. It is most contagious in the early (catarrhal) stage. Treat with azithromycin or erythromycin."
         },
         {
          "type": "p",
-         "text": "All three diseases are prevented by the Penta (DTP-containing) vaccine at 6, 10 and 14 weeks.",
-         "ref": "Notes p.14"
+         "text": "All three diseases are prevented by the Penta (DTP-containing) vaccine at 6, 10 and 14 weeks."
         },
         {
          "type": "key",
-         "text": "Neonatal tetanus: normal sucking for 2 days, then unable to suck with spasms. Keep the room quiet and dark.",
-         "ref": "Notes p.14"
+         "text": "Neonatal tetanus: normal sucking for 2 days, then unable to suck with spasms. Keep the room quiet and dark."
         }
        ]
       }
@@ -1556,8 +1377,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "In the dry season, a woreda in the meningitis belt reports many young people with sudden fever, headache, a stiff neck and a purple rash. This is an outbreak of meningococcal meningitis.",
-         "ref": "Notes p.14"
+         "text": "In the dry season, a woreda in the meningitis belt reports many young people with sudden fever, headache, a stiff neck and a purple rash. This is an outbreak of meningococcal meningitis."
         },
         {
          "type": "h",
@@ -1565,28 +1385,23 @@
         },
         {
          "type": "p",
-         "text": "Neisseria meningitidis spreads by droplets. Epidemics happen in the dry season in the African meningitis belt, which includes much of Ethiopia.",
-         "ref": "Notes p.14"
+         "text": "Neisseria meningitidis spreads by droplets. Epidemics happen in the dry season in the African meningitis belt, which includes much of Ethiopia."
         },
         {
          "type": "p",
-         "text": "Signs: sudden fever, severe headache, a stiff neck, vomiting, confusion and a petechial or purpuric rash. Infants have a bulging fontanelle, poor feeding and convulsions.",
-         "ref": "Notes p.14"
+         "text": "Signs: sudden fever, severe headache, a stiff neck, vomiting, confusion and a petechial or purpuric rash. Infants have a bulging fontanelle, poor feeding and convulsions."
         },
         {
          "type": "p",
-         "text": "It is confirmed by lumbar puncture: the CSF is cloudy.",
-         "ref": "Notes p.14"
+         "text": "It is confirmed by lumbar puncture: the CSF is cloudy."
         },
         {
          "type": "p",
-         "text": "Treatment: ceftriaxone IV or IM (in epidemics, as the national epidemic protocol says).",
-         "ref": "Notes p.14"
+         "text": "Treatment: ceftriaxone IV or IM (in epidemics, as the national epidemic protocol says)."
         },
         {
          "type": "p",
-         "text": "Prevention: meningococcal conjugate vaccine (MenAfriVac, now multivalent) and reactive vaccination campaigns.",
-         "ref": "Notes p.15"
+         "text": "Prevention: meningococcal conjugate vaccine (MenAfriVac, now multivalent) and reactive vaccination campaigns."
         },
         {
          "type": "h",
@@ -1597,8 +1412,7 @@
          "items": [
           "Population over 30,000: alert threshold 3 cases per 100,000 per week; epidemic threshold 10 cases per 100,000 per week.",
           "Population under 30,000: alert threshold 2 cases in one week; epidemic threshold 5 cases in one week, or a doubling over 3 weeks."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "h",
@@ -1606,18 +1420,15 @@
         },
         {
          "type": "p",
-         "text": "Report weekly. When the alert threshold is reached, strengthen surveillance and prepare. At the epidemic threshold, start mass vaccination and treat cases.",
-         "ref": "Notes p.15"
+         "text": "Report weekly. When the alert threshold is reached, strengthen surveillance and prepare. At the epidemic threshold, start mass vaccination and treat cases."
         },
         {
          "type": "p",
-         "text": "Use droplet precautions; close contacts may need chemoprophylaxis.",
-         "ref": "Notes p.15"
+         "text": "Use droplet precautions; close contacts may need chemoprophylaxis."
         },
         {
          "type": "key",
-         "text": "Large population: alert at 3, epidemic at 10 cases per 100,000 per week.",
-         "ref": "Notes p.15"
+         "text": "Large population: alert at 3, epidemic at 10 cases per 100,000 per week."
         }
        ]
       },
@@ -1634,8 +1445,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A health worker's household contact tests positive for COVID-19. The health worker has no symptoms. He is exposed but well, so he is placed in quarantine, not isolation.",
-         "ref": "Notes p.15"
+         "text": "A health worker's household contact tests positive for COVID-19. The health worker has no symptoms. He is exposed but well, so he is placed in quarantine, not isolation."
         },
         {
          "type": "h",
@@ -1643,18 +1453,15 @@
         },
         {
          "type": "p",
-         "text": "COVID-19 spreads through respiratory droplets and aerosols, especially indoors, and through contaminated hands.",
-         "ref": "Notes p.15"
+         "text": "COVID-19 spreads through respiratory droplets and aerosols, especially indoors, and through contaminated hands."
         },
         {
          "type": "p",
-         "text": "Symptoms: fever, cough, sore throat, loss of smell or taste, and fatigue. Severe disease brings shortness of breath, low oxygen (SpO2 below 90%) and confusion.",
-         "ref": "Notes p.15"
+         "text": "Symptoms: fever, cough, sore throat, loss of smell or taste, and fatigue. Severe disease brings shortness of breath, low oxygen (SpO2 below 90%) and confusion."
         },
         {
          "type": "p",
-         "text": "People at high risk: older people, and those with diabetes, hypertension, heart or lung disease, or immunosuppression.",
-         "ref": "Notes p.15"
+         "text": "People at high risk: older people, and those with diabetes, hypertension, heart or lung disease, or immunosuppression."
         },
         {
          "type": "h",
@@ -1662,8 +1469,7 @@
         },
         {
          "type": "p",
-         "text": "Influenza causes sudden fever, muscle pain and cough. It is prevented by an annual vaccine, and high-risk patients get an antiviral (oseltamivir).",
-         "ref": "Notes p.15"
+         "text": "Influenza causes sudden fever, muscle pain and cough. It is prevented by an annual vaccine, and high-risk patients get an antiviral (oseltamivir)."
         },
         {
          "type": "h",
@@ -1674,8 +1480,7 @@
          "items": [
           "Isolation separates a sick or confirmed person.",
           "Quarantine restricts the movement of a well person who was exposed, to watch for illness."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "h",
@@ -1683,23 +1488,19 @@
         },
         {
          "type": "p",
-         "text": "Vaccination, masks, hand hygiene, ventilation, distance and cough etiquette.",
-         "ref": "Notes p.15"
+         "text": "Vaccination, masks, hand hygiene, ventilation, distance and cough etiquette."
         },
         {
          "type": "p",
-         "text": "Health workers caring for patients wear proper PPE, with an N95 respirator for aerosol-generating procedures.",
-         "ref": "Notes p.15"
+         "text": "Health workers caring for patients wear proper PPE, with an N95 respirator for aerosol-generating procedures."
         },
         {
          "type": "p",
-         "text": "Severe cases need oxygen, the prone position if indicated, and referral.",
-         "ref": "Notes p.15"
+         "text": "Severe cases need oxygen, the prone position if indicated, and referral."
         },
         {
          "type": "key",
-         "text": "Exposed but well = quarantine. Sick or confirmed = isolation.",
-         "ref": "Notes p.15"
+         "text": "Exposed but well = quarantine. Sick or confirmed = isolation."
         }
        ]
       }
@@ -1727,13 +1528,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A child is bitten on the leg by a stray dog, and the bite broke the skin and bled. This is a category III exposure, which needs wound care, vaccine and rabies immunoglobulin.",
-         "ref": "Notes p.16"
+         "text": "A child is bitten on the leg by a stray dog, and the bite broke the skin and bled. This is a category III exposure, which needs wound care, vaccine and rabies immunoglobulin."
         },
         {
          "type": "p",
-         "text": "Once symptoms start (fear of water, agitation), rabies is almost always fatal, so prevention is everything.",
-         "ref": "Notes p.16"
+         "text": "Once symptoms start (fear of water, agitation), rabies is almost always fatal, so prevention is everything."
         },
         {
          "type": "h",
@@ -1745,8 +1544,7 @@
           "Category I: touching or feeding an animal, or licks on intact skin. No PEP; wash the skin.",
           "Category II: nibbling of uncovered skin, or minor scratches or abrasions without bleeding. Wound care and vaccine immediately.",
           "Category III: bites or scratches that break the skin, licks on broken skin, saliva on mucous membranes, or any bat exposure. Wound care, vaccine and rabies immunoglobulin (RIG)."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "h",
@@ -1761,18 +1559,15 @@
           "For category III, infiltrate RIG into and around the wound.",
           "Give tetanus prophylaxis, and antibiotics if needed.",
           "Observe the dog for 10 days if possible, and report."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "p",
-         "text": "Never wait for the dog to show signs before starting PEP.",
-         "ref": "Notes p.16"
+         "text": "Never wait for the dog to show signs before starting PEP."
         },
         {
          "type": "key",
-         "text": "Bite that bleeds = category III: wash 15 minutes, vaccine + RIG. Never wait for the dog to get sick.",
-         "ref": "Notes p.16"
+         "text": "Bite that bleeds = category III: wash 15 minutes, vaccine + RIG. Never wait for the dog to get sick."
         }
        ]
       },
@@ -1789,8 +1584,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Several people who skinned and ate a cow that died suddenly develop painless black sores with swelling on their arms. They have cutaneous anthrax.",
-         "ref": "Notes p.16"
+         "text": "Several people who skinned and ate a cow that died suddenly develop painless black sores with swelling on their arms. They have cutaneous anthrax."
         },
         {
          "type": "h",
@@ -1798,8 +1592,7 @@
         },
         {
          "type": "p",
-         "text": "Anthrax is caused by Bacillus anthracis, whose spores survive in soil for years. It is a disease of cattle, sheep and goats.",
-         "ref": "Notes p.16"
+         "text": "Anthrax is caused by Bacillus anthracis, whose spores survive in soil for years. It is a disease of cattle, sheep and goats."
         },
         {
          "type": "list",
@@ -1807,18 +1600,15 @@
           "Cutaneous (the most common): a painless sore with a black centre (eschar) and swelling, from handling infected animals, hides or meat.",
           "Gastrointestinal: from eating meat of animals that died of anthrax. It causes abdominal pain, vomiting and bloody diarrhoea.",
           "Inhalation: the most deadly form."
-         ],
-         "ref": "Notes p.16"
+         ]
         },
         {
          "type": "p",
-         "text": "The anthrax sore is painless. Painful, pus-filled sores suggest an ordinary bacterial infection.",
-         "ref": "Notes p.17"
+         "text": "The anthrax sore is painless. Painful, pus-filled sores suggest an ordinary bacterial infection."
         },
         {
          "type": "p",
-         "text": "Treatment: ciprofloxacin or doxycycline (penicillin is also used). Anthrax is immediately reportable.",
-         "ref": "Notes p.16"
+         "text": "Treatment: ciprofloxacin or doxycycline (penicillin is also used). Anthrax is immediately reportable."
         },
         {
          "type": "h",
@@ -1830,13 +1620,11 @@
           "Never open, skin or eat animals that died suddenly. Burn the carcass, or bury it deeply with lime.",
           "Vaccinate livestock, and work with the veterinary office (One Health).",
           "Do not squeeze or cut the eschar."
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "key",
-         "text": "Never skin or eat an animal that died suddenly. Anthrax sore = painless black eschar.",
-         "ref": "Notes p.17"
+         "text": "Never skin or eat an animal that died suddenly. Anthrax sore = painless black eschar."
         }
        ]
       }
@@ -1856,8 +1644,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A farmer has 3 pale skin patches on his arm that cannot feel the touch of a cotton wisp, and a thickened nerve at his elbow. He has leprosy.",
-         "ref": "Notes p.17"
+         "text": "A farmer has 3 pale skin patches on his arm that cannot feel the touch of a cotton wisp, and a thickened nerve at his elbow. He has leprosy."
         },
         {
          "type": "h",
@@ -1865,13 +1652,11 @@
         },
         {
          "type": "p",
-         "text": "Leprosy is caused by Mycobacterium leprae. It spreads by droplets from untreated patients after long, close contact, and has a long incubation period.",
-         "ref": "Notes p.17"
+         "text": "Leprosy is caused by Mycobacterium leprae. It spreads by droplets from untreated patients after long, close contact, and has a long incubation period."
         },
         {
          "type": "p",
-         "text": "The cardinal signs (one is enough for the diagnosis):",
-         "ref": "Notes p.17"
+         "text": "The cardinal signs (one is enough for the diagnosis):"
         },
         {
          "type": "list",
@@ -1879,13 +1664,11 @@
           "a pale or reddish skin patch with definite loss of sensation",
           "a thickened peripheral nerve with loss of sensation or weakness",
           "a positive slit-skin smear"
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "p",
-         "text": "A skin patch without loss of sensation is not a cardinal sign by itself.",
-         "ref": "Notes p.17"
+         "text": "A skin patch without loss of sensation is not a cardinal sign by itself."
         },
         {
          "type": "h",
@@ -1896,13 +1679,11 @@
          "items": [
           "Paucibacillary (PB): 1–5 skin lesions, smear negative.",
           "Multibacillary (MB): more than 5 lesions, or nerve involvement, or a positive smear."
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "p",
-         "text": "WHO multidrug therapy (MDT) is rifampicin + dapsone + clofazimine: 6 months for PB and 12 months for MB.",
-         "ref": "Notes p.17"
+         "text": "WHO multidrug therapy (MDT) is rifampicin + dapsone + clofazimine: 6 months for PB and 12 months for MB."
         },
         {
          "type": "h",
@@ -1915,13 +1696,11 @@
           "Leprosy reactions (painful nerves, new red lesions, fever, painful nodules): refer for steroids and continue MDT. Stopping MDT during a reaction is wrong.",
           "Teach self-care for numb hands and feet: inspect them daily for wounds, soak and oil dry skin, and wear protective shoes.",
           "Examine household contacts."
-         ],
-         "ref": "Notes p.17"
+         ]
         },
         {
          "type": "key",
-         "text": "Leprosy: a patch with loss of sensation is a cardinal sign. Continue MDT during reactions.",
-         "ref": "Notes p.17"
+         "text": "Leprosy: a patch with loss of sensation is a cardinal sign. Continue MDT during reactions."
         }
        ]
       },
@@ -1936,8 +1715,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "In a dry rural village with few latrines, many children have sticky eyes covered with flies, and some old women have eyelashes turned inwards. This is trachoma at different stages.",
-         "ref": "Notes p.17"
+         "text": "In a dry rural village with few latrines, many children have sticky eyes covered with flies, and some old women have eyelashes turned inwards. This is trachoma at different stages."
         },
         {
          "type": "h",
@@ -1945,13 +1723,11 @@
         },
         {
          "type": "p",
-         "text": "Trachoma is caused by Chlamydia trachomatis. It spreads through eye-seeking flies, hands, cloths and close contact. Ethiopia has the highest burden in the world. Women and children carry the highest burden, because of child care and close contact.",
-         "ref": "Notes p.18"
+         "text": "Trachoma is caused by Chlamydia trachomatis. It spreads through eye-seeking flies, hands, cloths and close contact. Ethiopia has the highest burden in the world. Women and children carry the highest burden, because of child care and close contact."
         },
         {
          "type": "p",
-         "text": "Repeated infection in childhood causes scarring. The eyelashes then turn in (trichiasis) and scratch the cornea, leading to corneal opacity and blindness.",
-         "ref": "Notes p.18"
+         "text": "Repeated infection in childhood causes scarring. The eyelashes then turn in (trichiasis) and scratch the cornea, leading to corneal opacity and blindness."
         },
         {
          "type": "h",
@@ -1964,18 +1740,15 @@
           "A = Antibiotics: azithromycin mass drug administration (tetracycline eye ointment for infants under 6 months, and as an alternative).",
           "F = Facial cleanliness: wash children's faces daily.",
           "E = Environmental improvement: water supply, latrines and fly control."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "p",
-         "text": "Antibiotics alone do not stop reinfection; F and E are needed too.",
-         "ref": "Notes p.18"
+         "text": "Antibiotics alone do not stop reinfection; F and E are needed too."
         },
         {
          "type": "key",
-         "text": "SAFE: Surgery, Antibiotics, Facial cleanliness, Environmental improvement.",
-         "ref": "Notes p.18"
+         "text": "SAFE: Surgery, Antibiotics, Facial cleanliness, Environmental improvement."
         }
        ]
       },
@@ -1990,8 +1763,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A boy in a crowded boarding school has severe itching at night, with small bumps between his fingers and on his wrists, and his roommates itch too. He has scabies, and everyone in close contact must be treated at the same time.",
-         "ref": "Notes p.18"
+         "text": "A boy in a crowded boarding school has severe itching at night, with small bumps between his fingers and on his wrists, and his roommates itch too. He has scabies, and everyone in close contact must be treated at the same time."
         },
         {
          "type": "h",
@@ -1999,18 +1771,15 @@
         },
         {
          "type": "p",
-         "text": "Scabies is caused by the Sarcoptes scabiei mite. It spreads by close skin-to-skin contact and shared bedding and clothes.",
-         "ref": "Notes p.18"
+         "text": "Scabies is caused by the Sarcoptes scabiei mite. It spreads by close skin-to-skin contact and shared bedding and clothes."
         },
         {
          "type": "p",
-         "text": "It causes intense itching that is worse at night, with burrows and papules in the finger webs, wrists, elbows, armpits, waist and genitals. In adults it spares the face.",
-         "ref": "Notes p.18"
+         "text": "It causes intense itching that is worse at night, with burrows and papules in the finger webs, wrists, elbows, armpits, waist and genitals. In adults it spares the face."
         },
         {
          "type": "p",
-         "text": "Scratching leads to secondary bacterial infection.",
-         "ref": "Notes p.18"
+         "text": "Scratching leads to secondary bacterial infection."
         },
         {
          "type": "h",
@@ -2023,18 +1792,15 @@
           "Apply permethrin 5% cream from the neck to the toes (include the head in infants), leave it on for 8–12 hours, then wash it off. Repeat after 1 week.",
           "Alternatives: benzyl benzoate lotion, or oral ivermectin (not for young children or in pregnancy).",
           "Wash clothes and bedding in hot water and dry them in the sun, or seal them in a bag for 3 days."
-         ],
-         "ref": "Notes p.18"
+         ]
         },
         {
          "type": "p",
-         "text": "Itching may continue for 2–4 weeks after successful treatment. This is not treatment failure.",
-         "ref": "Notes p.18"
+         "text": "Itching may continue for 2–4 weeks after successful treatment. This is not treatment failure."
         },
         {
          "type": "key",
-         "text": "Scabies: treat the patient and all close contacts at the same time.",
-         "ref": "Notes p.18"
+         "text": "Scabies: treat the patient and all close contacts at the same time."
         }
        ]
       }
@@ -2056,8 +1822,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A pregnant woman tests HBsAg positive at ANC and asks how to protect her baby. A birth dose of hepatitis B vaccine within 24 hours is the key step.",
-         "ref": "Notes p.19"
+         "text": "A pregnant woman tests HBsAg positive at ANC and asks how to protect her baby. A birth dose of hepatitis B vaccine within 24 hours is the key step."
         },
         {
          "type": "h",
@@ -2065,13 +1830,11 @@
         },
         {
          "type": "p",
-         "text": "Hepatitis B and C spread through blood, sex, from mother to child, and through unsafe injections and sharps.",
-         "ref": "Notes p.19"
+         "text": "Hepatitis B and C spread through blood, sex, from mother to child, and through unsafe injections and sharps."
         },
         {
          "type": "p",
-         "text": "Hepatitis A and E spread by the faecal-oral route (water and food). Hepatitis E is dangerous in pregnancy.",
-         "ref": "Notes p.19"
+         "text": "Hepatitis A and E spread by the faecal-oral route (water and food). Hepatitis E is dangerous in pregnancy."
         },
         {
          "type": "h",
@@ -2079,18 +1842,15 @@
         },
         {
          "type": "p",
-         "text": "About 90% of babies infected with HBV at birth become chronic carriers, while most infected adults recover (under 5% become chronic).",
-         "ref": "Notes p.19"
+         "text": "About 90% of babies infected with HBV at birth become chronic carriers, while most infected adults recover (under 5% become chronic)."
         },
         {
          "type": "p",
-         "text": "Chronic HBV and HCV lead to cirrhosis and liver cancer.",
-         "ref": "Notes p.19"
+         "text": "Chronic HBV and HCV lead to cirrhosis and liver cancer."
         },
         {
          "type": "p",
-         "text": "After a needle-stick, HBV is far more infectious than HIV.",
-         "ref": "Notes p.19"
+         "text": "After a needle-stick, HBV is far more infectious than HIV."
         },
         {
          "type": "h",
@@ -2098,13 +1858,11 @@
         },
         {
          "type": "p",
-         "text": "HBV vaccine is part of Penta at 6, 10 and 14 weeks, with a birth dose within 24 hours where available. Health workers should be vaccinated.",
-         "ref": "Notes p.19"
+         "text": "HBV vaccine is part of Penta at 6, 10 and 14 weeks, with a birth dose within 24 hours where available. Health workers should be vaccinated."
         },
         {
          "type": "p",
-         "text": "There is no vaccine for HCV, but it can be cured with oral direct-acting antivirals.",
-         "ref": "Notes p.19"
+         "text": "There is no vaccine for HCV, but it can be cured with oral direct-acting antivirals."
         },
         {
          "type": "h",
@@ -2117,13 +1875,11 @@
           "Give the baby of an HBsAg-positive mother hepatitis B vaccine within 24 hours of birth (plus HBIG where available), then complete the vaccine series.",
           "Breastfeeding is allowed once the baby has received the vaccine.",
           "Use standard precautions and safe injections."
-         ],
-         "ref": "Notes p.19"
+         ]
         },
         {
          "type": "key",
-         "text": "Baby of an HBsAg-positive mother: hepatitis B vaccine within 24 hours of birth.",
-         "ref": "Notes p.19"
+         "text": "Baby of an HBsAg-positive mother: hepatitis B vaccine within 24 hours of birth."
         }
        ]
       }

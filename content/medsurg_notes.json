@@ -1,7 +1,7 @@
 {
  "course": "Medical-Surgical Nursing",
- "version": 5,
- "updated": "2026-12-14",
+ "version": 6,
+ "updated": "2026-10-13",
  "language": "en",
  "sources": {
   "CVS slide": {
@@ -53,11 +53,6 @@
    "file": "Respiratory System Disorders.pdf",
    "pages": 231,
    "kind": "slides"
-  },
-  "Notes p.": {
-   "file": "MedSurg_Notes.pdf",
-   "pages": 60,
-   "kind": "page"
   }
  },
  "units": [
@@ -4913,8 +4908,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After severe diarrhoea and low blood pressure, a man has oedema and breathlessness, passes only 250 ml of urine in 24 hours, and his creatinine is 1.9 mg/dl. His kidneys have been injured by poor blood flow: acute kidney injury.",
-         "ref": "Notes p.36"
+         "text": "After severe diarrhoea and low blood pressure, a man has oedema and breathlessness, passes only 250 ml of urine in 24 hours, and his creatinine is 1.9 mg/dl. His kidneys have been injured by poor blood flow: acute kidney injury."
         },
         {
          "type": "h",
@@ -4922,8 +4916,7 @@
         },
         {
          "type": "p",
-         "text": "AKI is a sudden loss of kidney function over hours to days. Creatinine and BUN rise, and urine output is often low.",
-         "ref": "Notes p.36"
+         "text": "AKI is a sudden loss of kidney function over hours to days. Creatinine and BUN rise, and urine output is often low."
         },
         {
          "type": "list",
@@ -4931,8 +4924,7 @@
           "Oliguria: urine below 400 ml in 24 hours.",
           "Anuria: urine below 100 ml in 24 hours.",
           "Normal adult urine output: at least 0.5 ml/kg an hour (about 30 ml an hour)."
-         ],
-         "ref": "Notes p.36"
+         ]
         },
         {
          "type": "h",
@@ -4944,8 +4936,7 @@
           "Prerenal: low blood flow to the kidney (bleeding, dehydration, shock, heart failure). The most common type.",
           "Intrarenal: damage inside the kidney (acute tubular necrosis, nephrotoxic drugs such as aminoglycosides, contrast dye, glomerulonephritis).",
           "Postrenal: blocked outflow (stones, an enlarged prostate, a tumour)."
-         ],
-         "ref": "Notes p.36"
+         ]
         },
         {
          "type": "h",
@@ -4958,8 +4949,7 @@
           "Oliguric: low urine output, fluid overload (oedema, crackles), high potassium, high creatinine and acidosis. The most dangerous phase.",
           "Diuretic: urine output rises fast, even to several litres a day, with a risk of dehydration and low potassium and sodium.",
           "Recovery: kidney function slowly returns, which can take months."
-         ],
-         "ref": "Notes p.36"
+         ]
         },
         {
          "type": "h",
@@ -4971,13 +4961,11 @@
           "Strict intake and output, daily weight (same time, same scale), and watching potassium and the ECG.",
           "Oliguric phase: restrict fluid, usually to the previous day's output plus about 500 ml for insensible loss.",
           "Diuretic phase: replace fluid and electrolytes, and watch for dehydration."
-         ],
-         "ref": "Notes p.36"
+         ]
         },
         {
          "type": "key",
-         "text": "AKI: the oliguric phase is the most dangerous. Fluid allowance = previous day's output + about 500 ml.",
-         "ref": "Notes p.36"
+         "text": "AKI: the oliguric phase is the most dangerous. Fluid allowance = previous day's output + about 500 ml."
         }
        ]
       },
@@ -4995,8 +4983,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman with end-stage renal disease (ESRD) on haemodialysis has oedema and itching, and furosemide is added to her medicines.",
-         "ref": "Notes p.36"
+         "text": "A woman with end-stage renal disease (ESRD) on haemodialysis has oedema and itching, and furosemide is added to her medicines."
         },
         {
          "type": "h",
@@ -5004,18 +4991,15 @@
         },
         {
          "type": "p",
-         "text": "Chronic kidney disease (CKD) is kidney damage, or a GFR below 60, for more than 3 months. ESRD is a GFR below 15; the patient needs dialysis or a transplant.",
-         "ref": "Notes p.36"
+         "text": "Chronic kidney disease (CKD) is kidney damage, or a GFR below 60, for more than 3 months. ESRD is a GFR below 15; the patient needs dialysis or a transplant."
         },
         {
          "type": "p",
-         "text": "The most common causes are diabetes and hypertension.",
-         "ref": "Notes p.36"
+         "text": "The most common causes are diabetes and hypertension."
         },
         {
          "type": "p",
-         "text": "The failing kidney keeps water, sodium, potassium, phosphate, urea and acid, and can no longer make erythropoietin or active vitamin D.",
-         "ref": "Notes p.36"
+         "text": "The failing kidney keeps water, sodium, potassium, phosphate, urea and acid, and can no longer make erythropoietin or active vitamin D."
         },
         {
          "type": "h",
@@ -5028,8 +5012,7 @@
           "Itching, uraemic breath and confusion: urea build-up.",
           "Oedema, high blood pressure and crackles: fluid overload.",
           "Bone pain, low calcium and high phosphate: renal bone disease."
-         ],
-         "ref": "Notes p.37"
+         ]
         },
         {
          "type": "h",
@@ -5042,18 +5025,15 @@
           "Avoid high-potassium foods (banana, orange, tomato, potato, avocado) and salt substitutes, which contain potassium.",
           "Weigh daily. The fluid allowance is usually the previous day's urine output plus about 500 ml.",
           "Avoid nephrotoxic drugs (NSAIDs, aminoglycosides) and antacids that contain magnesium."
-         ],
-         "ref": "Notes p.37"
+         ]
         },
         {
          "type": "p",
-         "text": "Furosemide is a loop diuretic: it wastes potassium (risk of hypokalaemia) and is ototoxic at high doses. Never give potassium supplements in CKD without checking the serum potassium.",
-         "ref": "Notes p.37"
+         "text": "Furosemide is a loop diuretic: it wastes potassium (risk of hypokalaemia) and is ototoxic at high doses. Never give potassium supplements in CKD without checking the serum potassium."
         },
         {
          "type": "key",
-         "text": "CKD: limit protein, potassium, sodium, phosphate and fluid; avoid NSAIDs.",
-         "ref": "Notes p.37"
+         "text": "CKD: limit protein, potassium, sodium, phosphate and fluid; avoid NSAIDs."
         }
        ]
       },
@@ -5070,8 +5050,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A CKD patient who missed dialysis has muscle weakness and a potassium of 6.8 mmol/L. The monitor shows tall, peaked T waves. This is an emergency.",
-         "ref": "Notes p.37"
+         "text": "A CKD patient who missed dialysis has muscle weakness and a potassium of 6.8 mmol/L. The monitor shows tall, peaked T waves. This is an emergency."
         },
         {
          "type": "h",
@@ -5079,18 +5058,15 @@
         },
         {
          "type": "p",
-         "text": "Normal potassium is 3.5–5.0 mmol/L. Above 5.0 is hyperkalaemia; above about 6.5, or any ECG change, is an emergency.",
-         "ref": "Notes p.37"
+         "text": "Normal potassium is 3.5–5.0 mmol/L. Above 5.0 is hyperkalaemia; above about 6.5, or any ECG change, is an emergency."
         },
         {
          "type": "p",
-         "text": "ECG changes progress: tall peaked T waves → widened QRS and flat or absent P waves → sine wave → ventricular fibrillation or asystole.",
-         "ref": "Notes p.37"
+         "text": "ECG changes progress: tall peaked T waves → widened QRS and flat or absent P waves → sine wave → ventricular fibrillation or asystole."
         },
         {
          "type": "p",
-         "text": "The patient may have muscle weakness, paraesthesia and flaccid paralysis.",
-         "ref": "Notes p.37"
+         "text": "The patient may have muscle weakness, paraesthesia and flaccid paralysis."
         },
         {
          "type": "h",
@@ -5102,23 +5078,19 @@
           "Protect the heart: IV calcium gluconate. It stabilises the heart muscle but does not lower the potassium.",
           "Shift potassium into the cells: IV regular insulin with glucose (to prevent hypoglycaemia), nebulised salbutamol, and sodium bicarbonate if the patient is acidotic.",
           "Remove potassium from the body: kayexalate (sodium polystyrene sulfonate), a loop diuretic if the kidneys work, or dialysis (the most definitive treatment in ESRD)."
-         ],
-         "ref": "Notes p.37"
+         ]
         },
         {
          "type": "p",
-         "text": "Monitor the heart continuously, and stop potassium-containing fluids and potassium-sparing drugs.",
-         "ref": "Notes p.37"
+         "text": "Monitor the heart continuously, and stop potassium-containing fluids and potassium-sparing drugs."
         },
         {
          "type": "p",
-         "text": "Insulin without glucose causes hypoglycaemia, so check the blood sugar.",
-         "ref": "Notes p.37"
+         "text": "Insulin without glucose causes hypoglycaemia, so check the blood sugar."
         },
         {
          "type": "key",
-         "text": "Hyperkalaemia with ECG changes: calcium gluconate first (protects the heart), then insulin with glucose.",
-         "ref": "Notes p.37"
+         "text": "Hyperkalaemia with ECG changes: calcium gluconate first (protects the heart), then insulin with glucose."
         }
        ]
       },
@@ -5135,8 +5107,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient has a new AV fistula in the left forearm for haemodialysis. The nursing assistant wants to take the blood pressure on the left arm. This must be stopped: the fistula arm is protected.",
-         "ref": "Notes p.38"
+         "text": "A patient has a new AV fistula in the left forearm for haemodialysis. The nursing assistant wants to take the blood pressure on the left arm. This must be stopped: the fistula arm is protected."
         },
         {
          "type": "h",
@@ -5147,8 +5118,7 @@
          "items": [
           "Haemodialysis: blood is filtered through a machine, through an AV fistula, a graft or a catheter. A fistula needs weeks to mature before use, so a catheter is used meanwhile.",
           "Peritoneal dialysis: fluid runs into the abdomen through a catheter, stays there for a time, then drains out."
-         ],
-         "ref": "Notes p.38"
+         ]
         },
         {
          "type": "h",
@@ -5160,8 +5130,7 @@
           "No blood pressure, no IV and no blood draws on that arm. No tight clothing or jewellery, no sleeping on it, and no heavy lifting.",
           "Check that the fistula is working every shift: feel the thrill (vibration) and listen for the bruit (whooshing).",
           "An absent thrill or bruit means a clot: report it at once."
-         ],
-         "ref": "Notes p.38"
+         ]
         },
         {
          "type": "h",
@@ -5169,13 +5138,11 @@
         },
         {
          "type": "p",
-         "text": "Before: weigh the patient and take vital signs. Hold antihypertensives as ordered, because of the risk of hypotension.",
-         "ref": "Notes p.38"
+         "text": "Before: weigh the patient and take vital signs. Hold antihypertensives as ordered, because of the risk of hypotension."
         },
         {
          "type": "p",
-         "text": "After: weigh again, and watch for hypotension, bleeding at the site (heparin is used), and disequilibrium syndrome (headache, confusion, seizures).",
-         "ref": "Notes p.38"
+         "text": "After: weigh again, and watch for hypotension, bleeding at the site (heparin is used), and disequilibrium syndrome (headache, confusion, seizures)."
         },
         {
          "type": "h",
@@ -5183,13 +5150,11 @@
         },
         {
          "type": "p",
-         "text": "Use strict asepsis. Cloudy drainage or abdominal pain means peritonitis. If less fluid drains out than went in, check for kinks and change the patient's position.",
-         "ref": "Notes p.38"
+         "text": "Use strict asepsis. Cloudy drainage or abdominal pain means peritonitis. If less fluid drains out than went in, check for kinks and change the patient's position."
         },
         {
          "type": "key",
-         "text": "Fistula arm: no BP, no IV, no blood draws. Check thrill and bruit every shift.",
-         "ref": "Notes p.38"
+         "text": "Fistula arm: no BP, no IV, no blood draws. Check thrill and bruit every shift."
         }
        ]
       }
@@ -5211,8 +5176,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A young woman has burning on urination, frequency and urgency, but no fever. Another patient has fever, chills, flank pain and costovertebral angle (CVA) tenderness. The first has cystitis; the second has pyelonephritis.",
-         "ref": "Notes p.38"
+         "text": "A young woman has burning on urination, frequency and urgency, but no fever. Another patient has fever, chills, flank pain and costovertebral angle (CVA) tenderness. The first has cystitis; the second has pyelonephritis."
         },
         {
          "type": "h",
@@ -5223,18 +5187,15 @@
          "items": [
           "Lower UTI (cystitis): dysuria, frequency, urgency, suprapubic pain and cloudy urine, usually without fever.",
           "Upper UTI (pyelonephritis): fever, chills, flank pain, CVA tenderness, nausea and vomiting."
-         ],
-         "ref": "Notes p.38"
+         ]
         },
         {
          "type": "p",
-         "text": "Elderly patients may show only confusion.",
-         "ref": "Notes p.38"
+         "text": "Elderly patients may show only confusion."
         },
         {
          "type": "p",
-         "text": "The most common organism is E. coli. Women are at higher risk (short urethra), as are people with catheters, pregnancy, diabetes or obstruction.",
-         "ref": "Notes p.38"
+         "text": "The most common organism is E. coli. Women are at higher risk (short urethra), as are people with catheters, pregnancy, diabetes or obstruction."
         },
         {
          "type": "h",
@@ -5247,13 +5208,11 @@
           "Increase fluids (unless restricted), and complete the full antibiotic course.",
           "Teach: wipe from front to back, void after intercourse, do not hold urine, and avoid bubble baths.",
           "For catheterised patients, remove the catheter as early as possible and keep the bag below the bladder."
-         ],
-         "ref": "Notes p.38"
+         ]
         },
         {
          "type": "key",
-         "text": "Urine culture before antibiotics. Fever and flank pain = pyelonephritis.",
-         "ref": "Notes p.38"
+         "text": "Urine culture before antibiotics. Fever and flank pain = pyelonephritis."
         }
        ]
       },
@@ -5270,8 +5229,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man has sudden, severe, colicky pain from the flank to the groin, with nausea and blood in the urine. He has a kidney stone.",
-         "ref": "Notes p.39"
+         "text": "A man has sudden, severe, colicky pain from the flank to the groin, with nausea and blood in the urine. He has a kidney stone."
         },
         {
          "type": "h",
@@ -5279,13 +5237,11 @@
         },
         {
          "type": "p",
-         "text": "Renal colic is severe waves of flank pain spreading to the groin. The patient is restless and cannot find a comfortable position. There is haematuria, nausea and vomiting.",
-         "ref": "Notes p.39"
+         "text": "Renal colic is severe waves of flank pain spreading to the groin. The patient is restless and cannot find a comfortable position. There is haematuria, nausea and vomiting."
         },
         {
          "type": "p",
-         "text": "Fever suggests infection behind an obstruction, which is urgent.",
-         "ref": "Notes p.39"
+         "text": "Fever suggests infection behind an obstruction, which is urgent."
         },
         {
          "type": "h",
@@ -5298,8 +5254,7 @@
           "Strain all urine to catch the stone for analysis.",
           "Give 2–3 L of fluid a day unless restricted, and encourage walking.",
           "Watch for anuria and signs of infection."
-         ],
-         "ref": "Notes p.39"
+         ]
         },
         {
          "type": "h",
@@ -5307,21 +5262,18 @@
         },
         {
          "type": "p",
-         "text": "Calcium stones are the most common. Prevention depends on the type of stone, but high fluid intake helps all types.",
-         "ref": "Notes p.39"
+         "text": "Calcium stones are the most common. Prevention depends on the type of stone, but high fluid intake helps all types."
         },
         {
          "type": "list",
          "items": [
           "Calcium oxalate stones: limit oxalate foods (spinach, tea, chocolate, nuts) and salt. Do not cut dietary calcium without an order.",
           "Uric acid stones: limit purines (organ meat, red meat)."
-         ],
-         "ref": "Notes p.39"
+         ]
         },
         {
          "type": "key",
-         "text": "Renal colic: pain relief first, strain all urine.",
-         "ref": "Notes p.39"
+         "text": "Renal colic: pain relief first, strain all urine."
         }
        ]
       }
@@ -5341,8 +5293,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 68-year-old man had a TURP for benign prostatic hyperplasia (BPH). He has a three-way catheter with continuous bladder irrigation, and his urine is bright red with clots. This suggests arterial bleeding.",
-         "ref": "Notes p.39"
+         "text": "A 68-year-old man had a TURP for benign prostatic hyperplasia (BPH). He has a three-way catheter with continuous bladder irrigation, and his urine is bright red with clots. This suggests arterial bleeding."
         },
         {
          "type": "h",
@@ -5350,8 +5301,7 @@
         },
         {
          "type": "p",
-         "text": "Symptoms: hesitancy, a weak stream, dribbling, nocturia, a feeling of incomplete emptying, and retention.",
-         "ref": "Notes p.39"
+         "text": "Symptoms: hesitancy, a weak stream, dribbling, nocturia, a feeling of incomplete emptying, and retention."
         },
         {
          "type": "h",
@@ -5359,18 +5309,15 @@
         },
         {
          "type": "p",
-         "text": "Light pink urine is expected. Bright red, thick urine with clots suggests arterial bleeding.",
-         "ref": "Notes p.39"
+         "text": "Light pink urine is expected. Bright red, thick urine with clots suggests arterial bleeding."
         },
         {
          "type": "p",
-         "text": "Bladder spasms cause a painful urge to void around the catheter.",
-         "ref": "Notes p.39"
+         "text": "Bladder spasms cause a painful urge to void around the catheter."
         },
         {
          "type": "p",
-         "text": "TUR syndrome (confusion, nausea and low sodium from absorbed irrigation fluid) must be reported.",
-         "ref": "Notes p.40"
+         "text": "TUR syndrome (confusion, nausea and low sodium from absorbed irrigation fluid) must be reported."
         },
         {
          "type": "h",
@@ -5384,13 +5331,11 @@
           "If the catheter is blocked (no drainage, a distended bladder, pain), irrigate as ordered or report it. Do not leave it blocked.",
           "Catheter traction is used to control bleeding; do not remove it.",
           "After the catheter is removed, dribbling is common. Teach Kegel exercises, and to avoid straining, heavy lifting and long sitting for several weeks."
-         ],
-         "ref": "Notes p.39"
+         ]
         },
         {
          "type": "key",
-         "text": "After TURP: true urine output = total drainage − irrigation in. Bright red with clots = report.",
-         "ref": "Notes p.39"
+         "text": "After TURP: true urine output = total drainage − irrigation in. Bright red with clots = report."
         }
        ]
       },
@@ -5407,8 +5352,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A child has massive oedema, frothy urine and low serum albumin. Another has cola-coloured urine, high blood pressure and puffiness around the eyes after a sore throat. The first is nephrotic syndrome; the second is nephritic syndrome.",
-         "ref": "Notes p.40"
+         "text": "A child has massive oedema, frothy urine and low serum albumin. Another has cola-coloured urine, high blood pressure and puffiness around the eyes after a sore throat. The first is nephrotic syndrome; the second is nephritic syndrome."
         },
         {
          "type": "h",
@@ -5416,13 +5360,11 @@
         },
         {
          "type": "p",
-         "text": "Nephrotic: heavy proteinuria (more than 3.5 g a day in adults), low albumin, generalised oedema and high lipids. The urine is frothy.",
-         "ref": "Notes p.40"
+         "text": "Nephrotic: heavy proteinuria (more than 3.5 g a day in adults), low albumin, generalised oedema and high lipids. The urine is frothy."
         },
         {
          "type": "p",
-         "text": "Nephritic (for example post-streptococcal glomerulonephritis): haematuria (cola-coloured urine), hypertension, oliguria, mild oedema and mild proteinuria.",
-         "ref": "Notes p.40"
+         "text": "Nephritic (for example post-streptococcal glomerulonephritis): haematuria (cola-coloured urine), hypertension, oliguria, mild oedema and mild proteinuria."
         },
         {
          "type": "h",
@@ -5434,13 +5376,11 @@
           "Both: daily weight, intake and output, blood pressure, sodium restriction, and fluid restriction if oliguric.",
           "Nephrotic: watch for infection and blood clots. Steroids are a common treatment.",
           "Nephritic: watch the blood pressure closely, because of the risk of hypertensive encephalopathy."
-         ],
-         "ref": "Notes p.40"
+         ]
         },
         {
          "type": "key",
-         "text": "Nephrotic = heavy protein, low albumin, massive oedema. Nephritic = blood in urine and high BP.",
-         "ref": "Notes p.40"
+         "text": "Nephrotic = heavy protein, low albumin, massive oedema. Nephritic = blood in urine and high BP."
         }
        ]
       }
@@ -5469,8 +5409,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A thin 16-year-old has polyuria, polydipsia, weight loss and a random blood sugar of 320 mg/dl. An obese 50-year-old has a fasting sugar of 140 mg/dl on two occasions. Both have diabetes, but of different types.",
-         "ref": "Notes p.41"
+         "text": "A thin 16-year-old has polyuria, polydipsia, weight loss and a random blood sugar of 320 mg/dl. An obese 50-year-old has a fasting sugar of 140 mg/dl on two occasions. Both have diabetes, but of different types."
         },
         {
          "type": "h",
@@ -5478,18 +5417,15 @@
         },
         {
          "type": "p",
-         "text": "Type 1: autoimmune destruction of the beta cells, so there is no insulin and the patient needs insulin for life. It affects young, thin people, starts suddenly, and is prone to DKA.",
-         "ref": "Notes p.41"
+         "text": "Type 1: autoimmune destruction of the beta cells, so there is no insulin and the patient needs insulin for life. It affects young, thin people, starts suddenly, and is prone to DKA."
         },
         {
          "type": "p",
-         "text": "Type 2: insulin resistance with reduced insulin. It affects older, obese people, starts slowly, and is prone to HHS. It is treated with lifestyle changes, oral drugs and sometimes insulin.",
-         "ref": "Notes p.41"
+         "text": "Type 2: insulin resistance with reduced insulin. It affects older, obese people, starts slowly, and is prone to HHS. It is treated with lifestyle changes, oral drugs and sometimes insulin."
         },
         {
          "type": "p",
-         "text": "The classic signs are polyuria, polydipsia, polyphagia, weight loss, blurred vision and slow wound healing.",
-         "ref": "Notes p.41"
+         "text": "The classic signs are polyuria, polydipsia, polyphagia, weight loss, blurred vision and slow wound healing."
         },
         {
          "type": "h",
@@ -5502,28 +5438,23 @@
           "Random blood sugar of 200 mg/dl or more, with symptoms.",
           "2-hour OGTT of 200 mg/dl or more.",
           "HbA1c of 6.5% or more."
-         ],
-         "ref": "Notes p.41"
+         ]
         },
         {
          "type": "p",
-         "text": "A normal fasting sugar is below 100 mg/dl; 100–125 is prediabetes.",
-         "ref": "Notes p.41"
+         "text": "A normal fasting sugar is below 100 mg/dl; 100–125 is prediabetes."
         },
         {
          "type": "p",
-         "text": "Without symptoms, an abnormal value must be repeated to confirm the diagnosis.",
-         "ref": "Notes p.41"
+         "text": "Without symptoms, an abnormal value must be repeated to confirm the diagnosis."
         },
         {
          "type": "p",
-         "text": "HbA1c reflects the average glucose over about the last 3 months.",
-         "ref": "Notes p.41"
+         "text": "HbA1c reflects the average glucose over about the last 3 months."
         },
         {
          "type": "key",
-         "text": "Diabetes: FBS 126 or more, or RBS 200 or more with symptoms, or HbA1c 6.5% or more.",
-         "ref": "Notes p.41"
+         "text": "Diabetes: FBS 126 or more, or RBS 200 or more with symptoms, or HbA1c 6.5% or more."
         }
        ]
       },
@@ -5541,8 +5472,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A newly diagnosed diabetic is going home on regular and NPH insulin, and the nurse plans his teaching.",
-         "ref": "Notes p.41"
+         "text": "A newly diagnosed diabetic is going home on regular and NPH insulin, and the nurse plans his teaching."
         },
         {
          "type": "h",
@@ -5555,13 +5485,11 @@
           "Short-acting (regular): onset 30–60 minutes, peak 2–4 hours. Give about 30 minutes before meals. It is the only type given IV.",
           "Intermediate (NPH, cloudy): onset 1–2 hours, peak 4–12 hours.",
           "Long-acting (glargine): no peak, lasts about 24 hours."
-         ],
-         "ref": "Notes p.41"
+         ]
         },
         {
          "type": "p",
-         "text": "Hypoglycaemia is most likely at the insulin's peak time.",
-         "ref": "Notes p.41"
+         "text": "Hypoglycaemia is most likely at the insulin's peak time."
         },
         {
          "type": "h",
@@ -5576,13 +5504,11 @@
           "Keep the vial in use at room temperature, and spare vials in the fridge. Never freeze insulin.",
           "Do not inject into a limb that is about to be exercised, because absorption is faster.",
           "On sick days, keep taking insulin, check the sugar more often, and drink fluids."
-         ],
-         "ref": "Notes p.41"
+         ]
         },
         {
          "type": "key",
-         "text": "Regular insulin is the only one given IV. Clear before cloudy.",
-         "ref": "Notes p.41"
+         "text": "Regular insulin is the only one given IV. Clear before cloudy."
         }
        ]
       },
@@ -5599,13 +5525,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A diabetic on insulin skipped lunch. He is sweating and shaky, with a fast pulse and confusion, and his blood sugar is 52 mg/dl.",
-         "ref": "Notes p.42"
+         "text": "A diabetic on insulin skipped lunch. He is sweating and shaky, with a fast pulse and confusion, and his blood sugar is 52 mg/dl."
         },
         {
          "type": "p",
-         "text": "Hypoglycaemia is a blood glucose below 70 mg/dl.",
-         "ref": "Notes p.42"
+         "text": "Hypoglycaemia is a blood glucose below 70 mg/dl."
         },
         {
          "type": "h",
@@ -5616,13 +5540,11 @@
          "items": [
           "Adrenergic: sweating, tremor, palpitations, hunger, anxiety and pallor.",
           "Neuroglycopenic: headache, confusion, slurred speech, abnormal behaviour, seizures and coma."
-         ],
-         "ref": "Notes p.42"
+         ]
         },
         {
          "type": "p",
-         "text": "Beta-blockers can hide the tremor and fast pulse.",
-         "ref": "Notes p.42"
+         "text": "Beta-blockers can hide the tremor and fast pulse."
         },
         {
          "type": "h",
@@ -5634,28 +5556,23 @@
           "If the patient is conscious and can swallow, give 15 g of fast sugar (for example half a cup of juice or regular soft drink, or glucose tablets).",
           "Recheck the sugar after 15 minutes. If it is still below 70, repeat.",
           "When it is normal, give a snack with protein and complex carbohydrate if the next meal is more than about 1 hour away."
-         ],
-         "ref": "Notes p.42"
+         ]
         },
         {
          "type": "p",
-         "text": "If the patient is unconscious or cannot swallow, give nothing by mouth. Give IV dextrose (D50 or D10) or IM/SC glucagon as ordered.",
-         "ref": "Notes p.42"
+         "text": "If the patient is unconscious or cannot swallow, give nothing by mouth. Give IV dextrose (D50 or D10) or IM/SC glucagon as ordered."
         },
         {
          "type": "p",
-         "text": "If you are unsure whether the sugar is high or low and cannot test, treat it as hypoglycaemia, because low sugar kills faster.",
-         "ref": "Notes p.42"
+         "text": "If you are unsure whether the sugar is high or low and cannot test, treat it as hypoglycaemia, because low sugar kills faster."
         },
         {
          "type": "p",
-         "text": "Avoid chocolate as the first treatment: its fat slows absorption.",
-         "ref": "Notes p.42"
+         "text": "Avoid chocolate as the first treatment: its fat slows absorption."
         },
         {
          "type": "key",
-         "text": "Rule of 15: 15 g fast sugar, recheck after 15 minutes.",
-         "ref": "Notes p.42"
+         "text": "Rule of 15: 15 g fast sugar, recheck after 15 minutes."
         }
        ]
       },
@@ -5672,8 +5589,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A type 1 diabetic with an infection has a blood sugar of 480 mg/dl, ketones in the urine, Kussmaul breathing, fruity breath, a dry mouth and a high BUN and creatinine. He is in diabetic ketoacidosis.",
-         "ref": "Notes p.42"
+         "text": "A type 1 diabetic with an infection has a blood sugar of 480 mg/dl, ketones in the urine, Kussmaul breathing, fruity breath, a dry mouth and a high BUN and creatinine. He is in diabetic ketoacidosis."
         },
         {
          "type": "h",
@@ -5681,18 +5597,15 @@
         },
         {
          "type": "p",
-         "text": "DKA: without insulin, the body breaks down fat, making ketones and causing metabolic acidosis. The glucose is usually above 250 mg/dl. It occurs mostly in type 1. The most common cause is infection; others are missed insulin and a new diagnosis.",
-         "ref": "Notes p.42"
+         "text": "DKA: without insulin, the body breaks down fat, making ketones and causing metabolic acidosis. The glucose is usually above 250 mg/dl. It occurs mostly in type 1. The most common cause is infection; others are missed insulin and a new diagnosis."
         },
         {
          "type": "p",
-         "text": "Signs of DKA: deep, fast Kussmaul breathing, fruity (acetone) breath, abdominal pain, vomiting, dehydration, and a high BUN and creatinine.",
-         "ref": "Notes p.43"
+         "text": "Signs of DKA: deep, fast Kussmaul breathing, fruity (acetone) breath, abdominal pain, vomiting, dehydration, and a high BUN and creatinine."
         },
         {
          "type": "p",
-         "text": "HHS occurs in type 2: a very high glucose (often above 600 mg/dl), severe dehydration and confusion, with no or minimal ketones and no acidosis. It has a higher mortality.",
-         "ref": "Notes p.42"
+         "text": "HHS occurs in type 2: a very high glucose (often above 600 mg/dl), severe dehydration and confusion, with no or minimal ketones and no acidosis. It has a higher mortality."
         },
         {
          "type": "h",
@@ -5705,28 +5618,23 @@
           "Then an IV regular insulin infusion, after checking the potassium.",
           "Potassium: insulin pushes potassium into the cells, so it falls. Monitor it closely and replace it as ordered, once there is urine output.",
           "When the glucose falls to about 200–250 mg/dl, add dextrose to the IV fluids to avoid hypoglycaemia and cerebral oedema."
-         ],
-         "ref": "Notes p.43"
+         ]
         },
         {
          "type": "p",
-         "text": "Check glucose hourly, along with intake and output, vital signs, level of consciousness and the cardiac monitor.",
-         "ref": "Notes p.43"
+         "text": "Check glucose hourly, along with intake and output, vital signs, level of consciousness and the cardiac monitor."
         },
         {
          "type": "p",
-         "text": "The first potassium may look normal or high, but total body potassium is low.",
-         "ref": "Notes p.43"
+         "text": "The first potassium may look normal or high, but total body potassium is low."
         },
         {
          "type": "p",
-         "text": "Never stop insulin just because the glucose is normal: the ketones must clear.",
-         "ref": "Notes p.43"
+         "text": "Never stop insulin just because the glucose is normal: the ketones must clear."
         },
         {
          "type": "key",
-         "text": "DKA: fluids first, then insulin. Watch potassium fall.",
-         "ref": "Notes p.43"
+         "text": "DKA: fluids first, then insulin. Watch potassium fall."
         }
        ]
       },
@@ -5743,8 +5651,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A diabetic with numb feet is going home, and the nurse teaches foot care. Because of neuropathy he cannot feel an injury, and poor circulation slows healing, so a small wound can lead to an ulcer, gangrene and amputation.",
-         "ref": "Notes p.43"
+         "text": "A diabetic with numb feet is going home, and the nurse teaches foot care. Because of neuropathy he cannot feel an injury, and poor circulation slows healing, so a small wound can lead to an ulcer, gangrene and amputation."
         },
         {
          "type": "h",
@@ -5759,13 +5666,11 @@
           "Cut toenails straight across, and do not cut corns or calluses yourself.",
           "Always wear well-fitting closed shoes and clean cotton socks, and never walk barefoot.",
           "No heating pads or hot-water bottles. Stop smoking and control the sugar."
-         ],
-         "ref": "Notes p.43"
+         ]
         },
         {
          "type": "key",
-         "text": "Diabetic feet: inspect daily, never walk barefoot, no lotion between the toes.",
-         "ref": "Notes p.43"
+         "text": "Diabetic feet: inspect daily, never walk barefoot, no lotion between the toes."
         }
        ]
       }
@@ -5787,8 +5692,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woman has fatigue, weight gain, cold intolerance, constipation, dry skin and a hoarse voice. Everything has slowed down: hypothyroidism.",
-         "ref": "Notes p.44"
+         "text": "A woman has fatigue, weight gain, cold intolerance, constipation, dry skin and a hoarse voice. Everything has slowed down: hypothyroidism."
         },
         {
          "type": "h",
@@ -5796,18 +5700,15 @@
         },
         {
          "type": "p",
-         "text": "Hypothyroidism (slow): fatigue, weight gain, cold intolerance, constipation, dry skin, hair loss, a hoarse voice, a slow pulse, depression and heavy periods.",
-         "ref": "Notes p.44"
+         "text": "Hypothyroidism (slow): fatigue, weight gain, cold intolerance, constipation, dry skin, hair loss, a hoarse voice, a slow pulse, depression and heavy periods."
         },
         {
          "type": "p",
-         "text": "Hyperthyroidism (fast): weight loss with a good appetite, heat intolerance, sweating, palpitations, tachycardia, tremor, anxiety, diarrhoea, and exophthalmos (in Graves disease).",
-         "ref": "Notes p.44"
+         "text": "Hyperthyroidism (fast): weight loss with a good appetite, heat intolerance, sweating, palpitations, tachycardia, tremor, anxiety, diarrhoea, and exophthalmos (in Graves disease)."
         },
         {
          "type": "p",
-         "text": "Primary hypothyroidism: high TSH and low T4. Graves disease: low TSH and high T3/T4.",
-         "ref": "Notes p.44"
+         "text": "Primary hypothyroidism: high TSH and low T4. Graves disease: low TSH and high T3/T4."
         },
         {
          "type": "h",
@@ -5815,13 +5716,11 @@
         },
         {
          "type": "p",
-         "text": "Levothyroxine for life, on an empty stomach in the morning. Start with a low dose in elderly or cardiac patients, because of the risk of angina. These patients are very sensitive to sedatives.",
-         "ref": "Notes p.44"
+         "text": "Levothyroxine for life, on an empty stomach in the morning. Start with a low dose in elderly or cardiac patients, because of the risk of angina. These patients are very sensitive to sedatives."
         },
         {
          "type": "p",
-         "text": "Myxoedema coma (hypothermia, bradycardia, low consciousness) is an emergency. Warm the patient with blankets, not active external heat.",
-         "ref": "Notes p.44"
+         "text": "Myxoedema coma (hypothermia, bradycardia, low consciousness) is an emergency. Warm the patient with blankets, not active external heat."
         },
         {
          "type": "h",
@@ -5829,13 +5728,11 @@
         },
         {
          "type": "p",
-         "text": "Treatment: antithyroid drugs (propylthiouracil, methimazole), a beta-blocker for symptoms, radioactive iodine, or surgery.",
-         "ref": "Notes p.44"
+         "text": "Treatment: antithyroid drugs (propylthiouracil, methimazole), a beta-blocker for symptoms, radioactive iodine, or surgery."
         },
         {
          "type": "p",
-         "text": "Provide a cool, quiet room, a high-calorie diet, and eye protection (dark glasses, lubricating drops).",
-         "ref": "Notes p.44"
+         "text": "Provide a cool, quiet room, a high-calorie diet, and eye protection (dark glasses, lubricating drops)."
         },
         {
          "type": "h",
@@ -5843,13 +5740,11 @@
         },
         {
          "type": "p",
-         "text": "A severe hyperthyroid crisis (after surgery, stress or infection) causes very high fever, severe tachycardia, agitation and delirium. It is an emergency. Cool the patient, give oxygen, and give an antithyroid drug, a beta-blocker and steroids as ordered. Avoid aspirin, because it raises free T4.",
-         "ref": "Notes p.44"
+         "text": "A severe hyperthyroid crisis (after surgery, stress or infection) causes very high fever, severe tachycardia, agitation and delirium. It is an emergency. Cool the patient, give oxygen, and give an antithyroid drug, a beta-blocker and steroids as ordered. Avoid aspirin, because it raises free T4."
         },
         {
          "type": "key",
-         "text": "Hypothyroid: everything slow; hyperthyroid: everything fast. Thyroid storm: cool, no aspirin.",
-         "ref": "Notes p.44"
+         "text": "Hypothyroid: everything slow; hyperthyroid: everything fast. Thyroid storm: cool, no aspirin."
         }
        ]
       },
@@ -5866,8 +5761,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Six hours after a thyroidectomy, a patient reports tingling around the mouth and in the fingers, and her voice is slightly hoarse. The tingling suggests low calcium, from damage to the parathyroid glands.",
-         "ref": "Notes p.44"
+         "text": "Six hours after a thyroidectomy, a patient reports tingling around the mouth and in the fingers, and her voice is slightly hoarse. The tingling suggests low calcium, from damage to the parathyroid glands."
         },
         {
          "type": "h",
@@ -5880,13 +5774,11 @@
           "Tingling, muscle cramps, and a positive Chvostek or Trousseau sign: hypocalcaemia (the parathyroids were removed or damaged).",
           "Persistent hoarseness or a weak voice: injury to the laryngeal nerve.",
           "Fever, tachycardia and agitation: thyroid storm."
-         ],
-         "ref": "Notes p.44"
+         ]
         },
         {
          "type": "p",
-         "text": "Chvostek sign: tapping the facial nerve in front of the ear makes the face twitch. Trousseau sign: inflating a BP cuff causes carpal spasm.",
-         "ref": "Notes p.44"
+         "text": "Chvostek sign: tapping the facial nerve in front of the ear makes the face twitch. Trousseau sign: inflating a BP cuff causes carpal spasm."
         },
         {
          "type": "h",
@@ -5899,13 +5791,11 @@
           "Keep a tracheostomy set, suction, oxygen and IV calcium gluconate at the bedside.",
           "Check the back of the neck dressing for blood.",
           "Ask the patient to speak at intervals to check the voice, and limit talking otherwise."
-         ],
-         "ref": "Notes p.44"
+         ]
         },
         {
          "type": "key",
-         "text": "After thyroidectomy: tingling = low calcium (calcium gluconate at the bedside); stridor = airway emergency.",
-         "ref": "Notes p.44"
+         "text": "After thyroidectomy: tingling = low calcium (calcium gluconate at the bedside); stridor = airway emergency."
         }
        ]
       }
@@ -5927,8 +5817,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient on long-term prednisone stops it suddenly. She becomes weak and hypotensive, with vomiting and abdominal pain. She is in adrenal crisis.",
-         "ref": "Notes p.45"
+         "text": "A patient on long-term prednisone stops it suddenly. She becomes weak and hypotensive, with vomiting and abdominal pain. She is in adrenal crisis."
         },
         {
          "type": "h",
@@ -5936,18 +5825,15 @@
         },
         {
          "type": "p",
-         "text": "Cushing (too much cortisol): a moon face, buffalo hump, truncal obesity, purple striae, thin skin and easy bruising, high sugar, high blood pressure, high sodium, low potassium, infections and osteoporosis. The most common cause is long-term steroid drugs.",
-         "ref": "Notes p.45"
+         "text": "Cushing (too much cortisol): a moon face, buffalo hump, truncal obesity, purple striae, thin skin and easy bruising, high sugar, high blood pressure, high sodium, low potassium, infections and osteoporosis. The most common cause is long-term steroid drugs."
         },
         {
          "type": "p",
-         "text": "Addison (too little cortisol and aldosterone): weakness, weight loss, low blood pressure, low sugar, low sodium, high potassium, bronze skin and salt craving.",
-         "ref": "Notes p.45"
+         "text": "Addison (too little cortisol and aldosterone): weakness, weight loss, low blood pressure, low sugar, low sodium, high potassium, bronze skin and salt craving."
         },
         {
          "type": "p",
-         "text": "Stopping steroids suddenly causes adrenal insufficiency and crisis.",
-         "ref": "Notes p.45"
+         "text": "Stopping steroids suddenly causes adrenal insufficiency and crisis."
         },
         {
          "type": "h",
@@ -5955,23 +5841,19 @@
         },
         {
          "type": "p",
-         "text": "Addisonian crisis (shock, severe hypotension, low sugar, high potassium): give IV hydrocortisone and IV normal saline with dextrose as ordered, and monitor vital signs and potassium.",
-         "ref": "Notes p.45"
+         "text": "Addisonian crisis (shock, severe hypotension, low sugar, high potassium): give IV hydrocortisone and IV normal saline with dextrose as ordered, and monitor vital signs and potassium."
         },
         {
          "type": "p",
-         "text": "Teach patients on steroids never to stop them suddenly, to taper them, to increase the dose during illness or stress as advised, and to wear a medical ID.",
-         "ref": "Notes p.45"
+         "text": "Teach patients on steroids never to stop them suddenly, to taper them, to increase the dose during illness or stress as advised, and to wear a medical ID."
         },
         {
          "type": "p",
-         "text": "Cushing: protect the patient from infection and falls, monitor sugar and potassium, and give a low-sodium diet.",
-         "ref": "Notes p.45"
+         "text": "Cushing: protect the patient from infection and falls, monitor sugar and potassium, and give a low-sodium diet."
         },
         {
          "type": "key",
-         "text": "Never stop steroids suddenly. Addison: low BP, low sodium, high potassium.",
-         "ref": "Notes p.45"
+         "text": "Never stop steroids suddenly. Addison: low BP, low sodium, high potassium."
         }
        ]
       },
@@ -5988,8 +5870,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After a head injury, a patient passes 6 L of pale urine a day and is very thirsty. The urine specific gravity is 1.002. He has diabetes insipidus.",
-         "ref": "Notes p.45"
+         "text": "After a head injury, a patient passes 6 L of pale urine a day and is very thirsty. The urine specific gravity is 1.002. He has diabetes insipidus."
         },
         {
          "type": "h",
@@ -5997,23 +5878,19 @@
         },
         {
          "type": "p",
-         "text": "Diabetes insipidus (DI): too little ADH (or the kidneys do not respond to it). The patient passes a huge volume of dilute urine, becomes dehydrated, and the serum sodium rises.",
-         "ref": "Notes p.45"
+         "text": "Diabetes insipidus (DI): too little ADH (or the kidneys do not respond to it). The patient passes a huge volume of dilute urine, becomes dehydrated, and the serum sodium rises."
         },
         {
          "type": "p",
-         "text": "SIADH: too much ADH. Water is kept, the urine is small in volume and concentrated, there is fluid overload, and the serum sodium falls (dilutional).",
-         "ref": "Notes p.45"
+         "text": "SIADH: too much ADH. Water is kept, the urine is small in volume and concentrated, there is fluid overload, and the serum sodium falls (dilutional)."
         },
         {
          "type": "p",
-         "text": "Both can follow head injury, brain surgery or meningitis. SIADH also occurs with lung cancer.",
-         "ref": "Notes p.45"
+         "text": "Both can follow head injury, brain surgery or meningitis. SIADH also occurs with lung cancer."
         },
         {
          "type": "p",
-         "text": "Normal urine specific gravity is 1.005–1.030. It is below 1.005 in DI, and high in SIADH.",
-         "ref": "Notes p.45"
+         "text": "Normal urine specific gravity is 1.005–1.030. It is below 1.005 in DI, and high in SIADH."
         },
         {
          "type": "h",
@@ -6024,13 +5901,11 @@
          "items": [
           "DI: replace fluids, give desmopressin as ordered, measure intake and output, weigh daily, and watch the sodium.",
           "SIADH: restrict fluid, weigh daily, take seizure precautions (low sodium), and monitor the sodium and level of consciousness. Correct the low sodium slowly, because correcting it too fast damages the brain."
-         ],
-         "ref": "Notes p.45"
+         ]
         },
         {
          "type": "key",
-         "text": "DI = lots of dilute urine, high sodium. SIADH = little concentrated urine, low sodium: restrict fluid.",
-         "ref": "Notes p.45"
+         "text": "DI = lots of dilute urine, high sodium. SIADH = little concentrated urine, low sodium: restrict fluid."
         }
        ]
       }
@@ -6059,8 +5934,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A road accident victim does not open his eyes to any stimulus, makes sounds that cannot be understood, and shows abnormal flexion to pain. His GCS is E1 + V2 + M3 = 6: he is in a coma.",
-         "ref": "Notes p.47"
+         "text": "A road accident victim does not open his eyes to any stimulus, makes sounds that cannot be understood, and shows abnormal flexion to pain. His GCS is E1 + V2 + M3 = 6: he is in a coma."
         },
         {
          "type": "h",
@@ -6072,33 +5946,27 @@
           "Eyes (E, maximum 4): 4 spontaneous; 3 to voice; 2 to pain; 1 none.",
           "Verbal (V, maximum 5): 5 oriented; 4 confused; 3 inappropriate words; 2 incomprehensible sounds; 1 none.",
           "Motor (M, maximum 6): 6 obeys; 5 localises pain; 4 withdraws; 3 abnormal flexion (decorticate); 2 extension (decerebrate); 1 none."
-         ],
-         "ref": "Notes p.47"
+         ]
         },
         {
          "type": "p",
-         "text": "The total runs from 3 to 15. 13–15 is mild, 9–12 moderate, and 8 or less severe: coma, so protect the airway.",
-         "ref": "Notes p.47"
+         "text": "The total runs from 3 to 15. 13–15 is mild, 9–12 moderate, and 8 or less severe: coma, so protect the airway."
         },
         {
          "type": "p",
-         "text": "A drop of 2 or more points must be reported at once.",
-         "ref": "Notes p.47"
+         "text": "A drop of 2 or more points must be reported at once."
         },
         {
          "type": "p",
-         "text": "Abnormal flexion (decorticate) scores 3; withdrawal from pain scores 4. Do not mix them up.",
-         "ref": "Notes p.47"
+         "text": "Abnormal flexion (decorticate) scores 3; withdrawal from pain scores 4. Do not mix them up."
         },
         {
          "type": "p",
-         "text": "In an intubated patient the verbal score cannot be tested, so it is recorded as \"T\".",
-         "ref": "Notes p.47"
+         "text": "In an intubated patient the verbal score cannot be tested, so it is recorded as \"T\"."
         },
         {
          "type": "key",
-         "text": "GCS 8 or less = coma: protect the airway. A drop of 2 or more points: report at once.",
-         "ref": "Notes p.47"
+         "text": "GCS 8 or less = coma: protect the airway. A drop of 2 or more points: report at once."
         }
        ]
       },
@@ -6116,8 +5984,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient with a head injury becomes drowsy and vomits. His blood pressure rises from 130/80 to 180/70, his pulse falls to 50, and his breathing is irregular. These are late signs of raised intracranial pressure (ICP).",
-         "ref": "Notes p.47"
+         "text": "A patient with a head injury becomes drowsy and vomits. His blood pressure rises from 130/80 to 180/70, his pulse falls to 50, and his breathing is irregular. These are late signs of raised intracranial pressure (ICP)."
         },
         {
          "type": "h",
@@ -6125,18 +5992,15 @@
         },
         {
          "type": "p",
-         "text": "The earliest sign is a change in the level of consciousness: restlessness, confusion, drowsiness.",
-         "ref": "Notes p.47"
+         "text": "The earliest sign is a change in the level of consciousness: restlessness, confusion, drowsiness."
         },
         {
          "type": "p",
-         "text": "Other signs: headache, projectile vomiting, papilloedema, and pupil changes (dilated or slow to react on one side).",
-         "ref": "Notes p.47"
+         "text": "Other signs: headache, projectile vomiting, papilloedema, and pupil changes (dilated or slow to react on one side)."
         },
         {
          "type": "p",
-         "text": "The Cushing triad is a late sign: a rising systolic pressure with a widening pulse pressure, bradycardia, and irregular breathing. Do not wait for it.",
-         "ref": "Notes p.47"
+         "text": "The Cushing triad is a late sign: a rising systolic pressure with a widening pulse pressure, bradycardia, and irregular breathing. Do not wait for it."
         },
         {
          "type": "h",
@@ -6151,13 +6015,11 @@
           "Keep the room quiet and dim, and do neurological checks (GCS, pupils) often.",
           "Give an osmotic diuretic (mannitol) as ordered, and monitor intake, output and electrolytes.",
           "Treat fever, because it raises the brain's metabolism."
-         ],
-         "ref": "Notes p.47"
+         ]
         },
         {
          "type": "key",
-         "text": "Earliest sign of raised ICP: change in consciousness. Cushing triad is late.",
-         "ref": "Notes p.47"
+         "text": "Earliest sign of raised ICP: change in consciousness. Cushing triad is late."
         }
        ]
       },
@@ -6175,8 +6037,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A young man was hit on the side of the head. He lost consciousness briefly, woke up and talked normally, then 2 hours later became unresponsive with one dilated pupil. This is the lucid interval of an epidural haematoma.",
-         "ref": "Notes p.48"
+         "text": "A young man was hit on the side of the head. He lost consciousness briefly, woke up and talked normally, then 2 hours later became unresponsive with one dilated pupil. This is the lucid interval of an epidural haematoma."
         },
         {
          "type": "h",
@@ -6188,8 +6049,7 @@
           "Epidural haematoma: an arterial bleed (middle meningeal artery), often with a temporal fracture. Brief loss of consciousness, then a lucid interval, then rapid deterioration. A surgical emergency.",
           "Subdural haematoma: a venous bleed. It can be acute or chronic; the chronic form (in the elderly, alcoholics and people on anticoagulants) causes slow confusion over days or weeks.",
           "Basal skull fracture: raccoon eyes, Battle sign (bruising behind the ear), and CSF from the nose or ear."
-         ],
-         "ref": "Notes p.48"
+         ]
         },
         {
          "type": "h",
@@ -6202,13 +6062,11 @@
           "Airway, breathing and circulation first; then check the GCS and pupils frequently.",
           "Clear fluid from the nose or ear: test it for glucose (CSF contains glucose), and look for the halo sign on gauze.",
           "With a CSF leak: no nasal suction, no NG tube through the nose, no nose blowing, and do not pack the nose or ear."
-         ],
-         "ref": "Notes p.48"
+         ]
         },
         {
          "type": "key",
-         "text": "Lucid interval then sudden deterioration = epidural haematoma, a surgical emergency.",
-         "ref": "Notes p.48"
+         "text": "Lucid interval then sudden deterioration = epidural haematoma, a surgical emergency."
         }
        ]
       }
@@ -6230,8 +6088,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 65-year-old with hypertension suddenly has right-sided weakness, a drooping face and slurred speech. This is a stroke, and the time he was last seen normal must be noted.",
-         "ref": "Notes p.48"
+         "text": "A 65-year-old with hypertension suddenly has right-sided weakness, a drooping face and slurred speech. This is a stroke, and the time he was last seen normal must be noted."
         },
         {
          "type": "h",
@@ -6242,23 +6099,19 @@
          "items": [
           "Ischaemic stroke (the most common): a clot blocks an artery. Thrombolysis is possible only within a short time window, so record when the patient was last seen normal.",
           "Haemorrhagic stroke: a vessel bursts. Sudden, severe \"worst headache of my life\", vomiting and rapid loss of consciousness. No anticoagulants or thrombolytics."
-         ],
-         "ref": "Notes p.48"
+         ]
         },
         {
          "type": "p",
-         "text": "A CT scan without contrast is done first to tell ischaemic from haemorrhagic stroke.",
-         "ref": "Notes p.48"
+         "text": "A CT scan without contrast is done first to tell ischaemic from haemorrhagic stroke."
         },
         {
          "type": "p",
-         "text": "A left-brain stroke causes right-sided weakness and aphasia. A right-brain stroke causes left-sided weakness, neglect and poor judgement.",
-         "ref": "Notes p.48"
+         "text": "A left-brain stroke causes right-sided weakness and aphasia. A right-brain stroke causes left-sided weakness, neglect and poor judgement."
         },
         {
          "type": "p",
-         "text": "FAST: Face drooping, Arm weakness, Speech difficulty, Time to call for help.",
-         "ref": "Notes p.48"
+         "text": "FAST: Face drooping, Arm weakness, Speech difficulty, Time to call for help."
         },
         {
          "type": "h",
@@ -6272,13 +6125,11 @@
           "When eating: sit upright, use thickened fluids if advised, give small bites, place food on the unaffected side, and tuck the chin.",
           "Prevent contractures and foot drop, and protect the affected arm from shoulder subluxation.",
           "For hemianopia, place items and approach the patient on the side where vision is intact."
-         ],
-         "ref": "Notes p.49"
+         ]
         },
         {
          "type": "key",
-         "text": "Stroke: nil by mouth until the swallow screen is passed. Note the time last seen normal.",
-         "ref": "Notes p.49"
+         "text": "Stroke: nil by mouth until the swallow screen is passed. Note the time last seen normal."
         }
        ]
       },
@@ -6295,8 +6146,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A known epileptic has a generalised tonic-clonic seizure on the ward, and it lasts more than 5 minutes without stopping. This is status epilepticus, an emergency.",
-         "ref": "Notes p.49"
+         "text": "A known epileptic has a generalised tonic-clonic seizure on the ward, and it lasts more than 5 minutes without stopping. This is status epilepticus, an emergency."
         },
         {
          "type": "h",
@@ -6309,13 +6159,11 @@
           "Protect the head, loosen tight clothing, and move objects away. Lower the bed and pad the side rails.",
           "Turn the patient on the side (when possible) to drain secretions and prevent aspiration.",
           "Never put anything in the mouth, and do not hold the patient down."
-         ],
-         "ref": "Notes p.49"
+         ]
         },
         {
          "type": "p",
-         "text": "After the seizure: recovery position, suction if needed, oxygen, and reorientation. The patient is often drowsy (postictal).",
-         "ref": "Notes p.49"
+         "text": "After the seizure: recovery position, suction if needed, oxygen, and reorientation. The patient is often drowsy (postictal)."
         },
         {
          "type": "h",
@@ -6323,13 +6171,11 @@
         },
         {
          "type": "p",
-         "text": "Status epilepticus is a seizure lasting longer than 5 minutes, or repeated seizures without regaining consciousness.",
-         "ref": "Notes p.49"
+         "text": "Status epilepticus is a seizure lasting longer than 5 minutes, or repeated seizures without regaining consciousness."
         },
         {
          "type": "p",
-         "text": "Treatment: airway, oxygen, IV access and a glucose check. Give IV diazepam (or another benzodiazepine) first, then a long-acting antiepileptic (such as phenytoin) as ordered. Watch for respiratory depression after benzodiazepines.",
-         "ref": "Notes p.49"
+         "text": "Treatment: airway, oxygen, IV access and a glucose check. Give IV diazepam (or another benzodiazepine) first, then a long-acting antiepileptic (such as phenytoin) as ordered. Watch for respiratory depression after benzodiazepines."
         },
         {
          "type": "h",
@@ -6337,13 +6183,11 @@
         },
         {
          "type": "p",
-         "text": "Never stop antiepileptic drugs suddenly, because of the risk of status epilepticus. Phenytoin causes gum hyperplasia, so teach good oral hygiene.",
-         "ref": "Notes p.49"
+         "text": "Never stop antiepileptic drugs suddenly, because of the risk of status epilepticus. Phenytoin causes gum hyperplasia, so teach good oral hygiene."
         },
         {
          "type": "key",
-         "text": "Status epilepticus = over 5 minutes: benzodiazepine first, then phenytoin.",
-         "ref": "Notes p.49"
+         "text": "Status epilepticus = over 5 minutes: benzodiazepine first, then phenytoin."
         }
        ]
       }
@@ -6365,8 +6209,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient with a T4 spinal cord injury suddenly has a pounding headache, a blood pressure of 200/110, and flushing and sweating above the injury. His bladder is distended. He has autonomic dysreflexia.",
-         "ref": "Notes p.49"
+         "text": "A patient with a T4 spinal cord injury suddenly has a pounding headache, a blood pressure of 200/110, and flushing and sweating above the injury. His bladder is distended. He has autonomic dysreflexia."
         },
         {
          "type": "h",
@@ -6378,8 +6221,7 @@
           "Immobilise the spine, and move the patient by log roll with several people keeping the head, neck and body aligned.",
           "An injury at C3–C5 risks breathing failure (the phrenic nerve), so watch breathing closely.",
           "Spinal shock: flaccid paralysis with no reflexes. Neurogenic shock: hypotension with bradycardia."
-         ],
-         "ref": "Notes p.50"
+         ]
         },
         {
          "type": "h",
@@ -6387,18 +6229,15 @@
         },
         {
          "type": "p",
-         "text": "It occurs with injuries at T6 or above, after spinal shock has resolved.",
-         "ref": "Notes p.50"
+         "text": "It occurs with injuries at T6 or above, after spinal shock has resolved."
         },
         {
          "type": "p",
-         "text": "It is triggered by something below the injury: a full bladder (the most common), constipation, tight clothes or a pressure sore.",
-         "ref": "Notes p.50"
+         "text": "It is triggered by something below the injury: a full bladder (the most common), constipation, tight clothes or a pressure sore."
         },
         {
          "type": "p",
-         "text": "Signs: severe hypertension, pounding headache, bradycardia, flushing and sweating above the lesion, and a stuffy nose.",
-         "ref": "Notes p.50"
+         "text": "Signs: severe hypertension, pounding headache, bradycardia, flushing and sweating above the lesion, and a stuffy nose."
         },
         {
          "type": "h",
@@ -6410,13 +6249,11 @@
           "Sit the patient up (lower the legs) to reduce the blood pressure.",
           "Find and remove the cause: check the bladder first (catheterise, or unblock the catheter), then the bowel, and loosen clothing.",
           "Check the blood pressure often, and give an antihypertensive as ordered if it stays high."
-         ],
-         "ref": "Notes p.50"
+         ]
         },
         {
          "type": "key",
-         "text": "Autonomic dysreflexia: sit up, then check the bladder first.",
-         "ref": "Notes p.50"
+         "text": "Autonomic dysreflexia: sit up, then check the bladder first."
         }
        ]
       },
@@ -6431,8 +6268,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient with myasthenia gravis on pyridostigmine becomes weaker and has difficulty breathing. Another elderly man has a resting tremor and a shuffling gait.",
-         "ref": "Notes p.50"
+         "text": "A patient with myasthenia gravis on pyridostigmine becomes weaker and has difficulty breathing. Another elderly man has a resting tremor and a shuffling gait."
         },
         {
          "type": "h",
@@ -6440,13 +6276,11 @@
         },
         {
          "type": "p",
-         "text": "Low dopamine causes a resting \"pill-rolling\" tremor, rigidity, bradykinesia, a shuffling gait and a mask-like face. It is treated with levodopa-carbidopa.",
-         "ref": "Notes p.50"
+         "text": "Low dopamine causes a resting \"pill-rolling\" tremor, rigidity, bradykinesia, a shuffling gait and a mask-like face. It is treated with levodopa-carbidopa."
         },
         {
          "type": "p",
-         "text": "Care: fall prevention, a high-fibre diet, safe swallowing, and encouraging independence.",
-         "ref": "Notes p.50"
+         "text": "Care: fall prevention, a high-fibre diet, safe swallowing, and encouraging independence."
         },
         {
          "type": "h",
@@ -6454,13 +6288,11 @@
         },
         {
          "type": "p",
-         "text": "An autoimmune attack on acetylcholine receptors causes muscle weakness that gets worse with activity and better with rest, with ptosis, diplopia and dysphagia.",
-         "ref": "Notes p.50"
+         "text": "An autoimmune attack on acetylcholine receptors causes muscle weakness that gets worse with activity and better with rest, with ptosis, diplopia and dysphagia."
         },
         {
          "type": "p",
-         "text": "It is treated with an anticholinesterase (pyridostigmine), given on time, about 30–60 minutes before meals.",
-         "ref": "Notes p.50"
+         "text": "It is treated with an anticholinesterase (pyridostigmine), given on time, about 30–60 minutes before meals."
         },
         {
          "type": "h",
@@ -6471,18 +6303,15 @@
          "items": [
           "Myasthenic crisis: too little drug (or an infection) causes severe weakness and breathing failure. The edrophonium test makes it better.",
           "Cholinergic crisis: too much drug causes weakness plus cholinergic signs (salivation, sweating, small pupils, diarrhoea, bradycardia). The edrophonium test makes it worse; atropine is the antidote."
-         ],
-         "ref": "Notes p.50"
+         ]
         },
         {
          "type": "p",
-         "text": "In both crises, airway and breathing come first, and ventilator support may be needed.",
-         "ref": "Notes p.50"
+         "text": "In both crises, airway and breathing come first, and ventilator support may be needed."
         },
         {
          "type": "key",
-         "text": "Myasthenic crisis = too little drug; cholinergic crisis = too much (atropine is the antidote).",
-         "ref": "Notes p.50"
+         "text": "Myasthenic crisis = too little drug; cholinergic crisis = too much (atropine is the antidote)."
         }
        ]
       }
@@ -6511,8 +6340,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After a road accident, a man is irritable, with severe pain, swelling and deformity of his right leg. He has a fracture.",
-         "ref": "Notes p.51"
+         "text": "After a road accident, a man is irritable, with severe pain, swelling and deformity of his right leg. He has a fracture."
         },
         {
          "type": "h",
@@ -6523,18 +6351,15 @@
          "items": [
           "Closed (skin intact) or open/compound (the bone comes through the skin, with a risk of infection).",
           "Complete, incomplete (greenstick in children), comminuted (many pieces), or pathological (through weak bone, for example a tumour or osteoporosis)."
-         ],
-         "ref": "Notes p.51"
+         ]
         },
         {
          "type": "p",
-         "text": "Signs: pain, swelling, deformity, shortening, crepitus, loss of function and bruising.",
-         "ref": "Notes p.51"
+         "text": "Signs: pain, swelling, deformity, shortening, crepitus, loss of function and bruising."
         },
         {
          "type": "p",
-         "text": "Healing stages: haematoma → granulation → callus → ossification → remodelling.",
-         "ref": "Notes p.51"
+         "text": "Healing stages: haematoma → granulation → callus → ossification → remodelling."
         },
         {
          "type": "h",
@@ -6547,18 +6372,15 @@
           "Check the neurovascular status below the injury: colour, warmth, pulse, capillary refill, sensation and movement.",
           "Open fracture: cover with a sterile dressing, do not push the bone back, and give tetanus prophylaxis and antibiotics as ordered.",
           "Elevate the limb (if there is no compartment syndrome) and apply ice to reduce swelling."
-         ],
-         "ref": "Notes p.51"
+         ]
         },
         {
          "type": "p",
-         "text": "The priority nursing diagnosis for an acute fracture with severe pain (after ABC) is acute pain; risk for peripheral neurovascular dysfunction comes next.",
-         "ref": "Notes p.51"
+         "text": "The priority nursing diagnosis for an acute fracture with severe pain (after ABC) is acute pain; risk for peripheral neurovascular dysfunction comes next."
         },
         {
          "type": "key",
-         "text": "Splint the joints above and below; check neurovascular status below the injury.",
-         "ref": "Notes p.51"
+         "text": "Splint the joints above and below; check neurovascular status below the injury."
         }
        ]
       },
@@ -6576,8 +6398,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient is going home with a full arm plaster cast. The main focus of the teaching is checking the circulation and nerves of the fingers.",
-         "ref": "Notes p.51"
+         "text": "A patient is going home with a full arm plaster cast. The main focus of the teaching is checking the circulation and nerves of the fingers."
         },
         {
          "type": "h",
@@ -6592,8 +6413,7 @@
           "Handle a wet plaster cast with the palms, not the fingertips, because dents cause pressure.",
           "Keep the cast dry, and put nothing inside it to scratch.",
           "A foul smell or a hot spot under the cast means infection or a pressure sore."
-         ],
-         "ref": "Notes p.51"
+         ]
         },
         {
          "type": "h",
@@ -6606,13 +6426,11 @@
           "Keep the body aligned; the patient's body weight provides the counter-traction.",
           "Skeletal traction: give pin-site care as the protocol says, and watch for infection.",
           "Check the skin and neurovascular status, and prevent the complications of immobility."
-         ],
-         "ref": "Notes p.51"
+         ]
         },
         {
          "type": "key",
-         "text": "Cast: neurovascular checks; report pain, numbness or cold fingers at once. Traction weights hang freely.",
-         "ref": "Notes p.51"
+         "text": "Cast: neurovascular checks; report pain, numbness or cold fingers at once. Traction weights hang freely."
         }
        ]
       },
@@ -6630,8 +6448,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient with a tibial fracture in a cast has pain that morphine does not relieve, and it gets worse when his toes are passively stretched. This is the earliest sign of compartment syndrome.",
-         "ref": "Notes p.52"
+         "text": "A patient with a tibial fracture in a cast has pain that morphine does not relieve, and it gets worse when his toes are passively stretched. This is the earliest sign of compartment syndrome."
         },
         {
          "type": "h",
@@ -6639,23 +6456,19 @@
         },
         {
          "type": "p",
-         "text": "The pressure inside a closed muscle compartment rises and cuts off the circulation. Muscles and nerves die within hours.",
-         "ref": "Notes p.52"
+         "text": "The pressure inside a closed muscle compartment rises and cuts off the circulation. Muscles and nerves die within hours."
         },
         {
          "type": "p",
-         "text": "The 6 Ps: Pain, Pallor, Pulselessness, Paraesthesia, Paralysis and Poikilothermia (coldness).",
-         "ref": "Notes p.52"
+         "text": "The 6 Ps: Pain, Pallor, Pulselessness, Paraesthesia, Paralysis and Poikilothermia (coldness)."
         },
         {
          "type": "p",
-         "text": "The earliest sign is pain out of proportion to the injury, not relieved by analgesics, and worse on passive stretch. Pulselessness is a late sign; a pulse may still be present.",
-         "ref": "Notes p.52"
+         "text": "The earliest sign is pain out of proportion to the injury, not relieved by analgesics, and worse on passive stretch. Pulselessness is a late sign; a pulse may still be present."
         },
         {
          "type": "p",
-         "text": "What the nurse does:",
-         "ref": "Notes p.52"
+         "text": "What the nurse does:"
         },
         {
          "type": "list",
@@ -6663,8 +6476,7 @@
           "Notify immediately, and loosen or bivalve the cast or dressing as ordered.",
           "Keep the limb at heart level. Do not elevate it above the heart (this reduces arterial flow), and do not apply ice.",
           "An emergency fasciotomy may be needed."
-         ],
-         "ref": "Notes p.52"
+         ]
         },
         {
          "type": "h",
@@ -6672,23 +6484,19 @@
         },
         {
          "type": "p",
-         "text": "Fat embolism usually occurs 24–72 hours after a fracture of a long bone (the femur) or the pelvis.",
-         "ref": "Notes p.52"
+         "text": "Fat embolism usually occurs 24–72 hours after a fracture of a long bone (the femur) or the pelvis."
         },
         {
          "type": "p",
-         "text": "Signs: sudden breathlessness, low oxygen, confusion, and petechiae on the chest, armpits and conjunctiva.",
-         "ref": "Notes p.52"
+         "text": "Signs: sudden breathlessness, low oxygen, confusion, and petechiae on the chest, armpits and conjunctiva."
         },
         {
          "type": "p",
-         "text": "Care: high-flow oxygen, sitting the patient up, and notifying the doctor. Early immobilisation of fractures helps prevent it.",
-         "ref": "Notes p.52"
+         "text": "Care: high-flow oxygen, sitting the patient up, and notifying the doctor. Early immobilisation of fractures helps prevent it."
         },
         {
          "type": "key",
-         "text": "Compartment syndrome: pain not relieved by analgesics and worse on stretch. Keep the limb at heart level.",
-         "ref": "Notes p.52"
+         "text": "Compartment syndrome: pain not relieved by analgesics and worse on stretch. Keep the limb at heart level."
         }
        ]
       }
@@ -6710,8 +6518,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A day after a total hip replacement, a patient wants to sit in a low chair and cross his legs. Both would risk dislocating the new hip.",
-         "ref": "Notes p.52"
+         "text": "A day after a total hip replacement, a patient wants to sit in a low chair and cross his legs. Both would risk dislocating the new hip."
         },
         {
          "type": "h",
@@ -6725,8 +6532,7 @@
           "No internal rotation of the leg.",
           "Signs of dislocation (sudden pain, a shortened and rotated leg) must be reported.",
           "Prevent DVT with early walking, leg exercises and an anticoagulant as ordered."
-         ],
-         "ref": "Notes p.52"
+         ]
         },
         {
          "type": "h",
@@ -6739,13 +6545,11 @@
           "After 24 hours, do not keep the stump on a pillow, because it causes a hip flexion contracture. Have the patient lie prone several times a day.",
           "Shape the stump with an elastic bandage in a figure-of-eight, never circular.",
           "Phantom limb pain is real: give analgesics. It is not imagined."
-         ],
-         "ref": "Notes p.53"
+         ]
         },
         {
          "type": "key",
-         "text": "Hip replacement: no flexion beyond 90°, no crossing the legs, no internal rotation.",
-         "ref": "Notes p.52"
+         "text": "Hip replacement: no flexion beyond 90°, no crossing the legs, no internal rotation."
         }
        ]
       }
@@ -6765,8 +6569,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man wakes at night with a red, hot, very painful big toe after a party with meat and alcohol. This is gout.",
-         "ref": "Notes p.53"
+         "text": "A man wakes at night with a red, hot, very painful big toe after a party with meat and alcohol. This is gout."
         },
         {
          "type": "h",
@@ -6780,8 +6583,7 @@
           "Gout: uric acid crystals in a joint, often the big toe, with sudden severe pain at night.",
           "Rheumatoid arthritis: autoimmune, affecting small joints on both sides symmetrically, with morning stiffness lasting more than 1 hour, and signs throughout the body.",
           "Osteoarthritis: wear and tear of the weight-bearing joints. Stiffness lasts less than 30 minutes, and the pain is worse with activity and better with rest."
-         ],
-         "ref": "Notes p.53"
+         ]
         },
         {
          "type": "h",
@@ -6789,13 +6591,11 @@
         },
         {
          "type": "p",
-         "text": "Rest and elevate the joint, and give plenty of fluids. Avoid purine foods (organ meat, red meat, and alcohol, especially beer). Colchicine or NSAIDs treat attacks; allopurinol prevents them.",
-         "ref": "Notes p.53"
+         "text": "Rest and elevate the joint, and give plenty of fluids. Avoid purine foods (organ meat, red meat, and alcohol, especially beer). Colchicine or NSAIDs treat attacks; allopurinol prevents them."
         },
         {
          "type": "key",
-         "text": "Rheumatoid arthritis: morning stiffness over 1 hour. Osteoarthritis: under 30 minutes, worse with activity.",
-         "ref": "Notes p.53"
+         "text": "Rheumatoid arthritis: morning stiffness over 1 hour. Osteoarthritis: under 30 minutes, worse with activity."
         }
        ]
       }
@@ -6823,8 +6623,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man with a duodenal ulcer suddenly has severe abdominal pain, a board-like rigid abdomen and a fast pulse. His ulcer has perforated, a surgical emergency.",
-         "ref": "Notes p.54"
+         "text": "A man with a duodenal ulcer suddenly has severe abdominal pain, a board-like rigid abdomen and a fast pulse. His ulcer has perforated, a surgical emergency."
         },
         {
          "type": "h",
@@ -6832,26 +6631,22 @@
         },
         {
          "type": "p",
-         "text": "The main causes are H. pylori and NSAIDs; smoking, alcohol and stress also contribute.",
-         "ref": "Notes p.54"
+         "text": "The main causes are H. pylori and NSAIDs; smoking, alcohol and stress also contribute."
         },
         {
          "type": "list",
          "items": [
           "Gastric ulcer: pain soon after eating, and weight loss.",
           "Duodenal ulcer: pain 2–3 hours after meals and at night, relieved by food."
-         ],
-         "ref": "Notes p.54"
+         ]
         },
         {
          "type": "p",
-         "text": "H. pylori is treated with triple therapy: a PPI (omeprazole) plus two antibiotics (for example amoxicillin and clarithromycin), usually for 1–2 weeks.",
-         "ref": "Notes p.54"
+         "text": "H. pylori is treated with triple therapy: a PPI (omeprazole) plus two antibiotics (for example amoxicillin and clarithromycin), usually for 1–2 weeks."
         },
         {
          "type": "p",
-         "text": "Teach the patient to avoid NSAIDs, smoking and alcohol, and to take all the antibiotics.",
-         "ref": "Notes p.54"
+         "text": "Teach the patient to avoid NSAIDs, smoking and alcohol, and to take all the antibiotics."
         },
         {
          "type": "h",
@@ -6859,18 +6654,15 @@
         },
         {
          "type": "p",
-         "text": "Perforation: sudden severe pain, a rigid board-like abdomen, rebound tenderness and shock. Keep the patient nil by mouth, put an NG tube on suction, give IV fluids and antibiotics, and prepare for surgery.",
-         "ref": "Notes p.54"
+         "text": "Perforation: sudden severe pain, a rigid board-like abdomen, rebound tenderness and shock. Keep the patient nil by mouth, put an NG tube on suction, give IV fluids and antibiotics, and prepare for surgery."
         },
         {
          "type": "p",
-         "text": "Upper GI bleeding: haematemesis (coffee-ground or bright red), melaena (black tarry stool) and signs of shock. Insert 2 large-bore IV lines, give fluids or blood, monitor vital signs, keep the patient nil by mouth, and give an NG tube and a PPI as ordered.",
-         "ref": "Notes p.54"
+         "text": "Upper GI bleeding: haematemesis (coffee-ground or bright red), melaena (black tarry stool) and signs of shock. Insert 2 large-bore IV lines, give fluids or blood, monitor vital signs, keep the patient nil by mouth, and give an NG tube and a PPI as ordered."
         },
         {
          "type": "key",
-         "text": "Rigid board-like abdomen in an ulcer patient = perforation, a surgical emergency.",
-         "ref": "Notes p.54"
+         "text": "Rigid board-like abdomen in an ulcer patient = perforation, a surgical emergency."
         }
        ]
       }
@@ -6892,8 +6684,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A young man has pain that started around the umbilicus and moved to the right lower quadrant, with nausea, a low fever and rebound tenderness. He has appendicitis.",
-         "ref": "Notes p.54"
+         "text": "A young man has pain that started around the umbilicus and moved to the right lower quadrant, with nausea, a low fever and rebound tenderness. He has appendicitis."
         },
         {
          "type": "h",
@@ -6901,28 +6692,23 @@
         },
         {
          "type": "p",
-         "text": "Appendicitis: pain around the umbilicus that moves to the right lower quadrant at McBurney point, rebound tenderness, Rovsing sign, loss of appetite, nausea, a low fever and a high WBC.",
-         "ref": "Notes p.54"
+         "text": "Appendicitis: pain around the umbilicus that moves to the right lower quadrant at McBurney point, rebound tenderness, Rovsing sign, loss of appetite, nausea, a low fever and a high WBC."
         },
         {
          "type": "p",
-         "text": "If the pain suddenly eases and then becomes worse with rigidity, the appendix has ruptured, causing peritonitis.",
-         "ref": "Notes p.54"
+         "text": "If the pain suddenly eases and then becomes worse with rigidity, the appendix has ruptured, causing peritonitis."
         },
         {
          "type": "p",
-         "text": "Bowel obstruction: colicky pain, distension, vomiting (faecal in a low obstruction), and no stool or flatus. Bowel sounds are high-pitched early and absent later.",
-         "ref": "Notes p.54"
+         "text": "Bowel obstruction: colicky pain, distension, vomiting (faecal in a low obstruction), and no stool or flatus. Bowel sounds are high-pitched early and absent later."
         },
         {
          "type": "p",
-         "text": "Peritonitis: severe pain, a rigid abdomen, rebound tenderness, fever, shock and absent bowel sounds.",
-         "ref": "Notes p.54"
+         "text": "Peritonitis: severe pain, a rigid abdomen, rebound tenderness, fever, shock and absent bowel sounds."
         },
         {
          "type": "p",
-         "text": "A strangulated hernia (painful, cannot be pushed back, red) needs emergency surgery.",
-         "ref": "Notes p.55"
+         "text": "A strangulated hernia (painful, cannot be pushed back, red) needs emergency surgery."
         },
         {
          "type": "h",
@@ -6935,13 +6721,11 @@
           "Never apply heat, or give laxatives or enemas, because of the risk of rupture.",
           "Position of comfort: semi-Fowler, or lying on the right side with the knees bent.",
           "Obstruction or peritonitis: nil by mouth, an NG tube on suction, IV fluids, and monitoring of intake, output and electrolytes."
-         ],
-         "ref": "Notes p.54"
+         ]
         },
         {
          "type": "key",
-         "text": "Suspected appendicitis: no heat, no laxatives, no enemas.",
-         "ref": "Notes p.54"
+         "text": "Suspected appendicitis: no heat, no laxatives, no enemas."
         }
        ]
       }
@@ -6963,8 +6747,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient has a new sigmoid colostomy. On day 2 the stoma looks dusky, blue-black. It is losing its blood supply, and this must be reported immediately.",
-         "ref": "Notes p.55"
+         "text": "A patient has a new sigmoid colostomy. On day 2 the stoma looks dusky, blue-black. It is losing its blood supply, and this must be reported immediately."
         },
         {
          "type": "h",
@@ -6972,13 +6755,11 @@
         },
         {
          "type": "p",
-         "text": "A healthy stoma is pink-red and moist, and slightly swollen at first. A pale, dusky, blue or black stoma has a poor blood supply (necrosis): report it immediately.",
-         "ref": "Notes p.55"
+         "text": "A healthy stoma is pink-red and moist, and slightly swollen at first. A pale, dusky, blue or black stoma has a poor blood supply (necrosis): report it immediately."
         },
         {
          "type": "p",
-         "text": "An ascending colon colostomy produces liquid stool. A sigmoid colostomy produces formed stool and may be irrigated.",
-         "ref": "Notes p.55"
+         "text": "An ascending colon colostomy produces liquid stool. A sigmoid colostomy produces formed stool and may be irrigated."
         },
         {
          "type": "h",
@@ -6992,8 +6773,7 @@
           "Protect the skin around the stoma and watch for irritation.",
           "Diet: avoid gas-forming foods (beans, cabbage, onions) and foods that cause odour, and drink plenty of fluids.",
           "Support body image: let the patient look at and touch the stoma, and involve them in its care."
-         ],
-         "ref": "Notes p.55"
+         ]
         },
         {
          "type": "h",
@@ -7001,18 +6781,15 @@
         },
         {
          "type": "p",
-         "text": "Internal haemorrhoids cause painless bright red bleeding with stools. External (thrombosed) haemorrhoids cause pain and itching.",
-         "ref": "Notes p.55"
+         "text": "Internal haemorrhoids cause painless bright red bleeding with stools. External (thrombosed) haemorrhoids cause pain and itching."
         },
         {
          "type": "p",
-         "text": "Care: a high-fibre diet, fluids, stool softeners and sitz baths, and avoiding straining.",
-         "ref": "Notes p.55"
+         "text": "Care: a high-fibre diet, fluids, stool softeners and sitz baths, and avoiding straining."
         },
         {
          "type": "key",
-         "text": "A dusky or black stoma = poor blood supply: report immediately.",
-         "ref": "Notes p.55"
+         "text": "A dusky or black stoma = poor blood supply: report immediately."
         }
        ]
       },
@@ -7027,8 +6804,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse has just inserted a nasogastric tube for feeding. Before the first feed, she must confirm where the tube is.",
-         "ref": "Notes p.55"
+         "text": "A nurse has just inserted a nasogastric tube for feeding. Before the first feed, she must confirm where the tube is."
         },
         {
          "type": "h",
@@ -7040,8 +6816,7 @@
           "Measure the length from the tip of the nose to the earlobe to the xiphoid process (NEX), and mark the tube.",
           "Put the patient in high Fowler position, with the head flexed forward as the tube passes, and ask the patient to swallow.",
           "Coughing, choking or cyanosis means the tube is in the airway: pull it back."
-         ],
-         "ref": "Notes p.55"
+         ]
         },
         {
          "type": "h",
@@ -7053,23 +6828,19 @@
           "Aspirate gastric contents and test the pH: a pH of 5 or less suggests the stomach.",
           "An X-ray is the gold standard, especially before the first feed and if the pH is unclear.",
           "Check placement, and the external mark on the tube, before every feed or medicine."
-         ],
-         "ref": "Notes p.55"
+         ]
         },
         {
          "type": "p",
-         "text": "The air insufflation (\"whoosh\") test is not reliable; do not use it alone.",
-         "ref": "Notes p.55"
+         "text": "The air insufflation (\"whoosh\") test is not reliable; do not use it alone."
         },
         {
          "type": "p",
-         "text": "Acid-reducing drugs can raise the gastric pH, so confirm with an X-ray if in doubt.",
-         "ref": "Notes p.55"
+         "text": "Acid-reducing drugs can raise the gastric pH, so confirm with an X-ray if in doubt."
         },
         {
          "type": "key",
-         "text": "Confirm NG placement with aspirate pH (5 or less) or X-ray, never the whoosh test alone.",
-         "ref": "Notes p.55"
+         "text": "Confirm NG placement with aspirate pH (5 or less) or X-ray, never the whoosh test alone."
         }
        ]
       }
@@ -7091,8 +6862,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man with alcoholic cirrhosis has a large, tense abdomen, is confused, and has a flapping tremor of the hands. He has ascites and hepatic encephalopathy.",
-         "ref": "Notes p.56"
+         "text": "A man with alcoholic cirrhosis has a large, tense abdomen, is confused, and has a flapping tremor of the hands. He has ascites and hepatic encephalopathy."
         },
         {
          "type": "h",
@@ -7104,8 +6874,7 @@
           "Cirrhosis: jaundice, ascites, oedema, spider angiomas, palmar erythema, easy bruising and gynaecomastia.",
           "Hepatic encephalopathy (high ammonia): confusion, sleepiness, asterixis (flapping tremor), fetor hepaticus and coma.",
           "Oesophageal varices: sudden, massive, painless vomiting of blood, leading to shock."
-         ],
-         "ref": "Notes p.56"
+         ]
         },
         {
          "type": "h",
@@ -7120,13 +6889,11 @@
           "Paracentesis: the patient voids first (empty bladder) and sits upright. Afterwards, watch the blood pressure and the puncture site.",
           "Bleeding risk: a soft toothbrush, avoiding IM injections when possible, watching for bleeding, and vitamin K as ordered.",
           "Bleeding varices: airway, 2 large IV lines, blood, and drugs or banding as ordered. Teach to avoid straining, alcohol, aspirin and NSAIDs."
-         ],
-         "ref": "Notes p.56"
+         ]
         },
         {
          "type": "key",
-         "text": "Hepatic encephalopathy: lactulose for 2–3 soft stools a day; avoid sedatives.",
-         "ref": "Notes p.56"
+         "text": "Hepatic encephalopathy: lactulose for 2–3 soft stools a day; avoid sedatives."
         }
        ]
       },
@@ -7143,8 +6910,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An obese woman has severe right upper quadrant pain after a fatty meal, spreading to her right shoulder. When the right upper quadrant is pressed, the pain stops her breathing in (Murphy sign). She has cholecystitis.",
-         "ref": "Notes p.56"
+         "text": "An obese woman has severe right upper quadrant pain after a fatty meal, spreading to her right shoulder. When the right upper quadrant is pressed, the pain stops her breathing in (Murphy sign). She has cholecystitis."
         },
         {
          "type": "h",
@@ -7152,13 +6918,11 @@
         },
         {
          "type": "p",
-         "text": "Hepatitis A and E spread by the faecal-oral route; prevent them with hand hygiene and safe water. Hepatitis B, C and D spread through blood and body fluids, sex, and from mother to child; there is a vaccine for B.",
-         "ref": "Notes p.56"
+         "text": "Hepatitis A and E spread by the faecal-oral route; prevent them with hand hygiene and safe water. Hepatitis B, C and D spread through blood and body fluids, sex, and from mother to child; there is a vaccine for B."
         },
         {
          "type": "p",
-         "text": "Care: rest, nutrition, and avoiding alcohol and drugs that harm the liver.",
-         "ref": "Notes p.56"
+         "text": "Care: rest, nutrition, and avoiding alcohol and drugs that harm the liver."
         },
         {
          "type": "h",
@@ -7166,13 +6930,11 @@
         },
         {
          "type": "p",
-         "text": "Cholecystitis: right upper quadrant pain after fatty food, spreading to the right shoulder, a positive Murphy sign, nausea and fever. Treat with a low-fat diet and surgery (cholecystectomy).",
-         "ref": "Notes p.56"
+         "text": "Cholecystitis: right upper quadrant pain after fatty food, spreading to the right shoulder, a positive Murphy sign, nausea and fever. Treat with a low-fat diet and surgery (cholecystectomy)."
         },
         {
          "type": "p",
-         "text": "Blocked bile flow causes jaundice, clay-coloured stools, dark urine and itching.",
-         "ref": "Notes p.56"
+         "text": "Blocked bile flow causes jaundice, clay-coloured stools, dark urine and itching."
         },
         {
          "type": "h",
@@ -7180,18 +6942,15 @@
         },
         {
          "type": "p",
-         "text": "Severe epigastric pain spreading to the back, worse lying flat, with vomiting. The causes are gallstones and alcohol. Serum amylase and lipase are high (lipase is more specific).",
-         "ref": "Notes p.57"
+         "text": "Severe epigastric pain spreading to the back, worse lying flat, with vomiting. The causes are gallstones and alcohol. Serum amylase and lipase are high (lipase is more specific)."
         },
         {
          "type": "p",
-         "text": "Care: nil by mouth, NG suction if vomiting, IV fluids, pain control, and a position with the knees bent or leaning forward. Watch for shock, low calcium (tetany) and high blood sugar.",
-         "ref": "Notes p.57"
+         "text": "Care: nil by mouth, NG suction if vomiting, IV fluids, pain control, and a position with the knees bent or leaning forward. Watch for shock, low calcium (tetany) and high blood sugar."
         },
         {
          "type": "key",
-         "text": "Pancreatitis: epigastric pain to the back, high lipase. Nil by mouth, fluids, pain control.",
-         "ref": "Notes p.57"
+         "text": "Pancreatitis: epigastric pain to the back, high lipase. Nil by mouth, fluids, pain control."
         }
        ]
       }
@@ -7219,8 +6978,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A trauma patient is scheduled for emergency surgery, and the nurse begins preparing him. The first step is confirming that informed consent has been signed, before any premedication.",
-         "ref": "Notes p.58"
+         "text": "A trauma patient is scheduled for emergency surgery, and the nurse begins preparing him. The first step is confirming that informed consent has been signed, before any premedication."
         },
         {
          "type": "h",
@@ -7236,8 +6994,7 @@
           "The patient voids before premedication. Prepare the skin as the protocol says (clip, do not shave).",
           "After premedication, put the bed rails up and do not let the patient walk (sedation, fall risk).",
           "Complete the preoperative checklist before transfer."
-         ],
-         "ref": "Notes p.58"
+         ]
         },
         {
          "type": "h",
@@ -7245,8 +7002,7 @@
         },
         {
          "type": "p",
-         "text": "Deep breathing, coughing (splinting the incision with a pillow), incentive spirometry, leg exercises and early walking.",
-         "ref": "Notes p.58"
+         "text": "Deep breathing, coughing (splinting the incision with a pillow), incentive spirometry, leg exercises and early walking."
         },
         {
          "type": "h",
@@ -7254,18 +7010,15 @@
         },
         {
          "type": "p",
-         "text": "The surgical safety checklist (sign in, time out, sign out) ensures the right patient, right site and right procedure.",
-         "ref": "Notes p.58"
+         "text": "The surgical safety checklist (sign in, time out, sign out) ensures the right patient, right site and right procedure."
         },
         {
          "type": "p",
-         "text": "Count sponges, needles and instruments, position the patient safely to protect nerves and skin, and keep strict asepsis.",
-         "ref": "Notes p.58"
+         "text": "Count sponges, needles and instruments, position the patient safely to protect nerves and skin, and keep strict asepsis."
         },
         {
          "type": "key",
-         "text": "Confirm signed consent before premedication. After premedication: rails up, no walking.",
-         "ref": "Notes p.58"
+         "text": "Confirm signed consent before premedication. After premedication: rails up, no walking."
         }
        ]
       }
@@ -7288,8 +7041,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient arrives in the recovery room (PACU), still drowsy after a general anaesthetic. The first priority is the airway.",
-         "ref": "Notes p.58"
+         "text": "A patient arrives in the recovery room (PACU), still drowsy after a general anaesthetic. The first priority is the airway."
         },
         {
          "type": "h",
@@ -7304,8 +7056,7 @@
           "Check the dressing, drains, IV, urine output and pain level.",
           "Give pain relief on time, because pain prevents deep breathing and walking.",
           "Encourage deep breathing, coughing and incentive spirometry every hour while awake, and early walking."
-         ],
-         "ref": "Notes p.58"
+         ]
         },
         {
          "type": "h",
@@ -7319,8 +7070,7 @@
           "Days 2–3: paralytic ileus (distension, no bowel sounds): nil by mouth and an NG tube.",
           "Days 3–5: wound infection (redness, pus, fever).",
           "Days 5–10: DVT (calf pain, swelling), and wound dehiscence or evisceration."
-         ],
-         "ref": "Notes p.58"
+         ]
         },
         {
          "type": "h",
@@ -7328,13 +7078,11 @@
         },
         {
          "type": "p",
-         "text": "Stay with the patient, cover the organs with sterile saline-soaked gauze, place the patient in low Fowler with the knees bent, call the surgeon, and keep the patient nil by mouth. Do not push the organs back.",
-         "ref": "Notes p.59"
+         "text": "Stay with the patient, cover the organs with sterile saline-soaked gauze, place the patient in low Fowler with the knees bent, call the surgeon, and keep the patient nil by mouth. Do not push the organs back."
         },
         {
          "type": "key",
-         "text": "Recovery room: airway first. Evisceration: cover with sterile saline gauze, never push organs back.",
-         "ref": "Notes p.59"
+         "text": "Recovery room: airway first. Evisceration: cover with sterile saline gauze, never push organs back."
         }
        ]
       },
@@ -7351,8 +7099,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Four hours after abdominal surgery, a patient's urine output is 20 ml an hour, his pulse is 118 and his blood pressure is 90/60. These signs suggest bleeding and hypovolaemic shock.",
-         "ref": "Notes p.59"
+         "text": "Four hours after abdominal surgery, a patient's urine output is 20 ml an hour, his pulse is 118 and his blood pressure is 90/60. These signs suggest bleeding and hypovolaemic shock."
         },
         {
          "type": "h",
@@ -7360,13 +7107,11 @@
         },
         {
          "type": "p",
-         "text": "Adult urine output should be at least 30 ml an hour (0.5 ml/kg an hour).",
-         "ref": "Notes p.59"
+         "text": "Adult urine output should be at least 30 ml an hour (0.5 ml/kg an hour)."
         },
         {
          "type": "p",
-         "text": "A fast pulse, a falling blood pressure, low urine output and cold, clammy skin mean hypovolaemic shock or bleeding.",
-         "ref": "Notes p.59"
+         "text": "A fast pulse, a falling blood pressure, low urine output and cold, clammy skin mean hypovolaemic shock or bleeding."
         },
         {
          "type": "list",
@@ -7374,13 +7119,11 @@
           "Check the dressing and drains for bleeding, and report.",
           "Increase IV fluids as ordered and give oxygen.",
           "Keep a strict intake and output, weigh daily, and watch the electrolytes."
-         ],
-         "ref": "Notes p.59"
+         ]
         },
         {
          "type": "p",
-         "text": "Restlessness after surgery may be hypoxia or bleeding, not just pain. Check the SpO2 and vital signs first.",
-         "ref": "Notes p.59"
+         "text": "Restlessness after surgery may be hypoxia or bleeding, not just pain. Check the SpO2 and vital signs first."
         },
         {
          "type": "h",
@@ -7392,13 +7135,11 @@
           "Assess with a pain scale, and give analgesics before the pain becomes severe and before activity.",
           "With opioids, watch the respiratory rate and sedation; naloxone reverses them.",
           "Non-drug measures: positioning, splinting the incision, and relaxation."
-         ],
-         "ref": "Notes p.59"
+         ]
         },
         {
          "type": "key",
-         "text": "Postoperative urine below 30 ml an hour with a fast pulse = think bleeding. Restlessness may be hypoxia.",
-         "ref": "Notes p.59"
+         "text": "Postoperative urine below 30 ml an hour with a fast pulse = think bleeding. Restlessness may be hypoxia."
         }
        ]
       }
@@ -7420,8 +7161,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A motorcycle crash victim arrives with noisy breathing, bleeding from the thigh, and an open fracture of the leg. The noisy breathing comes first; the fracture can wait.",
-         "ref": "Notes p.59"
+         "text": "A motorcycle crash victim arrives with noisy breathing, bleeding from the thigh, and an open fracture of the leg. The noisy breathing comes first; the fracture can wait."
         },
         {
          "type": "h",
@@ -7435,23 +7175,19 @@
           "C: Circulation with bleeding control: direct pressure, 2 large-bore IV lines, and fluids or blood.",
           "D: Disability: GCS and pupils.",
           "E: Exposure: undress fully to find injuries, then prevent hypothermia."
-         ],
-         "ref": "Notes p.60"
+         ]
         },
         {
          "type": "p",
-         "text": "Then comes the secondary survey: a head-to-toe examination and the history.",
-         "ref": "Notes p.60"
+         "text": "Then comes the secondary survey: a head-to-toe examination and the history."
         },
         {
          "type": "p",
-         "text": "Do not focus on an obvious fracture before the airway and breathing. Massive external bleeding is controlled immediately with direct pressure.",
-         "ref": "Notes p.60"
+         "text": "Do not focus on an obvious fracture before the airway and breathing. Massive external bleeding is controlled immediately with direct pressure."
         },
         {
          "type": "key",
-         "text": "Trauma: A, B, C, D, E in order. The obvious fracture waits.",
-         "ref": "Notes p.60"
+         "text": "Trauma: A, B, C, D, E in order. The obvious fracture waits."
         }
        ]
       }

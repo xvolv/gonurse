@@ -1,15 +1,9 @@
 {
  "course": "Community Health Nursing",
- "version": 2,
- "updated": "2026-12-14",
+ "version": 3,
+ "updated": "2026-12-13",
  "language": "en",
- "sources": {
-  "Notes p.": {
-   "file": "Community_Health_Notes.pdf",
-   "pages": 15,
-   "kind": "page"
-  }
- },
+ "sources": {},
  "units": [
   {
    "id": "ch-system",
@@ -31,8 +25,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A mother walks from her kebele health post to the health centre 10 km away, because her child needs care that the health post cannot give. She is moving up through the levels of the Ethiopian health system.",
-         "ref": "Notes p.1"
+         "text": "A mother walks from her kebele health post to the health centre 10 km away, because her child needs care that the health post cannot give. She is moving up through the levels of the Ethiopian health system."
         },
         {
          "type": "h",
@@ -40,8 +33,7 @@
         },
         {
          "type": "p",
-         "text": "Ethiopia has a three-tier system: primary, secondary and tertiary.",
-         "ref": "Notes p.1"
+         "text": "Ethiopia has a three-tier system: primary, secondary and tertiary."
         },
         {
          "type": "list",
@@ -49,23 +41,19 @@
           "Primary level: the Primary Health Care Unit (PHCU) plus the primary hospital.",
           "Secondary level: the general hospital.",
           "Tertiary level: the specialised hospital."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "p",
-         "text": "A PHCU is 1 health centre plus about 5 satellite health posts.",
-         "ref": "Notes p.1"
+         "text": "A PHCU is 1 health centre plus about 5 satellite health posts."
         },
         {
          "type": "p",
-         "text": "The health post is not a separate tier; it belongs to the PHCU at the primary level. The primary hospital is also part of the primary level, not the secondary.",
-         "ref": "Notes p.1"
+         "text": "The health post is not a separate tier; it belongs to the PHCU at the primary level. The primary hospital is also part of the primary level, not the secondary."
         },
         {
          "type": "p",
-         "text": "Referral goes upwards (health post → health centre → hospital), and feedback comes back down.",
-         "ref": "Notes p.1"
+         "text": "Referral goes upwards (health post → health centre → hospital), and feedback comes back down."
         },
         {
          "type": "h",
@@ -79,13 +67,11 @@
           "Primary hospital: about 60,000–100,000 people.",
           "General hospital: about 1–1.5 million.",
           "Specialised hospital: about 3.5–5 million."
-         ],
-         "ref": "Notes p.1"
+         ]
         },
         {
          "type": "key",
-         "text": "PHCU = 1 health centre + about 5 health posts. The primary hospital is primary level.",
-         "ref": "Notes p.1"
+         "text": "PHCU = 1 health centre + about 5 health posts. The primary hospital is primary level."
         }
        ]
       },
@@ -103,8 +89,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A Health Extension Worker spends most of her week visiting homes: she teaches latrine use, gives vaccines and family planning, and trains model families.",
-         "ref": "Notes p.1"
+         "text": "A Health Extension Worker spends most of her week visiting homes: she teaches latrine use, gives vaccines and family planning, and trains model families."
         },
         {
          "type": "h",
@@ -112,23 +97,19 @@
         },
         {
          "type": "p",
-         "text": "The Health Extension Program (HEP) started in 2003 to bring prevention to every household. Its focus is prevention and health promotion, not hospital care.",
-         "ref": "Notes p.1"
+         "text": "The Health Extension Program (HEP) started in 2003 to bring prevention to every household. Its focus is prevention and health promotion, not hospital care."
         },
         {
          "type": "p",
-         "text": "Health Extension Workers (HEWs) are mostly women, chosen from the community and trained for about 1 year (now upgraded to level IV). They spend about 75% of their time on outreach (home visits and community work) and about 25% at the health post.",
-         "ref": "Notes p.1"
+         "text": "Health Extension Workers (HEWs) are mostly women, chosen from the community and trained for about 1 year (now upgraded to level IV). They spend about 75% of their time on outreach (home visits and community work) and about 25% at the health post."
         },
         {
          "type": "p",
-         "text": "A model family is a household trained in and practising all the packages; it teaches its neighbours.",
-         "ref": "Notes p.1"
+         "text": "A model family is a household trained in and practising all the packages; it teaches its neighbours."
         },
         {
          "type": "p",
-         "text": "The Health Development Army is made up of groups of households (1-to-5 networks) that spread healthy practices.",
-         "ref": "Notes p.1"
+         "text": "The Health Development Army is made up of groups of households (1-to-5 networks) that spread healthy practices."
         },
         {
          "type": "h",
@@ -141,18 +122,15 @@
           "Disease prevention and control (3): HIV/AIDS, STIs and TB; malaria; first aid and emergency.",
           "Family health (5): maternal and child health, family planning, immunisation, nutrition, adolescent reproductive health.",
           "Health education and communication (1)."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "Hygiene and sanitation is the largest group, with 7 packages. Health education is a single package of its own and is also used in all the others.",
-         "ref": "Notes p.2"
+         "text": "Hygiene and sanitation is the largest group, with 7 packages. Health education is a single package of its own and is also used in all the others."
         },
         {
          "type": "key",
-         "text": "16 packages in 4 groups; hygiene and sanitation is the biggest group (7).",
-         "ref": "Notes p.2"
+         "text": "16 packages in 4 groups; hygiene and sanitation is the biggest group (7)."
         }
        ]
       }
@@ -175,8 +153,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A woreda health office asks the agriculture and water offices to work together with the health centre to reduce diarrhoea in children. This is intersectoral collaboration, one of the principles of primary health care.",
-         "ref": "Notes p.2"
+         "text": "A woreda health office asks the agriculture and water offices to work together with the health centre to reduce diarrhoea in children. This is intersectoral collaboration, one of the principles of primary health care."
         },
         {
          "type": "h",
@@ -184,8 +161,7 @@
         },
         {
          "type": "p",
-         "text": "Primary health care (PHC) was declared at Alma-Ata in 1978, with the goal \"Health for All\". PHC is essential care that is accessible, acceptable and affordable, with full community participation.",
-         "ref": "Notes p.2"
+         "text": "Primary health care (PHC) was declared at Alma-Ata in 1978, with the goal \"Health for All\". PHC is essential care that is accessible, acceptable and affordable, with full community participation."
         },
         {
          "type": "h",
@@ -199,13 +175,11 @@
           "Intersectoral collaboration: health works with water, agriculture, education and other sectors.",
           "Appropriate technology: simple, cheap, acceptable methods (such as ORS).",
           "Focus on prevention and promotion."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "p",
-         "text": "The health sector working with water or agriculture offices is intersectoral collaboration. A community building its own latrines or water point with its own labour is community participation.",
-         "ref": "Notes p.2"
+         "text": "The health sector working with water or agriculture offices is intersectoral collaboration. A community building its own latrines or water point with its own labour is community participation."
         },
         {
          "type": "h",
@@ -222,13 +196,11 @@
           "N: Nutrition and food supply.",
           "T: Treatment of common diseases and injuries.",
           "S: Safe water and sanitation."
-         ],
-         "ref": "Notes p.2"
+         ]
         },
         {
          "type": "key",
-         "text": "Alma-Ata 1978, \"Health for All\". Health working with other sectors = intersectoral collaboration.",
-         "ref": "Notes p.2"
+         "text": "Alma-Ata 1978, \"Health for All\". Health working with other sectors = intersectoral collaboration."
         }
        ]
       }
@@ -250,13 +222,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "One nurse teaches a village that keeping distance and washing hands prevents COVID-19. Another nurse screens adults for high blood pressure. The first is primary prevention; the second is secondary prevention.",
-         "ref": "Notes p.3"
+         "text": "One nurse teaches a village that keeping distance and washing hands prevents COVID-19. Another nurse screens adults for high blood pressure. The first is primary prevention; the second is secondary prevention."
         },
         {
          "type": "p",
-         "text": "To find the level, ask: has the disease, or the risk factor, started yet?",
-         "ref": "Notes p.3"
+         "text": "To find the level, ask: has the disease, or the risk factor, started yet?"
         },
         {
          "type": "h",
@@ -269,8 +239,7 @@
           "Primary: the person is healthy; prevent the disease with health promotion and specific protection.",
           "Secondary: the disease is already present, often silently; early diagnosis and prompt treatment.",
           "Tertiary: the disease is established; limit disability and rehabilitate."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "h",
@@ -282,28 +251,23 @@
           "Primary: vaccination, LLINs, condoms, hand washing, water chlorination, health education, reducing exposure.",
           "Secondary: screening (blood pressure, VIA for cervical cancer, HIV testing), case finding, contact tracing, early treatment.",
           "Tertiary: physiotherapy after a stroke, a prosthesis, leprosy self-care for deformity, rehabilitation of disabled people."
-         ],
-         "ref": "Notes p.3"
+         ]
         },
         {
          "type": "p",
-         "text": "Health education to prevent disease in healthy people is primary, not primordial.",
-         "ref": "Notes p.3"
+         "text": "Health education to prevent disease in healthy people is primary, not primordial."
         },
         {
          "type": "p",
-         "text": "Screening is secondary, even though people feel healthy, because the disease may already exist.",
-         "ref": "Notes p.3"
+         "text": "Screening is secondary, even though people feel healthy, because the disease may already exist."
         },
         {
          "type": "p",
-         "text": "Treating a disease early is secondary; preventing its complications later is tertiary.",
-         "ref": "Notes p.3"
+         "text": "Treating a disease early is secondary; preventing its complications later is tertiary."
         },
         {
          "type": "key",
-         "text": "Screening is secondary prevention. Rehabilitation is tertiary.",
-         "ref": "Notes p.3"
+         "text": "Screening is secondary prevention. Rehabilitation is tertiary."
         }
        ]
       }
@@ -331,8 +295,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nursing team arrives in a new kebele. Before planning anything, they must find out what its main health problems are. This is community diagnosis.",
-         "ref": "Notes p.4"
+         "text": "A nursing team arrives in a new kebele. Before planning anything, they must find out what its main health problems are. This is community diagnosis."
         },
         {
          "type": "h",
@@ -348,18 +311,15 @@
           "Planning (objectives and activities) with the community.",
           "Implementation.",
           "Evaluation."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "Do not start collecting data before entering the community and gaining its acceptance. Prioritise before planning, because you cannot plan for every problem at once.",
-         "ref": "Notes p.4"
+         "text": "Do not start collecting data before entering the community and gaining its acceptance. Prioritise before planning, because you cannot plan for every problem at once."
         },
         {
          "type": "p",
-         "text": "Walking or driving around and simply looking (at housing, water, latrines and markets) is a windshield survey. Using health centre registers or census data means using secondary data.",
-         "ref": "Notes p.4"
+         "text": "Walking or driving around and simply looking (at housing, water, latrines and markets) is a windshield survey. Using health centre registers or census data means using secondary data."
         },
         {
          "type": "h",
@@ -372,13 +332,11 @@
           "Severity: deaths and disability.",
           "Feasibility and vulnerability: can it be solved with the resources available?",
           "Community concern."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "key",
-         "text": "Community entry comes first; prioritise problems before planning.",
-         "ref": "Notes p.4"
+         "text": "Community entry comes first; prioritise problems before planning."
         }
        ]
       }
@@ -401,8 +359,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse plans a postnatal home visit to a mother who gave birth at home 3 days ago.",
-         "ref": "Notes p.4"
+         "text": "A nurse plans a postnatal home visit to a mother who gave birth at home 3 days ago."
         },
         {
          "type": "h",
@@ -416,13 +373,11 @@
           "Implementation: assess, give care, teach and involve the family.",
           "Termination: summarise and agree on the next visit.",
           "Post-visit: document, report, evaluate and follow up."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "p",
-         "text": "When visiting several homes, visit the most vulnerable and non-infectious people first (newborns and postnatal mothers), and infectious cases last.",
-         "ref": "Notes p.5"
+         "text": "When visiting several homes, visit the most vulnerable and non-infectious people first (newborns and postnatal mothers), and infectious cases last."
         },
         {
          "type": "h",
@@ -430,8 +385,7 @@
         },
         {
          "type": "p",
-         "text": "The bag goes from house to house, so poor technique spreads infection between families.",
-         "ref": "Notes p.5"
+         "text": "The bag goes from house to house, so poor technique spreads infection between families."
         },
         {
          "type": "list",
@@ -440,13 +394,11 @@
           "Wash your hands before taking items out, and after giving care, before putting items back.",
           "Take out only what you need, and keep the bag closed when it is not in use.",
           "Clean items before returning them, and keep used or dirty things apart from clean ones."
-         ],
-         "ref": "Notes p.4"
+         ]
         },
         {
          "type": "key",
-         "text": "Visit newborns and postnatal mothers first, infectious cases last. Never put the bag on the floor or bed.",
-         "ref": "Notes p.5"
+         "text": "Visit newborns and postnatal mothers first, infectious cases last. Never put the bag on the floor or bed."
         }
        ]
       }
@@ -468,8 +420,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man knows smoking is harmful and says he is thinking of quitting \"sometime in the next months\", but he has made no plan. He is in the contemplation stage.",
-         "ref": "Notes p.5"
+         "text": "A man knows smoking is harmful and says he is thinking of quitting \"sometime in the next months\", but he has made no plan. He is in the contemplation stage."
         },
         {
          "type": "h",
@@ -483,13 +434,11 @@
           "Preparation: planning to act within 1 month, with small steps taken. The nurse helps make a plan.",
           "Action: the behaviour has changed, for less than 6 months. The nurse gives support and helps prevent relapse.",
           "Maintenance: the new behaviour has lasted more than 6 months."
-         ],
-         "ref": "Notes p.5"
+         ]
         },
         {
          "type": "p",
-         "text": "Thinking about change without a plan is contemplation, not preparation.",
-         "ref": "Notes p.5"
+         "text": "Thinking about change without a plan is contemplation, not preparation."
         },
         {
          "type": "h",
@@ -497,8 +446,7 @@
         },
         {
          "type": "p",
-         "text": "A person acts if they believe:",
-         "ref": "Notes p.5"
+         "text": "A person acts if they believe:"
         },
         {
          "type": "list",
@@ -508,18 +456,15 @@
           "Perceived benefits outweigh perceived barriers: \"Acting helps and is worth the cost.\"",
           "Cue to action: something triggers the action, such as a neighbour's death, a reminder or a campaign.",
           "Self-efficacy: \"I am able to do it.\""
-         ],
-         "ref": "Notes p.5"
+         ]
         },
         {
          "type": "p",
-         "text": "Knowing about a risk is not enough. Behaviour change also needs low barriers and self-efficacy.",
-         "ref": "Notes p.5"
+         "text": "Knowing about a risk is not enough. Behaviour change also needs low barriers and self-efficacy."
         },
         {
          "type": "key",
-         "text": "Thinking about change but no plan = contemplation.",
-         "ref": "Notes p.5"
+         "text": "Thinking about change but no plan = contemplation."
         }
        ]
       },
@@ -536,8 +481,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse must teach mothers at a health post how to prepare ORS, and many of them cannot read. A demonstration followed by a return demonstration is the best method.",
-         "ref": "Notes p.6"
+         "text": "A nurse must teach mothers at a health post how to prepare ORS, and many of them cannot read. A demonstration followed by a return demonstration is the best method."
         },
         {
          "type": "h",
@@ -545,13 +489,11 @@
         },
         {
          "type": "p",
-         "text": "The goal of health education is to change knowledge, attitudes and practice (KAP).",
-         "ref": "Notes p.6"
+         "text": "The goal of health education is to change knowledge, attitudes and practice (KAP)."
         },
         {
          "type": "p",
-         "text": "The steps: assess needs → set objectives → choose the content and method → deliver → evaluate.",
-         "ref": "Notes p.6"
+         "text": "The steps: assess needs → set objectives → choose the content and method → deliver → evaluate."
         },
         {
          "type": "h",
@@ -563,23 +505,19 @@
           "Individual: counselling, home visits.",
           "Group: demonstration, discussion, role play.",
           "Mass: radio, posters, campaigns."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "p",
-         "text": "To teach a skill (ORS, hand washing, breastfeeding position), use demonstration and return demonstration. Learning is evaluated when the mother shows you she can do it.",
-         "ref": "Notes p.6"
+         "text": "To teach a skill (ORS, hand washing, breastfeeding position), use demonstration and return demonstration. Learning is evaluated when the mother shows you she can do it."
         },
         {
          "type": "p",
-         "text": "A lecture is the weakest method for teaching a practical skill. Mass media spreads awareness fast but rarely changes behaviour on its own; skills need practice.",
-         "ref": "Notes p.6"
+         "text": "A lecture is the weakest method for teaching a practical skill. Mass media spreads awareness fast but rarely changes behaviour on its own; skills need practice."
         },
         {
          "type": "p",
-         "text": "Use the local language, simple words, and pictures for people who cannot read.",
-         "ref": "Notes p.6"
+         "text": "Use the local language, simple words, and pictures for people who cannot read."
         },
         {
          "type": "h",
@@ -587,13 +525,11 @@
         },
         {
          "type": "p",
-         "text": "Greet → Ask → Tell → Help choose → Explain → Return visit.",
-         "ref": "Notes p.6"
+         "text": "Greet → Ask → Tell → Help choose → Explain → Return visit."
         },
         {
          "type": "key",
-         "text": "To teach a skill: demonstration and return demonstration.",
-         "ref": "Notes p.6"
+         "text": "To teach a skill: demonstration and return demonstration."
         }
        ]
       }
@@ -613,13 +549,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A school nurse finds many pupils with pale conjunctivae, itchy scalps and poor eyesight. A school health programme deals with all of these.",
-         "ref": "Notes p.6"
+         "text": "A school nurse finds many pupils with pale conjunctivae, itchy scalps and poor eyesight. A school health programme deals with all of these."
         },
         {
          "type": "p",
-         "text": "Children are a large group in one place, and habits learned at school reach their homes.",
-         "ref": "Notes p.6"
+         "text": "Children are a large group in one place, and habits learned at school reach their homes."
         },
         {
          "type": "h",
@@ -633,8 +567,7 @@
           "A healthy school environment: safe water, separate latrines for girls and boys, hand-washing points and safe buildings.",
           "School feeding and nutrition.",
           "The link between school and community: parents and the health centre."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "h",
@@ -646,13 +579,11 @@
           "Pale, tired pupils in an area with worms: mass deworming (albendazole or mebendazole) and teaching about iron-rich foods.",
           "A communicable disease in a pupil (such as scabies): treat, teach, and check classmates and family.",
           "Girls' latrines with water reduce absence from school during menstruation."
-         ],
-         "ref": "Notes p.6"
+         ]
         },
         {
          "type": "key",
-         "text": "School health: services, education, environment, feeding and the school–community link.",
-         "ref": "Notes p.6"
+         "text": "School health: services, education, environment, feeding and the school–community link."
         }
        ]
       },
@@ -667,8 +598,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Workers in a textile factory develop a chronic cough and chest tightness that are worse at the start of the working week. Cotton dust is causing byssinosis.",
-         "ref": "Notes p.7"
+         "text": "Workers in a textile factory develop a chronic cough and chest tightness that are worse at the start of the working week. Cotton dust is causing byssinosis."
         },
         {
          "type": "h",
@@ -682,8 +612,7 @@
           "Biological: needle-stick injuries (HIV, HBV), TB, anthrax from hides.",
           "Ergonomic and mechanical: lifting, poor posture, machines.",
           "Psychosocial: stress, shift work, violence."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "h",
@@ -696,8 +625,7 @@
           "Silica (mining, stone work): silicosis.",
           "Asbestos: asbestosis.",
           "Loud machines: noise-induced hearing loss."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "h",
@@ -711,23 +639,19 @@
           "Engineering controls (ventilation, guards).",
           "Administrative controls (job rotation, training).",
           "PPE (masks, ear plugs)."
-         ],
-         "ref": "Notes p.7"
+         ]
         },
         {
          "type": "p",
-         "text": "PPE is the last line of defence, not the first.",
-         "ref": "Notes p.7"
+         "text": "PPE is the last line of defence, not the first."
         },
         {
          "type": "p",
-         "text": "Occupational health services also include pre-employment and periodic medical examinations, records, first aid and health education.",
-         "ref": "Notes p.7"
+         "text": "Occupational health services also include pre-employment and periodic medical examinations, records, first aid and health education."
         },
         {
          "type": "key",
-         "text": "Control hazards from elimination down to PPE; PPE is the last line of defence.",
-         "ref": "Notes p.7"
+         "text": "Control hazards from elimination down to PPE; PPE is the last line of defence."
         }
        ]
       }
@@ -755,8 +679,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Twenty guests at a wedding develop vomiting and diarrhoea within 6 hours of eating the same meal. This is a point-source outbreak: everyone was exposed to the same source at one time.",
-         "ref": "Notes p.8"
+         "text": "Twenty guests at a wedding develop vomiting and diarrhoea within 6 hours of eating the same meal. This is a point-source outbreak: everyone was exposed to the same source at one time."
         },
         {
          "type": "h",
@@ -769,8 +692,7 @@
           "Common source, continuous (or intermittent): the same source keeps exposing people over time. The curve rises and stays as a plateau. Example: a contaminated well used for weeks.",
           "Propagated: the disease spreads from person to person, in several waves about one incubation period apart. Example: measles or cholera spreading in households.",
           "Mixed: starts from a common source, then spreads from person to person."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "h",
@@ -782,8 +704,7 @@
           "Many cases, the same meal, a short time: point source.",
           "Cases keep coming as long as people drink from one source: continuous common source.",
           "Cases come in generations, spreading to contacts: propagated."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "h",
@@ -791,13 +712,11 @@
         },
         {
          "type": "p",
-         "text": "For a point source, find and remove the food or source, and treat the cases. For a propagated outbreak, isolate cases, trace contacts and vaccinate if possible.",
-         "ref": "Notes p.8"
+         "text": "For a point source, find and remove the food or source, and treat the cases. For a propagated outbreak, isolate cases, trace contacts and vaccinate if possible."
         },
         {
          "type": "key",
-         "text": "Same meal, short time = point source. Waves spreading to contacts = propagated.",
-         "ref": "Notes p.8"
+         "text": "Same meal, short time = point source. Waves spreading to contacts = propagated."
         }
        ]
       },
@@ -815,8 +734,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Malaria is always present in a lowland woreda. This year the cases are three times higher than the usual number for the season. An endemic disease has become an epidemic.",
-         "ref": "Notes p.8"
+         "text": "Malaria is always present in a lowland woreda. This year the cases are three times higher than the usual number for the season. An endemic disease has become an epidemic."
         },
         {
          "type": "h",
@@ -829,13 +747,11 @@
           "Epidemic (outbreak): clearly more cases than expected for that place and time.",
           "Pandemic: an epidemic that spreads across many countries or continents (for example COVID-19).",
           "Sporadic: occasional, irregular cases with no pattern."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "p",
-         "text": "An endemic disease can still cause an epidemic when the cases rise above the usual level.",
-         "ref": "Notes p.8"
+         "text": "An endemic disease can still cause an epidemic when the cases rise above the usual level."
         },
         {
          "type": "h",
@@ -848,18 +764,15 @@
           "Secondary attack rate = cases among contacts ÷ susceptible contacts × 100.",
           "Case fatality rate = deaths from the disease ÷ cases of the disease × 100.",
           "Incidence counts new cases in a period. Prevalence counts all existing cases (new and old) at a time."
-         ],
-         "ref": "Notes p.8"
+         ]
         },
         {
          "type": "p",
-         "text": "The attack rate uses the population at risk, not the total population, if some people were not exposed.",
-         "ref": "Notes p.8"
+         "text": "The attack rate uses the population at risk, not the total population, if some people were not exposed."
         },
         {
          "type": "key",
-         "text": "Epidemic = more cases than expected. Attack rate uses the population at risk.",
-         "ref": "Notes p.8"
+         "text": "Epidemic = more cases than expected. Attack rate uses the population at risk."
         }
        ]
       }
@@ -881,8 +794,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A child with fever, rash and cough comes to a health centre, and the nurse suspects measles. Measles is immediately reportable, so she reports it at once, without waiting for the laboratory.",
-         "ref": "Notes p.9"
+         "text": "A child with fever, rash and cough comes to a health centre, and the nurse suspects measles. Measles is immediately reportable, so she reports it at once, without waiting for the laboratory."
         },
         {
          "type": "h",
@@ -890,13 +802,11 @@
         },
         {
          "type": "p",
-         "text": "Surveillance is the continuous collection, analysis, interpretation and sharing of data, leading to action.",
-         "ref": "Notes p.9"
+         "text": "Surveillance is the continuous collection, analysis, interpretation and sharing of data, leading to action."
         },
         {
          "type": "p",
-         "text": "In Ethiopia it is run by PHEM (Public Health Emergency Management, run by EPHI), based on IDSR.",
-         "ref": "Notes p.9"
+         "text": "In Ethiopia it is run by PHEM (Public Health Emergency Management, run by EPHI), based on IDSR."
         },
         {
          "type": "h",
@@ -904,18 +814,15 @@
         },
         {
          "type": "p",
-         "text": "Immediately reportable diseases: a single suspected case is reported at once by phone, then on a case-based form. Examples: cholera/acute watery diarrhoea, measles, AFP/polio, neonatal tetanus, anthrax, rabies, yellow fever, viral haemorrhagic fevers and guinea worm.",
-         "ref": "Notes p.9"
+         "text": "Immediately reportable diseases: a single suspected case is reported at once by phone, then on a case-based form. Examples: cholera/acute watery diarrhoea, measles, AFP/polio, neonatal tetanus, anthrax, rabies, yellow fever, viral haemorrhagic fevers and guinea worm."
         },
         {
          "type": "p",
-         "text": "Weekly reportable diseases: counts are reported every week. Examples: malaria, meningitis, dysentery, typhoid fever, relapsing fever, epidemic typhus and severe acute malnutrition.",
-         "ref": "Notes p.9"
+         "text": "Weekly reportable diseases: counts are reported every week. Examples: malaria, meningitis, dysentery, typhoid fever, relapsing fever, epidemic typhus and severe acute malnutrition."
         },
         {
          "type": "p",
-         "text": "Send the weekly report even when there are no cases (zero reporting).",
-         "ref": "Notes p.9"
+         "text": "Send the weekly report even when there are no cases (zero reporting)."
         },
         {
          "type": "h",
@@ -927,8 +834,7 @@
           "Passive: facilities report the cases that come to them (routine).",
           "Active: staff go out to search for cases (for example house to house during an outbreak).",
           "Sentinel: selected sites report in detail."
-         ],
-         "ref": "Notes p.9"
+         ]
         },
         {
          "type": "h",
@@ -936,13 +842,11 @@
         },
         {
          "type": "p",
-         "text": "For a suspected immediately reportable case, report to the next level at once, collect a specimen if indicated, and start control measures. Do not wait for laboratory confirmation before reporting.",
-         "ref": "Notes p.9"
+         "text": "For a suspected immediately reportable case, report to the next level at once, collect a specimen if indicated, and start control measures. Do not wait for laboratory confirmation before reporting."
         },
         {
          "type": "key",
-         "text": "Immediately reportable (e.g. measles, cholera, AFP): report a suspected case at once, without waiting for the lab.",
-         "ref": "Notes p.9"
+         "text": "Immediately reportable (e.g. measles, cholera, AFP): report a suspected case at once, without waiting for the lab."
         }
        ]
       }
@@ -970,8 +874,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A mother brings her 6-week-old baby to the health post for the first routine vaccines.",
-         "ref": "Notes p.10"
+         "text": "A mother brings her 6-week-old baby to the health post for the first routine vaccines."
         },
         {
          "type": "h",
@@ -987,28 +890,23 @@
           "9 months: measles, first dose.",
           "15 months: measles, second dose.",
           "HPV: girls around 14 years (school-based)."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Penta = diphtheria, tetanus, pertussis, hepatitis B and Hib.",
-         "ref": "Notes p.10"
+         "text": "Penta = diphtheria, tetanus, pertussis, hepatitis B and Hib."
         },
         {
          "type": "p",
-         "text": "The minimum interval between doses of the same series is 4 weeks.",
-         "ref": "Notes p.10"
+         "text": "The minimum interval between doses of the same series is 4 weeks."
         },
         {
          "type": "p",
-         "text": "A missed dose is not restarted: continue from where the child stopped. Mild illness, low fever or diarrhoea is not a reason to skip vaccination.",
-         "ref": "Notes p.10"
+         "text": "A missed dose is not restarted: continue from where the child stopped. Mild illness, low fever or diarrhoea is not a reason to skip vaccination."
         },
         {
          "type": "p",
-         "text": "A fully immunised child has received all doses before the first birthday; measles 1 at 9 months is the last.",
-         "ref": "Notes p.10"
+         "text": "A fully immunised child has received all doses before the first birthday; measles 1 at 9 months is the last."
         },
         {
          "type": "h",
@@ -1022,18 +920,15 @@
           "Td3 at least 6 months after Td2.",
           "Td4 at least 1 year after Td3.",
           "Td5 at least 1 year after Td4."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Td2 protects for about 3 years. Td5 gives lifelong protection (and protects the newborn from tetanus).",
-         "ref": "Notes p.10"
+         "text": "Td2 protects for about 3 years. Td5 gives lifelong protection (and protects the newborn from tetanus)."
         },
         {
          "type": "key",
-         "text": "Missed doses are never restarted. Td5 gives lifelong protection.",
-         "ref": "Notes p.10"
+         "text": "Missed doses are never restarted. Td5 gives lifelong protection."
         }
        ]
       },
@@ -1050,8 +945,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "On Monday the health centre refrigerator thermometer reads −3 °C, and there are Penta and Td vials inside. Both are damaged by freezing, so the nurse must do the shake test before using them.",
-         "ref": "Notes p.10"
+         "text": "On Monday the health centre refrigerator thermometer reads −3 °C, and there are Penta and Td vials inside. Both are damaged by freezing, so the nurse must do the shake test before using them."
         },
         {
          "type": "h",
@@ -1064,18 +958,15 @@
           "Read and record the fridge temperature twice a day.",
           "Reconstituted vaccines (BCG, measles): discard 6 hours after mixing or at the end of the session, whichever comes first.",
           "Opened multi-dose vials (OPV, Penta, PCV, Td, IPV) may be used for up to 28 days if the conditions are met."
-         ],
-         "ref": "Notes p.10"
+         ]
         },
         {
          "type": "p",
-         "text": "Freeze-sensitive vaccines (damaged by freezing): Penta, Td, PCV, HepB, IPV, Rota and HPV.",
-         "ref": "Notes p.10"
+         "text": "Freeze-sensitive vaccines (damaged by freezing): Penta, Td, PCV, HepB, IPV, Rota and HPV."
         },
         {
          "type": "p",
-         "text": "The most heat-sensitive vaccines: OPV and measles (and also BCG).",
-         "ref": "Notes p.10"
+         "text": "The most heat-sensitive vaccines: OPV and measles (and also BCG)."
         },
         {
          "type": "h",
@@ -1083,8 +974,7 @@
         },
         {
          "type": "p",
-         "text": "For a freeze-sensitive vaccine that may have frozen: freeze a control vial of the same type and batch, thaw it, then shake both. If the test vial settles slower than the control, use it. If it settles at the same speed or faster, discard it.",
-         "ref": "Notes p.11"
+         "text": "For a freeze-sensitive vaccine that may have frozen: freeze a control vial of the same type and batch, thaw it, then shake both. If the test vial settles slower than the control, use it. If it settles at the same speed or faster, discard it."
         },
         {
          "type": "h",
@@ -1092,13 +982,11 @@
         },
         {
          "type": "p",
-         "text": "If the inner square is lighter than the outer circle, use the vial (if it has not expired). If the square is the same colour or darker, discard it.",
-         "ref": "Notes p.11"
+         "text": "If the inner square is lighter than the outer circle, use the vial (if it has not expired). If the square is the same colour or darker, discard it."
         },
         {
          "type": "p",
-         "text": "The VVM shows heat exposure, not freezing. A frozen vial can still have a good VVM, so do the shake test.",
-         "ref": "Notes p.11"
+         "text": "The VVM shows heat exposure, not freezing. A frozen vial can still have a good VVM, so do the shake test."
         },
         {
          "type": "h",
@@ -1106,18 +994,15 @@
         },
         {
          "type": "p",
-         "text": "The vial is not expired, has been kept at +2 to +8 °C, has a good VVM, has been used with aseptic technique, has not been submerged in water, and has the date it was opened written on it.",
-         "ref": "Notes p.11"
+         "text": "The vial is not expired, has been kept at +2 to +8 °C, has a good VVM, has been used with aseptic technique, has not been submerged in water, and has the date it was opened written on it."
         },
         {
          "type": "p",
-         "text": "Use the diluent from the same manufacturer, cooled before mixing.",
-         "ref": "Notes p.11"
+         "text": "Use the diluent from the same manufacturer, cooled before mixing."
         },
         {
          "type": "key",
-         "text": "+2 to +8 °C. VVM shows heat; the shake test shows freezing.",
-         "ref": "Notes p.11"
+         "text": "+2 to +8 °C. VVM shows heat; the shake test shows freezing."
         }
        ]
       }
@@ -1139,8 +1024,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After a flood, families drink from an unprotected stream, and children start getting watery diarrhoea. They need safe water, or water treated at home.",
-         "ref": "Notes p.11"
+         "text": "After a flood, families drink from an unprotected stream, and children start getting watery diarrhoea. They need safe water, or water treated at home."
         },
         {
          "type": "h",
@@ -1148,8 +1032,7 @@
         },
         {
          "type": "p",
-         "text": "Piped water, a protected spring, a protected well with a cover and apron, and rainwater collected from a clean roof.",
-         "ref": "Notes p.11"
+         "text": "Piped water, a protected spring, a protected well with a cover and apron, and rainwater collected from a clean roof."
         },
         {
          "type": "h",
@@ -1162,18 +1045,15 @@
           "Chlorination: chlorine tablets or liquid (such as WaterGuard or Aquatabs) as the package says. Wait at least 30 minutes before drinking.",
           "Solar disinfection (SODIS): a clear plastic bottle in full sun for about 6 hours.",
           "Cloudy water: filter it or let it settle first, then disinfect."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "p",
-         "text": "Clear water is not always safe, and chlorine does not work well in cloudy water until it is filtered.",
-         "ref": "Notes p.11"
+         "text": "Clear water is not always safe, and chlorine does not work well in cloudy water until it is filtered."
         },
         {
          "type": "p",
-         "text": "Store treated water in a clean, covered container with a narrow mouth or a tap, and do not dip hands or cups into it.",
-         "ref": "Notes p.11"
+         "text": "Store treated water in a clean, covered container with a narrow mouth or a tap, and do not dip hands or cups into it."
         },
         {
          "type": "h",
@@ -1184,13 +1064,11 @@
          "items": [
           "Free residual chlorine at the point of use: 0.2–0.5 mg/L (higher, about 0.5 mg/L, during outbreaks).",
           "Chlorine for cholera control: 0.05% for hand washing, and 0.5% for surfaces, excreta and dead bodies."
-         ],
-         "ref": "Notes p.11"
+         ]
         },
         {
          "type": "key",
-         "text": "Boil for at least 1 minute; after chlorine, wait at least 30 minutes.",
-         "ref": "Notes p.11"
+         "text": "Boil for at least 1 minute; after chlorine, wait at least 30 minutes."
         }
        ]
       },
@@ -1207,13 +1085,11 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A family wants to dig a pit latrine, but their well is just behind the house on lower ground. The latrine must be placed at least 30 m from the well and downhill from it.",
-         "ref": "Notes p.12"
+         "text": "A family wants to dig a pit latrine, but their well is just behind the house on lower ground. The latrine must be placed at least 30 m from the well and downhill from it."
         },
         {
          "type": "p",
-         "text": "Faeces reach the mouth through fluids, fingers, flies, fields and food (the F-diagram). Latrines and hand washing block these routes.",
-         "ref": "Notes p.12"
+         "text": "Faeces reach the mouth through fluids, fingers, flies, fields and food (the F-diagram). Latrines and hand washing block these routes."
         },
         {
          "type": "h",
@@ -1224,13 +1100,11 @@
          "items": [
           "Place a latrine at least 30 m from any water source, and downhill (on lower ground) from it.",
           "Keep it covered and clean, with a hand-washing facility (soap or ash, and water) nearby."
-         ],
-         "ref": "Notes p.12"
+         ]
         },
         {
          "type": "p",
-         "text": "An open defecation free (ODF) kebele is one where no household defecates in the open.",
-         "ref": "Notes p.12"
+         "text": "An open defecation free (ODF) kebele is one where no household defecates in the open."
         },
         {
          "type": "h",
@@ -1241,8 +1115,7 @@
          "items": [
           "Solid waste: collect and separate it, then compost it, or burn and bury it in a pit away from water.",
           "Liquid waste: use a soak pit, and do not let it stand, as it breeds mosquitoes."
-         ],
-         "ref": "Notes p.12"
+         ]
         },
         {
          "type": "h",
@@ -1254,8 +1127,7 @@
           "Separate waste at the source in colour-coded bins (general, infectious and sharps).",
           "Sharps go into a puncture-proof safety box, which is closed and disposed of when 3/4 full. Never recap needles.",
           "Infectious waste is incinerated, or burned and buried."
-         ],
-         "ref": "Notes p.12"
+         ]
         },
         {
          "type": "h",
@@ -1263,13 +1135,11 @@
         },
         {
          "type": "p",
-         "text": "Drain stagnant water, cover water containers, keep food covered (against flies), and keep the compound clean (against rodents).",
-         "ref": "Notes p.12"
+         "text": "Drain stagnant water, cover water containers, keep food covered (against flies), and keep the compound clean (against rodents)."
         },
         {
          "type": "key",
-         "text": "Latrine at least 30 m from water, and downhill from it.",
-         "ref": "Notes p.12"
+         "text": "Latrine at least 30 m from water, and downhill from it."
         }
        ]
       }
@@ -1297,8 +1167,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 25-year-old woman, 2 months after giving birth and exclusively breastfeeding, asks a HEW for a method that will last 4 years. An implant or an IUCD would suit her; combined pills would not.",
-         "ref": "Notes p.13"
+         "text": "A 25-year-old woman, 2 months after giving birth and exclusively breastfeeding, asks a HEW for a method that will last 4 years. An implant or an IUCD would suit her; combined pills would not."
         },
         {
          "type": "h",
@@ -1310,28 +1179,23 @@
           "Short-acting: combined pills (COC), progestin-only pills (POP), injectable DMPA every 3 months, and condoms.",
           "Long-acting reversible (LARC): implants (Implanon 3 years, Jadelle 5 years) and the copper IUCD (10 years or more).",
           "Permanent: tubal ligation and vasectomy."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "p",
-         "text": "The lactational amenorrhoea method (LAM) works only if all 3 conditions are met: the baby is under 6 months, breastfeeding is exclusive, and menstruation has not returned.",
-         "ref": "Notes p.13"
+         "text": "The lactational amenorrhoea method (LAM) works only if all 3 conditions are met: the baby is under 6 months, breastfeeding is exclusive, and menstruation has not returned."
         },
         {
          "type": "p",
-         "text": "While breastfeeding a baby under 6 months, avoid COCs, because oestrogen reduces the milk. Progestin-only methods, implants and IUCDs are suitable.",
-         "ref": "Notes p.13"
+         "text": "While breastfeeding a baby under 6 months, avoid COCs, because oestrogen reduces the milk. Progestin-only methods, implants and IUCDs are suitable."
         },
         {
          "type": "p",
-         "text": "The condom is the only method that also protects against STIs and HIV (dual protection).",
-         "ref": "Notes p.13"
+         "text": "The condom is the only method that also protects against STIs and HIV (dual protection)."
         },
         {
          "type": "p",
-         "text": "Rifampicin (a TB drug) lowers the effect of pills and implants, so advise another method or condoms.",
-         "ref": "Notes p.13"
+         "text": "Rifampicin (a TB drug) lowers the effect of pills and implants, so advise another method or condoms."
         },
         {
          "type": "h",
@@ -1343,13 +1207,11 @@
           "Counsel with GATHER, respect a free and informed choice, and rule out pregnancy before starting a method.",
           "HEWs give pills, injectables, condoms and implants at the health post or at home, and refer for IUCDs and permanent methods.",
           "A postpartum IUCD can be inserted within 48 hours of delivery; otherwise after 4 weeks."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "key",
-         "text": "Breastfeeding under 6 months: avoid combined pills. Only condoms give dual protection.",
-         "ref": "Notes p.13"
+         "text": "Breastfeeding under 6 months: avoid combined pills. Only condoms give dual protection."
         }
        ]
       }
@@ -1372,8 +1234,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A HEW visits a mother at home on day 3 after the birth. The baby is feeding poorly and feels cold. Both are danger signs, and the baby must be referred.",
-         "ref": "Notes p.13"
+         "text": "A HEW visits a mother at home on day 3 after the birth. The baby is feeding poorly and feels cold. Both are danger signs, and the baby must be referred."
         },
         {
          "type": "h",
@@ -1384,13 +1245,11 @@
          "items": [
           "ANC: 8 contacts (the WHO model adopted in Ethiopia), with the first contact before 12 weeks.",
           "PNC: within 24 hours, on day 3, on days 7–14, and at 6 weeks."
-         ],
-         "ref": "Notes p.13"
+         ]
         },
         {
          "type": "p",
-         "text": "During ANC at home or in outreach: identify pregnant women early, make a birth preparedness plan, give iron-folate and Td, advise on nutrition, test for HIV and syphilis, and encourage facility delivery.",
-         "ref": "Notes p.13"
+         "text": "During ANC at home or in outreach: identify pregnant women early, make a birth preparedness plan, give iron-folate and Td, advise on nutrition, test for HIV and syphilis, and encourage facility delivery."
         },
         {
          "type": "h",
@@ -1398,18 +1257,15 @@
         },
         {
          "type": "p",
-         "text": "Mother: vaginal bleeding, convulsions, severe headache or blurred vision, high fever, severe abdominal pain, foul-smelling discharge, fast breathing.",
-         "ref": "Notes p.13"
+         "text": "Mother: vaginal bleeding, convulsions, severe headache or blurred vision, high fever, severe abdominal pain, foul-smelling discharge, fast breathing."
         },
         {
          "type": "p",
-         "text": "Newborn: not feeding well, convulsions, fast breathing (60 or more a minute), severe chest indrawing, temperature of 37.5 °C or higher or below 35.5 °C, moving only when stimulated.",
-         "ref": "Notes p.13"
+         "text": "Newborn: not feeding well, convulsions, fast breathing (60 or more a minute), severe chest indrawing, temperature of 37.5 °C or higher or below 35.5 °C, moving only when stimulated."
         },
         {
          "type": "p",
-         "text": "A cold, poorly feeding newborn has a danger sign, not a minor problem. Refer urgently to the health centre.",
-         "ref": "Notes p.14"
+         "text": "A cold, poorly feeding newborn has a danger sign, not a minor problem. Refer urgently to the health centre."
         },
         {
          "type": "h",
@@ -1417,13 +1273,11 @@
         },
         {
          "type": "p",
-         "text": "Keep the baby warm (skin-to-skin), breastfeed exclusively, keep the cord dry (chlorhexidine where it is used), delay bathing for at least 24 hours, and check for danger signs.",
-         "ref": "Notes p.14"
+         "text": "Keep the baby warm (skin-to-skin), breastfeed exclusively, keep the cord dry (chlorhexidine where it is used), delay bathing for at least 24 hours, and check for danger signs."
         },
         {
          "type": "key",
-         "text": "A cold, poorly feeding newborn has danger signs: refer urgently.",
-         "ref": "Notes p.14"
+         "text": "A cold, poorly feeding newborn has danger signs: refer urgently."
         }
        ]
       }
@@ -1445,8 +1299,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "During community screening, a 2-year-old has a MUAC of 11 cm, no oedema, a good appetite and no medical complications. He has SAM and can be treated in the outpatient programme.",
-         "ref": "Notes p.14"
+         "text": "During community screening, a 2-year-old has a MUAC of 11 cm, no oedema, a good appetite and no medical complications. He has SAM and can be treated in the outpatient programme."
         },
         {
          "type": "h",
@@ -1457,8 +1310,7 @@
          "items": [
           "Children 6–59 months, MUAC below 11.5 cm: severe acute malnutrition (SAM). 11.5 to below 12.5 cm: moderate acute malnutrition (MAM).",
           "Bilateral pitting oedema means SAM, whatever the MUAC, even if the child looks \"fat\"."
-         ],
-         "ref": "Notes p.14"
+         ]
         },
         {
          "type": "h",
@@ -1469,8 +1321,7 @@
          "items": [
           "SAM, appetite test passed, no complications: Outpatient Therapeutic Programme (OTP) with RUTF.",
           "SAM with complications, a failed appetite test or severe oedema: stabilisation centre (inpatient)."
-         ],
-         "ref": "Notes p.14"
+         ]
         },
         {
          "type": "h",
@@ -1483,13 +1334,11 @@
           "Complementary food from 6 months, with breastfeeding continued to 2 years.",
           "Iodised salt, deworming and growth monitoring.",
           "Vitamin A every 6 months: 100,000 IU at 6–11 months and 200,000 IU at 12–59 months."
-         ],
-         "ref": "Notes p.14"
+         ]
         },
         {
          "type": "key",
-         "text": "MUAC below 11.5 cm or oedema = SAM. No complications + good appetite = OTP.",
-         "ref": "Notes p.14"
+         "text": "MUAC below 11.5 cm or oedema = SAM. No complications + good appetite = OTP."
         }
        ]
       }
@@ -1509,8 +1358,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A bus accident leaves 15 people injured. A nurse arrives first and must sort the victims, doing the most good for the most people.",
-         "ref": "Notes p.14"
+         "text": "A bus accident leaves 15 people injured. A nurse arrives first and must sort the victims, doing the most good for the most people."
         },
         {
          "type": "h",
@@ -1523,8 +1371,7 @@
           "Preparedness: plans, training, drills, stockpiles and early warning.",
           "Response: rescue, triage, first aid, shelter, water and disease control.",
           "Recovery: rehabilitation and reconstruction."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "h",
@@ -1537,13 +1384,11 @@
           "Yellow (delayed): serious, but can wait.",
           "Green (minor): walking wounded.",
           "Black: dead, or not breathing after the airway is opened."
-         ],
-         "ref": "Notes p.15"
+         ]
         },
         {
          "type": "p",
-         "text": "Mass casualty triage aims at the most good for the most people. The noisiest patient is not always the most urgent.",
-         "ref": "Notes p.15"
+         "text": "Mass casualty triage aims at the most good for the most people. The noisiest patient is not always the most urgent."
         },
         {
          "type": "h",
@@ -1551,13 +1396,11 @@
         },
         {
          "type": "p",
-         "text": "Provide safe water and latrines, measles vaccination with vitamin A, nutrition screening and disease surveillance.",
-         "ref": "Notes p.15"
+         "text": "Provide safe water and latrines, measles vaccination with vitamin A, nutrition screening and disease surveillance."
         },
         {
          "type": "key",
-         "text": "Disaster cycle: mitigation, preparedness, response, recovery.",
-         "ref": "Notes p.15"
+         "text": "Disaster cycle: mitigation, preparedness, response, recovery."
         }
        ]
       }
