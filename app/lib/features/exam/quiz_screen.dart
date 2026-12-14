@@ -248,18 +248,14 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Container(
-                width: 160,
-                height: 120,
-                alignment: Alignment.center,
-                color: colors.primary,
-                child: Text(
-                  '$percent%',
-                  style: TextStyle(
-                    fontSize: 44,
-                    fontWeight: FontWeight.w800,
-                    color: colors.onPrimary,
-                  ),
+              // The score as large red figures, no box behind it.
+              Text(
+                '$percent%',
+                style: TextStyle(
+                  fontSize: 56,
+                  fontWeight: FontWeight.w800,
+                  height: 1.1,
+                  color: colors.primary,
                 ),
               ),
               const SizedBox(height: 20),
@@ -345,20 +341,22 @@ class _OptionTile extends StatelessWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Container(
-                  width: 30,
-                  height: 30,
-                  alignment: Alignment.center,
-                  color: icon == null ? colors.secondaryContainer : border,
-                  child: icon == null
-                      ? Text(
-                          option.letter.toUpperCase(),
-                          style: TextStyle(
-                            fontWeight: FontWeight.w700,
-                            color: colors.onSecondaryContainer,
-                          ),
-                        )
-                      : Icon(icon, size: 20, color: Colors.white),
+                // The letter, or a right/wrong mark, as plain text.
+                SizedBox(
+                  width: 24,
+                  height: 24,
+                  child: Center(
+                    child: icon == null
+                        ? Text(
+                            option.letter.toUpperCase(),
+                            style: TextStyle(
+                              fontSize: 16,
+                              fontWeight: FontWeight.w800,
+                              color: colors.secondary,
+                            ),
+                          )
+                        : Icon(icon, size: 22, color: border),
+                  ),
                 ),
                 const SizedBox(width: 12),
                 Expanded(

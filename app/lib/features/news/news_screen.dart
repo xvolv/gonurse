@@ -407,18 +407,14 @@ class _Status extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
-          Container(
+          Text(
             key: const ValueKey('news-status-badge'),
-            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-            color: color,
-            child: Text(
-              status.badge,
-              style: const TextStyle(
-                fontSize: 12,
-                fontWeight: FontWeight.w800,
-                letterSpacing: 0.8,
-                color: Colors.white,
-              ),
+            status.badge,
+            style: TextStyle(
+              fontSize: 12,
+              fontWeight: FontWeight.w800,
+              letterSpacing: 0.8,
+              color: color,
             ),
           ),
         ],
