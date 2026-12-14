@@ -1,6 +1,6 @@
 {
  "course": "Leadership, Management, Ethics & Nursing Education",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1878,5 +1878,1378 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "le-mgmt-functions-q1",
+   "unit": "le-mgmt",
+   "note": "le-mgmt-functions",
+   "stem": "An annual plan failed because the required resources could not be mobilized. Which management function failed?",
+   "options": [
+    {
+     "text": "Planning",
+     "correct": false,
+     "why": "the plan was already prepared."
+    },
+    {
+     "text": "Controlling",
+     "correct": false,
+     "why": "this checks performance after work starts."
+    },
+    {
+     "text": "Organizing",
+     "correct": true,
+     "why": "arranging and mobilizing resources to run the plan is organizing."
+    },
+    {
+     "text": "Directing",
+     "correct": false,
+     "why": "this is guiding and motivating staff."
+    }
+   ]
+  },
+  {
+   "id": "le-planning-process-q1",
+   "unit": "le-mgmt",
+   "note": "le-planning-process",
+   "stem": "A nurse ranked identified problems based on how critical and frequent they are. What is the next step of planning?",
+   "options": [
+    {
+     "text": "Situation analysis",
+     "correct": false,
+     "why": "already done before problems were identified."
+    },
+    {
+     "text": "Setting objectives",
+     "correct": true,
+     "why": "after prioritizing, objectives are set for the chosen problems."
+    },
+    {
+     "text": "Implementation",
+     "correct": false,
+     "why": "comes after objectives, strategies and the action plan."
+    },
+    {
+     "text": "Evaluation",
+     "correct": false,
+     "why": "the last step."
+    }
+   ]
+  },
+  {
+   "id": "le-prioritization-q1",
+   "unit": "le-mgmt",
+   "note": "le-prioritization",
+   "stem": "A community asks the health center head to address stock-outs of essential drugs. Which prioritization criterion is the head using when giving it priority?",
+   "options": [
+    {
+     "text": "Magnitude",
+     "correct": false,
+     "why": "this is the number of people affected."
+    },
+    {
+     "text": "Feasibility",
+     "correct": false,
+     "why": "this is whether it can be solved with resources."
+    },
+    {
+     "text": "Severity",
+     "correct": false,
+     "why": "this is how serious the harm is."
+    },
+    {
+     "text": "Community concern",
+     "correct": true,
+     "why": "the community itself is demanding a solution."
+    }
+   ]
+  },
+  {
+   "id": "le-action-plan-q1",
+   "unit": "le-mgmt",
+   "note": "le-action-plan",
+   "stem": "An action plan lists activities, responsible persons and resources. What is missing?",
+   "options": [
+    {
+     "text": "Time frame",
+     "correct": true,
+     "why": "every activity needs a start and end time."
+    },
+    {
+     "text": "Mission statement",
+     "correct": false,
+     "why": "belongs to the organization, not the action plan."
+    },
+    {
+     "text": "Situation analysis",
+     "correct": false,
+     "why": "an earlier planning step."
+    },
+    {
+     "text": "Organizational chart",
+     "correct": false,
+     "why": "shows structure, not activities."
+    }
+   ]
+  },
+  {
+   "id": "le-leadership-styles-q1",
+   "unit": "le-mgmt",
+   "note": "le-leadership-styles",
+   "stem": "A head nurse says: \"I will set the vision, coach each of you and help you grow beyond your current role.\" Which style is this?",
+   "options": [
+    {
+     "text": "Autocratic",
+     "correct": false,
+     "why": "decides alone and gives orders."
+    },
+    {
+     "text": "Laissez-faire",
+     "correct": false,
+     "why": "gives little direction."
+    },
+    {
+     "text": "Transactional",
+     "correct": false,
+     "why": "focuses on rewards and punishment for tasks."
+    },
+    {
+     "text": "Transformational",
+     "correct": true,
+     "why": "inspires a vision and develops followers."
+    }
+   ]
+  },
+  {
+   "id": "le-mintzberg-q1",
+   "unit": "le-mgmt",
+   "note": "le-mintzberg",
+   "stem": "A manager set priorities, assigned staff, prepared schedules, distributed materials and prepared the budget. Which managerial role is this?",
+   "options": [
+    {
+     "text": "Disturbance handler",
+     "correct": false,
+     "why": "deals with crises and conflicts."
+    },
+    {
+     "text": "Resource allocator",
+     "correct": true,
+     "why": "a decisional role: deciding how people, time, money and materials are distributed."
+    },
+    {
+     "text": "Monitor",
+     "correct": false,
+     "why": "an informational role: gathering information."
+    },
+    {
+     "text": "Figurehead",
+     "correct": false,
+     "why": "a symbolic interpersonal role."
+    }
+   ]
+  },
+  {
+   "id": "le-motivation-q1",
+   "unit": "le-mgmt",
+   "note": "le-motivation",
+   "stem": "A director supports staff to become ready for promotion. Which motivating factor is this?",
+   "options": [
+    {
+     "text": "Salary",
+     "correct": false,
+     "why": "a hygiene factor."
+    },
+    {
+     "text": "Working conditions",
+     "correct": false,
+     "why": "a hygiene factor."
+    },
+    {
+     "text": "Advancement",
+     "correct": true,
+     "why": "promotion is advancement, a Herzberg motivator."
+    },
+    {
+     "text": "Job security",
+     "correct": false,
+     "why": "a hygiene factor."
+    }
+   ]
+  },
+  {
+   "id": "le-hrm-q1",
+   "unit": "le-mgmt",
+   "note": "le-hrm",
+   "stem": "A head nurse reviewed applicants, gave them an exam, interviewed them and chose the best one. Which HR activity is this?",
+   "options": [
+    {
+     "text": "Selection",
+     "correct": true,
+     "why": "choosing the best candidate from the applicants."
+    },
+    {
+     "text": "Recruitment",
+     "correct": false,
+     "why": "attracting applicants, done before this."
+    },
+    {
+     "text": "Orientation",
+     "correct": false,
+     "why": "comes after hiring."
+    },
+    {
+     "text": "Performance appraisal",
+     "correct": false,
+     "why": "evaluates existing staff."
+    }
+   ]
+  },
+  {
+   "id": "le-delegation-time-q1",
+   "unit": "le-mgmt",
+   "note": "le-delegation-time",
+   "stem": "An RN delegates a task to a nurse aide. Which task is appropriate to delegate?",
+   "options": [
+    {
+     "text": "Initial assessment of a new admission",
+     "correct": false,
+     "why": "assessment is not delegated."
+    },
+    {
+     "text": "Teaching a newly diagnosed diabetic",
+     "correct": false,
+     "why": "needs nursing judgment."
+    },
+    {
+     "text": "Caring for a patient with unstable vital signs",
+     "correct": false,
+     "why": "unstable patients stay with the RN."
+    },
+    {
+     "text": "Measuring vital signs of stable patients",
+     "correct": true,
+     "why": "routine and predictable; suitable to delegate."
+    }
+   ]
+  },
+  {
+   "id": "le-conflict-q1",
+   "unit": "le-mgmt",
+   "note": "le-conflict",
+   "stem": "A manager helps two arguing nurses discuss their needs and find a solution that fully satisfies both. Which conflict management style is this?",
+   "options": [
+    {
+     "text": "Compromising",
+     "correct": false,
+     "why": "each gives up part of what they want."
+    },
+    {
+     "text": "Accommodating",
+     "correct": false,
+     "why": "one side gives in."
+    },
+    {
+     "text": "Collaborating",
+     "correct": true,
+     "why": "a win-win solution reached together."
+    },
+    {
+     "text": "Avoiding",
+     "correct": false,
+     "why": "the conflict is ignored."
+    }
+   ]
+  },
+  {
+   "id": "le-groups-roles-q1",
+   "unit": "le-mgmt",
+   "note": "le-groups-roles",
+   "stem": "New team members refuse to provide quality services according to the standard and resist all ideas. Which role are they playing?",
+   "options": [
+    {
+     "text": "Harmonizer",
+     "correct": false,
+     "why": "a maintenance role that reduces tension."
+    },
+    {
+     "text": "Blocker (opposing role)",
+     "correct": true,
+     "why": "an individual role that resists and obstructs group goals."
+    },
+    {
+     "text": "Initiator",
+     "correct": false,
+     "why": "a task role that proposes ideas."
+    },
+    {
+     "text": "Gatekeeper",
+     "correct": false,
+     "why": "a maintenance role that encourages participation."
+    }
+   ]
+  },
+  {
+   "id": "le-change-decision-q1",
+   "unit": "le-mgmt",
+   "note": "le-change-decision",
+   "stem": "New charting has been used for months. The manager writes it into policy and rewards staff who use it. Which stage of Lewin's theory is this?",
+   "options": [
+    {
+     "text": "Unfreezing",
+     "correct": false,
+     "why": "creating the need for change."
+    },
+    {
+     "text": "Moving",
+     "correct": false,
+     "why": "introducing and trying the change."
+    },
+    {
+     "text": "Refreezing",
+     "correct": true,
+     "why": "stabilizing the change as the new routine."
+    },
+    {
+     "text": "Forming",
+     "correct": false,
+     "why": "a Tuckman group stage."
+    }
+   ]
+  },
+  {
+   "id": "le-supply-management-q1",
+   "unit": "le-mgmt",
+   "note": "le-supply-management",
+   "stem": "Materials were recorded, labelled by group and placed in their proper location. Which material management principle is this?",
+   "options": [
+    {
+     "text": "Procurement",
+     "correct": false,
+     "why": "buying the items."
+    },
+    {
+     "text": "Storing",
+     "correct": true,
+     "why": "recording, labelling and placing items properly."
+    },
+    {
+     "text": "Distribution",
+     "correct": false,
+     "why": "issuing items to users."
+    },
+    {
+     "text": "Disposal",
+     "correct": false,
+     "why": "removing expired or damaged items."
+    }
+   ]
+  },
+  {
+   "id": "le-budget-communication-q1",
+   "unit": "le-mgmt",
+   "note": "le-budget-communication",
+   "stem": "A manager builds the budget by justifying every item as if starting from nothing. What type of budgeting is this?",
+   "options": [
+    {
+     "text": "Incremental",
+     "correct": false,
+     "why": "adds a percentage to last year's budget."
+    },
+    {
+     "text": "Capital",
+     "correct": false,
+     "why": "a type for major equipment, not a method."
+    },
+    {
+     "text": "Zero-based",
+     "correct": true,
+     "why": "starts from zero and justifies every item."
+    },
+    {
+     "text": "Personnel",
+     "correct": false,
+     "why": "covers salaries."
+    }
+   ]
+  },
+  {
+   "id": "le-ethical-principles-q1",
+   "unit": "le-ethics",
+   "note": "le-ethical-principles",
+   "stem": "A hysterectomy is done to save a woman's life even though she wished to have more children. Which principle guided the decision?",
+   "options": [
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fair distribution and equal treatment."
+    },
+    {
+     "text": "Fidelity",
+     "correct": false,
+     "why": "keeping promises."
+    },
+    {
+     "text": "Veracity",
+     "correct": false,
+     "why": "telling the truth."
+    },
+    {
+     "text": "Beneficence",
+     "correct": true,
+     "why": "acting for the patient's good by saving her life."
+    }
+   ]
+  },
+  {
+   "id": "le-ethical-dilemma-q1",
+   "unit": "le-ethics",
+   "note": "le-ethical-dilemma",
+   "stem": "A competent adult refuses a recommended treatment after full explanation. Which action best respects ethics?",
+   "options": [
+    {
+     "text": "Respect the refusal and document it",
+     "correct": true,
+     "why": "autonomy of a competent adult is respected."
+    },
+    {
+     "text": "Give the treatment secretly",
+     "correct": false,
+     "why": "this is battery and violates autonomy."
+    },
+    {
+     "text": "Ask the family to sign consent instead",
+     "correct": false,
+     "why": "family cannot override a competent adult."
+    },
+    {
+     "text": "Discharge the patient at once",
+     "correct": false,
+     "why": "this is abandonment."
+    }
+   ]
+  },
+  {
+   "id": "le-informed-consent-q1",
+   "unit": "le-ethics",
+   "note": "le-informed-consent",
+   "stem": "A patient signed a surgical consent form but cannot explain the operation. What should the nurse do?",
+   "options": [
+    {
+     "text": "Proceed because the form is signed",
+     "correct": false,
+     "why": "a signature without understanding is not informed consent."
+    },
+    {
+     "text": "Explain the full surgery herself",
+     "correct": false,
+     "why": "the person doing the procedure explains it."
+    },
+    {
+     "text": "Inform the surgeon before the procedure",
+     "correct": true,
+     "why": "comprehension is missing; the surgeon must explain again."
+    },
+    {
+     "text": "Ask the family to sign",
+     "correct": false,
+     "why": "a competent adult consents for himself."
+    }
+   ]
+  },
+  {
+   "id": "le-legal-concepts-q1",
+   "unit": "le-ethics",
+   "note": "le-legal-concepts",
+   "stem": "A nurse gives an injection to a patient who clearly refused it. What legal wrong is this?",
+   "options": [
+    {
+     "text": "Assault",
+     "correct": false,
+     "why": "a threat without touching."
+    },
+    {
+     "text": "Slander",
+     "correct": false,
+     "why": "spoken defamation."
+    },
+    {
+     "text": "Battery",
+     "correct": true,
+     "why": "touching or treating without consent."
+    },
+    {
+     "text": "Libel",
+     "correct": false,
+     "why": "written defamation."
+    }
+   ]
+  },
+  {
+   "id": "le-code-scope-q1",
+   "unit": "le-ethics",
+   "note": "le-code-scope",
+   "stem": "A physician asks a nurse to do a procedure outside her scope of practice. What should the nurse do?",
+   "options": [
+    {
+     "text": "Do it because a physician ordered it",
+     "correct": false,
+     "why": "an order does not widen legal scope."
+    },
+    {
+     "text": "Politely decline and explain it is outside her scope",
+     "correct": true,
+     "why": "protects the patient and the nurse."
+    },
+    {
+     "text": "Do it and document carefully",
+     "correct": false,
+     "why": "documentation does not make it legal."
+    },
+    {
+     "text": "Ask a colleague to do it secretly",
+     "correct": false,
+     "why": "still outside scope and dishonest."
+    }
+   ]
+  },
+  {
+   "id": "le-professionalism-q1",
+   "unit": "le-ethics",
+   "note": "le-professionalism",
+   "stem": "A nurse sees a colleague diverting opioids. Speaking to the colleague did not help. What is the next step?",
+   "options": [
+    {
+     "text": "Report to the nurse in charge or nursing director",
+     "correct": true,
+     "why": "whistle-blowing through the proper chain of command."
+    },
+    {
+     "text": "Ignore it to keep team harmony",
+     "correct": false,
+     "why": "patient safety is at risk."
+    },
+    {
+     "text": "Post about it on social media",
+     "correct": false,
+     "why": "inappropriate and may be defamation."
+    },
+    {
+     "text": "Confront the colleague in front of patients",
+     "correct": false,
+     "why": "unprofessional and unsafe."
+    }
+   ]
+  },
+  {
+   "id": "le-crc-respectful-care-q1",
+   "unit": "le-ethics",
+   "note": "le-crc-respectful-care",
+   "stem": "A patient is kept in the ward after discharge because she cannot pay. Which form of disrespect and abuse is this?",
+   "options": [
+    {
+     "text": "Abandonment of care",
+     "correct": false,
+     "why": "being left without care."
+    },
+    {
+     "text": "Discrimination",
+     "correct": false,
+     "why": "unequal care because of a personal attribute."
+    },
+    {
+     "text": "Non-consented care",
+     "correct": false,
+     "why": "procedures without consent."
+    },
+    {
+     "text": "Detention in facility",
+     "correct": true,
+     "why": "being held after discharge for not paying."
+    }
+   ]
+  },
+  {
+   "id": "le-adult-learning-q1",
+   "unit": "le-edu",
+   "note": "le-adult-learning",
+   "stem": "A tutor uses the nurses' own clinical experiences as the basis of discussion. Which adult learning principle is this?",
+   "options": [
+    {
+     "text": "Learners depend on the teacher",
+     "correct": false,
+     "why": "a pedagogy assumption."
+    },
+    {
+     "text": "Experience is a resource for learning",
+     "correct": true,
+     "why": "adults learn from what they already know."
+    },
+    {
+     "text": "Learning is subject-centered",
+     "correct": false,
+     "why": "adults are problem-centered."
+    },
+    {
+     "text": "Motivation is mainly external",
+     "correct": false,
+     "why": "adults are mainly internally motivated."
+    }
+   ]
+  },
+  {
+   "id": "le-domains-bloom-q1",
+   "unit": "le-edu",
+   "note": "le-domains-bloom",
+   "stem": "\"The student will insert a urinary catheter using sterile technique.\" Which learning domain is this?",
+   "options": [
+    {
+     "text": "Cognitive",
+     "correct": false,
+     "why": "knowledge and thinking."
+    },
+    {
+     "text": "Affective",
+     "correct": false,
+     "why": "attitudes and values."
+    },
+    {
+     "text": "Psychomotor",
+     "correct": true,
+     "why": "a hands-on physical skill."
+    },
+    {
+     "text": "Spiritual",
+     "correct": false,
+     "why": "not one of Bloom's domains."
+    }
+   ]
+  },
+  {
+   "id": "le-behavioral-objectives-q1",
+   "unit": "le-edu",
+   "note": "le-behavioral-objectives",
+   "stem": "In the objective \"Given a mannequin, the student will take blood pressure with no error,\" what does \"given a mannequin\" represent?",
+   "options": [
+    {
+     "text": "Audience",
+     "correct": false,
+     "why": "the learner (student)."
+    },
+    {
+     "text": "Condition",
+     "correct": true,
+     "why": "the circumstance or materials provided."
+    },
+    {
+     "text": "Behavior",
+     "correct": false,
+     "why": "the action: take blood pressure."
+    },
+    {
+     "text": "Degree",
+     "correct": false,
+     "why": "the standard: with no error."
+    }
+   ]
+  },
+  {
+   "id": "le-teaching-methods-q1",
+   "unit": "le-edu",
+   "note": "le-teaching-methods",
+   "stem": "An instructor shows how to catheterize, then each student performs it under observation. Which method is this?",
+   "options": [
+    {
+     "text": "Demonstration and return demonstration",
+     "correct": true,
+     "why": "teacher shows, then learners repeat the skill."
+    },
+    {
+     "text": "Lecture",
+     "correct": false,
+     "why": "verbal delivery of facts."
+    },
+    {
+     "text": "Role play",
+     "correct": false,
+     "why": "acting out situations."
+    },
+    {
+     "text": "Case study",
+     "correct": false,
+     "why": "analysis of a patient case."
+    }
+   ]
+  },
+  {
+   "id": "le-clinical-teaching-q1",
+   "unit": "le-edu",
+   "note": "le-clinical-teaching",
+   "stem": "A new nurse is assigned one-to-one to an experienced nurse for a fixed period to learn the role. What is this called?",
+   "options": [
+    {
+     "text": "Mentorship",
+     "correct": false,
+     "why": "long-term career guidance."
+    },
+    {
+     "text": "Preceptorship",
+     "correct": true,
+     "why": "time-limited one-to-one clinical orientation."
+    },
+    {
+     "text": "Lecture",
+     "correct": false,
+     "why": "group teaching."
+    },
+    {
+     "text": "Performance appraisal",
+     "correct": false,
+     "why": "evaluates staff performance."
+    }
+   ]
+  },
+  {
+   "id": "le-curriculum-syllabus-q1",
+   "unit": "le-edu",
+   "note": "le-curriculum-syllabus",
+   "stem": "A syllabus states that students will be evaluated by oral, written and practical exams. Which component is this?",
+   "options": [
+    {
+     "text": "Course description",
+     "correct": false,
+     "why": "a summary of the course."
+    },
+    {
+     "text": "Teaching method",
+     "correct": false,
+     "why": "how content is taught."
+    },
+    {
+     "text": "References",
+     "correct": false,
+     "why": "reading materials."
+    },
+    {
+     "text": "Assessment method",
+     "correct": true,
+     "why": "how students will be evaluated."
+    }
+   ]
+  },
+  {
+   "id": "le-evaluation-q1",
+   "unit": "le-edu",
+   "note": "le-evaluation",
+   "stem": "Curricula are evaluated every 5 years for accreditation. Which type of evaluation is this?",
+   "options": [
+    {
+     "text": "Diagnostic",
+     "correct": false,
+     "why": "done before teaching to find baseline."
+    },
+    {
+     "text": "Formative",
+     "correct": false,
+     "why": "done during teaching to improve learning."
+    },
+    {
+     "text": "Summative",
+     "correct": true,
+     "why": "judges overall worth at the end of a period."
+    },
+    {
+     "text": "Placement",
+     "correct": false,
+     "why": "assigns learners to the right level."
+    }
+   ]
+  },
+  {
+   "id": "le-health-education-q1",
+   "unit": "le-edu",
+   "note": "le-health-education",
+   "stem": "A nurse is about to teach a patient insulin self-injection. What is the first step?",
+   "options": [
+    {
+     "text": "Assess the patient's learning needs and readiness",
+     "correct": true,
+     "why": "assessment is the first step of the teaching process."
+    },
+    {
+     "text": "Demonstrate the injection",
+     "correct": false,
+     "why": "implementation comes after assessment and planning."
+    },
+    {
+     "text": "Give printed handouts",
+     "correct": false,
+     "why": "not before knowing literacy and needs."
+    },
+    {
+     "text": "Evaluate with return demonstration",
+     "correct": false,
+     "why": "the last step."
+    }
+   ]
+  },
+  {
+   "id": "le-quality-improvement-q1",
+   "unit": "le-quality",
+   "note": "le-quality-improvement",
+   "stem": "A hospital measures the percentage of nurses who perform hand hygiene before patient contact. In Donabedian's model this is a:",
+   "options": [
+    {
+     "text": "Structure indicator",
+     "correct": false,
+     "why": "resources and setting."
+    },
+    {
+     "text": "Outcome indicator",
+     "correct": false,
+     "why": "results of care such as infection rate."
+    },
+    {
+     "text": "Process indicator",
+     "correct": true,
+     "why": "an activity done during care."
+    },
+    {
+     "text": "Input indicator",
+     "correct": false,
+     "why": "not a Donabedian category."
+    }
+   ]
+  },
+  {
+   "id": "le-patient-safety-q1",
+   "unit": "le-quality",
+   "note": "le-patient-safety",
+   "stem": "A nurse made a medication error and the patient had a minor complication. After making sure the patient is safe, what should the nurse do?",
+   "options": [
+    {
+     "text": "Wait to see if symptoms worsen before telling anyone",
+     "correct": false,
+     "why": "delays care and hides the error."
+    },
+    {
+     "text": "Write \"incident report filed\" in the patient chart",
+     "correct": false,
+     "why": "the incident report is not referred to in the chart."
+    },
+    {
+     "text": "Report to the nurse director and fill an incident report",
+     "correct": true,
+     "why": "errors are reported promptly through the proper channel."
+    },
+    {
+     "text": "Ask a colleague to keep it secret",
+     "correct": false,
+     "why": "unethical and unsafe."
+    }
+   ]
+  },
+  {
+   "id": "bank-q054",
+   "unit": "le-mgmt",
+   "note": "le-planning-process",
+   "stem": "A hospital director identified problems and ranked them by how critical and frequent they are. What is the next step of the planning process?",
+   "options": [
+    {
+     "text": "Selecting objectives and targets",
+     "correct": true,
+     "why": "after problems are identified and prioritized, objectives are set."
+    },
+    {
+     "text": "Situational analysis",
+     "correct": false,
+     "why": "already done (problem identification and ranking)."
+    },
+    {
+     "text": "Identifying potential obstacles",
+     "correct": false,
+     "why": "comes later."
+    },
+    {
+     "text": "Designing strategies",
+     "correct": false,
+     "why": "comes after objectives."
+    }
+   ]
+  },
+  {
+   "id": "bank-q055",
+   "unit": "le-mgmt",
+   "note": "le-hrm",
+   "stem": "A health center head reviewed applicants' profiles, gave an exam, interviewed, and chose the best candidate. Which HR activity is this?",
+   "options": [
+    {
+     "text": "Selection",
+     "correct": true,
+     "why": "choosing the most suitable person from applicants."
+    },
+    {
+     "text": "Orientation",
+     "correct": false,
+     "why": "introducing a new employee after hiring."
+    },
+    {
+     "text": "Planning",
+     "correct": false,
+     "why": "deciding staffing needs."
+    },
+    {
+     "text": "Recruitment",
+     "correct": false,
+     "why": "attracting applicants; happens before selection."
+    }
+   ]
+  },
+  {
+   "id": "bank-q056",
+   "unit": "le-mgmt",
+   "note": "le-action-plan",
+   "stem": "A team planned latrine construction and waste education, assigned activities to members, and allocated resources. What part of the action plan is missing?",
+   "options": [
+    {
+     "text": "Responsible person",
+     "correct": false,
+     "why": "activities were assigned to members."
+    },
+    {
+     "text": "Time to do the activities",
+     "correct": true,
+     "why": "no timeline was set."
+    },
+    {
+     "text": "Required materials",
+     "correct": false,
+     "why": "resources were allocated."
+    },
+    {
+     "text": "Tasks",
+     "correct": false,
+     "why": "activities were listed."
+    }
+   ]
+  },
+  {
+   "id": "bank-q057",
+   "unit": "le-mgmt",
+   "note": "le-supply-management",
+   "stem": "The head of an operating theater receives purchased materials, records them, labels them by group and puts them in place. Which material management principle is this?",
+   "options": [
+    {
+     "text": "Controlling",
+     "correct": false,
+     "why": "monitoring use and stock."
+    },
+    {
+     "text": "Storing",
+     "correct": true,
+     "why": "receiving, recording, labeling and placing items."
+    },
+    {
+     "text": "Issuing",
+     "correct": false,
+     "why": "giving items out."
+    },
+    {
+     "text": "Ordering",
+     "correct": false,
+     "why": "requesting purchase."
+    }
+   ]
+  },
+  {
+   "id": "bank-q058",
+   "unit": "le-mgmt",
+   "note": "le-mintzberg",
+   "stem": "A health center head prioritized services, assigned staff, set schedules, distributed materials and prepared budgets. Which managerial role is this?",
+   "options": [
+    {
+     "text": "Resource allocator",
+     "correct": true,
+     "why": "deciding how staff, money and materials are distributed."
+    },
+    {
+     "text": "Disturbance handler",
+     "correct": false,
+     "why": "dealing with crises and conflicts."
+    },
+    {
+     "text": "Negotiator",
+     "correct": false,
+     "why": "bargaining with others."
+    },
+    {
+     "text": "Entrepreneur",
+     "correct": false,
+     "why": "starting change and new projects."
+    }
+   ]
+  },
+  {
+   "id": "bank-q059",
+   "unit": "le-mgmt",
+   "note": "le-motivation",
+   "stem": "A director supports staff to get ready for promotion. Which motivating factor is this?",
+   "options": [
+    {
+     "text": "Environment",
+     "correct": false,
+     "why": "a hygiene factor."
+    },
+    {
+     "text": "Responsibility",
+     "correct": false,
+     "why": "being given more duty."
+    },
+    {
+     "text": "Advancement",
+     "correct": true,
+     "why": "promotion = advancement (Herzberg motivator)."
+    },
+    {
+     "text": "Achievement",
+     "correct": false,
+     "why": "accomplishing goals."
+    }
+   ]
+  },
+  {
+   "id": "bank-q060",
+   "unit": "le-mgmt",
+   "note": "le-groups-roles",
+   "stem": "Members of a new team refuse to provide quality services as per the standard. What role are they playing?",
+   "options": [
+    {
+     "text": "Initiating",
+     "correct": false,
+     "why": "starting ideas."
+    },
+    {
+     "text": "Following",
+     "correct": false,
+     "why": "going along."
+    },
+    {
+     "text": "Opposing",
+     "correct": true,
+     "why": "resisting the team's goals."
+    },
+    {
+     "text": "Observing",
+     "correct": false,
+     "why": "watching without acting."
+    }
+   ]
+  },
+  {
+   "id": "bank-q061",
+   "unit": "le-mgmt",
+   "note": "le-prioritization",
+   "stem": "Community leaders ask a health center head to address frequent supply stock-outs. Which problem-prioritization criterion is this?",
+   "options": [
+    {
+     "text": "Magnitude",
+     "correct": false,
+     "why": "how many people are affected."
+    },
+    {
+     "text": "Sustainability",
+     "correct": false,
+     "why": "whether a solution can last."
+    },
+    {
+     "text": "Community concern",
+     "correct": true,
+     "why": "the problem is raised by the community itself."
+    },
+    {
+     "text": "Feasibility",
+     "correct": false,
+     "why": "whether it can be solved."
+    }
+   ]
+  },
+  {
+   "id": "bank-q062",
+   "unit": "le-mgmt",
+   "note": "le-mgmt-functions",
+   "stem": "A ward head's annual plan failed because human and material resources couldn't be mobilized. Which management function failed?",
+   "options": [
+    {
+     "text": "Planning",
+     "correct": false,
+     "why": "the plan was made."
+    },
+    {
+     "text": "Controlling",
+     "correct": false,
+     "why": "monitoring against standards."
+    },
+    {
+     "text": "Organizing",
+     "correct": true,
+     "why": "arranging and mobilizing people and resources."
+    },
+    {
+     "text": "Directing",
+     "correct": false,
+     "why": "leading and motivating staff."
+    }
+   ]
+  },
+  {
+   "id": "bank-q063",
+   "unit": "le-ethics",
+   "note": "le-crc-respectful-care",
+   "stem": "A nurse tolerates patients crying from pain during wound care, asks colleagues not to insult them, and helps them understand the patients' feelings. Which component of dignified care is this?",
+   "options": [
+    {
+     "text": "Empathy",
+     "correct": true,
+     "why": "understanding and sharing the patient's feelings."
+    },
+    {
+     "text": "Sympathy",
+     "correct": false,
+     "why": "feeling pity, not understanding."
+    },
+    {
+     "text": "Caring",
+     "correct": false,
+     "why": "general; not the specific component."
+    },
+    {
+     "text": "Motivation",
+     "correct": false,
+     "why": "unrelated."
+    }
+   ]
+  },
+  {
+   "id": "bank-q064",
+   "unit": "le-ethics",
+   "note": "le-crc-respectful-care",
+   "stem": "A patient treated for DKA is kept in the ward after discharge because she can't pay. What form of disrespect is this?",
+   "options": [
+    {
+     "text": "Non-consented care",
+     "correct": false,
+     "why": "she chose her treatment."
+    },
+    {
+     "text": "Detention in the facility",
+     "correct": true,
+     "why": "keeping a patient because of unpaid bills."
+    },
+    {
+     "text": "Abandonment of care",
+     "correct": false,
+     "why": "she was treated."
+    },
+    {
+     "text": "Undignified care",
+     "correct": false,
+     "why": "less specific."
+    }
+   ]
+  },
+  {
+   "id": "bank-q065",
+   "unit": "le-ethics",
+   "note": "le-ethical-principles",
+   "stem": "A woman with ovarian cancer refused radiation because she wanted children, but it was done to save her life. Which ethical principle drove the team's action?",
+   "options": [
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "her autonomy was overridden."
+    },
+    {
+     "text": "Beneficence",
+     "correct": true,
+     "why": "acting to do good (save her life)."
+    },
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fair distribution."
+    },
+    {
+     "text": "Non-maleficence",
+     "correct": false,
+     "why": "avoiding harm."
+    }
+   ]
+  },
+  {
+   "id": "bank-q066",
+   "unit": "le-ethics",
+   "note": "le-professionalism",
+   "stem": "A nurse sees a colleague make a medication error; the patient had a minor complication and was treated. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Confront the colleague",
+     "correct": false,
+     "why": "not the proper channel."
+    },
+    {
+     "text": "Follow secretly and supervise",
+     "correct": false,
+     "why": "inappropriate."
+    },
+    {
+     "text": "Report to the nurse director",
+     "correct": true,
+     "why": "errors are reported through the proper chain of command."
+    },
+    {
+     "text": "Report to the court",
+     "correct": false,
+     "why": "not the first step."
+    }
+   ]
+  },
+  {
+   "id": "bank-q067",
+   "unit": "le-ethics",
+   "note": "le-ethical-principles",
+   "stem": "A young woman with a severe perineal burn refuses care in a crowded emergency room with no space. What is the most likely reason?",
+   "options": [
+    {
+     "text": "Prefers a physician",
+     "correct": false,
+     "why": "nothing suggests that."
+    },
+    {
+     "text": "Fears worse pain",
+     "correct": false,
+     "why": "possible, but the scenario stresses the setting."
+    },
+    {
+     "text": "Thinks she doesn't need it",
+     "correct": false,
+     "why": "unlikely with a severe burn."
+    },
+    {
+     "text": "The environment was not convenient (no privacy)",
+     "correct": true,
+     "why": "a perineal burn needs privacy."
+    }
+   ]
+  },
+  {
+   "id": "bank-q068",
+   "unit": "le-ethics",
+   "note": "le-crc-respectful-care",
+   "stem": "A mother of five sells vegetables to support the family. Her husband gives no support, comes home late, and slaps and kicks her. What is the most likely type of violence?",
+   "options": [
+    {
+     "text": "Economic abuse",
+     "correct": false,
+     "why": "possible, but the scenario stresses hitting."
+    },
+    {
+     "text": "Sexual abuse",
+     "correct": false,
+     "why": "not described."
+    },
+    {
+     "text": "Psychological abuse",
+     "correct": false,
+     "why": "not the main feature."
+    },
+    {
+     "text": "Physical abuse",
+     "correct": true,
+     "why": "slapping and kicking."
+    }
+   ]
+  },
+  {
+   "id": "bank-q069",
+   "unit": "le-edu",
+   "note": "le-evaluation",
+   "stem": "A nursing association evaluates all curricula every five years for accreditation and to decide the standard. Which type of evaluation is this?",
+   "options": [
+    {
+     "text": "Formative",
+     "correct": false,
+     "why": "during a program, to improve it."
+    },
+    {
+     "text": "Summative",
+     "correct": true,
+     "why": "at the end, to judge overall quality and decide standards."
+    },
+    {
+     "text": "Placement",
+     "correct": false,
+     "why": "to place learners."
+    },
+    {
+     "text": "Diagnostic",
+     "correct": false,
+     "why": "to find learning problems."
+    }
+   ]
+  },
+  {
+   "id": "bank-q070",
+   "unit": "le-edu",
+   "note": "le-curriculum-syllabus",
+   "stem": "A syllabus says students will be evaluated by oral exam, written test and practical exam. Which syllabus component is this?",
+   "options": [
+    {
+     "text": "Course description",
+     "correct": false,
+     "why": "what the course covers."
+    },
+    {
+     "text": "Teaching method",
+     "correct": false,
+     "why": "how it's taught."
+    },
+    {
+     "text": "Course schedule",
+     "correct": false,
+     "why": "when sessions happen."
+    },
+    {
+     "text": "Assessment method",
+     "correct": true,
+     "why": "how students are evaluated."
+    }
+   ]
+  },
+  {
+   "id": "bank-q071",
+   "unit": "le-edu",
+   "note": "le-teaching-methods",
+   "stem": "An instructor shows female catheterization, then each student does the procedure. Which teaching method is this?",
+   "options": [
+    {
+     "text": "Clinical simulation",
+     "correct": false,
+     "why": "a realistic scenario practice."
+    },
+    {
+     "text": "Demonstration",
+     "correct": true,
+     "why": "the teacher shows, then students practice (return demonstration)."
+    },
+    {
+     "text": "Case study",
+     "correct": false,
+     "why": "analyzing a case."
+    },
+    {
+     "text": "Discussion",
+     "correct": false,
+     "why": "talking through a topic."
+    }
+   ]
+  }
+ ]
 }

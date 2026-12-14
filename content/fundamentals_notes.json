@@ -1,6 +1,6 @@
 {
  "course": "Fundamentals of Nursing",
- "version": 4,
+ "version": 5,
  "updated": "2026-12-14",
  "language": "en",
  "sources": {
@@ -3552,5 +3552,902 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "fn-assessment-diagnosis-q1",
+   "unit": "fn-process",
+   "note": "fn-assessment-diagnosis",
+   "stem": "A patient tells the nurse, \"My incision hurts, it is 7 out of 10.\" How is this data classified?",
+   "options": [
+    {
+     "text": "Objective data",
+     "correct": false,
+     "why": "objective data is measured or observed by the nurse."
+    },
+    {
+     "text": "Subjective data",
+     "correct": true,
+     "why": "it is what the patient reports and feels."
+    },
+    {
+     "text": "Secondary data",
+     "correct": false,
+     "why": "the patient is the primary source."
+    },
+    {
+     "text": "A nursing diagnosis",
+     "correct": false,
+     "why": "it is assessment data, not a diagnosis."
+    }
+   ]
+  },
+  {
+   "id": "fn-goals-priority-q1",
+   "unit": "fn-process",
+   "note": "fn-goals-priority",
+   "stem": "Which patient should the nurse see first?",
+   "options": [
+    {
+     "text": "Patient with pain 6/10 after surgery",
+     "correct": false,
+     "why": "important, but not life-threatening."
+    },
+    {
+     "text": "Patient waiting for discharge teaching",
+     "correct": false,
+     "why": "stable; can wait."
+    },
+    {
+     "text": "Patient with noisy high-pitched breathing (stridor)",
+     "correct": true,
+     "why": "airway obstruction is the top priority (A of ABC)."
+    },
+    {
+     "text": "Patient whose urine bag is full",
+     "correct": false,
+     "why": "routine task."
+    }
+   ]
+  },
+  {
+   "id": "fn-documentation-q1",
+   "unit": "fn-process",
+   "note": "fn-documentation",
+   "stem": "A nurse realizes she charted the wrong pulse rate. What is the correct action?",
+   "options": [
+    {
+     "text": "Erase it and write the correct value",
+     "correct": false,
+     "why": "erasing is illegal tampering with records."
+    },
+    {
+     "text": "Cover it with correction fluid",
+     "correct": false,
+     "why": "records must never be obliterated."
+    },
+    {
+     "text": "Tear out the page and rewrite",
+     "correct": false,
+     "why": "removing pages is falsifying the record."
+    },
+    {
+     "text": "Draw a single line through it, write 'error', initial, and add the correct entry",
+     "correct": true,
+     "why": "keeps the original readable and legal."
+    }
+   ]
+  },
+  {
+   "id": "fn-admission-discharge-q1",
+   "unit": "fn-process",
+   "note": "fn-admission-discharge",
+   "stem": "A competent adult patient insists on going home against medical advice. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Lock the ward door",
+     "correct": false,
+     "why": "restraining a competent adult is false imprisonment."
+    },
+    {
+     "text": "Inform the physician and explain the risks to the patient",
+     "correct": true,
+     "why": "the patient has the right to leave but must be informed; then signs the form."
+    },
+    {
+     "text": "Give a sedative",
+     "correct": false,
+     "why": "chemical restraint without consent is illegal."
+    },
+    {
+     "text": "Let the patient go without documenting",
+     "correct": false,
+     "why": "the event must be documented and the form signed."
+    }
+   ]
+  },
+  {
+   "id": "fn-vital-ranges-q1",
+   "unit": "fn-vitals",
+   "note": "fn-vital-ranges",
+   "stem": "A healthy newborn has pulse 140/min and RR 48/min. What should the nurse tell the mother?",
+   "options": [
+    {
+     "text": "These values are normal for a newborn",
+     "correct": true,
+     "why": "newborn pulse 120–160 and RR 30–60 are normal."
+    },
+    {
+     "text": "The baby has tachycardia and needs oxygen",
+     "correct": false,
+     "why": "140 is normal for a newborn."
+    },
+    {
+     "text": "The baby has tachypnea and needs a chest X-ray",
+     "correct": false,
+     "why": "48 is within newborn range."
+    },
+    {
+     "text": "The values should be like an adult's",
+     "correct": false,
+     "why": "newborn rates are normally higher."
+    }
+   ]
+  },
+  {
+   "id": "fn-vital-technique-q1",
+   "unit": "fn-vitals",
+   "note": "fn-vital-technique",
+   "stem": "A nurse uses a cuff that is too small for an obese patient's arm. What is the result?",
+   "options": [
+    {
+     "text": "BP reading will be falsely low",
+     "correct": false,
+     "why": "a too-large cuff gives a low reading."
+    },
+    {
+     "text": "BP reading will be accurate",
+     "correct": false,
+     "why": "cuff size affects accuracy."
+    },
+    {
+     "text": "BP reading will be falsely high",
+     "correct": true,
+     "why": "a narrow cuff needs more pressure to compress the artery."
+    },
+    {
+     "text": "Pulse will be falsely low",
+     "correct": false,
+     "why": "cuff size does not change pulse count."
+    }
+   ]
+  },
+  {
+   "id": "fn-pain-q1",
+   "unit": "fn-vitals",
+   "note": "fn-pain",
+   "stem": "A patient laughing with visitors says his pain is 8/10. What should the nurse do?",
+   "options": [
+    {
+     "text": "Ignore the rating because he looks comfortable",
+     "correct": false,
+     "why": "behaviour does not disprove self-reported pain."
+    },
+    {
+     "text": "Give a placebo to test the pain",
+     "correct": false,
+     "why": "deceptive and unethical."
+    },
+    {
+     "text": "Wait until his vital signs change",
+     "correct": false,
+     "why": "vital signs may stay normal with pain."
+    },
+    {
+     "text": "Accept the rating and manage the pain as ordered",
+     "correct": true,
+     "why": "self-report is the most reliable indicator of pain."
+    }
+   ]
+  },
+  {
+   "id": "fn-chain-hand-hygiene-q1",
+   "unit": "fn-ip",
+   "note": "fn-chain-hand-hygiene",
+   "stem": "The nurse has just touched the patient's bed and furniture but not the patient. What should she do?",
+   "options": [
+    {
+     "text": "Nothing, because she did not touch the patient",
+     "correct": false,
+     "why": "moment 5: after touching patient surroundings."
+    },
+    {
+     "text": "Wear gloves for the next patient without cleaning hands",
+     "correct": false,
+     "why": "gloves do not replace hand hygiene."
+    },
+    {
+     "text": "Perform hand hygiene",
+     "correct": true,
+     "why": "the surroundings carry the patient's organisms."
+    },
+    {
+     "text": "Wash hands only at the end of the shift",
+     "correct": false,
+     "why": "hand hygiene is needed at each moment."
+    }
+   ]
+  },
+  {
+   "id": "fn-precautions-ppe-q1",
+   "unit": "fn-ip",
+   "note": "fn-precautions-ppe",
+   "stem": "A nurse is caring for a patient with measles. Which protective item is required?",
+   "options": [
+    {
+     "text": "Surgical mask only",
+     "correct": false,
+     "why": "measles is airborne; a surgical mask is for droplets."
+    },
+    {
+     "text": "Gloves only",
+     "correct": false,
+     "why": "measles spreads through air, not just touch."
+    },
+    {
+     "text": "Sterile gown and gloves",
+     "correct": false,
+     "why": "sterile items are not needed for isolation."
+    },
+    {
+     "text": "N95 respirator",
+     "correct": true,
+     "why": "airborne precautions require a fitted N95."
+    }
+   ]
+  },
+  {
+   "id": "fn-sterile-field-q1",
+   "unit": "fn-ip",
+   "note": "fn-sterile-field",
+   "stem": "During a sterile catheter insertion, the nurse's sterile glove touches the patient's thigh. What should she do?",
+   "options": [
+    {
+     "text": "Continue, since the thigh is clean",
+     "correct": false,
+     "why": "skin is not sterile; the glove is now contaminated."
+    },
+    {
+     "text": "Wipe the glove with alcohol",
+     "correct": false,
+     "why": "this does not make it sterile."
+    },
+    {
+     "text": "Change the sterile gloves",
+     "correct": true,
+     "why": "a contaminated glove must be replaced."
+    },
+    {
+     "text": "Finish quickly to reduce exposure",
+     "correct": false,
+     "why": "speed does not prevent infection."
+    }
+   ]
+  },
+  {
+   "id": "fn-instrument-processing-q1",
+   "unit": "fn-ip",
+   "note": "fn-instrument-processing",
+   "stem": "What is the first step in processing used instruments?",
+   "options": [
+    {
+     "text": "Soak in 0.5% chlorine solution for 10 minutes",
+     "correct": true,
+     "why": "decontamination protects staff and starts killing organisms."
+    },
+    {
+     "text": "Boil for 20 minutes",
+     "correct": false,
+     "why": "HLD comes after cleaning."
+    },
+    {
+     "text": "Autoclave immediately",
+     "correct": false,
+     "why": "dirty instruments cannot be reliably sterilized."
+    },
+    {
+     "text": "Store in a dry container",
+     "correct": false,
+     "why": "storage is the last step."
+    }
+   ]
+  },
+  {
+   "id": "fn-needlestick-waste-q1",
+   "unit": "fn-ip",
+   "note": "fn-needlestick-waste",
+   "stem": "A nurse sustains a needle-stick injury from a used needle. What should she do first?",
+   "options": [
+    {
+     "text": "Squeeze the wound hard to remove blood",
+     "correct": false,
+     "why": "squeezing can push virus deeper and damage tissue."
+    },
+    {
+     "text": "Wash the site with soap and running water",
+     "correct": true,
+     "why": "immediate washing is the first step."
+    },
+    {
+     "text": "Wait for the source patient's test result before doing anything",
+     "correct": false,
+     "why": "first aid must be immediate; PEP must not be delayed."
+    },
+    {
+     "text": "Apply bleach to the wound",
+     "correct": false,
+     "why": "harsh chemicals damage skin and are not recommended."
+    }
+   ]
+  },
+  {
+   "id": "fn-med-rights-q1",
+   "unit": "fn-meds",
+   "note": "fn-med-rights",
+   "stem": "A patient says the tablet the nurse brings looks different from his usual one. What should the nurse do?",
+   "options": [
+    {
+     "text": "Reassure him and give the tablet",
+     "correct": false,
+     "why": "the patient may be right; this risks an error."
+    },
+    {
+     "text": "Withhold it and recheck the order and drug",
+     "correct": true,
+     "why": "a patient's question is a safety alarm."
+    },
+    {
+     "text": "Document that the patient refused",
+     "correct": false,
+     "why": "he has not refused; he raised a concern."
+    },
+    {
+     "text": "Crush it in food so he takes it",
+     "correct": false,
+     "why": "deceptive and ignores the concern."
+    }
+   ]
+  },
+  {
+   "id": "fn-injections-q1",
+   "unit": "fn-meds",
+   "note": "fn-injections",
+   "stem": "A nurse will give an IM injection to a 4-month-old infant. Which site is preferred?",
+   "options": [
+    {
+     "text": "Dorsogluteal",
+     "correct": false,
+     "why": "risk of sciatic nerve injury; muscle not developed."
+    },
+    {
+     "text": "Deltoid",
+     "correct": false,
+     "why": "too small in infants."
+    },
+    {
+     "text": "Vastus lateralis",
+     "correct": true,
+     "why": "largest, well-developed muscle in infants."
+    },
+    {
+     "text": "Abdomen",
+     "correct": false,
+     "why": "used for subcutaneous, not IM, injections."
+    }
+   ]
+  },
+  {
+   "id": "fn-insulin-mixing-q1",
+   "unit": "fn-meds",
+   "note": "fn-insulin-mixing",
+   "stem": "When mixing regular and NPH insulin in one syringe, which insulin is withdrawn first?",
+   "options": [
+    {
+     "text": "Regular insulin (clear)",
+     "correct": true,
+     "why": "clear before cloudy prevents contaminating the regular vial with NPH."
+    },
+    {
+     "text": "NPH insulin (cloudy)",
+     "correct": false,
+     "why": "would contaminate the clear vial."
+    },
+    {
+     "text": "Either, the order does not matter",
+     "correct": false,
+     "why": "the order matters."
+    },
+    {
+     "text": "They must never be mixed",
+     "correct": false,
+     "why": "regular and NPH may be mixed."
+    }
+   ]
+  },
+  {
+   "id": "fn-dose-calculation-q1",
+   "unit": "fn-meds",
+   "note": "fn-dose-calculation",
+   "stem": "Ordered: gentamicin 60 mg IM. Available: 80 mg in 2 mL. How many mL should the nurse give?",
+   "options": [
+    {
+     "text": "0.75 mL",
+     "correct": false,
+     "why": "this is 60 ÷ 80 without multiplying by 2 mL."
+    },
+    {
+     "text": "1.5 mL",
+     "correct": true,
+     "why": "(60 ÷ 80) × 2 = 1.5 mL."
+    },
+    {
+     "text": "2.7 mL",
+     "correct": false,
+     "why": "wrong arithmetic."
+    },
+    {
+     "text": "3 mL",
+     "correct": false,
+     "why": "this would be 120 mg."
+    }
+   ]
+  },
+  {
+   "id": "fn-drip-rate-q1",
+   "unit": "fn-meds",
+   "note": "fn-drip-rate",
+   "stem": "Ordered: 1500 mL over 12 hours with a drop factor of 20 drops/mL. What is the rate?",
+   "options": [
+    {
+     "text": "21 drops/min",
+     "correct": false,
+     "why": "uses a drop factor of 10."
+    },
+    {
+     "text": "31 drops/min",
+     "correct": false,
+     "why": "uses a drop factor of 15."
+    },
+    {
+     "text": "63 drops/min",
+     "correct": false,
+     "why": "uses 8 hours instead of 12."
+    },
+    {
+     "text": "42 drops/min",
+     "correct": true,
+     "why": "(1500 × 20) ÷ 720 min = 41.7 → 42."
+    }
+   ]
+  },
+  {
+   "id": "fn-iv-fluids-q1",
+   "unit": "fn-meds",
+   "note": "fn-iv-fluids",
+   "stem": "A patient in hypovolemic shock from vomiting needs IV fluid. Which fluid is most appropriate initially?",
+   "options": [
+    {
+     "text": "0.45% NaCl",
+     "correct": false,
+     "why": "hypotonic; moves into cells, poor volume expansion."
+    },
+    {
+     "text": "Normal saline 0.9%",
+     "correct": true,
+     "why": "isotonic; stays in vessels and restores volume."
+    },
+    {
+     "text": "D5W alone",
+     "correct": false,
+     "why": "becomes hypotonic in the body."
+    },
+    {
+     "text": "3% NaCl",
+     "correct": false,
+     "why": "hypertonic; not for routine volume replacement."
+    }
+   ]
+  },
+  {
+   "id": "fn-iv-complications-q1",
+   "unit": "fn-meds",
+   "note": "fn-iv-complications",
+   "stem": "A patient receiving IV fluids suddenly develops dyspnea, crackles and distended neck veins. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Increase the infusion rate",
+     "correct": false,
+     "why": "would worsen overload."
+    },
+    {
+     "text": "Lay the patient flat",
+     "correct": false,
+     "why": "makes breathing worse."
+    },
+    {
+     "text": "Slow the infusion and raise the head of the bed",
+     "correct": true,
+     "why": "these are signs of fluid overload."
+    },
+    {
+     "text": "Apply a warm compress to the IV site",
+     "correct": false,
+     "why": "treats phlebitis, not overload."
+    }
+   ]
+  },
+  {
+   "id": "fn-blood-transfusion-q1",
+   "unit": "fn-meds",
+   "note": "fn-blood-transfusion",
+   "stem": "A patient receiving blood develops chills, fever and low back pain. What is the nurse's first action?",
+   "options": [
+    {
+     "text": "Stop the transfusion",
+     "correct": true,
+     "why": "stopping limits the amount of incompatible blood received."
+    },
+    {
+     "text": "Slow the transfusion rate",
+     "correct": false,
+     "why": "any amount of incompatible blood is harmful."
+    },
+    {
+     "text": "Give paracetamol and continue",
+     "correct": false,
+     "why": "masks a dangerous reaction."
+    },
+    {
+     "text": "Remove the IV cannula",
+     "correct": false,
+     "why": "IV access is needed; keep vein open with saline."
+    }
+   ]
+  },
+  {
+   "id": "fn-oxygen-q1",
+   "unit": "fn-care",
+   "note": "fn-oxygen",
+   "stem": "A COPD patient needs oxygen. Which device gives the most precise oxygen concentration?",
+   "options": [
+    {
+     "text": "Non-rebreather mask",
+     "correct": false,
+     "why": "delivers high, imprecise concentration."
+    },
+    {
+     "text": "Simple face mask",
+     "correct": false,
+     "why": "concentration varies with breathing."
+    },
+    {
+     "text": "Nasal cannula at 6 L/min",
+     "correct": false,
+     "why": "concentration varies; may be too high."
+    },
+    {
+     "text": "Venturi mask",
+     "correct": true,
+     "why": "delivers a fixed, exact percentage."
+    }
+   ]
+  },
+  {
+   "id": "fn-pressure-ulcers-q1",
+   "unit": "fn-care",
+   "note": "fn-pressure-ulcers",
+   "stem": "A patient has an intact red area on the sacrum that does not blanch. What stage is this?",
+   "options": [
+    {
+     "text": "Stage 1",
+     "correct": true,
+     "why": "intact skin with non-blanchable redness."
+    },
+    {
+     "text": "Stage 2",
+     "correct": false,
+     "why": "stage 2 has skin loss or blister."
+    },
+    {
+     "text": "Stage 3",
+     "correct": false,
+     "why": "stage 3 is full-thickness loss."
+    },
+    {
+     "text": "Unstageable",
+     "correct": false,
+     "why": "the base is visible and skin is intact."
+    }
+   ]
+  },
+  {
+   "id": "fn-positioning-q1",
+   "unit": "fn-care",
+   "note": "fn-positioning",
+   "stem": "A nurse is about to give a cleansing enema. Which position should the patient be in?",
+   "options": [
+    {
+     "text": "Prone",
+     "correct": false,
+     "why": "not used for enema."
+    },
+    {
+     "text": "Left Sims'",
+     "correct": true,
+     "why": "follows the natural curve of the rectum and sigmoid colon."
+    },
+    {
+     "text": "High Fowler's",
+     "correct": false,
+     "why": "fluid would not flow into the colon well."
+    },
+    {
+     "text": "Right lateral",
+     "correct": false,
+     "why": "works against the curve of the colon; fluid flows poorly."
+    }
+   ]
+  },
+  {
+   "id": "fn-body-mechanics-q1",
+   "unit": "fn-care",
+   "note": "fn-body-mechanics",
+   "stem": "A patient with right-sided hemiplegia is transferred from bed to chair. Where should the nurse place the chair?",
+   "options": [
+    {
+     "text": "On the right side",
+     "correct": false,
+     "why": "the weak side cannot bear weight."
+    },
+    {
+     "text": "At the foot of the bed, far away",
+     "correct": false,
+     "why": "makes the transfer longer and unsafe."
+    },
+    {
+     "text": "On the left side",
+     "correct": true,
+     "why": "the patient pivots on the strong left leg."
+    },
+    {
+     "text": "It does not matter",
+     "correct": false,
+     "why": "chair placement affects safety."
+    }
+   ]
+  },
+  {
+   "id": "fn-catheterization-q1",
+   "unit": "fn-care",
+   "note": "fn-catheterization",
+   "stem": "During female catheterization, the catheter enters the vagina. What should the nurse do?",
+   "options": [
+    {
+     "text": "Remove it and reinsert the same catheter into the urethra",
+     "correct": false,
+     "why": "it is now contaminated."
+    },
+    {
+     "text": "Leave it in the vagina and insert a new sterile catheter into the urethra",
+     "correct": true,
+     "why": "keeps a landmark and maintains sterility."
+    },
+    {
+     "text": "Clean it with antiseptic and reinsert",
+     "correct": false,
+     "why": "antiseptic does not make it sterile."
+    },
+    {
+     "text": "Inflate the balloon anyway",
+     "correct": false,
+     "why": "it is not in the bladder."
+    }
+   ]
+  },
+  {
+   "id": "fn-enema-q1",
+   "unit": "fn-care",
+   "note": "fn-enema",
+   "stem": "During an enema, the patient complains of abdominal cramping. What should the nurse do?",
+   "options": [
+    {
+     "text": "Raise the container higher",
+     "correct": false,
+     "why": "increases flow and cramping."
+    },
+    {
+     "text": "Remove the tube and stop the procedure permanently",
+     "correct": false,
+     "why": "brief pause usually relieves cramping."
+    },
+    {
+     "text": "Lower the container or stop the flow briefly",
+     "correct": true,
+     "why": "slower flow lets the bowel adjust."
+    },
+    {
+     "text": "Ask the patient to bear down",
+     "correct": false,
+     "why": "would expel the solution."
+    }
+   ]
+  },
+  {
+   "id": "fn-ng-tube-q1",
+   "unit": "fn-care",
+   "note": "fn-ng-tube",
+   "stem": "During NG tube insertion, the patient coughs violently and becomes cyanotic. What should the nurse do?",
+   "options": [
+    {
+     "text": "Withdraw the tube immediately",
+     "correct": true,
+     "why": "these signs mean airway placement."
+    },
+    {
+     "text": "Continue advancing quickly",
+     "correct": false,
+     "why": "the tube may be in the trachea."
+    },
+    {
+     "text": "Inject air to check placement",
+     "correct": false,
+     "why": "dangerous if the tube is in the lung."
+    },
+    {
+     "text": "Lay the patient flat",
+     "correct": false,
+     "why": "increases aspiration risk."
+    }
+   ]
+  },
+  {
+   "id": "fn-wound-care-q1",
+   "unit": "fn-care",
+   "note": "fn-wound-care",
+   "stem": "A patient's abdominal wound opens and bowel loops are visible. What is the nurse's first action?",
+   "options": [
+    {
+     "text": "Push the bowel back into the abdomen",
+     "correct": false,
+     "why": "causes injury and infection."
+    },
+    {
+     "text": "Apply a dry gauze dressing",
+     "correct": false,
+     "why": "dry gauze sticks to and damages the bowel."
+    },
+    {
+     "text": "Place the patient prone",
+     "correct": false,
+     "why": "puts pressure on the organs."
+    },
+    {
+     "text": "Cover with sterile saline-moistened dressing",
+     "correct": true,
+     "why": "keeps organs moist and protected until surgery."
+    }
+   ]
+  },
+  {
+   "id": "fn-hot-cold-q1",
+   "unit": "fn-care",
+   "note": "fn-hot-cold",
+   "stem": "A patient sprained his ankle 1 hour ago. Which application is appropriate?",
+   "options": [
+    {
+     "text": "Cold pack for about 20 minutes",
+     "correct": true,
+     "why": "cold reduces swelling and pain in acute injury."
+    },
+    {
+     "text": "Hot water bottle",
+     "correct": false,
+     "why": "heat increases swelling in acute injury."
+    },
+    {
+     "text": "Alternating hot and cold every 5 minutes",
+     "correct": false,
+     "why": "not standard care."
+    },
+    {
+     "text": "Heat lamp for 1 hour",
+     "correct": false,
+     "why": "heat and long duration both harmful now."
+    }
+   ]
+  },
+  {
+   "id": "fn-specimens-q1",
+   "unit": "fn-care",
+   "note": "fn-specimens",
+   "stem": "A nurse starts a 24-hour urine collection at 07:00. What should she do with the first urine voided at 07:00?",
+   "options": [
+    {
+     "text": "Send it to the lab separately",
+     "correct": false,
+     "why": "it is not part of the timed collection."
+    },
+    {
+     "text": "Add it to the container",
+     "correct": false,
+     "why": "this urine was made before the timed period."
+    },
+    {
+     "text": "Refrigerate it separately",
+     "correct": false,
+     "why": "not needed."
+    },
+    {
+     "text": "Discard it and start timing",
+     "correct": true,
+     "why": "the bladder is emptied so collection starts with an empty bladder."
+    }
+   ]
+  },
+  {
+   "id": "fn-electrolytes-q1",
+   "unit": "fn-end",
+   "note": "fn-electrolytes",
+   "stem": "A nurse is to give potassium chloride to a hypokalemic patient. Which action is correct?",
+   "options": [
+    {
+     "text": "Give it as a rapid IV push",
+     "correct": false,
+     "why": "can cause fatal arrhythmia."
+    },
+    {
+     "text": "Give it undiluted IM",
+     "correct": false,
+     "why": "potassium is not given IM."
+    },
+    {
+     "text": "Give it whether or not the patient is passing urine",
+     "correct": false,
+     "why": "potassium builds up in renal failure."
+    },
+    {
+     "text": "Dilute it and infuse slowly as ordered",
+     "correct": true,
+     "why": "slow, diluted infusion is the safe route."
+    }
+   ]
+  },
+  {
+   "id": "fn-dying-last-offices-q1",
+   "unit": "fn-end",
+   "note": "fn-dying-last-offices",
+   "stem": "The family of a dying, unresponsive patient asks whether he can hear them. What should the nurse say?",
+   "options": [
+    {
+     "text": "No, he is unconscious and cannot hear",
+     "correct": false,
+     "why": "hearing is thought to remain until late."
+    },
+    {
+     "text": "Hearing may be the last sense to go, so speak to him",
+     "correct": true,
+     "why": "encourages comforting communication."
+    },
+    {
+     "text": "Only if you shout",
+     "correct": false,
+     "why": "unnecessary and distressing."
+    },
+    {
+     "text": "It is better to leave the room",
+     "correct": false,
+     "why": "family presence is encouraged."
+    }
+   ]
+  }
+ ]
 }

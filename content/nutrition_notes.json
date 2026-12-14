@@ -1,6 +1,6 @@
 {
  "course": "Nutrition",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1164,5 +1164,566 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "nu-macro-q1",
+   "unit": "nu-nutrients",
+   "note": "nu-macro",
+   "stem": "A post-operative patient is taught to eat protein-rich foods. Which complication does this mainly help prevent?",
+   "options": [
+    {
+     "text": "Constipation",
+     "correct": false,
+     "why": "fiber and fluid prevent constipation."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": false,
+     "why": "carbohydrate prevents low glucose."
+    },
+    {
+     "text": "Wound dehiscence (poor healing)",
+     "correct": true,
+     "why": "protein repairs tissue and makes collagen; deficiency delays healing and wounds break open."
+    },
+    {
+     "text": "Night blindness",
+     "correct": false,
+     "why": "caused by vitamin A deficiency."
+    }
+   ]
+  },
+  {
+   "id": "nu-vit-a-q1",
+   "unit": "nu-nutrients",
+   "note": "nu-vit-a",
+   "stem": "A 9-month-old comes for routine vitamin A. What dose is correct?",
+   "options": [
+    {
+     "text": "200,000 IU",
+     "correct": false,
+     "why": "dose for 12–59 months."
+    },
+    {
+     "text": "100,000 IU",
+     "correct": true,
+     "why": "correct dose for infants 6–11 months."
+    },
+    {
+     "text": "50,000 IU",
+     "correct": false,
+     "why": "not the routine dose for this age."
+    },
+    {
+     "text": "No dose until 1 year",
+     "correct": false,
+     "why": "supplementation starts at 6 months."
+    }
+   ]
+  },
+  {
+   "id": "nu-vit-dk-q1",
+   "unit": "nu-nutrients",
+   "note": "nu-vit-dk",
+   "stem": "Why is vitamin K given to every newborn?",
+   "options": [
+    {
+     "text": "To prevent neonatal jaundice",
+     "correct": false,
+     "why": "vitamin K does not prevent jaundice."
+    },
+    {
+     "text": "To prevent rickets",
+     "correct": false,
+     "why": "rickets is vitamin D deficiency."
+    },
+    {
+     "text": "To boost immunity",
+     "correct": false,
+     "why": "this is not its role."
+    },
+    {
+     "text": "To prevent bleeding from low clotting factors",
+     "correct": true,
+     "why": "newborns have low vitamin K and gut bacteria to make it."
+    }
+   ]
+  },
+  {
+   "id": "nu-vit-bc-q1",
+   "unit": "nu-nutrients",
+   "note": "nu-vit-bc",
+   "stem": "A patient on a maize-based diet has rough dark skin on the neck and hands, diarrhea and memory loss. Which nutrient is lacking?",
+   "options": [
+    {
+     "text": "Niacin",
+     "correct": true,
+     "why": "dermatitis, diarrhea and dementia = pellagra."
+    },
+    {
+     "text": "Thiamine",
+     "correct": false,
+     "why": "causes beriberi and Wernicke."
+    },
+    {
+     "text": "Vitamin C",
+     "correct": false,
+     "why": "causes scurvy."
+    },
+    {
+     "text": "Vitamin A",
+     "correct": false,
+     "why": "causes eye problems."
+    }
+   ]
+  },
+  {
+   "id": "nu-folate-iron-q1",
+   "unit": "nu-nutrients",
+   "note": "nu-folate-iron",
+   "stem": "A pregnant woman asks how to get the most benefit from her iron tablets. What should the nurse advise?",
+   "options": [
+    {
+     "text": "Take them with coffee",
+     "correct": false,
+     "why": "coffee and tea reduce iron absorption."
+    },
+    {
+     "text": "Take them with milk at each meal",
+     "correct": false,
+     "why": "calcium reduces absorption."
+    },
+    {
+     "text": "Stop if stools turn black",
+     "correct": false,
+     "why": "black stool is an expected effect."
+    },
+    {
+     "text": "Take them with orange juice",
+     "correct": true,
+     "why": "vitamin C increases iron absorption."
+    }
+   ]
+  },
+  {
+   "id": "nu-iodine-zinc-q1",
+   "unit": "nu-nutrients",
+   "note": "nu-iodine-zinc",
+   "stem": "Which practice best keeps the iodine in household salt?",
+   "options": [
+    {
+     "text": "Store it in a covered container away from sun",
+     "correct": true,
+     "why": "light, heat and moisture destroy iodine."
+    },
+    {
+     "text": "Add it at the start of long boiling",
+     "correct": false,
+     "why": "long cooking loses iodine."
+    },
+    {
+     "text": "Wash the salt before use",
+     "correct": false,
+     "why": "washing removes iodine."
+    },
+    {
+     "text": "Store it open near the fire",
+     "correct": false,
+     "why": "heat and air cause loss."
+    }
+   ]
+  },
+  {
+   "id": "nu-abcd-q1",
+   "unit": "nu-assess",
+   "note": "nu-abcd",
+   "stem": "A nurse asks a mother everything her child ate and drank in the last day. Which assessment method is this?",
+   "options": [
+    {
+     "text": "Anthropometric",
+     "correct": false,
+     "why": "uses body measurements."
+    },
+    {
+     "text": "Biochemical",
+     "correct": false,
+     "why": "uses laboratory tests."
+    },
+    {
+     "text": "Dietary (24-hour recall)",
+     "correct": true,
+     "why": "asks about food intake over the previous 24 hours."
+    },
+    {
+     "text": "Clinical",
+     "correct": false,
+     "why": "looks for physical signs."
+    }
+   ]
+  },
+  {
+   "id": "nu-muac-q1",
+   "unit": "nu-assess",
+   "note": "nu-muac",
+   "stem": "A 30-month-old has MUAC 11.0 cm and no edema. How is the child classified?",
+   "options": [
+    {
+     "text": "Normal",
+     "correct": false,
+     "why": "normal is 12.5 cm or more."
+    },
+    {
+     "text": "Moderate acute malnutrition",
+     "correct": false,
+     "why": "MAM is 11.5 to below 12.5 cm."
+    },
+    {
+     "text": "Severe acute malnutrition",
+     "correct": true,
+     "why": "MUAC below 11.5 cm = SAM."
+    },
+    {
+     "text": "Stunting",
+     "correct": false,
+     "why": "stunting is low height-for-age."
+    }
+   ]
+  },
+  {
+   "id": "nu-kwash-q1",
+   "unit": "nu-assess",
+   "note": "nu-kwash",
+   "stem": "A child weighs 55% of expected weight and has no edema. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Kwashiorkor",
+     "correct": false,
+     "why": "needs edema."
+    },
+    {
+     "text": "Marasmus",
+     "correct": true,
+     "why": "below 60% without edema."
+    },
+    {
+     "text": "Marasmic-kwashiorkor",
+     "correct": false,
+     "why": "needs edema."
+    },
+    {
+     "text": "Underweight only",
+     "correct": false,
+     "why": "that is 60–80% without edema."
+    }
+   ]
+  },
+  {
+   "id": "nu-sam-care-q1",
+   "unit": "nu-assess",
+   "note": "nu-sam-care",
+   "stem": "Which electrolyte abnormality is most typical of refeeding syndrome?",
+   "options": [
+    {
+     "text": "High sodium",
+     "correct": false,
+     "why": "not the hallmark."
+    },
+    {
+     "text": "High potassium",
+     "correct": false,
+     "why": "potassium falls, it does not rise."
+    },
+    {
+     "text": "Low calcium only",
+     "correct": false,
+     "why": "not the main change."
+    },
+    {
+     "text": "Low phosphate",
+     "correct": true,
+     "why": "phosphate shifts into cells as insulin rises."
+    }
+   ]
+  },
+  {
+   "id": "nu-ebf-q1",
+   "unit": "nu-iycf",
+   "note": "nu-ebf",
+   "stem": "A mother asks if she should give her 3-month-old water because the weather is hot. What is the best response?",
+   "options": [
+    {
+     "text": "Yes, give boiled water twice a day",
+     "correct": false,
+     "why": "water adds infection risk and reduces breast milk intake."
+    },
+    {
+     "text": "Give breast milk only; it meets all fluid needs",
+     "correct": true,
+     "why": "exclusive breastfeeding to 6 months covers water needs."
+    },
+    {
+     "text": "Give sugar water instead",
+     "correct": false,
+     "why": "not recommended."
+    },
+    {
+     "text": "Start cow's milk",
+     "correct": false,
+     "why": "not suitable for infants under 12 months."
+    }
+   ]
+  },
+  {
+   "id": "nu-attach-q1",
+   "unit": "nu-iycf",
+   "note": "nu-attach",
+   "stem": "Which finding shows good attachment during breastfeeding?",
+   "options": [
+    {
+     "text": "More areola visible below the lower lip",
+     "correct": false,
+     "why": "more should be visible ABOVE."
+    },
+    {
+     "text": "Cheeks pulled in while sucking",
+     "correct": false,
+     "why": "sign of poor attachment."
+    },
+    {
+     "text": "Chin touching the breast",
+     "correct": true,
+     "why": "one of the 4 good attachment signs."
+    },
+    {
+     "text": "Lips pushed forward around the nipple only",
+     "correct": false,
+     "why": "poor attachment; causes sore nipples."
+    }
+   ]
+  },
+  {
+   "id": "nu-formula-q1",
+   "unit": "nu-iycf",
+   "note": "nu-formula",
+   "stem": "A grandmother is taught to prepare formula for a 3-day-old. Which statement shows she needs more teaching?",
+   "options": [
+    {
+     "text": "I will add extra water to make the tin last longer",
+     "correct": true,
+     "why": "over-dilution causes malnutrition; use the tin's exact ratio."
+    },
+    {
+     "text": "I will wash my hands before preparing",
+     "correct": false,
+     "why": "correct."
+    },
+    {
+     "text": "I will throw away milk left after the feed",
+     "correct": false,
+     "why": "correct; leftovers grow bacteria."
+    },
+    {
+     "text": "I will feed with a clean cup",
+     "correct": false,
+     "why": "correct; cups are easier to clean than bottles."
+    }
+   ]
+  },
+  {
+   "id": "nu-compfeed-q1",
+   "unit": "nu-iycf",
+   "note": "nu-compfeed",
+   "stem": "A mother asks when to start giving her baby other foods besides breast milk. What is correct?",
+   "options": [
+    {
+     "text": "At 4 months",
+     "correct": false,
+     "why": "too early; increases infection risk."
+    },
+    {
+     "text": "At 6 months, while continuing breastfeeding",
+     "correct": true,
+     "why": "breast milk alone no longer meets needs after 6 months."
+    },
+    {
+     "text": "At 12 months",
+     "correct": false,
+     "why": "too late; risk of malnutrition."
+    },
+    {
+     "text": "When she stops breastfeeding",
+     "correct": false,
+     "why": "breastfeeding continues to 2 years or more."
+    }
+   ]
+  },
+  {
+   "id": "nu-diabetic-lowna-q1",
+   "unit": "nu-diet",
+   "note": "nu-diabetic-lowna",
+   "stem": "Which food choice should the nurse advise a patient with heart failure to avoid?",
+   "options": [
+    {
+     "text": "Fresh fruit",
+     "correct": false,
+     "why": "low in sodium; encouraged."
+    },
+    {
+     "text": "Fresh vegetables",
+     "correct": false,
+     "why": "low in sodium; encouraged."
+    },
+    {
+     "text": "Canned soup and salted dried meat",
+     "correct": true,
+     "why": "very high in sodium → fluid retention."
+    },
+    {
+     "text": "Plain boiled rice",
+     "correct": false,
+     "why": "low in sodium."
+    }
+   ]
+  },
+  {
+   "id": "nu-renal-liver-q1",
+   "unit": "nu-diet",
+   "note": "nu-renal-liver",
+   "stem": "A patient with chronic kidney disease (no dialysis) has potassium 6.2 mmol/L. Which snack is best?",
+   "options": [
+    {
+     "text": "Banana",
+     "correct": false,
+     "why": "high in potassium."
+    },
+    {
+     "text": "Orange juice",
+     "correct": false,
+     "why": "high in potassium."
+    },
+    {
+     "text": "Boiled potato",
+     "correct": false,
+     "why": "high in potassium."
+    },
+    {
+     "text": "Apple",
+     "correct": true,
+     "why": "relatively low in potassium."
+    }
+   ]
+  },
+  {
+   "id": "nu-hospital-diets-q1",
+   "unit": "nu-diet",
+   "note": "nu-hospital-diets",
+   "stem": "A patient is on a clear liquid diet. Which item can the nurse give?",
+   "options": [
+    {
+     "text": "Milk",
+     "correct": false,
+     "why": "full liquid, not clear."
+    },
+    {
+     "text": "Clear apple juice",
+     "correct": true,
+     "why": "transparent, no residue → clear liquid."
+    },
+    {
+     "text": "Ice cream",
+     "correct": false,
+     "why": "full liquid."
+    },
+    {
+     "text": "Cream soup",
+     "correct": false,
+     "why": "full liquid."
+    }
+   ]
+  },
+  {
+   "id": "nu-food-safety-q1",
+   "unit": "nu-diet",
+   "note": "nu-food-safety",
+   "stem": "Which practice best prevents food poisoning from cooked meat?",
+   "options": [
+    {
+     "text": "Leave it covered on the table overnight",
+     "correct": false,
+     "why": "room temperature lets bacteria multiply."
+    },
+    {
+     "text": "Store raw and cooked meat together",
+     "correct": false,
+     "why": "cross-contamination."
+    },
+    {
+     "text": "Wash the cooked meat with water",
+     "correct": false,
+     "why": "does not remove toxins."
+    },
+    {
+     "text": "Refrigerate within 2 hours of cooking",
+     "correct": true,
+     "why": "keeps food out of the danger zone."
+    }
+   ]
+  },
+  {
+   "id": "bank-q035",
+   "unit": "nu-iycf",
+   "note": "nu-formula",
+   "stem": "A father of a 3-day-old whose mother died needs teaching about formula feeding. What is the most appropriate message?",
+   "options": [
+    {
+     "text": "Sterilize bottles 30 seconds in tap water",
+     "correct": false,
+     "why": "not enough to sterilize."
+    },
+    {
+     "text": "Dilute with extra water to make it last",
+     "correct": false,
+     "why": "dangerous: malnutrition and water intoxication."
+    },
+    {
+     "text": "Use bottled water without fluoride",
+     "correct": false,
+     "why": "not the key message."
+    },
+    {
+     "text": "Always follow the manufacturer's preparation instructions",
+     "correct": true,
+     "why": "correct concentration and safe preparation."
+    }
+   ]
+  },
+  {
+   "id": "bank-q036",
+   "unit": "nu-nutrients",
+   "note": "nu-macro",
+   "stem": "A patient with osteomyelitis is taught to eat foods that provide important amino acids for healing. Which complication is being prevented?",
+   "options": [
+    {
+     "text": "Protein deficiency",
+     "correct": true,
+     "why": "amino acids come from protein, needed for tissue and bone healing."
+    },
+    {
+     "text": "Carbohydrate deficiency",
+     "correct": false,
+     "why": "not amino acids."
+    },
+    {
+     "text": "Vitamin deficiency",
+     "correct": false,
+     "why": "not amino acids."
+    },
+    {
+     "text": "Mineral deficiency",
+     "correct": false,
+     "why": "not amino acids."
+    }
+   ]
+  }
+ ]
 }

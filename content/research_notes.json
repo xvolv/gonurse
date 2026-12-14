@@ -1,6 +1,6 @@
 {
  "course": "Research Methods, Biostatistics & Epidemiology",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1295,5 +1295,650 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "rs-process-q1",
+   "unit": "rs-process",
+   "note": "rs-process",
+   "stem": "A researcher has identified a problem. What is the next step in the research process?",
+   "options": [
+    {
+     "text": "Collect data",
+     "correct": false,
+     "why": "comes after design and ethical clearance."
+    },
+    {
+     "text": "Analyze data",
+     "correct": false,
+     "why": "comes after data collection."
+    },
+    {
+     "text": "Review related literature",
+     "correct": true,
+     "why": "follows problem identification and shapes objectives."
+    },
+    {
+     "text": "Disseminate findings",
+     "correct": false,
+     "why": "the final step."
+    }
+   ]
+  },
+  {
+   "id": "rs-objectives-q1",
+   "unit": "rs-process",
+   "note": "rs-objectives",
+   "stem": "Which is the most appropriate specific objective for a study on factors of perinatal asphyxia?",
+   "options": [
+    {
+     "text": "To understand perinatal asphyxia",
+     "correct": false,
+     "why": "vague verb; not measurable."
+    },
+    {
+     "text": "To reduce perinatal asphyxia in Ethiopia",
+     "correct": false,
+     "why": "an intervention goal, not a study objective."
+    },
+    {
+     "text": "To know about newborn health",
+     "correct": false,
+     "why": "vague and not specific."
+    },
+    {
+     "text": "To identify factors associated with perinatal asphyxia among newborns in Hospital X, 2024",
+     "correct": true,
+     "why": "measurable verb, clear who, where and when."
+    }
+   ]
+  },
+  {
+   "id": "rs-hypothesis-variables-q1",
+   "unit": "rs-process",
+   "note": "rs-hypothesis-variables",
+   "stem": "A study looks at whether smoking causes low birth weight. What is low birth weight in this study?",
+   "options": [
+    {
+     "text": "Independent variable",
+     "correct": false,
+     "why": "that is smoking (exposure)."
+    },
+    {
+     "text": "Dependent variable",
+     "correct": true,
+     "why": "the outcome that depends on the exposure."
+    },
+    {
+     "text": "Confounding variable",
+     "correct": false,
+     "why": "a third factor linked to both."
+    },
+    {
+     "text": "Null hypothesis",
+     "correct": false,
+     "why": "a statement, not a variable."
+    }
+   ]
+  },
+  {
+   "id": "rs-ethics-q1",
+   "unit": "rs-process",
+   "note": "rs-ethics",
+   "stem": "A participant wants to stop an interview halfway. What should the data collector do?",
+   "options": [
+    {
+     "text": "Allow her to withdraw without any penalty",
+     "correct": true,
+     "why": "voluntary participation includes the right to withdraw at any time."
+    },
+    {
+     "text": "Ask her to finish because she signed consent",
+     "correct": false,
+     "why": "consent can be withdrawn anytime."
+    },
+    {
+     "text": "Tell her she will lose services",
+     "correct": false,
+     "why": "coercion; unethical."
+    },
+    {
+     "text": "Ask her husband to decide",
+     "correct": false,
+     "why": "violates her autonomy."
+    }
+   ]
+  },
+  {
+   "id": "rs-cross-sectional-q1",
+   "unit": "rs-designs",
+   "note": "rs-cross-sectional",
+   "stem": "A study compares average sugar consumption and diabetes rates across 20 countries. What is the design?",
+   "options": [
+    {
+     "text": "Case-control",
+     "correct": false,
+     "why": "starts with individuals with and without disease."
+    },
+    {
+     "text": "Ecological",
+     "correct": true,
+     "why": "unit of analysis is the country (group)."
+    },
+    {
+     "text": "Cohort",
+     "correct": false,
+     "why": "follows individuals over time."
+    },
+    {
+     "text": "RCT",
+     "correct": false,
+     "why": "assigns an intervention."
+    }
+   ]
+  },
+  {
+   "id": "rs-case-control-q1",
+   "unit": "rs-designs",
+   "note": "rs-case-control",
+   "stem": "A study compares people with and without stomach cancer and asks about their past diet. Which design is this?",
+   "options": [
+    {
+     "text": "Prospective cohort",
+     "correct": false,
+     "why": "would start with exposure and follow forward."
+    },
+    {
+     "text": "Cross-sectional",
+     "correct": false,
+     "why": "measures both at one time, not by disease status."
+    },
+    {
+     "text": "Case-control",
+     "correct": true,
+     "why": "groups chosen by disease status; exposure asked in the past."
+    },
+    {
+     "text": "Randomized controlled trial",
+     "correct": false,
+     "why": "no intervention assigned."
+    }
+   ]
+  },
+  {
+   "id": "rs-cohort-q1",
+   "unit": "rs-designs",
+   "note": "rs-cohort",
+   "stem": "Using 1990 employment records, researchers identify workers exposed and not exposed to asbestos, then check who developed lung cancer by 2020. Which design is this?",
+   "options": [
+    {
+     "text": "Retrospective cohort",
+     "correct": true,
+     "why": "starts from past exposure records and looks at later outcome."
+    },
+    {
+     "text": "Case-control",
+     "correct": false,
+     "why": "would start from people with and without lung cancer."
+    },
+    {
+     "text": "Cross-sectional",
+     "correct": false,
+     "why": "measures at one point only."
+    },
+    {
+     "text": "Ecological",
+     "correct": false,
+     "why": "uses group data."
+    }
+   ]
+  },
+  {
+   "id": "rs-rct-q1",
+   "unit": "rs-designs",
+   "note": "rs-rct",
+   "stem": "What is the main purpose of randomization in a clinical trial?",
+   "options": [
+    {
+     "text": "To make the sample large",
+     "correct": false,
+     "why": "sample size is a separate step."
+    },
+    {
+     "text": "To make the study cheaper",
+     "correct": false,
+     "why": "it does not reduce cost."
+    },
+    {
+     "text": "To help participants recall exposure",
+     "correct": false,
+     "why": "recall relates to case-control."
+    },
+    {
+     "text": "To balance confounders between groups",
+     "correct": true,
+     "why": "random allocation spreads known and unknown factors equally."
+    }
+   ]
+  },
+  {
+   "id": "rs-or-rr-q1",
+   "unit": "rs-designs",
+   "note": "rs-or-rr",
+   "stem": "A case-control study of mothers' exposure to indoor smoke and newborn low birth weight is analyzed. Which measure of association should be used?",
+   "options": [
+    {
+     "text": "Relative risk",
+     "correct": false,
+     "why": "needs incidence, from cohort or RCT."
+    },
+    {
+     "text": "Odds ratio",
+     "correct": true,
+     "why": "case-control studies estimate the odds ratio."
+    },
+    {
+     "text": "Prevalence",
+     "correct": false,
+     "why": "a frequency measure, not association."
+    },
+    {
+     "text": "Attack rate",
+     "correct": false,
+     "why": "used in outbreaks."
+    }
+   ]
+  },
+  {
+   "id": "rs-probability-sampling-q1",
+   "unit": "rs-sampling",
+   "note": "rs-probability-sampling",
+   "stem": "A researcher divides students by year of study and randomly selects students from each year. Which method is this?",
+   "options": [
+    {
+     "text": "Cluster sampling",
+     "correct": false,
+     "why": "selects whole groups, not individuals from every group."
+    },
+    {
+     "text": "Quota sampling",
+     "correct": false,
+     "why": "non-random filling of quotas."
+    },
+    {
+     "text": "Stratified random sampling",
+     "correct": true,
+     "why": "random selection within each stratum."
+    },
+    {
+     "text": "Convenience sampling",
+     "correct": false,
+     "why": "non-probability."
+    }
+   ]
+  },
+  {
+   "id": "rs-nonprobability-sampling-q1",
+   "unit": "rs-sampling",
+   "note": "rs-nonprobability-sampling",
+   "stem": "A study of commercial sex workers' experiences recruits participants through referral by other participants. What is this method?",
+   "options": [
+    {
+     "text": "Snowball sampling",
+     "correct": true,
+     "why": "participants refer others; for hidden populations."
+    },
+    {
+     "text": "Systematic sampling",
+     "correct": false,
+     "why": "every k-th unit from a list."
+    },
+    {
+     "text": "Simple random sampling",
+     "correct": false,
+     "why": "needs a sampling frame."
+    },
+    {
+     "text": "Cluster sampling",
+     "correct": false,
+     "why": "selects random groups."
+    }
+   ]
+  },
+  {
+   "id": "rs-sample-size-q1",
+   "unit": "rs-sampling",
+   "note": "rs-sample-size",
+   "stem": "With 95% confidence, prevalence 40% and margin of error 4%, what is the sample size (before non-response)?",
+   "options": [
+    {
+     "text": "384",
+     "correct": false,
+     "why": "uses p = 0.5 and d = 0.05."
+    },
+    {
+     "text": "96",
+     "correct": false,
+     "why": "wrong margin of error."
+    },
+    {
+     "text": "634",
+     "correct": false,
+     "why": "this is after adding 10% non-response."
+    },
+    {
+     "text": "576",
+     "correct": true,
+     "why": "1.96² × 0.4 × 0.6 ÷ 0.04² ≈ 576."
+    }
+   ]
+  },
+  {
+   "id": "rs-tools-validity-q1",
+   "unit": "rs-sampling",
+   "note": "rs-tools-validity",
+   "stem": "What is the main purpose of a pretest of a questionnaire?",
+   "options": [
+    {
+     "text": "To calculate the sample size",
+     "correct": false,
+     "why": "done before tool design."
+    },
+    {
+     "text": "To identify unclear questions and improve the tool",
+     "correct": true,
+     "why": "pretest checks clarity, flow and timing."
+    },
+    {
+     "text": "To get ethical clearance",
+     "correct": false,
+     "why": "done by the IRB."
+    },
+    {
+     "text": "To analyze the final data",
+     "correct": false,
+     "why": "comes after data collection."
+    }
+   ]
+  },
+  {
+   "id": "rs-bias-q1",
+   "unit": "rs-sampling",
+   "note": "rs-bias",
+   "stem": "An interviewer who knows which participants are cases probes them more deeply about exposure. What bias is this?",
+   "options": [
+    {
+     "text": "Selection bias",
+     "correct": false,
+     "why": "about who enters the study."
+    },
+    {
+     "text": "Recall bias",
+     "correct": false,
+     "why": "comes from the participant's memory."
+    },
+    {
+     "text": "Interviewer bias",
+     "correct": true,
+     "why": "the interviewer's knowledge changes how data are collected."
+    },
+    {
+     "text": "Lead-time bias",
+     "correct": false,
+     "why": "a screening bias."
+    }
+   ]
+  },
+  {
+   "id": "rs-incidence-prevalence-q1",
+   "unit": "rs-measures",
+   "note": "rs-incidence-prevalence",
+   "stem": "A new drug keeps people with a chronic disease alive longer but does not cure it. What happens?",
+   "options": [
+    {
+     "text": "Incidence falls",
+     "correct": false,
+     "why": "the drug does not prevent new cases."
+    },
+    {
+     "text": "Prevalence falls",
+     "correct": false,
+     "why": "people live longer with the disease."
+    },
+    {
+     "text": "Prevalence rises",
+     "correct": true,
+     "why": "longer duration → more existing cases."
+    },
+    {
+     "text": "Incidence and prevalence both fall",
+     "correct": false,
+     "why": "neither falls."
+    }
+   ]
+  },
+  {
+   "id": "rs-rates-q1",
+   "unit": "rs-measures",
+   "note": "rs-rates",
+   "stem": "In a year there were 6 maternal deaths and 2,000 live births. What is the maternal mortality ratio?",
+   "options": [
+    {
+     "text": "3 per 1000 live births",
+     "correct": false,
+     "why": "MMR is expressed per 100,000."
+    },
+    {
+     "text": "300 per 100,000 live births",
+     "correct": true,
+     "why": "6 ÷ 2,000 × 100,000 = 300."
+    },
+    {
+     "text": "30 per 100,000 live births",
+     "correct": false,
+     "why": "arithmetic error."
+    },
+    {
+     "text": "0.3%",
+     "correct": false,
+     "why": "wrong unit."
+    }
+   ]
+  },
+  {
+   "id": "rs-screening-q1",
+   "unit": "rs-measures",
+   "note": "rs-screening",
+   "stem": "Screened people appear to survive longer after diagnosis, but they die at the same age as unscreened people. Which bias is this?",
+   "options": [
+    {
+     "text": "Recall bias",
+     "correct": false,
+     "why": "memory of past exposure."
+    },
+    {
+     "text": "Length-time bias",
+     "correct": false,
+     "why": "over-detection of slow-growing disease."
+    },
+    {
+     "text": "Selection bias",
+     "correct": false,
+     "why": "how participants are chosen."
+    },
+    {
+     "text": "Lead-time bias",
+     "correct": true,
+     "why": "earlier diagnosis adds 'survival time' without delaying death."
+    }
+   ]
+  },
+  {
+   "id": "rs-descriptive-scales-q1",
+   "unit": "rs-measures",
+   "note": "rs-descriptive-scales",
+   "stem": "Monthly income data in a community are highly skewed. Which measure best describes central tendency?",
+   "options": [
+    {
+     "text": "Mean",
+     "correct": false,
+     "why": "pulled by extreme values."
+    },
+    {
+     "text": "Median",
+     "correct": true,
+     "why": "not affected by outliers; best for skewed data."
+    },
+    {
+     "text": "Range",
+     "correct": false,
+     "why": "a measure of spread, not center."
+    },
+    {
+     "text": "Standard deviation",
+     "correct": false,
+     "why": "a measure of spread."
+    }
+   ]
+  },
+  {
+   "id": "rs-pvalue-ci-q1",
+   "unit": "rs-measures",
+   "note": "rs-pvalue-ci",
+   "stem": "A study reports OR = 1.6, 95% CI 0.8–3.1. How should it be interpreted?",
+   "options": [
+    {
+     "text": "Not statistically significant",
+     "correct": true,
+     "why": "the CI includes 1."
+    },
+    {
+     "text": "Significant risk factor",
+     "correct": false,
+     "why": "the CI crosses 1, so no clear association."
+    },
+    {
+     "text": "Significant protective factor",
+     "correct": false,
+     "why": "OR above 1 and CI crosses 1."
+    },
+    {
+     "text": "Proves causation",
+     "correct": false,
+     "why": "no single association proves cause."
+    }
+   ]
+  },
+  {
+   "id": "bank-q009",
+   "unit": "rs-process",
+   "note": "rs-objectives",
+   "stem": "Researchers study the prevalence and associated factors of perinatal asphyxia among newborns in the NICU. Which is the most appropriate specific objective?",
+   "options": [
+    {
+     "text": "To determine the prevalence of perinatal asphyxia among newborns admitted to ICU",
+     "correct": true,
+     "why": "specific objectives use measurable verbs such as determine, identify, assess."
+    },
+    {
+     "text": "To understand the prevalence…",
+     "correct": false,
+     "why": "“understand” can't be measured."
+    },
+    {
+     "text": "To study factors associated…",
+     "correct": false,
+     "why": "“study” is vague, not measurable."
+    },
+    {
+     "text": "To appreciate factors associated…",
+     "correct": false,
+     "why": "“appreciate” can't be measured."
+    }
+   ]
+  },
+  {
+   "id": "bank-q010",
+   "unit": "rs-sampling",
+   "note": "rs-sample-size",
+   "stem": "A study needs a 95% confidence level. A previous study found a prevalence of 40%, and the margin of error is 4%. What is the sample size?",
+   "options": [
+    {
+     "text": "294",
+     "correct": false,
+     "why": "calculation error."
+    },
+    {
+     "text": "576",
+     "correct": true,
+     "why": "n = Z²·p·(1−p) / d² = 1.96² × 0.4 × 0.6 / 0.04² ≈ 576."
+    },
+    {
+     "text": "384",
+     "correct": false,
+     "why": "that's the answer when p = 50% and d = 5%."
+    },
+    {
+     "text": "600",
+     "correct": false,
+     "why": "not the result of the formula."
+    }
+   ]
+  },
+  {
+   "id": "bank-q011",
+   "unit": "rs-designs",
+   "note": "rs-case-control",
+   "stem": "A researcher recruits 198 people with stomach cancer and 396 without it, and asks all about fruit and vegetable intake over the past year. What is the study design?",
+   "options": [
+    {
+     "text": "Ecological",
+     "correct": false,
+     "why": "uses group data, not individuals."
+    },
+    {
+     "text": "Case-control",
+     "correct": true,
+     "why": "starts from people with the disease (cases) and without (controls) and looks back at exposure."
+    },
+    {
+     "text": "Cross-sectional",
+     "correct": false,
+     "why": "measures exposure and disease at one time in one sample."
+    },
+    {
+     "text": "Cohort",
+     "correct": false,
+     "why": "starts from exposure and follows people forward to see who gets the disease."
+    }
+   ]
+  },
+  {
+   "id": "bank-q012",
+   "unit": "rs-measures",
+   "note": "rs-screening",
+   "stem": "In evaluating a screening program, survival seems longer among screened people than unscreened people, though death occurs at the same time. Which bias is this?",
+   "options": [
+    {
+     "text": "Lead-time bias",
+     "correct": true,
+     "why": "earlier diagnosis makes survival look longer without changing the time of death."
+    },
+    {
+     "text": "Recall bias",
+     "correct": false,
+     "why": "from inaccurate memory of past exposure."
+    },
+    {
+     "text": "Length-biased sampling",
+     "correct": false,
+     "why": "screening finds slow-growing disease more often."
+    },
+    {
+     "text": "Volunteer bias",
+     "correct": false,
+     "why": "screened volunteers are healthier to begin with."
+    }
+   ]
+  }
+ ]
 }

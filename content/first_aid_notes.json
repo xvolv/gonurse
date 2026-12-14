@@ -1,6 +1,6 @@
 {
  "course": "First Aid & Emergency Care",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1179,5 +1179,482 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "fa-primary-survey-q1",
+   "unit": "fa-basics",
+   "note": "fa-primary-survey",
+   "stem": "A nurse arrives at a road traffic accident. What should she do first?",
+   "options": [
+    {
+     "text": "Check the victim's airway",
+     "correct": false,
+     "why": "comes after making the scene safe."
+    },
+    {
+     "text": "Make sure the scene is safe",
+     "correct": true,
+     "why": "rescuer safety first (D of DRSABC)."
+    },
+    {
+     "text": "Start chest compressions",
+     "correct": false,
+     "why": "not before checking danger and response."
+    },
+    {
+     "text": "Move the victim to the roadside",
+     "correct": false,
+     "why": "moving may worsen a spinal injury."
+    }
+   ]
+  },
+  {
+   "id": "fa-adult-cpr-q1",
+   "unit": "fa-basics",
+   "note": "fa-adult-cpr",
+   "stem": "An AED has just delivered a shock to an adult in cardiac arrest. What should the nurse do next?",
+   "options": [
+    {
+     "text": "Check the carotid pulse for 10 seconds",
+     "correct": false,
+     "why": "delays compressions; check after 2 minutes."
+    },
+    {
+     "text": "Give 2 rescue breaths only",
+     "correct": false,
+     "why": "compressions must restart."
+    },
+    {
+     "text": "Wait for the AED to reanalyze",
+     "correct": false,
+     "why": "the AED reanalyzes after 2 minutes of CPR."
+    },
+    {
+     "text": "Resume chest compressions immediately",
+     "correct": true,
+     "why": "start with compressions for 2 minutes after every shock."
+    }
+   ]
+  },
+  {
+   "id": "fa-child-infant-cpr-q1",
+   "unit": "fa-basics",
+   "note": "fa-child-infant-cpr",
+   "stem": "Two nurses perform CPR on a 6-month-old infant. What compression-to-ventilation ratio is used?",
+   "options": [
+    {
+     "text": "15:2",
+     "correct": true,
+     "why": "two-rescuer infant and child CPR."
+    },
+    {
+     "text": "30:2",
+     "correct": false,
+     "why": "single-rescuer ratio."
+    },
+    {
+     "text": "5:1",
+     "correct": false,
+     "why": "outdated ratio."
+    },
+    {
+     "text": "30:1",
+     "correct": false,
+     "why": "not a recommended ratio."
+    }
+   ]
+  },
+  {
+   "id": "fa-choking-q1",
+   "unit": "fa-basics",
+   "note": "fa-choking",
+   "stem": "An adult is coughing forcefully after a piece of food went down the wrong way. He can speak. What should the nurse do?",
+   "options": [
+    {
+     "text": "Give abdominal thrusts",
+     "correct": false,
+     "why": "not needed while coughing is effective."
+    },
+    {
+     "text": "Do a blind finger sweep",
+     "correct": false,
+     "why": "may push the object deeper."
+    },
+    {
+     "text": "Encourage him to keep coughing and stay with him",
+     "correct": true,
+     "why": "effective coughing is the best way to clear a mild obstruction."
+    },
+    {
+     "text": "Give 5 back blows immediately",
+     "correct": false,
+     "why": "for severe obstruction only."
+    }
+   ]
+  },
+  {
+   "id": "fa-bleeding-shock-q1",
+   "unit": "fa-trauma",
+   "note": "fa-bleeding-shock",
+   "stem": "A casualty with heavy bleeding is pale, cold and has a fast weak pulse. Which action is correct?",
+   "options": [
+    {
+     "text": "Give him plenty of water to drink",
+     "correct": false,
+     "why": "nothing by mouth in shock."
+    },
+    {
+     "text": "Sit him upright",
+     "correct": false,
+     "why": "reduces blood flow to the brain."
+    },
+    {
+     "text": "Lay him flat, raise his legs and keep him warm",
+     "correct": true,
+     "why": "improves blood return and prevents heat loss."
+    },
+    {
+     "text": "Apply a hot water bottle to the skin",
+     "correct": false,
+     "why": "can burn and dilate skin vessels."
+    }
+   ]
+  },
+  {
+   "id": "fa-fractures-spine-q1",
+   "unit": "fa-trauma",
+   "note": "fa-fractures-spine",
+   "stem": "A conscious casualty with neck pain after a fall must be turned to check his back. How should this be done?",
+   "options": [
+    {
+     "text": "Ask him to roll over by himself",
+     "correct": false,
+     "why": "twisting may damage the spinal cord."
+    },
+    {
+     "text": "Log roll with several helpers keeping head, neck and body in line",
+     "correct": true,
+     "why": "moves the spine as one unit."
+    },
+    {
+     "text": "Lift him by the arms and legs",
+     "correct": false,
+     "why": "bends the spine."
+    },
+    {
+     "text": "Sit him up first",
+     "correct": false,
+     "why": "flexes the neck."
+    }
+   ]
+  },
+  {
+   "id": "fa-head-injury-gcs-q1",
+   "unit": "fa-trauma",
+   "note": "fa-head-injury-gcs",
+   "stem": "A head-injured patient opens his eyes to voice, is confused, and obeys commands. What is his GCS?",
+   "options": [
+    {
+     "text": "15",
+     "correct": false,
+     "why": "would need spontaneous eye opening and orientation."
+    },
+    {
+     "text": "11",
+     "correct": false,
+     "why": "underestimates; motor obeys = 6."
+    },
+    {
+     "text": "13",
+     "correct": true,
+     "why": "E3 + V4 + M6 = 13."
+    },
+    {
+     "text": "8",
+     "correct": false,
+     "why": "far too low for these responses."
+    }
+   ]
+  },
+  {
+   "id": "fa-burns-q1",
+   "unit": "fa-trauma",
+   "note": "fa-burns",
+   "stem": "A man scalds his forearm with hot water. What is the best immediate first aid?",
+   "options": [
+    {
+     "text": "Cool under cool running water for 20 minutes",
+     "correct": true,
+     "why": "reduces tissue damage and pain."
+    },
+    {
+     "text": "Apply ice directly",
+     "correct": false,
+     "why": "causes further tissue injury."
+    },
+    {
+     "text": "Apply butter",
+     "correct": false,
+     "why": "traps heat and increases infection risk."
+    },
+    {
+     "text": "Burst the blisters to release fluid",
+     "correct": false,
+     "why": "increases infection risk."
+    }
+   ]
+  },
+  {
+   "id": "fa-eye-nose-q1",
+   "unit": "fa-trauma",
+   "note": "fa-eye-nose",
+   "stem": "A child has a nosebleed. What should the nurse instruct?",
+   "options": [
+    {
+     "text": "Tilt the head back and lie down",
+     "correct": false,
+     "why": "blood runs into the throat."
+    },
+    {
+     "text": "Pinch the bony upper part of the nose",
+     "correct": false,
+     "why": "bleeding usually comes from the soft front part."
+    },
+    {
+     "text": "Pack the nose with tissue paper and blow often",
+     "correct": false,
+     "why": "blowing restarts bleeding."
+    },
+    {
+     "text": "Sit up, lean forward and pinch the soft part of the nose for 10–15 minutes",
+     "correct": true,
+     "why": "direct pressure on the bleeding area."
+    }
+   ]
+  },
+  {
+   "id": "fa-poisoning-q1",
+   "unit": "fa-medical",
+   "note": "fa-poisoning",
+   "stem": "A child swallowed kerosene 30 minutes ago and is alert. What should the nurse avoid?",
+   "options": [
+    {
+     "text": "Inducing vomiting",
+     "correct": true,
+     "why": "vomited kerosene can be aspirated, causing chemical pneumonia."
+    },
+    {
+     "text": "Checking breathing",
+     "correct": false,
+     "why": "essential; aspiration is the main danger."
+    },
+    {
+     "text": "Taking the child to a health facility",
+     "correct": false,
+     "why": "needed for observation."
+    },
+    {
+     "text": "Asking what and how much was swallowed",
+     "correct": false,
+     "why": "important history."
+    }
+   ]
+  },
+  {
+   "id": "fa-snake-dog-bites-q1",
+   "unit": "fa-medical",
+   "note": "fa-snake-dog-bites",
+   "stem": "A child has just been bitten by a stray dog. What is the most important immediate first aid?",
+   "options": [
+    {
+     "text": "Suture the wound tightly",
+     "correct": false,
+     "why": "tight early closure is avoided in bite wounds."
+    },
+    {
+     "text": "Wash the wound with soap and running water for 15 minutes",
+     "correct": true,
+     "why": "removes virus and greatly reduces rabies risk."
+    },
+    {
+     "text": "Apply a tourniquet above the bite",
+     "correct": false,
+     "why": "not indicated."
+    },
+    {
+     "text": "Wait to see if the dog becomes sick",
+     "correct": false,
+     "why": "delays wound care and PEP."
+    }
+   ]
+  },
+  {
+   "id": "fa-drowning-q1",
+   "unit": "fa-medical",
+   "note": "fa-drowning",
+   "stem": "A child rescued from a pool is unresponsive and not breathing. What is the priority?",
+   "options": [
+    {
+     "text": "Abdominal thrusts to drain water",
+     "correct": false,
+     "why": "wastes time and causes vomiting."
+    },
+    {
+     "text": "Wrap the child and wait for the ambulance",
+     "correct": false,
+     "why": "no breathing needs CPR now."
+    },
+    {
+     "text": "Hang the child upside down",
+     "correct": false,
+     "why": "harmful and useless."
+    },
+    {
+     "text": "Give rescue breaths and start CPR",
+     "correct": true,
+     "why": "drowning arrest is from lack of oxygen."
+    }
+   ]
+  },
+  {
+   "id": "fa-heat-cold-q1",
+   "unit": "fa-medical",
+   "note": "fa-heat-cold",
+   "stem": "A confused man collapsed in hot weather with temperature 41 °C. What is the priority action?",
+   "options": [
+    {
+     "text": "Give paracetamol and observe",
+     "correct": false,
+     "why": "antipyretics do not work in heat stroke."
+    },
+    {
+     "text": "Rapid cooling of the body",
+     "correct": true,
+     "why": "heat stroke is an emergency; cooling saves the brain."
+    },
+    {
+     "text": "Give large amounts of water by mouth",
+     "correct": false,
+     "why": "confused patients may aspirate."
+    },
+    {
+     "text": "Cover him with a blanket",
+     "correct": false,
+     "why": "traps heat."
+    }
+   ]
+  },
+  {
+   "id": "fa-seizure-syncope-q1",
+   "unit": "fa-medical",
+   "note": "fa-seizure-syncope",
+   "stem": "A person is having a tonic-clonic seizure. Which action is correct?",
+   "options": [
+    {
+     "text": "Hold the arms and legs firmly",
+     "correct": false,
+     "why": "restraint causes injury."
+    },
+    {
+     "text": "Put a spoon between the teeth",
+     "correct": false,
+     "why": "breaks teeth and blocks the airway."
+    },
+    {
+     "text": "Pour water on the face",
+     "correct": false,
+     "why": "risk of aspiration."
+    },
+    {
+     "text": "Cushion the head and time the seizure",
+     "correct": true,
+     "why": "prevents injury and guides need for help."
+    }
+   ]
+  },
+  {
+   "id": "fa-anaphylaxis-q1",
+   "unit": "fa-medical",
+   "note": "fa-anaphylaxis",
+   "stem": "A patient develops wheeze, lip swelling and hypotension after a drug injection. What is the first drug to give?",
+   "options": [
+    {
+     "text": "Oral antihistamine",
+     "correct": false,
+     "why": "too slow; second-line."
+    },
+    {
+     "text": "IV hydrocortisone",
+     "correct": false,
+     "why": "acts slowly; second-line."
+    },
+    {
+     "text": "IM adrenaline 0.5 mg (1:1000) in the thigh",
+     "correct": true,
+     "why": "first-line treatment for anaphylaxis."
+    },
+    {
+     "text": "Salbutamol inhaler only",
+     "correct": false,
+     "why": "does not treat airway swelling or shock."
+    }
+   ]
+  },
+  {
+   "id": "fa-triage-start-q1",
+   "unit": "fa-triage",
+   "note": "fa-triage-start",
+   "stem": "In START triage, a casualty is not walking, breathing 34 times/min, and has a radial pulse. Which tag?",
+   "options": [
+    {
+     "text": "Green",
+     "correct": false,
+     "why": "only for walking wounded."
+    },
+    {
+     "text": "Yellow",
+     "correct": false,
+     "why": "RR above 30 already makes it red."
+    },
+    {
+     "text": "Black",
+     "correct": false,
+     "why": "he is breathing."
+    },
+    {
+     "text": "Red",
+     "correct": true,
+     "why": "RR above 30/min = immediate."
+    }
+   ]
+  },
+  {
+   "id": "fa-transport-q1",
+   "unit": "fa-triage",
+   "note": "fa-transport",
+   "stem": "An unconscious casualty is breathing normally and has no suspected spinal injury. How should he be transported?",
+   "options": [
+    {
+     "text": "In the recovery (lateral) position",
+     "correct": true,
+     "why": "keeps the airway open and lets vomit drain."
+    },
+    {
+     "text": "Supine with head tilted back",
+     "correct": false,
+     "why": "tongue and vomit can block the airway."
+    },
+    {
+     "text": "Sitting upright",
+     "correct": false,
+     "why": "unsafe for an unconscious person."
+    },
+    {
+     "text": "Prone with arms under the body",
+     "correct": false,
+     "why": "restricts breathing and hides the airway."
+    }
+   ]
+  }
+ ]
 }

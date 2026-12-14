@@ -1,6 +1,6 @@
 {
  "course": "Medical-Surgical Nursing",
- "version": 6,
+ "version": 7,
  "updated": "2026-10-13",
  "language": "en",
  "sources": {
@@ -8510,6 +8510,1378 @@
      "text": "Hepatitis A",
      "correct": false,
      "why": "incubation about 4 weeks."
+    }
+   ]
+  },
+  {
+   "id": "ms2-aki-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-aki",
+   "stem": "A patient has edema, breathlessness, 250 ml urine in 24 hours and creatinine 1.9 mg/dl. Which phase of AKI is this?",
+   "options": [
+    {
+     "text": "Initiation phase",
+     "correct": false,
+     "why": "the injury itself; no established low output yet."
+    },
+    {
+     "text": "Diuretic phase",
+     "correct": false,
+     "why": "urine output would be high, not low."
+    },
+    {
+     "text": "Recovery phase",
+     "correct": false,
+     "why": "function and output would be improving."
+    },
+    {
+     "text": "Oliguric phase",
+     "correct": true,
+     "why": "urine below 400 ml/24 h with fluid overload and rising creatinine."
+    }
+   ]
+  },
+  {
+   "id": "ms2-ckd-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-ckd",
+   "stem": "A patient with ESRD is started on furosemide. What serious risk should the nurse monitor for?",
+   "options": [
+    {
+     "text": "Hyperglycemia",
+     "correct": false,
+     "why": "not the main risk of furosemide."
+    },
+    {
+     "text": "Hypernatremia",
+     "correct": false,
+     "why": "furosemide causes sodium loss."
+    },
+    {
+     "text": "Hypercalcemia",
+     "correct": false,
+     "why": "furosemide increases calcium loss, not gain."
+    },
+    {
+     "text": "Hypokalemia",
+     "correct": true,
+     "why": "loop diuretics cause loss of potassium in urine → dysrhythmias."
+    }
+   ]
+  },
+  {
+   "id": "ms2-hyperk-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-hyperk",
+   "stem": "A patient has K 7.0 mmol/L and peaked T waves. Which drug acts first to protect the heart?",
+   "options": [
+    {
+     "text": "Calcium gluconate IV",
+     "correct": true,
+     "why": "stabilizes the cardiac membrane within minutes."
+    },
+    {
+     "text": "Kayexalate orally",
+     "correct": false,
+     "why": "removes K slowly over hours."
+    },
+    {
+     "text": "Potassium chloride IV",
+     "correct": false,
+     "why": "would make hyperkalemia worse."
+    },
+    {
+     "text": "Spironolactone",
+     "correct": false,
+     "why": "K-sparing diuretic; raises K."
+    }
+   ]
+  },
+  {
+   "id": "ms2-dialysis-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-dialysis",
+   "stem": "A patient has an AV fistula on the left arm. Which finding shows the fistula is working?",
+   "options": [
+    {
+     "text": "Palpable thrill and audible bruit",
+     "correct": true,
+     "why": "shows blood is flowing through the fistula."
+    },
+    {
+     "text": "Cool, pale left hand",
+     "correct": false,
+     "why": "suggests poor circulation (steal syndrome)."
+    },
+    {
+     "text": "No pulse over the fistula",
+     "correct": false,
+     "why": "suggests clotting."
+    },
+    {
+     "text": "Swelling and redness at the site",
+     "correct": false,
+     "why": "suggests infection."
+    }
+   ]
+  },
+  {
+   "id": "ms2-uti-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-uti",
+   "stem": "A woman with suspected UTI is about to start antibiotics. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Give the first dose quickly",
+     "correct": false,
+     "why": "culture after antibiotics may be falsely negative."
+    },
+    {
+     "text": "Restrict fluids",
+     "correct": false,
+     "why": "fluids help flush bacteria."
+    },
+    {
+     "text": "Collect a clean-catch midstream urine specimen",
+     "correct": true,
+     "why": "culture must be taken before antibiotics."
+    },
+    {
+     "text": "Insert an indwelling catheter",
+     "correct": false,
+     "why": "increases infection risk; not needed."
+    }
+   ]
+  },
+  {
+   "id": "ms2-calculi-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-calculi",
+   "stem": "A patient with renal colic is admitted. Which nursing action helps confirm the diagnosis and guide prevention?",
+   "options": [
+    {
+     "text": "Strain all urine",
+     "correct": true,
+     "why": "catching the stone allows analysis of its type."
+    },
+    {
+     "text": "Restrict fluids to 1 L/day",
+     "correct": false,
+     "why": "high fluids help pass the stone."
+    },
+    {
+     "text": "Keep on strict bed rest",
+     "correct": false,
+     "why": "walking helps the stone pass."
+    },
+    {
+     "text": "Apply ice to the flank",
+     "correct": false,
+     "why": "warmth, not ice, may ease spasm; not diagnostic."
+    }
+   ]
+  },
+  {
+   "id": "ms2-bph-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-bph",
+   "stem": "After TURP, a patient's catheter has 3000 ml total drainage; 2200 ml irrigation solution was infused. What is the urine output?",
+   "options": [
+    {
+     "text": "3000 ml",
+     "correct": false,
+     "why": "includes the irrigation fluid."
+    },
+    {
+     "text": "5200 ml",
+     "correct": false,
+     "why": "irrigation should be subtracted, not added."
+    },
+    {
+     "text": "2200 ml",
+     "correct": false,
+     "why": "this is the irrigation volume."
+    },
+    {
+     "text": "800 ml",
+     "correct": true,
+     "why": "3000 − 2200 = 800 ml true urine."
+    }
+   ]
+  },
+  {
+   "id": "ms2-nephrotic-q1",
+   "unit": "ms2-renal",
+   "note": "ms2-nephrotic",
+   "stem": "Which finding is typical of nephrotic rather than nephritic syndrome?",
+   "options": [
+    {
+     "text": "Cola-colored urine",
+     "correct": false,
+     "why": "hematuria points to nephritic."
+    },
+    {
+     "text": "Recent strep throat",
+     "correct": false,
+     "why": "points to post-streptococcal glomerulonephritis."
+    },
+    {
+     "text": "Massive proteinuria with low albumin",
+     "correct": true,
+     "why": "hallmark of nephrotic syndrome."
+    },
+    {
+     "text": "Marked hypertension",
+     "correct": false,
+     "why": "more typical of nephritic."
+    }
+   ]
+  },
+  {
+   "id": "ms2-dm-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-dm",
+   "stem": "Which result confirms diabetes in a patient with polyuria and polydipsia?",
+   "options": [
+    {
+     "text": "FBS 110 mg/dl",
+     "correct": false,
+     "why": "prediabetes range."
+    },
+    {
+     "text": "Random blood sugar 230 mg/dl",
+     "correct": true,
+     "why": "RBS ≥ 200 with symptoms is diagnostic."
+    },
+    {
+     "text": "HbA1c 5.9%",
+     "correct": false,
+     "why": "below 6.5%."
+    },
+    {
+     "text": "2-hour OGTT 150 mg/dl",
+     "correct": false,
+     "why": "below 200 mg/dl."
+    }
+   ]
+  },
+  {
+   "id": "ms2-insulin-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-insulin",
+   "stem": "A patient gets NPH insulin at 7 a.m. When is hypoglycemia most likely?",
+   "options": [
+    {
+     "text": "7:30 a.m.",
+     "correct": false,
+     "why": "NPH has barely started to act."
+    },
+    {
+     "text": "Never; NPH has no peak",
+     "correct": false,
+     "why": "glargine has no peak; NPH does."
+    },
+    {
+     "text": "At midnight",
+     "correct": false,
+     "why": "past the main peak."
+    },
+    {
+     "text": "Between 11 a.m. and 7 p.m.",
+     "correct": true,
+     "why": "NPH peaks about 4–12 hours after injection."
+    }
+   ]
+  },
+  {
+   "id": "ms2-hypoglycemia-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-hypoglycemia",
+   "stem": "A conscious diabetic patient has blood sugar 55 mg/dl. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Give 15 g of fast-acting carbohydrate",
+     "correct": true,
+     "why": "rule of 15 for a conscious patient who can swallow."
+    },
+    {
+     "text": "Give the scheduled insulin",
+     "correct": false,
+     "why": "would drop sugar further."
+    },
+    {
+     "text": "Give a full meal immediately",
+     "correct": false,
+     "why": "slower; fast sugar first."
+    },
+    {
+     "text": "Give IV glucagon and call the doctor",
+     "correct": false,
+     "why": "used when unconscious or unable to swallow."
+    }
+   ]
+  },
+  {
+   "id": "ms2-dka-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-dka",
+   "stem": "A patient with DKA has hyperglycemia, ketones and high BUN/creatinine. What is the initial nursing intervention?",
+   "options": [
+    {
+     "text": "Give IV insulin bolus",
+     "correct": false,
+     "why": "insulin comes after fluids are started and K is checked."
+    },
+    {
+     "text": "Give sodium bicarbonate",
+     "correct": false,
+     "why": "only for severe acidosis, not first."
+    },
+    {
+     "text": "Start IV fluid (normal saline) hydration",
+     "correct": true,
+     "why": "dehydration is severe; fluids restore perfusion first."
+    },
+    {
+     "text": "Give potassium chloride IV push",
+     "correct": false,
+     "why": "K is never given IV push."
+    }
+   ]
+  },
+  {
+   "id": "ms2-footcare-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-footcare",
+   "stem": "Which statement by a diabetic patient shows correct foot care?",
+   "options": [
+    {
+     "text": "\"I soak my feet in hot water every night.\"",
+     "correct": false,
+     "why": "burns and maceration risk."
+    },
+    {
+     "text": "\"I put lotion between my toes.\"",
+     "correct": false,
+     "why": "moisture between toes promotes fungal infection."
+    },
+    {
+     "text": "\"I cut my nails straight across and check my feet daily.\"",
+     "correct": true,
+     "why": "correct practice."
+    },
+    {
+     "text": "\"I walk barefoot at home to air my feet.\"",
+     "correct": false,
+     "why": "risk of unnoticed injury."
+    }
+   ]
+  },
+  {
+   "id": "ms2-thyroid-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-thyroid",
+   "stem": "A patient has fatigue, weight gain, cold intolerance and a hoarse voice. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Hyperthyroidism",
+     "correct": false,
+     "why": "causes weight loss and heat intolerance."
+    },
+    {
+     "text": "Hypothyroidism",
+     "correct": true,
+     "why": "slowed metabolism explains all these signs."
+    },
+    {
+     "text": "Cushing syndrome",
+     "correct": false,
+     "why": "causes moon face and striae; cold intolerance and hoarseness are not typical."
+    },
+    {
+     "text": "Addison disease",
+     "correct": false,
+     "why": "causes weight loss and bronzing."
+    }
+   ]
+  },
+  {
+   "id": "ms2-thyroidectomy-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-thyroidectomy",
+   "stem": "After thyroidectomy, a patient has tingling of the lips and a positive Trousseau sign. Which drug should be ready?",
+   "options": [
+    {
+     "text": "Calcium gluconate",
+     "correct": true,
+     "why": "treats hypocalcemia from parathyroid injury."
+    },
+    {
+     "text": "Potassium chloride",
+     "correct": false,
+     "why": "K is not the problem."
+    },
+    {
+     "text": "Levothyroxine IV push",
+     "correct": false,
+     "why": "does not treat tetany."
+    },
+    {
+     "text": "Propylthiouracil",
+     "correct": false,
+     "why": "treats hyperthyroidism, not tetany."
+    }
+   ]
+  },
+  {
+   "id": "ms2-adrenal-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-adrenal",
+   "stem": "A patient stops long-term prednisone suddenly and develops hypotension, vomiting and confusion. What does the nurse suspect?",
+   "options": [
+    {
+     "text": "Cushing syndrome",
+     "correct": false,
+     "why": "excess cortisol causes high BP, not shock."
+    },
+    {
+     "text": "Thyroid storm",
+     "correct": false,
+     "why": "presents with fever and tachycardia from thyroid excess."
+    },
+    {
+     "text": "Diabetes insipidus",
+     "correct": false,
+     "why": "causes large dilute urine, not this picture."
+    },
+    {
+     "text": "Addisonian (adrenal) crisis",
+     "correct": true,
+     "why": "sudden steroid withdrawal causes acute cortisol lack."
+    }
+   ]
+  },
+  {
+   "id": "ms2-di-siadh-q1",
+   "unit": "ms2-endo",
+   "note": "ms2-di-siadh",
+   "stem": "A patient with SIADH has serum Na 122 mmol/L. Which nursing action is priority?",
+   "options": [
+    {
+     "text": "Restrict fluids and take seizure precautions",
+     "correct": true,
+     "why": "limits water gain; low Na causes seizures."
+    },
+    {
+     "text": "Encourage oral fluids",
+     "correct": false,
+     "why": "worsens dilutional hyponatremia."
+    },
+    {
+     "text": "Give desmopressin",
+     "correct": false,
+     "why": "is ADH; makes SIADH worse."
+    },
+    {
+     "text": "Give hypotonic IV fluid",
+     "correct": false,
+     "why": "lowers Na further."
+    }
+   ]
+  },
+  {
+   "id": "ms2-gcs-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-gcs",
+   "stem": "A patient opens eyes to voice, is confused, and localizes pain. What is the GCS?",
+   "options": [
+    {
+     "text": "10",
+     "correct": false,
+     "why": "adds the wrong motor score."
+    },
+    {
+     "text": "11",
+     "correct": false,
+     "why": "E3 + V4 + M4 would be withdrawal, not localizing."
+    },
+    {
+     "text": "12",
+     "correct": true,
+     "why": "E3 + V4 + M5 = 12."
+    },
+    {
+     "text": "13",
+     "correct": false,
+     "why": "would need spontaneous eye opening or oriented speech."
+    }
+   ]
+  },
+  {
+   "id": "ms2-icp-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-icp",
+   "stem": "Which nursing action is correct for a patient with raised ICP?",
+   "options": [
+    {
+     "text": "Keep head flat with knees flexed",
+     "correct": false,
+     "why": "hip flexion and flat position raise ICP."
+    },
+    {
+     "text": "Suction for 20 seconds each time",
+     "correct": false,
+     "why": "suction must be under 10 seconds."
+    },
+    {
+     "text": "Elevate head of bed 30° with head midline",
+     "correct": true,
+     "why": "promotes venous drainage from the brain."
+    },
+    {
+     "text": "Encourage coughing every hour",
+     "correct": false,
+     "why": "coughing raises ICP."
+    }
+   ]
+  },
+  {
+   "id": "ms2-headinjury-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-headinjury",
+   "stem": "A patient was briefly unconscious, then alert, and now is suddenly unresponsive. Which injury is most likely?",
+   "options": [
+    {
+     "text": "Concussion",
+     "correct": false,
+     "why": "no later deterioration."
+    },
+    {
+     "text": "Basal skull fracture",
+     "correct": false,
+     "why": "shows raccoon eyes and CSF leak, not this pattern."
+    },
+    {
+     "text": "Chronic subdural hematoma",
+     "correct": false,
+     "why": "develops over days to weeks."
+    },
+    {
+     "text": "Epidural hematoma",
+     "correct": true,
+     "why": "lucid interval then rapid decline from arterial bleeding."
+    }
+   ]
+  },
+  {
+   "id": "ms2-stroke-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-stroke",
+   "stem": "A stroke patient is admitted alert and asks for water. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Give small sips of water through a straw",
+     "correct": false,
+     "why": "unsafe before swallow screening."
+    },
+    {
+     "text": "Perform a swallow screen before any oral intake",
+     "correct": true,
+     "why": "dysphagia is common; aspiration risk."
+    },
+    {
+     "text": "Give thin liquids only",
+     "correct": false,
+     "why": "thin liquids are most easily aspirated."
+    },
+    {
+     "text": "Insert an NG tube for all stroke patients",
+     "correct": false,
+     "why": "only if swallow screen is failed and ordered."
+    }
+   ]
+  },
+  {
+   "id": "ms2-seizure-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-seizure",
+   "stem": "A patient has a tonic-clonic seizure. Which action is correct?",
+   "options": [
+    {
+     "text": "Insert a tongue blade between the teeth",
+     "correct": false,
+     "why": "can break teeth and cause injury."
+    },
+    {
+     "text": "Hold the limbs firmly",
+     "correct": false,
+     "why": "restraint causes injury."
+    },
+    {
+     "text": "Turn the patient to the side and protect the head",
+     "correct": true,
+     "why": "keeps the airway clear and prevents injury."
+    },
+    {
+     "text": "Give oral water to prevent dehydration",
+     "correct": false,
+     "why": "aspiration risk."
+    }
+   ]
+  },
+  {
+   "id": "ms2-sci-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-sci",
+   "stem": "A patient with T4 spinal cord injury has BP 210/110 and severe headache. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Raise the head of bed to sitting position",
+     "correct": true,
+     "why": "first step; lowers BP while the cause is found."
+    },
+    {
+     "text": "Lay the patient flat",
+     "correct": false,
+     "why": "raises BP further."
+    },
+    {
+     "text": "Give an analgesic for headache",
+     "correct": false,
+     "why": "does not treat the cause."
+    },
+    {
+     "text": "Apply warm blankets",
+     "correct": false,
+     "why": "not the treatment."
+    }
+   ]
+  },
+  {
+   "id": "ms2-parkinson-mg-q1",
+   "unit": "ms2-neuro",
+   "note": "ms2-parkinson-mg",
+   "stem": "A myasthenia gravis patient has increased weakness, excess salivation, small pupils and diarrhea after extra doses of pyridostigmine. What is this?",
+   "options": [
+    {
+     "text": "Myasthenic crisis",
+     "correct": false,
+     "why": "caused by too little drug; no cholinergic signs."
+    },
+    {
+     "text": "Parkinson crisis",
+     "correct": false,
+     "why": "not related to this drug."
+    },
+    {
+     "text": "Autonomic dysreflexia",
+     "correct": false,
+     "why": "spinal cord injury complication."
+    },
+    {
+     "text": "Cholinergic crisis",
+     "correct": true,
+     "why": "drug overdose causes excess acetylcholine effects."
+    }
+   ]
+  },
+  {
+   "id": "ms2-fracture-q1",
+   "unit": "ms2-msk",
+   "note": "ms2-fracture",
+   "stem": "A road accident victim is irritable with pain in the right leg. Airway and breathing are normal. What is the priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Impaired physical mobility",
+     "correct": false,
+     "why": "true but secondary to pain now."
+    },
+    {
+     "text": "Acute pain related to tissue injury",
+     "correct": true,
+     "why": "airway is clear; severe pain is the immediate problem."
+    },
+    {
+     "text": "Knowledge deficit",
+     "correct": false,
+     "why": "not a priority in acute trauma."
+    },
+    {
+     "text": "Disturbed body image",
+     "correct": false,
+     "why": "not relevant at this stage."
+    }
+   ]
+  },
+  {
+   "id": "ms2-cast-traction-q1",
+   "unit": "ms2-msk",
+   "note": "ms2-cast-traction",
+   "stem": "A patient is discharged with a full arm cast. What is the main focus of teaching?",
+   "options": [
+    {
+     "text": "How to remove the cast at home",
+     "correct": false,
+     "why": "never removed by patient."
+    },
+    {
+     "text": "Using a coat hanger to scratch under the cast",
+     "correct": false,
+     "why": "breaks skin → infection."
+    },
+    {
+     "text": "Keeping the arm hanging down to rest",
+     "correct": false,
+     "why": "dependent position increases swelling."
+    },
+    {
+     "text": "Neurovascular checks and signs of compartment syndrome",
+     "correct": true,
+     "why": "early detection prevents permanent damage."
+    }
+   ]
+  },
+  {
+   "id": "ms2-compartment-q1",
+   "unit": "ms2-msk",
+   "note": "ms2-compartment",
+   "stem": "A patient in a leg cast has severe pain unrelieved by analgesics and increasing with passive toe movement. What should the nurse do?",
+   "options": [
+    {
+     "text": "Elevate the leg high on pillows above the heart",
+     "correct": false,
+     "why": "lowers arterial flow and worsens ischemia."
+    },
+    {
+     "text": "Give another analgesic and reassess later",
+     "correct": false,
+     "why": "delay can cause permanent damage."
+    },
+    {
+     "text": "Apply ice packs",
+     "correct": false,
+     "why": "constricts vessels; not the treatment."
+    },
+    {
+     "text": "Notify the provider immediately and keep the limb at heart level",
+     "correct": true,
+     "why": "suspected compartment syndrome is an emergency."
+    }
+   ]
+  },
+  {
+   "id": "ms2-hip-q1",
+   "unit": "ms2-msk",
+   "note": "ms2-hip",
+   "stem": "Which instruction is correct after total hip replacement?",
+   "options": [
+    {
+     "text": "Keep an abduction pillow between the legs",
+     "correct": true,
+     "why": "prevents adduction and dislocation."
+    },
+    {
+     "text": "Use a low chair for comfort",
+     "correct": false,
+     "why": "causes hip flexion beyond 90°."
+    },
+    {
+     "text": "Cross the legs when sitting",
+     "correct": false,
+     "why": "adduction risks dislocation."
+    },
+    {
+     "text": "Bend down to put on shoes",
+     "correct": false,
+     "why": "hip flexion beyond 90°."
+    }
+   ]
+  },
+  {
+   "id": "ms2-bone-joint-q1",
+   "unit": "ms2-msk",
+   "note": "ms2-bone-joint",
+   "stem": "A patient has symmetric swelling of the finger joints and morning stiffness lasting 2 hours. Which condition is most likely?",
+   "options": [
+    {
+     "text": "Osteoarthritis",
+     "correct": false,
+     "why": "stiffness is short and joints are often asymmetric."
+    },
+    {
+     "text": "Gout",
+     "correct": false,
+     "why": "sudden attack in one joint, often big toe."
+    },
+    {
+     "text": "Rheumatoid arthritis",
+     "correct": true,
+     "why": "symmetric small joints with long morning stiffness."
+    },
+    {
+     "text": "Osteoporosis",
+     "correct": false,
+     "why": "no joint swelling."
+    }
+   ]
+  },
+  {
+   "id": "ms2-pud-q1",
+   "unit": "ms2-gi",
+   "note": "ms2-pud",
+   "stem": "A peptic ulcer patient has sudden severe pain and a rigid board-like abdomen. What should the nurse suspect?",
+   "options": [
+    {
+     "text": "Perforation",
+     "correct": true,
+     "why": "ulcer has opened into the peritoneum → peritonitis."
+    },
+    {
+     "text": "Gastric outlet obstruction",
+     "correct": false,
+     "why": "causes vomiting and fullness."
+    },
+    {
+     "text": "Normal ulcer pain",
+     "correct": false,
+     "why": "not with rigidity and shock."
+    },
+    {
+     "text": "Constipation",
+     "correct": false,
+     "why": "does not cause board-like abdomen."
+    }
+   ]
+  },
+  {
+   "id": "ms2-appendicitis-q1",
+   "unit": "ms2-gi",
+   "note": "ms2-appendicitis",
+   "stem": "A patient with suspected appendicitis asks for a heating pad. What should the nurse do?",
+   "options": [
+    {
+     "text": "Apply the heating pad to the RLQ",
+     "correct": false,
+     "why": "heat can cause rupture."
+    },
+    {
+     "text": "Give a laxative to relieve pain",
+     "correct": false,
+     "why": "laxatives increase rupture risk."
+    },
+    {
+     "text": "Refuse heat; keep NPO and apply ice pack if ordered",
+     "correct": true,
+     "why": "heat is contraindicated; ice may be used if ordered."
+    },
+    {
+     "text": "Give an enema",
+     "correct": false,
+     "why": "increases rupture risk."
+    }
+   ]
+  },
+  {
+   "id": "ms2-colostomy-q1",
+   "unit": "ms2-gi",
+   "note": "ms2-colostomy",
+   "stem": "On day 2 after colostomy, the stoma is dark purple-black. What should the nurse do?",
+   "options": [
+    {
+     "text": "Document as normal",
+     "correct": false,
+     "why": "a healthy stoma is pink-red."
+    },
+    {
+     "text": "Report to the surgeon immediately",
+     "correct": true,
+     "why": "suggests stoma necrosis from poor blood supply."
+    },
+    {
+     "text": "Apply a tighter appliance",
+     "correct": false,
+     "why": "would worsen circulation."
+    },
+    {
+     "text": "Irrigate the colostomy",
+     "correct": false,
+     "why": "not indicated and unsafe."
+    }
+   ]
+  },
+  {
+   "id": "ms2-ngtube-q1",
+   "unit": "ms2-gi",
+   "note": "ms2-ngtube",
+   "stem": "After NG tube insertion, which method best confirms placement before the first feed?",
+   "options": [
+    {
+     "text": "Inject air and listen over the stomach",
+     "correct": false,
+     "why": "unreliable; tube can be in lung."
+    },
+    {
+     "text": "Ask the patient to speak",
+     "correct": false,
+     "why": "not a placement test."
+    },
+    {
+     "text": "Place the tube end in water and watch for bubbles",
+     "correct": false,
+     "why": "unsafe and unreliable."
+    },
+    {
+     "text": "Chest/abdominal X-ray",
+     "correct": true,
+     "why": "gold standard for confirming placement."
+    }
+   ]
+  },
+  {
+   "id": "ms2-cirrhosis-q1",
+   "unit": "ms2-gi",
+   "note": "ms2-cirrhosis",
+   "stem": "A cirrhosis patient is confused with asterixis. Which drug does the nurse expect?",
+   "options": [
+    {
+     "text": "Lactulose",
+     "correct": true,
+     "why": "traps and removes ammonia through the stool."
+    },
+    {
+     "text": "Diazepam",
+     "correct": false,
+     "why": "sedatives worsen encephalopathy."
+    },
+    {
+     "text": "Paracetamol in high doses",
+     "correct": false,
+     "why": "liver toxic."
+    },
+    {
+     "text": "Potassium chloride",
+     "correct": false,
+     "why": "not a treatment for encephalopathy."
+    }
+   ]
+  },
+  {
+   "id": "ms2-hepatitis-gb-q1",
+   "unit": "ms2-gi",
+   "note": "ms2-hepatitis-gb",
+   "stem": "A patient has severe epigastric pain radiating to the back and high serum lipase. What is the priority nursing action?",
+   "options": [
+    {
+     "text": "Give a high-fat meal",
+     "correct": false,
+     "why": "stimulates pancreas and worsens pain."
+    },
+    {
+     "text": "Keep the patient NPO and give IV fluids",
+     "correct": true,
+     "why": "rests the pancreas and treats fluid loss."
+    },
+    {
+     "text": "Position flat on the back",
+     "correct": false,
+     "why": "worsens pain; knees flexed is better."
+    },
+    {
+     "text": "Encourage oral fluids freely",
+     "correct": false,
+     "why": "stimulates pancreatic secretion."
+    }
+   ]
+  },
+  {
+   "id": "ms2-preop-q1",
+   "unit": "ms2-periop",
+   "note": "ms2-preop",
+   "stem": "A trauma patient is to go for surgery. What is the first step of preparation?",
+   "options": [
+    {
+     "text": "Give the premedication",
+     "correct": false,
+     "why": "consent must be obtained before sedation."
+    },
+    {
+     "text": "Ensure informed consent is signed",
+     "correct": true,
+     "why": "legal requirement before any sedation or procedure."
+    },
+    {
+     "text": "Shave the operative site",
+     "correct": false,
+     "why": "clipping is preferred, and not first."
+    },
+    {
+     "text": "Insert an NG tube",
+     "correct": false,
+     "why": "only if ordered; not the first step."
+    }
+   ]
+  },
+  {
+   "id": "ms2-postop-q1",
+   "unit": "ms2-periop",
+   "note": "ms2-postop",
+   "stem": "A post-op patient says \"something gave way\" while coughing; bowel is seen in the wound. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Push the bowel back into the abdomen",
+     "correct": false,
+     "why": "causes injury and infection."
+    },
+    {
+     "text": "Cover the wound with sterile saline-moistened gauze",
+     "correct": true,
+     "why": "keeps organs moist and protected."
+    },
+    {
+     "text": "Apply a dry dressing tightly",
+     "correct": false,
+     "why": "dry gauze sticks to and damages tissue."
+    },
+    {
+     "text": "Help the patient walk to bed",
+     "correct": false,
+     "why": "increases pressure; keep still, knees flexed."
+    }
+   ]
+  },
+  {
+   "id": "ms2-postop-fluid-pain-q1",
+   "unit": "ms2-periop",
+   "note": "ms2-postop-fluid-pain",
+   "stem": "A post-op patient has pulse 118, BP 90/60 and urine output 20 ml/h. What does the nurse suspect?",
+   "options": [
+    {
+     "text": "Normal post-op response",
+     "correct": false,
+     "why": "these are shock signs."
+    },
+    {
+     "text": "Hypovolemia from bleeding or fluid loss",
+     "correct": true,
+     "why": "tachycardia, hypotension and low urine output."
+    },
+    {
+     "text": "Fluid overload",
+     "correct": false,
+     "why": "would show high BP, crackles, edema."
+    },
+    {
+     "text": "Urinary retention only",
+     "correct": false,
+     "why": "does not explain tachycardia and hypotension."
+    }
+   ]
+  },
+  {
+   "id": "ms2-trauma-q1",
+   "unit": "ms2-periop",
+   "note": "ms2-trauma",
+   "stem": "A trauma patient has noisy breathing and an open leg fracture. What is the first action?",
+   "options": [
+    {
+     "text": "Splint the fracture",
+     "correct": false,
+     "why": "comes after life threats are handled."
+    },
+    {
+     "text": "Start two IV lines",
+     "correct": false,
+     "why": "circulation comes after airway."
+    },
+    {
+     "text": "Open the airway with jaw thrust and protect the cervical spine",
+     "correct": true,
+     "why": "airway is the first priority."
+    },
+    {
+     "text": "Check GCS",
+     "correct": false,
+     "why": "disability comes after A, B, C."
+    }
+   ]
+  },
+  {
+   "id": "bank-q037",
+   "unit": "ms2-endo",
+   "note": "ms2-dka",
+   "stem": "A 40-year-old diabetic has vomiting, abdominal pain and cramps. RBS 400 mg/dl, ketones in blood and urine, high BUN and creatinine. What is the most appropriate initial nursing intervention?",
+   "options": [
+    {
+     "text": "Give pain relief",
+     "correct": false,
+     "why": "doesn't treat the cause."
+    },
+    {
+     "text": "Give oral hypoglycemics",
+     "correct": false,
+     "why": "useless in DKA."
+    },
+    {
+     "text": "Hydrate the patient",
+     "correct": true,
+     "why": "DKA causes severe dehydration; IV fluids come first."
+    },
+    {
+     "text": "Give insulin",
+     "correct": false,
+     "why": "essential, but given after fluid resuscitation has started."
+    }
+   ]
+  },
+  {
+   "id": "bank-q038",
+   "unit": "ms2-renal",
+   "note": "ms2-aki",
+   "stem": "A patient with acute renal failure has edema, breathlessness and passed 250 ml of urine in 24 hours. Creatinine 1.9 mg/dl. Which phase is this?",
+   "options": [
+    {
+     "text": "Oliguric phase",
+     "correct": true,
+     "why": "urine under 400 ml/day with fluid overload."
+    },
+    {
+     "text": "Diuretic phase",
+     "correct": false,
+     "why": "large urine volumes."
+    },
+    {
+     "text": "Recovery phase",
+     "correct": false,
+     "why": "function returning to normal."
+    },
+    {
+     "text": "Initiation phase",
+     "correct": false,
+     "why": "the initial insult, before oliguria."
+    }
+   ]
+  },
+  {
+   "id": "bank-q039",
+   "unit": "ms2-renal",
+   "note": "ms2-ckd",
+   "stem": "Furosemide is added for a patient with end-stage renal disease. What serious risk should the nurse expect?",
+   "options": [
+    {
+     "text": "Hyponatremia",
+     "correct": false,
+     "why": "possible but not the classic serious risk."
+    },
+    {
+     "text": "Hypokalemia",
+     "correct": true,
+     "why": "loop diuretics cause potassium loss → arrhythmias."
+    },
+    {
+     "text": "Hypernatremia",
+     "correct": false,
+     "why": "not typical."
+    },
+    {
+     "text": "Hyperkalemia",
+     "correct": false,
+     "why": "caused by K⁺-sparing drugs, not furosemide."
+    }
+   ]
+  },
+  {
+   "id": "bank-q040",
+   "unit": "ms2-gi",
+   "note": "ms2-ngtube",
+   "stem": "After inserting an NG tube, how does the nurse confirm it is in the stomach (among these options)?",
+   "options": [
+    {
+     "text": "No air bubbles when the tip is placed in a cup of water",
+     "correct": true,
+     "why": "bubbles would suggest the tube is in the airway."
+    },
+    {
+     "text": "Litmus color unchanged after aspiration",
+     "correct": false,
+     "why": "stomach acid should change litmus."
+    },
+    {
+     "text": "Central cyanosis and breathlessness",
+     "correct": false,
+     "why": "signs it's in the lungs."
+    },
+    {
+     "text": "No gurgle heard over the abdomen",
+     "correct": false,
+     "why": "a whoosh over the stomach is expected if placed correctly."
+    }
+   ]
+  },
+  {
+   "id": "bank-q041",
+   "unit": "ms2-neuro",
+   "note": "ms2-gcs",
+   "stem": "A ventilated trauma patient doesn't open his eyes to any stimulus, makes incomprehensible sounds, and shows abnormal flexion. What is his level of consciousness?",
+   "options": [
+    {
+     "text": "Stupor",
+     "correct": false,
+     "why": "GCS higher than this."
+    },
+    {
+     "text": "Somnolent",
+     "correct": false,
+     "why": "drowsy but rousable."
+    },
+    {
+     "text": "Comatose",
+     "correct": true,
+     "why": "GCS = 1 + 2 + 3 = 6; 8 or below = coma."
+    },
+    {
+     "text": "Semiconscious",
+     "correct": false,
+     "why": "higher GCS."
+    }
+   ]
+  },
+  {
+   "id": "bank-q042",
+   "unit": "ms2-endo",
+   "note": "ms2-thyroid",
+   "stem": "A 48-year-old woman has poor appetite, fatigue, weight gain, feels cold in warm weather, and a hoarse voice. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Graves' disease",
+     "correct": false,
+     "why": "hyperthyroidism: weight loss, heat intolerance."
+    },
+    {
+     "text": "Thyroid storm",
+     "correct": false,
+     "why": "severe hyperthyroid crisis."
+    },
+    {
+     "text": "Hypothyroidism",
+     "correct": true,
+     "why": "weight gain, cold intolerance, fatigue, hoarseness."
+    },
+    {
+     "text": "Myxedema",
+     "correct": false,
+     "why": "severe, advanced hypothyroidism (or coma); the picture here is ordinary hypothyroidism."
+    }
+   ]
+  },
+  {
+   "id": "bank-q043",
+   "unit": "ms-resp",
+   "note": "ms-tb-diagnosis",
+   "stem": "A 43-year-old has fever, fatigue, chest pain, night sweats, productive cough, tachycardia and uses accessory muscles. What is the priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Fluid volume deficit",
+     "correct": false,
+     "why": "not shown."
+    },
+    {
+     "text": "Ineffective airway clearance",
+     "correct": true,
+     "why": "productive cough + accessory muscle use: airway comes first (ABC)."
+    },
+    {
+     "text": "Fatigue",
+     "correct": false,
+     "why": "present, but airway is the priority."
+    },
+    {
+     "text": "Hyperthermia",
+     "correct": false,
+     "why": "present, but airway is the priority."
+    }
+   ]
+  },
+  {
+   "id": "bank-q044",
+   "unit": "ms2-msk",
+   "note": "ms2-cast-traction",
+   "stem": "A patient going home with a full arm cast after a fracture needs teaching. What problem should the nurse focus on?",
+   "options": [
+    {
+     "text": "Fat embolism",
+     "correct": false,
+     "why": "occurs early, mainly with long-bone fractures."
+    },
+    {
+     "text": "Compartment syndrome",
+     "correct": true,
+     "why": "a tight cast can compress the limb; teach to report severe pain, numbness, pale or cold fingers."
+    },
+    {
+     "text": "Infection",
+     "correct": false,
+     "why": "lower risk in a closed fracture."
+    },
+    {
+     "text": "Muscle atrophy",
+     "correct": false,
+     "why": "not the urgent danger."
+    }
+   ]
+  },
+  {
+   "id": "bank-q045",
+   "unit": "ms2-msk",
+   "note": "ms2-fracture",
+   "stem": "A child injured in a motorcycle accident is irritable with pain in the right leg; no severe bleeding. What is the priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Risk of X-ray side effects",
+     "correct": false,
+     "why": "not a priority."
+    },
+    {
+     "text": "Pain related to swelling",
+     "correct": true,
+     "why": "the child's main current problem."
+    },
+    {
+     "text": "Family disturbance",
+     "correct": false,
+     "why": "secondary."
+    },
+    {
+     "text": "Risk of compartment syndrome from a cast",
+     "correct": false,
+     "why": "no cast yet."
+    }
+   ]
+  },
+  {
+   "id": "bank-q046",
+   "unit": "ms2-periop",
+   "note": "ms2-preop",
+   "stem": "Before a below-knee amputation for a trauma patient, the surgeons ask the nurse to prepare him. What is the most appropriate first step?",
+   "options": [
+    {
+     "text": "Take consent from his brother",
+     "correct": false,
+     "why": "only if the patient can't consent."
+    },
+    {
+     "text": "Clean the site with iodine",
+     "correct": false,
+     "why": "a later step."
+    },
+    {
+     "text": "Give pre-op fluids and antibiotics",
+     "correct": false,
+     "why": "important, but consent capacity comes first."
+    },
+    {
+     "text": "Assess the patient's ability to give informed consent",
+     "correct": true,
+     "why": "first decide whether he can consent himself."
     }
    ]
   }

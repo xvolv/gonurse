@@ -1,6 +1,6 @@
 {
  "course": "Communicable Disease Control",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1888,5 +1888,930 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "cd-chain-q1",
+   "unit": "cd-basics",
+   "note": "cd-chain",
+   "stem": "A nurse washes her hands between patients. Which link of the chain of infection does this mainly break?",
+   "options": [
+    {
+     "text": "Reservoir",
+     "correct": false,
+     "why": "the reservoir is where the agent lives and multiplies."
+    },
+    {
+     "text": "Susceptible host",
+     "correct": false,
+     "why": "host susceptibility is reduced by vaccination, nutrition."
+    },
+    {
+     "text": "Mode of transmission",
+     "correct": true,
+     "why": "hand hygiene stops germs being carried between people."
+    },
+    {
+     "text": "Portal of exit",
+     "correct": false,
+     "why": "the exit route from the reservoir is not changed by her hands."
+    }
+   ]
+  },
+  {
+   "id": "cd-tb-diagnosis-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-tb-diagnosis",
+   "stem": "The 3-year-old child of a smear-positive TB patient has no symptoms and a normal exam. What is the best action?",
+   "options": [
+    {
+     "text": "No action, the child is well",
+     "correct": false,
+     "why": "under-5 contacts are at high risk of TB disease."
+    },
+    {
+     "text": "Start full TB treatment 2RHZE/4RH",
+     "correct": false,
+     "why": "no active TB was found."
+    },
+    {
+     "text": "Repeat screening only after 1 year",
+     "correct": false,
+     "why": "delays protection."
+    },
+    {
+     "text": "Give TB preventive treatment",
+     "correct": true,
+     "why": "active TB ruled out; child under 5 is a priority contact."
+    }
+   ]
+  },
+  {
+   "id": "cd-tb-treatment-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-tb-treatment",
+   "stem": "A patient on TB treatment complains of numb, tingling feet. Which drug is responsible and what is given?",
+   "options": [
+    {
+     "text": "Rifampicin; stop all drugs",
+     "correct": false,
+     "why": "rifampicin causes orange urine and hepatitis, not neuropathy."
+    },
+    {
+     "text": "Isoniazid; give pyridoxine",
+     "correct": true,
+     "why": "isoniazid neuropathy is prevented and treated with vitamin B6."
+    },
+    {
+     "text": "Ethambutol; give vitamin A",
+     "correct": false,
+     "why": "ethambutol affects the eyes."
+    },
+    {
+     "text": "Pyrazinamide; give aspirin",
+     "correct": false,
+     "why": "pyrazinamide causes joint pain."
+    }
+   ]
+  },
+  {
+   "id": "cd-hiv-testing-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-hiv-testing",
+   "stem": "An HIV-positive man has oral thrush and diarrhea for 2 months. Which WHO clinical stage is he?",
+   "options": [
+    {
+     "text": "Stage 1",
+     "correct": false,
+     "why": "stage 1 is asymptomatic or lymphadenopathy only."
+    },
+    {
+     "text": "Stage 2",
+     "correct": false,
+     "why": "stage 2 has mild symptoms like herpes zoster."
+    },
+    {
+     "text": "Stage 4",
+     "correct": false,
+     "why": "stage 4 includes PCP, Kaposi sarcoma, esophageal candidiasis."
+    },
+    {
+     "text": "Stage 3",
+     "correct": true,
+     "why": "oral thrush and chronic diarrhea over 1 month are stage 3."
+    }
+   ]
+  },
+  {
+   "id": "cd-art-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-art",
+   "stem": "A newly diagnosed asymptomatic HIV-positive adult is ready to start treatment. What should the nurse expect?",
+   "options": [
+    {
+     "text": "Start TLD without waiting for CD4",
+     "correct": true,
+     "why": "test and treat: ART for all regardless of CD4."
+    },
+    {
+     "text": "Wait until CD4 drops below 350",
+     "correct": false,
+     "why": "old rule, no longer used."
+    },
+    {
+     "text": "Start ART only when symptoms appear",
+     "correct": false,
+     "why": "delay increases illness and transmission."
+    },
+    {
+     "text": "Give cotrimoxazole only, no ART",
+     "correct": false,
+     "why": "CPT does not treat HIV."
+    }
+   ]
+  },
+  {
+   "id": "cd-pep-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-pep",
+   "stem": "A nurse is splashed with amniotic fluid from an HIV-positive patient. What is the correct action after first aid?",
+   "options": [
+    {
+     "text": "Wait 3 months and then test",
+     "correct": false,
+     "why": "misses the window for PEP."
+    },
+    {
+     "text": "Start 3-drug PEP immediately for 28 days",
+     "correct": true,
+     "why": "amniotic fluid is infectious; start PEP as soon as possible."
+    },
+    {
+     "text": "Start PEP after 5 days if symptoms appear",
+     "correct": false,
+     "why": "PEP is not effective after 72 hours."
+    },
+    {
+     "text": "Take a single dose of nevirapine",
+     "correct": false,
+     "why": "single-drug prophylaxis is not PEP for adults."
+    }
+   ]
+  },
+  {
+   "id": "cd-sti-syndromic-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-sti-syndromic",
+   "stem": "A man is treated for urethral discharge. Which additional step is most important to prevent reinfection?",
+   "options": [
+    {
+     "text": "Notify and treat his sexual partner(s)",
+     "correct": true,
+     "why": "untreated partners reinfect him."
+    },
+    {
+     "text": "Repeat treatment every month",
+     "correct": false,
+     "why": "not indicated without new infection."
+    },
+    {
+     "text": "Advise sitz baths",
+     "correct": false,
+     "why": "does not prevent reinfection."
+    },
+    {
+     "text": "Take a urine culture before treating",
+     "correct": false,
+     "why": "syndromic treatment is given without waiting for culture."
+    }
+   ]
+  },
+  {
+   "id": "cd-syphilis-q1",
+   "unit": "cd-tbhiv",
+   "note": "cd-syphilis",
+   "stem": "A pregnant woman has a positive syphilis test and no symptoms; duration is unknown. What is the treatment?",
+   "options": [
+    {
+     "text": "Ciprofloxacin for 3 days",
+     "correct": false,
+     "why": "not a syphilis treatment and avoided in pregnancy."
+    },
+    {
+     "text": "Metronidazole for 7 days",
+     "correct": false,
+     "why": "treats trichomonas and BV, not syphilis."
+    },
+    {
+     "text": "Benzathine penicillin 2.4 million IU IM weekly for 3 weeks",
+     "correct": true,
+     "why": "latent of unknown duration needs 3 weekly doses."
+    },
+    {
+     "text": "Doxycycline for 14 days",
+     "correct": false,
+     "why": "contraindicated in pregnancy."
+    }
+   ]
+  },
+  {
+   "id": "cd-malaria-q1",
+   "unit": "cd-vector",
+   "note": "cd-malaria",
+   "stem": "A man has uncomplicated malaria; microscopy shows P. vivax only. What is the treatment?",
+   "options": [
+    {
+     "text": "Chloroquine 3 days + primaquine 14 days",
+     "correct": true,
+     "why": "chloroquine clears blood stage; primaquine prevents relapse."
+    },
+    {
+     "text": "AL 3 days only",
+     "correct": false,
+     "why": "AL is for falciparum; vivax also needs radical cure."
+    },
+    {
+     "text": "IV artesunate",
+     "correct": false,
+     "why": "for severe malaria only."
+    },
+    {
+     "text": "Single dose primaquine only",
+     "correct": false,
+     "why": "single low dose is a falciparum transmission blocker."
+    }
+   ]
+  },
+  {
+   "id": "cd-severe-malaria-q1",
+   "unit": "cd-vector",
+   "note": "cd-severe-malaria",
+   "stem": "A child with falciparum malaria is unconscious. What is the drug of choice?",
+   "options": [
+    {
+     "text": "Oral artemether-lumefantrine",
+     "correct": false,
+     "why": "cannot be swallowed and is too slow for severe malaria."
+    },
+    {
+     "text": "Chloroquine tablets",
+     "correct": false,
+     "why": "not for falciparum, and oral."
+    },
+    {
+     "text": "IV or IM artesunate",
+     "correct": true,
+     "why": "first-line treatment for severe malaria."
+    },
+    {
+     "text": "Primaquine",
+     "correct": false,
+     "why": "does not treat blood-stage severe malaria."
+    }
+   ]
+  },
+  {
+   "id": "cd-leishmaniasis-q1",
+   "unit": "cd-vector",
+   "note": "cd-leishmaniasis",
+   "stem": "A migrant farm worker has prolonged fever, weight loss and splenomegaly; rK39 test is positive. What is the standard first-line treatment?",
+   "options": [
+    {
+     "text": "Albendazole",
+     "correct": false,
+     "why": "an anti-worm drug."
+    },
+    {
+     "text": "SSG plus paromomycin for 17 days",
+     "correct": true,
+     "why": "first-line combination for primary VL in East Africa."
+    },
+    {
+     "text": "Artemether-lumefantrine",
+     "correct": false,
+     "why": "treats malaria, not leishmaniasis."
+    },
+    {
+     "text": "Praziquantel",
+     "correct": false,
+     "why": "treats schistosomiasis and tapeworms."
+    }
+   ]
+  },
+  {
+   "id": "cd-relapsing-typhus-q1",
+   "unit": "cd-vector",
+   "note": "cd-relapsing-typhus",
+   "stem": "After the first antibiotic dose for relapsing fever, a patient develops rigors, high fever and then falling blood pressure. What is this?",
+   "options": [
+    {
+     "text": "Allergic rash to penicillin",
+     "correct": false,
+     "why": "allergy shows itching, hives or wheeze."
+    },
+    {
+     "text": "Treatment failure",
+     "correct": false,
+     "why": "it occurs because bacteria are being killed."
+    },
+    {
+     "text": "New malaria infection",
+     "correct": false,
+     "why": "timing is linked to the antibiotic dose."
+    },
+    {
+     "text": "Jarisch-Herxheimer reaction",
+     "correct": true,
+     "why": "release of toxins as spirochetes die."
+    }
+   ]
+  },
+  {
+   "id": "cd-yellow-fever-q1",
+   "unit": "cd-vector",
+   "note": "cd-yellow-fever",
+   "stem": "How long does one dose of yellow fever vaccine protect?",
+   "options": [
+    {
+     "text": "1 year",
+     "correct": false,
+     "why": "too short."
+    },
+    {
+     "text": "5 years",
+     "correct": false,
+     "why": "too short."
+    },
+    {
+     "text": "Lifelong",
+     "correct": true,
+     "why": "a single dose gives lifelong protection."
+    },
+    {
+     "text": "Until the next outbreak",
+     "correct": false,
+     "why": "protection is not tied to outbreaks."
+    }
+   ]
+  },
+  {
+   "id": "cd-helminths-q1",
+   "unit": "cd-fecal",
+   "note": "cd-helminths",
+   "stem": "A barefoot school child has anemia and hookworm eggs in stool. What best explains the anemia?",
+   "options": [
+    {
+     "text": "Worms block the intestine",
+     "correct": false,
+     "why": "obstruction is typical of Ascaris."
+    },
+    {
+     "text": "Worms suck blood from the intestinal wall",
+     "correct": true,
+     "why": "chronic blood loss → iron-deficiency anemia."
+    },
+    {
+     "text": "Worms cause liver damage",
+     "correct": false,
+     "why": "not the mechanism for hookworm."
+    },
+    {
+     "text": "Worms cause rectal prolapse",
+     "correct": false,
+     "why": "typical of heavy Trichuris infection."
+    }
+   ]
+  },
+  {
+   "id": "cd-giardia-amoeba-q1",
+   "unit": "cd-fecal",
+   "note": "cd-giardia-amoeba",
+   "stem": "A child who ate uncooked vegetables has bulky stools, flatulence and parasites in stool. Which parasite is most likely?",
+   "options": [
+    {
+     "text": "Entamoeba histolytica",
+     "correct": false,
+     "why": "usually causes bloody mucoid stool."
+    },
+    {
+     "text": "Ascaris lumbricoides",
+     "correct": false,
+     "why": "does not cause fatty, bulky stools."
+    },
+    {
+     "text": "Schistosoma mansoni",
+     "correct": false,
+     "why": "acquired through skin in fresh water."
+    },
+    {
+     "text": "Giardia lamblia",
+     "correct": true,
+     "why": "fatty bulky stools and flatulence from malabsorption."
+    }
+   ]
+  },
+  {
+   "id": "cd-schisto-q1",
+   "unit": "cd-fecal",
+   "note": "cd-schisto",
+   "stem": "A man who swims in a river has hematuria. What is the likely disease and drug?",
+   "options": [
+    {
+     "text": "Hookworm; albendazole",
+     "correct": false,
+     "why": "hookworm causes anemia, not hematuria."
+    },
+    {
+     "text": "Schistosomiasis; praziquantel",
+     "correct": true,
+     "why": "S. haematobium causes hematuria and is treated with praziquantel."
+    },
+    {
+     "text": "Amoebiasis; metronidazole",
+     "correct": false,
+     "why": "causes bloody stool, not urine."
+    },
+    {
+     "text": "Giardiasis; tinidazole",
+     "correct": false,
+     "why": "causes fatty diarrhea."
+    }
+   ]
+  },
+  {
+   "id": "cd-cholera-q1",
+   "unit": "cd-fecal",
+   "note": "cd-cholera",
+   "stem": "An adult with rice-water stools is lethargic with no radial pulse. What is the first priority?",
+   "options": [
+    {
+     "text": "Give doxycycline and wait",
+     "correct": false,
+     "why": "antibiotics do not correct shock."
+    },
+    {
+     "text": "Give ORS slowly",
+     "correct": false,
+     "why": "too slow for severe dehydration with shock."
+    },
+    {
+     "text": "Collect stool culture first",
+     "correct": false,
+     "why": "never delay rehydration for tests."
+    },
+    {
+     "text": "Start IV Ringer's lactate rapidly",
+     "correct": true,
+     "why": "severe dehydration needs fast IV fluids."
+    }
+   ]
+  },
+  {
+   "id": "cd-typhoid-shigella-q1",
+   "unit": "cd-fecal",
+   "note": "cd-typhoid-shigella",
+   "stem": "A child has bloody mucoid diarrhea with high fever and tenesmus. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Shigella",
+     "correct": true,
+     "why": "classic bacillary dysentery with fever and tenesmus."
+    },
+    {
+     "text": "Vibrio cholerae",
+     "correct": false,
+     "why": "causes watery, not bloody, diarrhea."
+    },
+    {
+     "text": "Giardia lamblia",
+     "correct": false,
+     "why": "fatty stools without blood."
+    },
+    {
+     "text": "Rotavirus",
+     "correct": false,
+     "why": "watery diarrhea with vomiting."
+    }
+   ]
+  },
+  {
+   "id": "cd-measles-q1",
+   "unit": "cd-vpd",
+   "note": "cd-measles",
+   "stem": "A child with measles has corneal clouding. What should the nurse give as part of treatment?",
+   "options": [
+    {
+     "text": "Vitamin A two doses plus a third dose 2–4 weeks later",
+     "correct": true,
+     "why": "eye signs need the third dose to prevent blindness."
+    },
+    {
+     "text": "Measles vaccine immediately",
+     "correct": false,
+     "why": "does not treat existing measles."
+    },
+    {
+     "text": "Iron supplements",
+     "correct": false,
+     "why": "do not prevent measles eye damage."
+    },
+    {
+     "text": "Antiviral drug",
+     "correct": false,
+     "why": "no specific antiviral for measles."
+    }
+   ]
+  },
+  {
+   "id": "cd-polio-afp-q1",
+   "unit": "cd-vpd",
+   "note": "cd-polio-afp",
+   "stem": "A child develops sudden floppy leg weakness. How should stool samples be collected?",
+   "options": [
+    {
+     "text": "One sample after 1 month",
+     "correct": false,
+     "why": "too late and too few."
+    },
+    {
+     "text": "Three samples in one day",
+     "correct": false,
+     "why": "not the standard."
+    },
+    {
+     "text": "Two samples 24 hours apart within 14 days of onset",
+     "correct": true,
+     "why": "standard AFP specimen collection."
+    },
+    {
+     "text": "No samples needed if child had OPV",
+     "correct": false,
+     "why": "every AFP case needs stool specimens."
+    }
+   ]
+  },
+  {
+   "id": "cd-tetanus-dip-pert-q1",
+   "unit": "cd-vpd",
+   "note": "cd-tetanus-dip-pert",
+   "stem": "A newborn with suspected neonatal tetanus is admitted. Which nursing action is best?",
+   "options": [
+    {
+     "text": "Keep the baby in a quiet, dimly lit room with minimal handling",
+     "correct": true,
+     "why": "stimulation triggers spasms."
+    },
+    {
+     "text": "Breastfeed directly every 2 hours",
+     "correct": false,
+     "why": "baby cannot suck; feed via NG tube."
+    },
+    {
+     "text": "Bathe frequently to reduce fever",
+     "correct": false,
+     "why": "handling triggers spasms."
+    },
+    {
+     "text": "Place in a busy, bright ward for observation",
+     "correct": false,
+     "why": "noise and light trigger spasms."
+    }
+   ]
+  },
+  {
+   "id": "cd-meningitis-q1",
+   "unit": "cd-vpd",
+   "note": "cd-meningitis",
+   "stem": "A woreda of 100,000 people reports 10 suspected meningitis cases in one week. What does this mean?",
+   "options": [
+    {
+     "text": "Below alert threshold, no action",
+     "correct": false,
+     "why": "3 per 100,000 per week is already alert."
+    },
+    {
+     "text": "Alert threshold only",
+     "correct": false,
+     "why": "10 per 100,000 per week is beyond alert."
+    },
+    {
+     "text": "Epidemic threshold reached",
+     "correct": true,
+     "why": "10 per 100,000 per week = epidemic threshold."
+    },
+    {
+     "text": "Sporadic cases",
+     "correct": false,
+     "why": "this rate is an epidemic level."
+    }
+   ]
+  },
+  {
+   "id": "cd-covid-flu-q1",
+   "unit": "cd-vpd",
+   "note": "cd-covid-flu",
+   "stem": "A healthy person exposed to a confirmed COVID-19 case is asked to stay home and monitor symptoms. What is this called?",
+   "options": [
+    {
+     "text": "Isolation",
+     "correct": false,
+     "why": "isolation is for people who are sick or confirmed."
+    },
+    {
+     "text": "Contact tracing",
+     "correct": false,
+     "why": "finding contacts, not restricting them."
+    },
+    {
+     "text": "Quarantine",
+     "correct": true,
+     "why": "restriction of well, exposed persons."
+    },
+    {
+     "text": "Social mobilization",
+     "correct": false,
+     "why": "community engagement activity."
+    }
+   ]
+  },
+  {
+   "id": "cd-rabies-q1",
+   "unit": "cd-zoon",
+   "note": "cd-rabies",
+   "stem": "A child has a bleeding dog bite on the leg. What is the first action at the health facility?",
+   "options": [
+    {
+     "text": "Suture the wound immediately",
+     "correct": false,
+     "why": "closing early traps the virus."
+    },
+    {
+     "text": "Wait to see if the dog gets sick",
+     "correct": false,
+     "why": "PEP must not be delayed."
+    },
+    {
+     "text": "Wash the wound with soap and running water for 15 minutes",
+     "correct": true,
+     "why": "first and most important step; reduces virus load."
+    },
+    {
+     "text": "Give antibiotics and send home",
+     "correct": false,
+     "why": "does not prevent rabies."
+    }
+   ]
+  },
+  {
+   "id": "cd-anthrax-q1",
+   "unit": "cd-zoon",
+   "note": "cd-anthrax",
+   "stem": "What is the most important community advice to prevent anthrax?",
+   "options": [
+    {
+     "text": "Boil drinking water",
+     "correct": false,
+     "why": "anthrax is not mainly waterborne."
+    },
+    {
+     "text": "Do not skin or eat animals that died suddenly",
+     "correct": true,
+     "why": "the main route of human infection."
+    },
+    {
+     "text": "Sleep under bed nets",
+     "correct": false,
+     "why": "not spread by mosquitoes."
+    },
+    {
+     "text": "Wear shoes outdoors",
+     "correct": false,
+     "why": "prevents hookworm, not anthrax."
+    }
+   ]
+  },
+  {
+   "id": "cd-leprosy-q1",
+   "unit": "cd-zoon",
+   "note": "cd-leprosy",
+   "stem": "A patient has 8 anesthetic skin patches. How should he be classified and treated?",
+   "options": [
+    {
+     "text": "PB, 6 months MDT",
+     "correct": false,
+     "why": "PB has 1–5 lesions."
+    },
+    {
+     "text": "No treatment, just observe",
+     "correct": false,
+     "why": "leprosy must be treated."
+    },
+    {
+     "text": "PB, dapsone alone",
+     "correct": false,
+     "why": "monotherapy causes resistance."
+    },
+    {
+     "text": "MB, 12 months MDT",
+     "correct": true,
+     "why": "more than 5 lesions = MB."
+    }
+   ]
+  },
+  {
+   "id": "cd-trachoma-q1",
+   "unit": "cd-zoon",
+   "note": "cd-trachoma",
+   "stem": "A HEW teaches mothers to wash their children's faces every day to prevent trachoma. Which SAFE component is this?",
+   "options": [
+    {
+     "text": "S",
+     "correct": false,
+     "why": "surgery for trichiasis."
+    },
+    {
+     "text": "F",
+     "correct": true,
+     "why": "facial cleanliness."
+    },
+    {
+     "text": "A",
+     "correct": false,
+     "why": "antibiotic treatment."
+    },
+    {
+     "text": "E",
+     "correct": false,
+     "why": "environment: water, latrines, flies."
+    }
+   ]
+  },
+  {
+   "id": "cd-scabies-q1",
+   "unit": "cd-zoon",
+   "note": "cd-scabies",
+   "stem": "A student is diagnosed with scabies. Who should receive treatment?",
+   "options": [
+    {
+     "text": "Only the student",
+     "correct": false,
+     "why": "contacts reinfect him."
+    },
+    {
+     "text": "Only those with itching",
+     "correct": false,
+     "why": "contacts may be infected before symptoms appear."
+    },
+    {
+     "text": "The student and all close contacts at the same time",
+     "correct": true,
+     "why": "prevents reinfection and spread."
+    },
+    {
+     "text": "No one; it heals by itself",
+     "correct": false,
+     "why": "scabies needs treatment."
+    }
+   ]
+  },
+  {
+   "id": "cd-hepatitis-q1",
+   "unit": "cd-zoon",
+   "note": "cd-hepatitis",
+   "stem": "A baby is born to an HBsAg-positive mother. What is the most important action?",
+   "options": [
+    {
+     "text": "Avoid breastfeeding for 6 months",
+     "correct": false,
+     "why": "breastfeeding is allowed with vaccination."
+    },
+    {
+     "text": "Give hepatitis B vaccine within 24 hours of birth",
+     "correct": true,
+     "why": "prevents most mother-to-child transmission."
+    },
+    {
+     "text": "Wait until 6 weeks to start Penta",
+     "correct": false,
+     "why": "too late for birth exposure."
+    },
+    {
+     "text": "Test the baby for HBsAg at birth and decide",
+     "correct": false,
+     "why": "do not delay the birth dose."
+    }
+   ]
+  },
+  {
+   "id": "bank-q001",
+   "unit": "cd-tbhiv",
+   "note": "cd-pep",
+   "stem": "A nurse was exposed to a gush of amniotic fluid that splashed into the conjunctiva and oral mucosa. The source patient is HIV positive, without symptoms, CD4 800 cells/mm³. What is the most appropriate immediate action?",
+   "options": [
+    {
+     "text": "Start ART treatment as soon as possible",
+     "correct": false,
+     "why": "ART is lifelong treatment for people with HIV; the nurse needs prophylaxis, not treatment."
+    },
+    {
+     "text": "Start PEP containing two basic ART drugs",
+     "correct": false,
+     "why": "two-drug PEP is no longer recommended."
+    },
+    {
+     "text": "Manage as low-risk exposure",
+     "correct": false,
+     "why": "a mucous-membrane splash of a risky fluid from an HIV-positive source is a real exposure; the CD4 count doesn't make it low risk."
+    },
+    {
+     "text": "Start PEP containing three ART drugs",
+     "correct": true,
+     "why": "current WHO and Ethiopian guidance: three-drug PEP for every significant exposure, started as soon as possible."
+    }
+   ]
+  },
+  {
+   "id": "bank-q002",
+   "unit": "cd-fecal",
+   "note": "cd-giardia-amoeba",
+   "stem": "A 3-year-old who ate uncooked vegetables has watery, bulky stools with flatus, abdominal cramps and weight loss for a week. Stool shows parasites. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Salmonella",
+     "correct": false,
+     "why": "bacterial; causes fever and bloody or watery diarrhea, no parasites in stool."
+    },
+    {
+     "text": "Campylobacter jejuni",
+     "correct": false,
+     "why": "bacterial; no parasites seen."
+    },
+    {
+     "text": "Shigella",
+     "correct": false,
+     "why": "bacterial; bloody diarrhea with fever."
+    },
+    {
+     "text": "Giardia lamblia",
+     "correct": true,
+     "why": "a parasite spread by contaminated food and water; bulky, fatty, foul stools, gas, cramps and weight loss."
+    }
+   ]
+  },
+  {
+   "id": "bank-q003",
+   "unit": "cd-fecal",
+   "note": "cd-schisto",
+   "stem": "A 9-year-old school child has abdominal pain, nausea, breathlessness and passes a worm in the stool. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Enterobiasis",
+     "correct": false,
+     "why": "pinworm: night-time anal itching; tiny worms."
+    },
+    {
+     "text": "Trichuriasis",
+     "correct": false,
+     "why": "whipworm: diarrhea, rectal prolapse; worms rarely seen."
+    },
+    {
+     "text": "Ascariasis",
+     "correct": true,
+     "why": "large roundworms seen in stool; larvae pass through the lungs and cause cough and breathlessness."
+    },
+    {
+     "text": "Hookworm",
+     "correct": false,
+     "why": "anemia; worms are not usually passed."
+    }
+   ]
+  },
+  {
+   "id": "bank-q004",
+   "unit": "cd-fecal",
+   "note": "cd-schisto",
+   "stem": "A man who swims in a local river has hematuria and dysuria. Urine shows the parasite's eggs. What is the most appropriate management?",
+   "options": [
+    {
+     "text": "Clearing vegetation in water bodies",
+     "correct": false,
+     "why": "a community prevention measure, not treatment for him."
+    },
+    {
+     "text": "Diclofenac",
+     "correct": false,
+     "why": "only relieves pain."
+    },
+    {
+     "text": "Praziquantel",
+     "correct": true,
+     "why": "the drug of choice for schistosomiasis (urinary type: hematuria)."
+    },
+    {
+     "text": "Avoid swimming in water bodies",
+     "correct": false,
+     "why": "prevents reinfection but doesn't treat the current infection."
+    }
+   ]
+  }
+ ]
 }

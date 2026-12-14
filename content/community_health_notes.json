@@ -1,6 +1,6 @@
 {
  "course": "Community Health Nursing",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1409,5 +1409,706 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "ch-health-system-q1",
+   "unit": "ch-system",
+   "note": "ch-health-system",
+   "stem": "A nurse is asked which facilities make up one Primary Health Care Unit. Best answer?",
+   "options": [
+    {
+     "text": "One general hospital and its health centers",
+     "correct": false,
+     "why": "a general hospital is secondary level."
+    },
+    {
+     "text": "One primary hospital and five health posts",
+     "correct": false,
+     "why": "the PHCU is built around a health center, not a hospital."
+    },
+    {
+     "text": "One health center and about five satellite health posts",
+     "correct": true,
+     "why": "this is the PHCU."
+    },
+    {
+     "text": "Five health centers and one specialized hospital",
+     "correct": false,
+     "why": "a specialized hospital is tertiary level."
+    }
+   ]
+  },
+  {
+   "id": "ch-hep-q1",
+   "unit": "ch-system",
+   "note": "ch-hep",
+   "stem": "Which of the following is one of the 16 HEP packages under family health?",
+   "options": [
+    {
+     "text": "Malaria prevention and control",
+     "correct": false,
+     "why": "this is under disease prevention and control."
+    },
+    {
+     "text": "Excreta disposal",
+     "correct": false,
+     "why": "this is under hygiene and environmental sanitation."
+    },
+    {
+     "text": "First aid and emergency",
+     "correct": false,
+     "why": "this is under disease prevention and control."
+    },
+    {
+     "text": "Adolescent reproductive health",
+     "correct": true,
+     "why": "one of the 5 family health packages."
+    }
+   ]
+  },
+  {
+   "id": "ch-phc-q1",
+   "unit": "ch-system",
+   "note": "ch-phc",
+   "stem": "Community members contribute labour and decide the site of a new protected spring. Which PHC principle is this?",
+   "options": [
+    {
+     "text": "Community participation",
+     "correct": true,
+     "why": "people are involved in deciding and acting."
+    },
+    {
+     "text": "Intersectoral collaboration",
+     "correct": false,
+     "why": "this means different sectors working together."
+    },
+    {
+     "text": "Appropriate technology",
+     "correct": false,
+     "why": "this is about the method used, not who decides."
+    },
+    {
+     "text": "Equitable distribution",
+     "correct": false,
+     "why": "this is about fair access for all groups."
+    }
+   ]
+  },
+  {
+   "id": "ch-prevention-levels-q1",
+   "unit": "ch-system",
+   "note": "ch-prevention-levels",
+   "stem": "A nurse teaches a community that minimizing exposure prevents COVID-19. Which level of prevention is this?",
+   "options": [
+    {
+     "text": "Primordial",
+     "correct": false,
+     "why": "primordial targets risk factors before they appear in a population, usually through policy."
+    },
+    {
+     "text": "Secondary",
+     "correct": false,
+     "why": "secondary is early detection of existing disease."
+    },
+    {
+     "text": "Primary",
+     "correct": true,
+     "why": "healthy people are protected from getting the disease."
+    },
+    {
+     "text": "Tertiary",
+     "correct": false,
+     "why": "tertiary limits disability from established disease."
+    }
+   ]
+  },
+  {
+   "id": "ch-community-diagnosis-q1",
+   "unit": "ch-practice",
+   "note": "ch-community-diagnosis",
+   "stem": "After collecting and analyzing data in a community, what is the nurse's next step?",
+   "options": [
+    {
+     "text": "Implement health education",
+     "correct": false,
+     "why": "implementation comes after planning."
+    },
+    {
+     "text": "Identify and prioritize problems",
+     "correct": true,
+     "why": "analysis leads to problem identification and priorities."
+    },
+    {
+     "text": "Evaluate outcomes",
+     "correct": false,
+     "why": "evaluation is the last step."
+    },
+    {
+     "text": "Introduce the team to leaders",
+     "correct": false,
+     "why": "community entry is the first step."
+    }
+   ]
+  },
+  {
+   "id": "ch-home-visit-q1",
+   "unit": "ch-practice",
+   "note": "ch-home-visit",
+   "stem": "During a home visit, which action by the nurse breaks bag technique?",
+   "options": [
+    {
+     "text": "Placing the bag on a clean paper on a table",
+     "correct": false,
+     "why": "correct practice."
+    },
+    {
+     "text": "Washing hands before opening the bag",
+     "correct": false,
+     "why": "correct practice."
+    },
+    {
+     "text": "Putting the used thermometer back without cleaning it",
+     "correct": true,
+     "why": "contaminates the bag and spreads infection to the next family."
+    },
+    {
+     "text": "Closing the bag when not in use",
+     "correct": false,
+     "why": "correct practice."
+    }
+   ]
+  },
+  {
+   "id": "ch-behavior-change-q1",
+   "unit": "ch-practice",
+   "note": "ch-behavior-change",
+   "stem": "A woman says she will not use a bed net because she believes malaria only affects children. Which health belief model concept is low?",
+   "options": [
+    {
+     "text": "Perceived barriers",
+     "correct": false,
+     "why": "barriers are the costs or obstacles to acting."
+    },
+    {
+     "text": "Perceived susceptibility",
+     "correct": true,
+     "why": "she does not believe she can get malaria."
+    },
+    {
+     "text": "Cue to action",
+     "correct": false,
+     "why": "a cue is a trigger, not a belief about risk."
+    },
+    {
+     "text": "Self-efficacy",
+     "correct": false,
+     "why": "this is belief in one's ability to act."
+    }
+   ]
+  },
+  {
+   "id": "ch-health-education-q1",
+   "unit": "ch-practice",
+   "note": "ch-health-education",
+   "stem": "What is the best method to teach a group of non-literate mothers how to prepare ORS?",
+   "options": [
+    {
+     "text": "Distributing printed leaflets",
+     "correct": false,
+     "why": "they cannot read them."
+    },
+    {
+     "text": "Radio message",
+     "correct": false,
+     "why": "gives awareness but not the practical skill."
+    },
+    {
+     "text": "Lecture on dehydration",
+     "correct": false,
+     "why": "lectures do not build a hands-on skill."
+    },
+    {
+     "text": "Demonstration followed by return demonstration",
+     "correct": true,
+     "why": "mothers see the skill and practise it."
+    }
+   ]
+  },
+  {
+   "id": "ch-school-health-q1",
+   "unit": "ch-practice",
+   "note": "ch-school-health",
+   "stem": "A school nurse checks pupils' eyesight and weight and refers those with problems. Which school health component is this?",
+   "options": [
+    {
+     "text": "School health services",
+     "correct": true,
+     "why": "screening and referral are services."
+    },
+    {
+     "text": "Healthful school environment",
+     "correct": false,
+     "why": "this covers buildings, water, latrines."
+    },
+    {
+     "text": "Health education",
+     "correct": false,
+     "why": "this is teaching, not screening."
+    },
+    {
+     "text": "School–community link",
+     "correct": false,
+     "why": "this is about parents and community involvement."
+    }
+   ]
+  },
+  {
+   "id": "ch-occupational-health-q1",
+   "unit": "ch-practice",
+   "note": "ch-occupational-health",
+   "stem": "A factory wants the most effective way to reduce a toxic solvent risk. What should the occupational health nurse recommend first?",
+   "options": [
+    {
+     "text": "Give all workers gloves and masks",
+     "correct": false,
+     "why": "PPE is the least effective control."
+    },
+    {
+     "text": "Rotate workers to reduce exposure time",
+     "correct": false,
+     "why": "administrative control, weaker than substitution."
+    },
+    {
+     "text": "Replace the solvent with a safer one",
+     "correct": true,
+     "why": "substitution removes the hazard near its source."
+    },
+    {
+     "text": "Teach workers about the solvent",
+     "correct": false,
+     "why": "training alone does not remove the hazard."
+    }
+   ]
+  },
+  {
+   "id": "ch-outbreak-types-q1",
+   "unit": "ch-epi",
+   "note": "ch-outbreak-types",
+   "stem": "Food handlers develop diarrhea within a short time and all are diagnosed with food poisoning. What type of outbreak is this?",
+   "options": [
+    {
+     "text": "Propagated",
+     "correct": false,
+     "why": "propagated spread is person to person with successive waves."
+    },
+    {
+     "text": "Common source, point",
+     "correct": true,
+     "why": "single shared exposure, cases in a short period."
+    },
+    {
+     "text": "Endemic",
+     "correct": false,
+     "why": "endemic means constant usual presence, not an outbreak."
+    },
+    {
+     "text": "Pandemic",
+     "correct": false,
+     "why": "pandemic spreads across countries and continents."
+    }
+   ]
+  },
+  {
+   "id": "ch-epi-terms-q1",
+   "unit": "ch-epi",
+   "note": "ch-epi-terms",
+   "stem": "Of 200 people who ate at a ceremony, 50 developed diarrhea. What is the attack rate?",
+   "options": [
+    {
+     "text": "10%",
+     "correct": false,
+     "why": "wrong calculation."
+    },
+    {
+     "text": "40%",
+     "correct": false,
+     "why": "wrong calculation."
+    },
+    {
+     "text": "4%",
+     "correct": false,
+     "why": "wrong calculation."
+    },
+    {
+     "text": "25%",
+     "correct": true,
+     "why": "50 ÷ 200 × 100 = 25%."
+    }
+   ]
+  },
+  {
+   "id": "ch-surveillance-q1",
+   "unit": "ch-epi",
+   "note": "ch-surveillance",
+   "stem": "A nurse at a health center sees one suspected case of neonatal tetanus. What should she do?",
+   "options": [
+    {
+     "text": "Wait for more cases before reporting",
+     "correct": false,
+     "why": "one suspected case must be reported."
+    },
+    {
+     "text": "Report immediately to the next level",
+     "correct": true,
+     "why": "neonatal tetanus is immediately reportable."
+    },
+    {
+     "text": "Include it only in the monthly report",
+     "correct": false,
+     "why": "it is not a routine monthly item."
+    },
+    {
+     "text": "Report after the baby recovers",
+     "correct": false,
+     "why": "reporting must not be delayed."
+    }
+   ]
+  },
+  {
+   "id": "ch-epi-schedule-q1",
+   "unit": "ch-immun-env",
+   "note": "ch-epi-schedule",
+   "stem": "A 4-month-old missed the 10-week vaccines and comes today. What should the nurse do?",
+   "options": [
+    {
+     "text": "Restart the series from the first dose",
+     "correct": false,
+     "why": "series are never restarted."
+    },
+    {
+     "text": "Give only measles vaccine",
+     "correct": false,
+     "why": "measles is due at 9 months."
+    },
+    {
+     "text": "Wait until 9 months and give all together",
+     "correct": false,
+     "why": "delays protection unnecessarily."
+    },
+    {
+     "text": "Give the next due doses and continue the schedule",
+     "correct": true,
+     "why": "continue where the child stopped."
+    }
+   ]
+  },
+  {
+   "id": "ch-cold-chain-q1",
+   "unit": "ch-immun-env",
+   "note": "ch-cold-chain",
+   "stem": "What is the correct storage temperature for vaccines in a health center refrigerator?",
+   "options": [
+    {
+     "text": "+2 to +8 °C",
+     "correct": true,
+     "why": "correct range for all vaccines at facility level."
+    },
+    {
+     "text": "–15 to –25 °C",
+     "correct": false,
+     "why": "freezer range; freezes and destroys Penta, Td, PCV."
+    },
+    {
+     "text": "+8 to +15 °C",
+     "correct": false,
+     "why": "too warm; vaccines lose potency."
+    },
+    {
+     "text": "0 to +2 °C",
+     "correct": false,
+     "why": "too close to freezing for freeze-sensitive vaccines."
+    }
+   ]
+  },
+  {
+   "id": "ch-safe-water-q1",
+   "unit": "ch-immun-env",
+   "note": "ch-safe-water",
+   "stem": "During a diarrhea outbreak, a family has only stream water and fuel to boil it. What should the nurse teach?",
+   "options": [
+    {
+     "text": "Bring it to a rolling boil for at least 1 minute and store covered",
+     "correct": true,
+     "why": "boiling kills pathogens; covering prevents recontamination."
+    },
+    {
+     "text": "Let it settle overnight and drink the top layer",
+     "correct": false,
+     "why": "settling alone does not kill pathogens."
+    },
+    {
+     "text": "Warm it until it feels hot",
+     "correct": false,
+     "why": "warming is not enough; a rolling boil is needed."
+    },
+    {
+     "text": "Drink it only in the morning",
+     "correct": false,
+     "why": "time of drinking does not make it safe."
+    }
+   ]
+  },
+  {
+   "id": "ch-sanitation-q1",
+   "unit": "ch-immun-env",
+   "note": "ch-sanitation",
+   "stem": "A family's well is on lower ground behind the house. Where should the new pit latrine be built?",
+   "options": [
+    {
+     "text": "Next to the well for easy access",
+     "correct": false,
+     "why": "contaminates the water source."
+    },
+    {
+     "text": "Downhill from the well and at least 30 m away",
+     "correct": true,
+     "why": "prevents faecal contamination of the well."
+    },
+    {
+     "text": "Uphill from the well at 10 m",
+     "correct": false,
+     "why": "too close and seepage flows down to the well."
+    },
+    {
+     "text": "Anywhere, if it has a cover",
+     "correct": false,
+     "why": "a cover does not stop groundwater contamination."
+    }
+   ]
+  },
+  {
+   "id": "ch-family-planning-q1",
+   "unit": "ch-mch",
+   "note": "ch-family-planning",
+   "stem": "A breastfeeding mother 6 weeks postpartum wants contraception for 3–4 years. Which method is most suitable?",
+   "options": [
+    {
+     "text": "Combined oral pills",
+     "correct": false,
+     "why": "estrogen can reduce milk supply under 6 months."
+    },
+    {
+     "text": "Calendar method",
+     "correct": false,
+     "why": "unreliable postpartum with irregular cycles."
+    },
+    {
+     "text": "Implant",
+     "correct": true,
+     "why": "long-acting, progestin-only, safe in breastfeeding."
+    },
+    {
+     "text": "Tubal ligation",
+     "correct": false,
+     "why": "permanent; she wants spacing only."
+    }
+   ]
+  },
+  {
+   "id": "ch-anc-pnc-q1",
+   "unit": "ch-mch",
+   "note": "ch-anc-pnc",
+   "stem": "During a postnatal home visit, which newborn finding needs urgent referral?",
+   "options": [
+    {
+     "text": "Respiratory rate 45/min",
+     "correct": false,
+     "why": "normal newborn rate is about 30–60/min."
+    },
+    {
+     "text": "Small white spots on the nose",
+     "correct": false,
+     "why": "milia, harmless."
+    },
+    {
+     "text": "Passing yellow seedy stools",
+     "correct": false,
+     "why": "normal for a breastfed baby."
+    },
+    {
+     "text": "Not able to feed",
+     "correct": true,
+     "why": "a newborn danger sign."
+    }
+   ]
+  },
+  {
+   "id": "ch-community-nutrition-q1",
+   "unit": "ch-mch",
+   "note": "ch-community-nutrition",
+   "stem": "A 2-year-old has MUAC 11 cm, no oedema, passes the appetite test and has no complications. Where should the child be managed?",
+   "options": [
+    {
+     "text": "Outpatient Therapeutic Program",
+     "correct": true,
+     "why": "uncomplicated SAM with appetite → OTP with RUTF."
+    },
+    {
+     "text": "Stabilization center",
+     "correct": false,
+     "why": "for SAM with complications or failed appetite test."
+    },
+    {
+     "text": "No treatment, just advice",
+     "correct": false,
+     "why": "MUAC below 11.5 cm is SAM and needs treatment."
+    },
+    {
+     "text": "Supplementary feeding for MAM",
+     "correct": false,
+     "why": "MUAC 11 cm is SAM, not MAM."
+    }
+   ]
+  },
+  {
+   "id": "ch-disaster-q1",
+   "unit": "ch-mch",
+   "note": "ch-disaster",
+   "stem": "A health office runs drills, trains staff and stocks supplies before the rainy season. Which disaster phase is this?",
+   "options": [
+    {
+     "text": "Response",
+     "correct": false,
+     "why": "response happens after the event."
+    },
+    {
+     "text": "Recovery",
+     "correct": false,
+     "why": "recovery is rebuilding after the event."
+    },
+    {
+     "text": "Preparedness",
+     "correct": true,
+     "why": "plans, training, drills and stockpiles before the event."
+    },
+    {
+     "text": "Rehabilitation",
+     "correct": false,
+     "why": "part of recovery after the event."
+    }
+   ]
+  },
+  {
+   "id": "bank-q005",
+   "unit": "ch-epi",
+   "note": "ch-outbreak-types",
+   "stem": "After a wedding, many guests suddenly develop vomiting, watery diarrhea, fever and cramps within a short time; all are diagnosed with food poisoning. What type of outbreak is this?",
+   "options": [
+    {
+     "text": "Point common-source epidemic",
+     "correct": true,
+     "why": "everyone was exposed to one source at one time, so cases appear together in a short burst."
+    },
+    {
+     "text": "Propagated epidemic",
+     "correct": false,
+     "why": "spreads person to person over a longer time."
+    },
+    {
+     "text": "Intermittent common source",
+     "correct": false,
+     "why": "exposure repeats on and off."
+    },
+    {
+     "text": "Continuous common source",
+     "correct": false,
+     "why": "exposure continues over a long period."
+    }
+   ]
+  },
+  {
+   "id": "bank-q006",
+   "unit": "ch-system",
+   "note": "ch-prevention-levels",
+   "stem": "A nurse teaches a community that minimizing exposure is the most important way to prevent COVID-19. What level of prevention is this?",
+   "options": [
+    {
+     "text": "Secondary prevention",
+     "correct": false,
+     "why": "early detection and treatment of disease that already exists."
+    },
+    {
+     "text": "Primordial prevention",
+     "correct": false,
+     "why": "preventing risk factors from developing in the first place (social and environmental conditions)."
+    },
+    {
+     "text": "Tertiary prevention",
+     "correct": false,
+     "why": "limiting disability after disease."
+    },
+    {
+     "text": "Primary prevention",
+     "correct": true,
+     "why": "stopping the disease before it starts in healthy people, e.g. avoiding exposure."
+    }
+   ]
+  },
+  {
+   "id": "bank-q007",
+   "unit": "ch-immun-env",
+   "note": "ch-cold-chain",
+   "stem": "A nurse receives a new refrigerator and 100 types of vaccine. What temperature should the refrigerator be set to?",
+   "options": [
+    {
+     "text": "−8 °C to +2 °C",
+     "correct": false,
+     "why": "too cold; freezes many vaccines."
+    },
+    {
+     "text": "−2 °C to +8 °C",
+     "correct": false,
+     "why": "below zero freezes and damages vaccines."
+    },
+    {
+     "text": "−8 °C to −2 °C",
+     "correct": false,
+     "why": "freezing range."
+    },
+    {
+     "text": "+2 °C to +8 °C",
+     "correct": true,
+     "why": "the standard cold-chain range for vaccines in a refrigerator."
+    }
+   ]
+  },
+  {
+   "id": "bank-q008",
+   "unit": "ch-system",
+   "note": "ch-hep",
+   "stem": "A clinical nurse taught a community about infection prevention. The community practiced it daily, their health was maintained, and they credited primary prevention. Which communication stage does this show?",
+   "options": [
+    {
+     "text": "Attracting the audience's attention",
+     "correct": false,
+     "why": "an early stage."
+    },
+    {
+     "text": "Understanding the message",
+     "correct": false,
+     "why": "a middle stage."
+    },
+    {
+     "text": "Reaching the intended audience",
+     "correct": false,
+     "why": "the first stage."
+    },
+    {
+     "text": "Improving health",
+     "correct": true,
+     "why": "the final stage: the message led to practice and better health."
+    }
+   ]
+  }
+ ]
 }

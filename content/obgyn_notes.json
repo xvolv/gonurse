@@ -1,6 +1,6 @@
 {
  "course": "Obstetrics & Gynecology Nursing",
- "version": 2,
+ "version": 3,
  "updated": "2026-11-25",
  "language": "en",
  "sources": {
@@ -4979,6 +4979,230 @@
      "text": "Running long distances",
      "correct": false,
      "why": "increases downward pressure."
+    }
+   ]
+  },
+  {
+   "id": "bank-q013",
+   "unit": "og-post",
+   "note": "og-fp-hormonal",
+   "stem": "A 28-year-old multiparous woman is 14 days postpartum and not breastfeeding, with no chronic disease. What is the most appropriate contraceptive?",
+   "options": [
+    {
+     "text": "Progestin-only injectable",
+     "correct": true,
+     "why": "safe immediately after delivery; contains no estrogen."
+    },
+    {
+     "text": "Combined oral contraceptive",
+     "correct": false,
+     "why": "estrogen is avoided before 21 days postpartum (clot risk)."
+    },
+    {
+     "text": "Female sterilization",
+     "correct": false,
+     "why": "permanent; nothing suggests she wants that."
+    },
+    {
+     "text": "Combined vaginal ring",
+     "correct": false,
+     "why": "contains estrogen."
+    }
+   ]
+  },
+  {
+   "id": "bank-q014",
+   "unit": "og-post",
+   "note": "og-fp-hormonal",
+   "stem": "A 34-year-old woman treated for breast cancer, with a history of deep vein thrombosis, wants contraception. What is the most appropriate method?",
+   "options": [
+    {
+     "text": "Copper IUD",
+     "correct": true,
+     "why": "no hormones, so safe with breast cancer and past clots."
+    },
+    {
+     "text": "Combined vaginal ring",
+     "correct": false,
+     "why": "estrogen: contraindicated with clots and breast cancer."
+    },
+    {
+     "text": "Progestin-only injectable",
+     "correct": false,
+     "why": "hormonal methods are avoided after breast cancer."
+    },
+    {
+     "text": "Combined pill",
+     "correct": false,
+     "why": "estrogen: contraindicated."
+    }
+   ]
+  },
+  {
+   "id": "bank-q015",
+   "unit": "og-preg",
+   "note": "og-edd-gtpal",
+   "stem": "A 19-year-old primigravida's LNMP was 14/01/2014 E.C. Today is 17/05/2014 E.C. What is the gestational age?",
+   "options": [
+    {
+     "text": "17+3 weeks",
+     "correct": false,
+     "why": "one day short."
+    },
+    {
+     "text": "17+4 weeks",
+     "correct": true,
+     "why": "Ethiopian months have 30 days: 4 months = 120 days, + 3 days = 123 days = 17 weeks 4 days."
+    },
+    {
+     "text": "16+3 weeks",
+     "correct": false,
+     "why": "incorrect count."
+    },
+    {
+     "text": "16+4 weeks",
+     "correct": false,
+     "why": "incorrect count."
+    }
+   ]
+  },
+  {
+   "id": "bank-q016",
+   "unit": "og-comp",
+   "note": "og-amniotic-fluid",
+   "stem": "At her first ANC visit, a woman has an amniotic fluid index of 24, fetal weight 10% above gestational age, FHR 110/min, BP 90/60. She is diagnosed with an amniotic fluid disorder. Which finding points to it?",
+   "options": [
+    {
+     "text": "Increased fetal weight",
+     "correct": false,
+     "why": "not a measure of amniotic fluid."
+    },
+    {
+     "text": "FHR 110/min",
+     "correct": false,
+     "why": "a heart rate finding."
+    },
+    {
+     "text": "Amniotic fluid index 24",
+     "correct": true,
+     "why": "AFI of 24 cm or more = polyhydramnios."
+    },
+    {
+     "text": "BP 90/60",
+     "correct": false,
+     "why": "unrelated to amniotic fluid."
+    }
+   ]
+  },
+  {
+   "id": "bank-q017",
+   "unit": "og-preg",
+   "note": "og-anc",
+   "stem": "A 26-year-old G2P1 at 32 weeks has headache, breathlessness and fatigue. Pale conjunctiva; Hgb 10 g/dl. Which finding best indicates her problem?",
+   "options": [
+    {
+     "text": "Headache",
+     "correct": false,
+     "why": "non-specific."
+    },
+    {
+     "text": "Pale conjunctiva",
+     "correct": false,
+     "why": "a sign suggesting anemia, but not confirmatory."
+    },
+    {
+     "text": "Dyspnea",
+     "correct": false,
+     "why": "non-specific."
+    },
+    {
+     "text": "Hgb 10 g/dl",
+     "correct": true,
+     "why": "below 11 g/dl in pregnancy confirms anemia."
+    }
+   ]
+  },
+  {
+   "id": "bank-q018",
+   "unit": "og-gyn",
+   "note": "og-cervical-cancer",
+   "stem": "A 43-year-old HIV-positive woman has postcoital bleeding, foul yellow discharge, and an exophytic cervical mass that bleeds on contact. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Cervical cancer",
+     "correct": true,
+     "why": "postcoital bleeding + a friable exophytic mass, in a high-risk (HIV) woman."
+    },
+    {
+     "text": "Cervical polyp",
+     "correct": false,
+     "why": "small, smooth, usually not foul-smelling."
+    },
+    {
+     "text": "Cervical eversion",
+     "correct": false,
+     "why": "red area, not a mass."
+    },
+    {
+     "text": "Cervical ectopy",
+     "correct": false,
+     "why": "same as eversion; benign."
+    }
+   ]
+  },
+  {
+   "id": "bank-q019",
+   "unit": "og-gyn",
+   "note": "og-cervical-cancer",
+   "stem": "A postmenopausal woman with endometrial cancer has bleeding, offensive discharge and pallor. She shows fear, guilt, anxiety and denial. What is the most appropriate nursing intervention?",
+   "options": [
+    {
+     "text": "Provide emotional support",
+     "correct": true,
+     "why": "her nursing need here is psychological: fear, guilt, anxiety, denial."
+    },
+    {
+     "text": "Provide antibiotics",
+     "correct": false,
+     "why": "a medical order, and doesn't address her emotions."
+    },
+    {
+     "text": "Provide radiation therapy",
+     "correct": false,
+     "why": "medical treatment, not the nursing intervention asked."
+    },
+    {
+     "text": "Provide chemotherapy",
+     "correct": false,
+     "why": "medical treatment."
+    }
+   ]
+  },
+  {
+   "id": "bank-q020",
+   "unit": "og-gyn",
+   "note": "og-pid",
+   "stem": "A woman using an IUCD for 6 months has lower abdominal pain, pain during intercourse, and uterine and cervical tenderness. What is the priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Risk for injury",
+     "correct": false,
+     "why": "not the main problem."
+    },
+    {
+     "text": "Risk for trauma",
+     "correct": false,
+     "why": "not the main problem."
+    },
+    {
+     "text": "Risk for bleeding",
+     "correct": false,
+     "why": "no bleeding described."
+    },
+    {
+     "text": "Risk for infection",
+     "correct": true,
+     "why": "the picture suggests pelvic infection (PID) linked to the IUCD."
     }
    ]
   }

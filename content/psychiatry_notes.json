@@ -1,6 +1,6 @@
 {
  "course": "Psychiatric & Mental Health Nursing",
- "version": 3,
+ "version": 4,
  "updated": "2026-12-13",
  "language": "en",
  "sources": {},
@@ -1901,5 +1901,958 @@
    ]
   }
  ],
- "questions": []
+ "questions": [
+  {
+   "id": "ps-comm-techniques-q1",
+   "unit": "ps-found",
+   "note": "ps-comm-techniques",
+   "stem": "A patient says, 'I'm a failure. My family would be better off without me.' Which response is most therapeutic?",
+   "options": [
+    {
+     "text": "'Don't say that. Your family loves you.'",
+     "correct": false,
+     "why": "false reassurance; dismisses her feeling."
+    },
+    {
+     "text": "'Why do you think you are a failure?'",
+     "correct": false,
+     "why": "'why' questions put the patient on the defensive."
+    },
+    {
+     "text": "'You feel your family would be better off without you. Are you thinking of killing yourself?'",
+     "correct": true,
+     "why": "reflects the feeling and asks directly about suicide."
+    },
+    {
+     "text": "'Let's talk about something more cheerful.'",
+     "correct": false,
+     "why": "changes the subject; blocks communication."
+    }
+   ]
+  },
+  {
+   "id": "ps-comm-blocks-q1",
+   "unit": "ps-found",
+   "note": "ps-comm-blocks",
+   "stem": "A patient says, 'The doctor doesn't know what he is doing.' Which nurse response is a communication block?",
+   "options": [
+    {
+     "text": "'You sound unhappy with your care.'",
+     "correct": false,
+     "why": "reflecting; therapeutic."
+    },
+    {
+     "text": "'Tell me more about what happened.'",
+     "correct": false,
+     "why": "open-ended; therapeutic."
+    },
+    {
+     "text": "'What makes you feel that way?'",
+     "correct": false,
+     "why": "explores the feeling; acceptable."
+    },
+    {
+     "text": "'Dr. Abebe is the best doctor in this hospital.'",
+     "correct": true,
+     "why": "defending; blocks the patient from expressing concern."
+    }
+   ]
+  },
+  {
+   "id": "ps-relationship-milieu-q1",
+   "unit": "ps-found",
+   "note": "ps-relationship-milieu",
+   "stem": "A patient says, 'I'm going to miss you. Can I have your phone number to stay in touch?' The nurse is in the termination phase. What is the best response?",
+   "options": [
+    {
+     "text": "Give the number so the patient feels supported",
+     "correct": false,
+     "why": "the relationship is professional and must end."
+    },
+    {
+     "text": "'It sounds like ending our meetings is hard for you. Let's talk about that.'",
+     "correct": true,
+     "why": "explores feelings about termination while keeping boundaries."
+    },
+    {
+     "text": "'I'm not allowed to do that.'",
+     "correct": false,
+     "why": "blocks feelings and blames rules."
+    },
+    {
+     "text": "Avoid the patient for the last few days",
+     "correct": false,
+     "why": "abandons the patient; termination should be planned."
+    }
+   ]
+  },
+  {
+   "id": "ps-defense-q1",
+   "unit": "ps-found",
+   "note": "ps-defense",
+   "stem": "A student who failed an exam says, 'The teacher didn't like me, so she gave me a low mark.' Which defense mechanism is this?",
+   "options": [
+    {
+     "text": "Rationalization",
+     "correct": true,
+     "why": "gives a reasonable-sounding excuse for failure."
+    },
+    {
+     "text": "Displacement",
+     "correct": false,
+     "why": "would mean taking anger out on a safer person."
+    },
+    {
+     "text": "Sublimation",
+     "correct": false,
+     "why": "turns a drive into a socially useful activity."
+    },
+    {
+     "text": "Reaction formation",
+     "correct": false,
+     "why": "would mean acting opposite to true feelings."
+    }
+   ]
+  },
+  {
+   "id": "ps-legal-q1",
+   "unit": "ps-found",
+   "note": "ps-legal",
+   "stem": "A patient says, 'I'll tell you something if you promise not to tell anyone.' What is the best response?",
+   "options": [
+    {
+     "text": "'I promise. You can trust me.'",
+     "correct": false,
+     "why": "the nurse cannot keep secrets that affect safety."
+    },
+    {
+     "text": "'Then don't tell me.'",
+     "correct": false,
+     "why": "shuts the patient down."
+    },
+    {
+     "text": "'I'll only tell the doctor.'",
+     "correct": false,
+     "why": "still a promise she may not be able to keep; not honest."
+    },
+    {
+     "text": "'I can't promise that. If it affects your safety or others', I must share it with the team.'",
+     "correct": true,
+     "why": "honest about the limits of confidentiality."
+    }
+   ]
+  },
+  {
+   "id": "ps-crisis-q1",
+   "unit": "ps-found",
+   "note": "ps-crisis",
+   "stem": "A man arrives at the clinic in crisis after his house burned down. What is the nurse's first priority?",
+   "options": [
+    {
+     "text": "Assess his risk of harming himself",
+     "correct": true,
+     "why": "safety is always first in crisis."
+    },
+    {
+     "text": "Explore his childhood relationships",
+     "correct": false,
+     "why": "crisis work focuses on the present."
+    },
+    {
+     "text": "Refer him for long-term psychotherapy",
+     "correct": false,
+     "why": "not the immediate need."
+    },
+    {
+     "text": "Teach relaxation exercises",
+     "correct": false,
+     "why": "useful later; safety comes first."
+    }
+   ]
+  },
+  {
+   "id": "ps-mse-terms-q1",
+   "unit": "ps-psychosis",
+   "note": "ps-mse-terms",
+   "stem": "A patient on the ward repeats every word the nurse says. What is this called?",
+   "options": [
+    {
+     "text": "Neologism",
+     "correct": false,
+     "why": "inventing new words."
+    },
+    {
+     "text": "Perseveration",
+     "correct": false,
+     "why": "repeating his own idea, not the nurse's words."
+    },
+    {
+     "text": "Clang association",
+     "correct": false,
+     "why": "rhyming words."
+    },
+    {
+     "text": "Echolalia",
+     "correct": true,
+     "why": "repeating another person's words."
+    }
+   ]
+  },
+  {
+   "id": "ps-schizophrenia-q1",
+   "unit": "ps-psychosis",
+   "note": "ps-schizophrenia",
+   "stem": "A man has had hallucinations and disorganized speech for 3 months. Before this he was well. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Brief psychotic disorder",
+     "correct": false,
+     "why": "lasts less than 1 month."
+    },
+    {
+     "text": "Schizophrenia",
+     "correct": false,
+     "why": "needs at least 6 months of illness."
+    },
+    {
+     "text": "Schizophreniform disorder",
+     "correct": true,
+     "why": "psychotic symptoms lasting 1 to 6 months."
+    },
+    {
+     "text": "Delusional disorder",
+     "correct": false,
+     "why": "has delusions only, without disorganized speech."
+    }
+   ]
+  },
+  {
+   "id": "ps-eps-q1",
+   "unit": "ps-psychosis",
+   "note": "ps-eps",
+   "stem": "A woman on chlorpromazine for 5 years has repeated lip smacking and tongue thrusting. What is this?",
+   "options": [
+    {
+     "text": "Acute dystonia",
+     "correct": false,
+     "why": "sudden spasm in the first days of treatment."
+    },
+    {
+     "text": "Akathisia",
+     "correct": false,
+     "why": "restlessness and inability to sit still."
+    },
+    {
+     "text": "Tardive dyskinesia",
+     "correct": true,
+     "why": "late, involuntary mouth and face movements after long use."
+    },
+    {
+     "text": "Neuroleptic malignant syndrome",
+     "correct": false,
+     "why": "fever, rigidity and confusion; an emergency."
+    }
+   ]
+  },
+  {
+   "id": "ps-antipsychotics-q1",
+   "unit": "ps-psychosis",
+   "note": "ps-antipsychotics",
+   "stem": "A patient on clozapine reports sore throat and fever. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Give paracetamol and continue the dose",
+     "correct": false,
+     "why": "may be agranulocytosis; this hides the problem."
+    },
+    {
+     "text": "Encourage warm salt-water gargles",
+     "correct": false,
+     "why": "does not address the danger."
+    },
+    {
+     "text": "Withhold the dose and report for a blood count",
+     "correct": true,
+     "why": "infection signs on clozapine suggest agranulocytosis."
+    },
+    {
+     "text": "Reassure that this is a common cold",
+     "correct": false,
+     "why": "false reassurance; potentially fatal."
+    }
+   ]
+  },
+  {
+   "id": "ps-depression-q1",
+   "unit": "ps-mood",
+   "note": "ps-depression",
+   "stem": "A severely depressed patient sits alone in her room. What is the best nursing action?",
+   "options": [
+    {
+     "text": "Leave her alone until she is ready to talk",
+     "correct": false,
+     "why": "increases isolation."
+    },
+    {
+     "text": "Ask her to lead the ward group meeting",
+     "correct": false,
+     "why": "too demanding; sets her up to fail."
+    },
+    {
+     "text": "Sit with her for short periods, even in silence",
+     "correct": true,
+     "why": "shows acceptance and builds trust without pressure."
+    },
+    {
+     "text": "Tell her to cheer up because she has much to live for",
+     "correct": false,
+     "why": "belittles her feelings."
+    }
+   ]
+  },
+  {
+   "id": "ps-suicide-q1",
+   "unit": "ps-mood",
+   "note": "ps-suicide",
+   "stem": "When is a depressed patient most at risk of suicide?",
+   "options": [
+    {
+     "text": "When energy improves after starting antidepressants",
+     "correct": true,
+     "why": "the patient now has the energy to carry out a plan."
+    },
+    {
+     "text": "On the first day of admission when deeply withdrawn",
+     "correct": false,
+     "why": "risk is present, but too little energy to act is common."
+    },
+    {
+     "text": "While asleep at night",
+     "correct": false,
+     "why": "not a recognized peak."
+    },
+    {
+     "text": "During group therapy",
+     "correct": false,
+     "why": "observed setting; not the highest risk."
+    }
+   ]
+  },
+  {
+   "id": "ps-mania-q1",
+   "unit": "ps-mood",
+   "note": "ps-mania",
+   "stem": "A manic patient cannot sit still long enough to eat. Which intervention is best?",
+   "options": [
+    {
+     "text": "Insist he sits at the table until he finishes",
+     "correct": false,
+     "why": "unrealistic; leads to power struggles."
+    },
+    {
+     "text": "Offer sandwiches and fruit he can eat while walking",
+     "correct": true,
+     "why": "high-calorie finger foods meet nutrition needs."
+    },
+    {
+     "text": "Wait until he is hungry enough to sit",
+     "correct": false,
+     "why": "he may not notice hunger; risk of exhaustion."
+    },
+    {
+     "text": "Let him eat with the whole group to encourage him",
+     "correct": false,
+     "why": "too stimulating."
+    }
+   ]
+  },
+  {
+   "id": "ps-lithium-q1",
+   "unit": "ps-mood",
+   "note": "ps-lithium",
+   "stem": "A patient on lithium has severe diarrhea, coarse tremor and ataxia. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Hold the dose and notify for a lithium level",
+     "correct": true,
+     "why": "signs of toxicity; stop and check the level."
+    },
+    {
+     "text": "Give the next dose with food",
+     "correct": false,
+     "why": "may worsen toxicity."
+    },
+    {
+     "text": "Restrict fluids",
+     "correct": false,
+     "why": "dehydration raises lithium levels."
+    },
+    {
+     "text": "Advise a low-salt diet",
+     "correct": false,
+     "why": "low sodium increases lithium retention."
+    }
+   ]
+  },
+  {
+   "id": "ps-antidepressants-q1",
+   "unit": "ps-mood",
+   "note": "ps-antidepressants",
+   "stem": "A patient taking phenelzine (an MAOI) asks which food to avoid. Which answer is correct?",
+   "options": [
+    {
+     "text": "Fresh fruit",
+     "correct": false,
+     "why": "allowed."
+    },
+    {
+     "text": "Fresh chicken",
+     "correct": false,
+     "why": "fresh meat is low in tyramine."
+    },
+    {
+     "text": "Rice",
+     "correct": false,
+     "why": "allowed."
+    },
+    {
+     "text": "Aged cheese",
+     "correct": true,
+     "why": "high in tyramine; can cause hypertensive crisis."
+    }
+   ]
+  },
+  {
+   "id": "ps-ect-q1",
+   "unit": "ps-mood",
+   "note": "ps-ect",
+   "stem": "A patient is awake after ECT and asks, 'Where am I? What happened?' What is the best nursing action?",
+   "options": [
+    {
+     "text": "Report this as a serious complication",
+     "correct": false,
+     "why": "temporary confusion is expected."
+    },
+    {
+     "text": "Give her breakfast right away",
+     "correct": false,
+     "why": "first check that she is fully awake and the gag reflex is present."
+    },
+    {
+     "text": "Calmly reorient her to time, place and the treatment",
+     "correct": true,
+     "why": "post-ECT confusion is managed by reorientation."
+    },
+    {
+     "text": "Cancel the remaining treatments",
+     "correct": false,
+     "why": "not indicated for expected confusion."
+    }
+   ]
+  },
+  {
+   "id": "ps-anxiety-gad-panic-q1",
+   "unit": "ps-anxiety",
+   "note": "ps-anxiety-gad-panic",
+   "stem": "A patient is having a panic attack in the clinic. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Stay with her and guide slow breathing in a calm voice",
+     "correct": true,
+     "why": "presence and simple directions reduce panic."
+    },
+    {
+     "text": "Teach her about the causes of panic attacks",
+     "correct": false,
+     "why": "she cannot learn during panic."
+    },
+    {
+     "text": "Leave her alone to calm down",
+     "correct": false,
+     "why": "she may feel abandoned and unsafe."
+    },
+    {
+     "text": "Ask her why she is so anxious",
+     "correct": false,
+     "why": "'why' questions add pressure."
+    }
+   ]
+  },
+  {
+   "id": "ps-anxiety-ocd-ptsd-q1",
+   "unit": "ps-anxiety",
+   "note": "ps-anxiety-ocd-ptsd",
+   "stem": "A newly admitted patient with OCD checks the door lock many times and is late for breakfast. What is the best initial action?",
+   "options": [
+    {
+     "text": "Lock the door so he cannot check it",
+     "correct": false,
+     "why": "blocking the ritual raises anxiety."
+    },
+    {
+     "text": "Tell him he will miss breakfast if he is late again",
+     "correct": false,
+     "why": "punitive; does not reduce anxiety."
+    },
+    {
+     "text": "Wake him earlier so he has time for the ritual before breakfast",
+     "correct": true,
+     "why": "allows the ritual early on while meeting needs."
+    },
+    {
+     "text": "Explain that his fears are not logical",
+     "correct": false,
+     "why": "he already knows; this does not help."
+    }
+   ]
+  },
+  {
+   "id": "ps-somatic-q1",
+   "unit": "ps-anxiety",
+   "note": "ps-somatic",
+   "stem": "A patient with conversion blindness says, 'I can't see anything.' What is the best nursing approach?",
+   "options": [
+    {
+     "text": "Tell him there is nothing wrong with his eyes",
+     "correct": false,
+     "why": "argues; increases anxiety."
+    },
+    {
+     "text": "Do everything for him",
+     "correct": false,
+     "why": "reinforces the sick role."
+    },
+    {
+     "text": "Ask the doctor for more eye tests",
+     "correct": false,
+     "why": "the physical cause has already been ruled out."
+    },
+    {
+     "text": "Focus on his feelings and stressors rather than the blindness",
+     "correct": true,
+     "why": "reduces secondary gain and addresses the anxiety."
+    }
+   ]
+  },
+  {
+   "id": "ps-personality-q1",
+   "unit": "ps-anxiety",
+   "note": "ps-personality",
+   "stem": "A patient with antisocial personality asks the nurse for a cigarette break outside ward rules: 'You're the nicest nurse here.' Best response?",
+   "options": [
+    {
+     "text": "'OK, just this once.'",
+     "correct": false,
+     "why": "breaks limits; rewards manipulation."
+    },
+    {
+     "text": "'Why are you trying to manipulate me?'",
+     "correct": false,
+     "why": "accusing and defensive."
+    },
+    {
+     "text": "'The ward rule applies to everyone. Breaks are at 3 p.m.'",
+     "correct": true,
+     "why": "firm, consistent limit setting."
+    },
+    {
+     "text": "'I'll ask the other nurses if they will allow it.'",
+     "correct": false,
+     "why": "invites splitting of staff."
+    }
+   ]
+  },
+  {
+   "id": "ps-eating-q1",
+   "unit": "ps-anxiety",
+   "note": "ps-eating",
+   "stem": "A patient with bulimia goes to the bathroom right after every meal. What should the nurse do?",
+   "options": [
+    {
+     "text": "Allow privacy to build trust",
+     "correct": false,
+     "why": "she may vomit."
+    },
+    {
+     "text": "Give her laxatives to prevent constipation",
+     "correct": false,
+     "why": "laxatives are a purging method."
+    },
+    {
+     "text": "Let her eat alone in her room",
+     "correct": false,
+     "why": "removes supervision."
+    },
+    {
+     "text": "Supervise her for 1–2 hours after meals",
+     "correct": true,
+     "why": "prevents purging."
+    }
+   ]
+  },
+  {
+   "id": "ps-alcohol-q1",
+   "unit": "ps-substance",
+   "note": "ps-alcohol",
+   "stem": "A malnourished man with alcohol dependence is confused, ataxic and has nystagmus. His glucose is low. What should the nurse expect to give first?",
+   "options": [
+    {
+     "text": "50% dextrose alone",
+     "correct": false,
+     "why": "glucose before thiamine can worsen Wernicke encephalopathy."
+    },
+    {
+     "text": "Thiamine",
+     "correct": true,
+     "why": "treats Wernicke and must come before glucose."
+    },
+    {
+     "text": "Haloperidol",
+     "correct": false,
+     "why": "does not treat the cause; lowers seizure threshold."
+    },
+    {
+     "text": "Naloxone",
+     "correct": false,
+     "why": "reverses opioids, not alcohol."
+    }
+   ]
+  },
+  {
+   "id": "ps-khat-opioids-q1",
+   "unit": "ps-substance",
+   "note": "ps-khat-opioids",
+   "stem": "A patient is unresponsive with respirations of 6/min and pinpoint pupils. Which drug should the nurse prepare?",
+   "options": [
+    {
+     "text": "Flumazenil",
+     "correct": false,
+     "why": "reverses benzodiazepines."
+    },
+    {
+     "text": "Thiamine",
+     "correct": false,
+     "why": "for Wernicke encephalopathy."
+    },
+    {
+     "text": "Naloxone",
+     "correct": true,
+     "why": "reverses opioid respiratory depression."
+    },
+    {
+     "text": "Diazepam",
+     "correct": false,
+     "why": "would worsen respiratory depression."
+    }
+   ]
+  },
+  {
+   "id": "ps-delirium-dementia-q1",
+   "unit": "ps-special",
+   "note": "ps-delirium-dementia",
+   "stem": "Which finding best suggests delirium rather than dementia?",
+   "options": [
+    {
+     "text": "Sudden confusion that fluctuates during the day",
+     "correct": true,
+     "why": "acute, fluctuating course is typical of delirium."
+    },
+    {
+     "text": "Gradual memory loss over 3 years",
+     "correct": false,
+     "why": "dementia."
+    },
+    {
+     "text": "Clear level of consciousness",
+     "correct": false,
+     "why": "seen in dementia."
+    },
+    {
+     "text": "Difficulty finding words",
+     "correct": false,
+     "why": "progressive language loss is seen in dementia."
+    }
+   ]
+  },
+  {
+   "id": "ps-child-q1",
+   "unit": "ps-special",
+   "note": "ps-child",
+   "stem": "A child with autism becomes very upset when his daily routine changes. What is the best nursing action?",
+   "options": [
+    {
+     "text": "Change his routine often so he gets used to it",
+     "correct": false,
+     "why": "increases distress."
+    },
+    {
+     "text": "Ignore the outbursts",
+     "correct": false,
+     "why": "does not address the cause; risk of self-injury."
+    },
+    {
+     "text": "Place him in a busy group playroom",
+     "correct": false,
+     "why": "overstimulating."
+    },
+    {
+     "text": "Keep a consistent daily routine and prepare him before changes",
+     "correct": true,
+     "why": "sameness reduces anxiety in autism."
+    }
+   ]
+  },
+  {
+   "id": "ps-epilepsy-q1",
+   "unit": "ps-special",
+   "note": "ps-epilepsy",
+   "stem": "A man is having a generalized tonic-clonic seizure on the ward. What should the nurse do?",
+   "options": [
+    {
+     "text": "Put a spoon between his teeth",
+     "correct": false,
+     "why": "can break teeth and block the airway."
+    },
+    {
+     "text": "Hold his arms and legs firmly",
+     "correct": false,
+     "why": "restraint can cause injury."
+    },
+    {
+     "text": "Pour water on his face",
+     "correct": false,
+     "why": "risk of aspiration; a harmful traditional practice."
+    },
+    {
+     "text": "Protect his head and turn him on his side",
+     "correct": true,
+     "why": "prevents injury and aspiration."
+    }
+   ]
+  },
+  {
+   "id": "ps-aggression-restraint-q1",
+   "unit": "ps-special",
+   "note": "ps-aggression-restraint",
+   "stem": "An agitated patient is shouting and pacing but has not hit anyone. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Apply restraints immediately",
+     "correct": false,
+     "why": "not the first step; less restrictive measures first."
+    },
+    {
+     "text": "Tell him he will be secluded if he doesn't stop",
+     "correct": false,
+     "why": "threatening escalates aggression."
+    },
+    {
+     "text": "Ignore him until he calms down",
+     "correct": false,
+     "why": "risk of escalation to violence."
+    },
+    {
+     "text": "Talk to him calmly and offer choices while keeping a safe distance",
+     "correct": true,
+     "why": "verbal de-escalation is the first intervention."
+    }
+   ]
+  },
+  {
+   "id": "bank-q047",
+   "unit": "ps-substance",
+   "note": "ps-alcohol",
+   "stem": "A 26-year-old can't stop using a substance and gets headache, aggressiveness and generalized tonic-clonic seizures when he stops. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Caffeine dependence",
+     "correct": false,
+     "why": "withdrawal causes headache, not seizures."
+    },
+    {
+     "text": "Amphetamine dependence",
+     "correct": false,
+     "why": "withdrawal causes depression and fatigue."
+    },
+    {
+     "text": "Alcohol dependence",
+     "correct": true,
+     "why": "withdrawal can cause seizures."
+    },
+    {
+     "text": "Cannabis dependence",
+     "correct": false,
+     "why": "withdrawal is mild; no seizures."
+    }
+   ]
+  },
+  {
+   "id": "bank-q048",
+   "unit": "ps-substance",
+   "note": "ps-khat-opioids",
+   "stem": "A 35-year-old believes his wife wants to poison him and hears friends insulting him. Family support is good. Symptoms worsen when he chews khat and drinks alcohol. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Genetic",
+     "correct": false,
+     "why": "nothing in the history points to it."
+    },
+    {
+     "text": "Substance abuse",
+     "correct": true,
+     "why": "symptoms clearly worsen with khat and alcohol."
+    },
+    {
+     "text": "Psychological problem",
+     "correct": false,
+     "why": "not described."
+    },
+    {
+     "text": "Social problem",
+     "correct": false,
+     "why": "family and community support are good."
+    }
+   ]
+  },
+  {
+   "id": "bank-q049",
+   "unit": "ps-mood",
+   "note": "ps-antidepressants",
+   "stem": "A woman taking amitriptyline 100 mg/day has drowsiness, arrhythmia, weight gain and orthostatic hypotension and can't manage daily activities. What is the most appropriate option?",
+   "options": [
+    {
+     "text": "Shift to another tricyclic",
+     "correct": false,
+     "why": "same side effects."
+    },
+    {
+     "text": "Decrease the amitriptyline dose",
+     "correct": true,
+     "why": "side effects are dose-related."
+    },
+    {
+     "text": "Increase the dose",
+     "correct": false,
+     "why": "worsens toxicity."
+    },
+    {
+     "text": "Wait one month",
+     "correct": false,
+     "why": "arrhythmia can't wait."
+    }
+   ]
+  },
+  {
+   "id": "bank-q050",
+   "unit": "ps-anxiety",
+   "note": "ps-anxiety-gad-panic",
+   "stem": "A 27-year-old with generalized anxiety disorder worries excessively about his education and family. What is the best psychological intervention?",
+   "options": [
+    {
+     "text": "Cognitive behavioral therapy",
+     "correct": true,
+     "why": "first-line psychotherapy for generalized anxiety."
+    },
+    {
+     "text": "Insight-oriented therapy",
+     "correct": false,
+     "why": "not first-line."
+    },
+    {
+     "text": "Group therapy",
+     "correct": false,
+     "why": "not first-line."
+    },
+    {
+     "text": "Supportive therapy",
+     "correct": false,
+     "why": "helpful but less effective than CBT."
+    }
+   ]
+  },
+  {
+   "id": "bank-q051",
+   "unit": "ps-anxiety",
+   "note": "ps-eating",
+   "stem": "A 15-year-old with anorexia nervosa denies being underweight. The goal weight is 50 kg. What is the most appropriate nursing management?",
+   "options": [
+    {
+     "text": "Weigh monthly",
+     "correct": false,
+     "why": "too infrequent."
+    },
+    {
+     "text": "Test urine glucose and skin turgor",
+     "correct": false,
+     "why": "not the key intervention."
+    },
+    {
+     "text": "Supervise intake during and after meals",
+     "correct": true,
+     "why": "prevents hiding food or vomiting."
+    },
+    {
+     "text": "Discourage pushing beyond limits",
+     "correct": false,
+     "why": "not the main issue."
+    }
+   ]
+  },
+  {
+   "id": "bank-q052",
+   "unit": "ps-psychosis",
+   "note": "ps-eps",
+   "stem": "A 16-year-old develops abnormal muscle contractions, tongue protrusion and difficulty breathing after two doses of haloperidol 5 mg. What is the best initial treatment?",
+   "options": [
+    {
+     "text": "Reduce the dose",
+     "correct": false,
+     "why": "too slow for an acute reaction affecting breathing."
+    },
+    {
+     "text": "Diazepam 10 mg IV",
+     "correct": true,
+     "why": "acute dystonia needs rapid IV treatment; relieves the spasm quickly."
+    },
+    {
+     "text": "Stop the drug and refer",
+     "correct": false,
+     "why": "delays urgent treatment."
+    },
+    {
+     "text": "Switch antipsychotic",
+     "correct": false,
+     "why": "doesn't treat the current spasm."
+    }
+   ]
+  },
+  {
+   "id": "bank-q053",
+   "unit": "ps-anxiety",
+   "note": "ps-anxiety-ocd-ptsd",
+   "stem": "A patient with chronic kidney disease has mild distress and significant social impairment, but good self-care and coping. The diagnosis is adjustment disorder. What is the most appropriate intervention?",
+   "options": [
+    {
+     "text": "Establish a social support system",
+     "correct": true,
+     "why": "addresses the main problem: social functioning."
+    },
+    {
+     "text": "Teach deep breathing",
+     "correct": false,
+     "why": "for anxiety; not the main need."
+    },
+    {
+     "text": "Supportive touch",
+     "correct": false,
+     "why": "not the priority."
+    },
+    {
+     "text": "Discuss self-harm thoughts",
+     "correct": false,
+     "why": "no sign of self-harm."
+    }
+   ]
+  }
+ ]
 }
