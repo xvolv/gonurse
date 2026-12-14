@@ -164,10 +164,14 @@ class ListRow extends StatelessWidget {
     required this.onTap,
     this.subtitle,
     this.icon,
+    this.trailing,
   });
 
   final String title;
   final String? subtitle;
+
+  /// Optional small widget before the chevron, such as a Resume button.
+  final Widget? trailing;
 
   /// Optional small icon in the brand colour, left of the title.
   final IconData? icon;
@@ -213,6 +217,7 @@ class ListRow extends StatelessWidget {
                   ],
                 ),
               ),
+              if (trailing != null) ...[const SizedBox(width: 8), trailing!],
               Icon(Icons.chevron_right, color: colors.outline),
             ],
           ),

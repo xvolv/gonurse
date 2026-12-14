@@ -56,6 +56,7 @@ class HomeScreen extends ConsumerWidget {
                               '${count(list.length, 'course')} · '
                               '${count(notes, 'note')}',
                           onTap: () => AppShell.select(context, AppTab.library),
+                          trailing: _ResumeButton(list),
                         ),
                         ListRow(
                           key: const ValueKey('home-exam'),
@@ -69,7 +70,6 @@ class HomeScreen extends ConsumerWidget {
                         ),
                       ],
                     ),
-                    _ContinueReading(list),
                     const _LatestNews(),
                   ],
                 ),
@@ -151,8 +151,10 @@ class _LatestNews extends ConsumerWidget {
 }
 
 /// The note she was last reading, if any.
-class _ContinueReading extends ConsumerWidget {
-  const _ContinueReading(this.courses);
+/// A small "Resume" button on the Study Notes row: opens the note she
+/// read last, at the same place. Hidden until she has read something.
+class _ResumeButton extends ConsumerWidget {
+  const _ResumeButton(this.courses);
 
   final List<CourseEntry> courses;
 
@@ -162,16 +164,15 @@ class _ContinueReading extends ConsumerWidget {
     // Rebuilds when she reads something else and comes back.
     return ValueListenableBuilder(
       valueListenable: box.listenable(keys: [LastPosition.key]),
-      builder: (context, box, _) => _tile(context, LastPosition.read(box)),
+      builder: (context, box, _) => _button(context, LastPosition.read(box)),
     );
   }
 
-  Widget _tile(BuildContext context, LastPosition? last) {
+  Widget _button(BuildContext context, LastPosition? last) {
     if (last == null) return const SizedBox.shrink();
     final entry = courses.where((c) => c.id == last.courseId).firstOrNull;
     final note = entry?.course.notesById[last.noteId];
     if (note == null) return const SizedBox.shrink();
-    final colors = Theme.of(context).colorScheme;
     void open() => Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => ReaderScreen(
@@ -181,86 +182,18 @@ class _ContinueReading extends ConsumerWidget {
         ),
       ),
     );
-    // Not a section like Study: one bordered panel she can pick up from.
-    return Padding(
-      padding: const EdgeInsets.only(top: 16),
-      child: Material(
-        color: Theme.of(context).cardTheme.color ?? colors.surface,
-        shape: RoundedRectangleBorder(
-          side: BorderSide(color: colors.outlineVariant),
-        ),
-        child: InkWell(
-          key: const ValueKey('continue-reading'),
-          onTap: open,
-          child: Padding(
-            padding: const EdgeInsets.fromLTRB(14, 10, 8, 10),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Row(
-                        children: [
-                          Icon(
-                            Icons.bookmark_rounded,
-                            size: 14,
-                            color: colors.primary,
-                          ),
-                          const SizedBox(width: 6),
-                          Text(
-                            'CONTINUE READING',
-                            style: TextStyle(
-                              fontSize: 11,
-                              fontWeight: FontWeight.w800,
-                              letterSpacing: 1,
-                              color: colors.primary,
-                            ),
-                          ),
-                        ],
-                      ),
-                      const SizedBox(height: 4),
-                      Text(
-                        note.title,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
-                          height: 1.2,
-                          color: colors.onSurface,
-                        ),
-                      ),
-                      const SizedBox(height: 2),
-                      Text(
-                        [
-                          entry!.course.course,
-                          ?note.path.firstOrNull,
-                        ].join('  ·  '),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: TextStyle(
-                          fontSize: 12.5,
-                          color: colors.onSurfaceVariant,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(width: 8),
-                // A small red arrow; the whole panel is tappable anyway.
-                Icon(
-                  Icons.arrow_forward,
-                  key: const ValueKey('continue-go'),
-                  size: 22,
-                  color: colors.primary,
-                ),
-                const SizedBox(width: 6),
-              ],
-            ),
-          ),
-        ),
+    return OutlinedButton.icon(
+      key: const ValueKey('continue-reading'),
+      onPressed: open,
+      style: OutlinedButton.styleFrom(
+        visualDensity: VisualDensity.compact,
+        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+        padding: const EdgeInsets.symmetric(horizontal: 10),
+        minimumSize: const Size(0, 32),
+        textStyle: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
       ),
+      icon: const Icon(Icons.bookmark_outline, size: 16),
+      label: Text('Resume', semanticsLabel: 'Resume ${note.title}'),
     );
   }
 }
