@@ -8,6 +8,7 @@ import '../../widgets/floating_top_bar.dart';
 import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
+import '../exam/quiz_screen.dart';
 import '../reader/reader_screen.dart';
 import '../shell/app_shell.dart';
 
@@ -56,7 +57,7 @@ class HomeScreen extends ConsumerWidget {
                               '${count(list.length, 'course')} · '
                               '${count(notes, 'note')}',
                           onTap: () => AppShell.select(context, AppTab.library),
-                          trailing: _ResumeButton(list),
+                          corner: _ResumeButton(list),
                         ),
                         ListRow(
                           key: const ValueKey('home-exam'),
@@ -67,6 +68,8 @@ class HomeScreen extends ConsumerWidget {
                               'with explained answers',
                           onTap: () =>
                               AppShell.select(context, AppTab.practice),
+                          corner: const _ResumeQuizButton(),
+                          cornerAtBottom: true,
                         ),
                       ],
                     ),
@@ -151,7 +154,7 @@ class _LatestNews extends ConsumerWidget {
 }
 
 /// The note she was last reading, if any.
-/// A small "Resume" button on the Study Notes row: opens the note she
+/// A small "Resume" button in the Study Notes row's top-left corner: opens the note she
 /// read last, at the same place. Hidden until she has read something.
 class _ResumeButton extends ConsumerWidget {
   const _ResumeButton(this.courses);
@@ -182,18 +185,79 @@ class _ResumeButton extends ConsumerWidget {
         ),
       ),
     );
-    return OutlinedButton.icon(
+    return _ResumeChip(
       key: const ValueKey('continue-reading'),
       onPressed: open,
-      style: OutlinedButton.styleFrom(
-        visualDensity: VisualDensity.compact,
-        tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-        padding: const EdgeInsets.symmetric(horizontal: 10),
-        minimumSize: const Size(0, 32),
-        textStyle: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700),
-      ),
-      icon: const Icon(Icons.bookmark_outline, size: 16),
-      label: Text('Resume', semanticsLabel: 'Resume ${note.title}'),
+      semantics: 'Resume ${note.title}',
     );
   }
+}
+
+/// A small "Resume" button in the Exam Practice row's bottom-left corner:
+/// back to the quiz she left, at the same question. Hidden when there is
+/// none.
+class _ResumeQuizButton extends ConsumerWidget {
+  const _ResumeQuizButton();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final box = ref.watch(uiBoxProvider);
+    return ValueListenableBuilder(
+      valueListenable: box.listenable(keys: [LastQuiz.key]),
+      builder: (context, box, _) {
+        final last = LastQuiz.read(box);
+        if (last == null) return const SizedBox.shrink();
+        final byId = {
+          for (final q in ref.watch(questionsProvider(last.courseId))) q.id: q,
+        };
+        final questions = [for (final id in last.questionIds) ?byId[id]];
+        // Questions changed in an update: nothing to resume.
+        if (questions.length != last.questionIds.length ||
+            last.index >= questions.length) {
+          return const SizedBox.shrink();
+        }
+        return _ResumeChip(
+          key: const ValueKey('resume-quiz'),
+          semantics: 'Resume ${last.title} quiz',
+          onPressed: () => Navigator.of(context).push(
+            MaterialPageRoute(
+              builder: (_) => QuizScreen(
+                courseId: last.courseId,
+                title: last.title,
+                questions: questions,
+                startIndex: last.index,
+                startScore: last.score,
+              ),
+            ),
+          ),
+        );
+      },
+    );
+  }
+}
+
+/// The small outlined Resume button used on both Study rows.
+class _ResumeChip extends StatelessWidget {
+  const _ResumeChip({
+    super.key,
+    required this.onPressed,
+    required this.semantics,
+  });
+
+  final VoidCallback onPressed;
+  final String semantics;
+
+  @override
+  Widget build(BuildContext context) => OutlinedButton.icon(
+    onPressed: onPressed,
+    style: OutlinedButton.styleFrom(
+      visualDensity: VisualDensity.compact,
+      tapTargetSize: MaterialTapTargetSize.shrinkWrap,
+      padding: const EdgeInsets.symmetric(horizontal: 8),
+      minimumSize: const Size(0, 26),
+      textStyle: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700),
+    ),
+    icon: const Icon(Icons.history, size: 15),
+    label: Text('Resume', semanticsLabel: semantics),
+  );
 }

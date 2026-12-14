@@ -1,4 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:hive/hive.dart';
+
+import '../../data/providers.dart';
 
 import '../reader/reader_screen.dart';
 import 'question.dart';
@@ -7,27 +11,97 @@ import '../../widgets/floating_top_bar.dart';
 
 const _right = Color(0xFF2E7D32);
 
+/// The quiz she was last in: which questions, where she was, her score.
+class LastQuiz {
+  static const key = 'last_quiz';
+
+  final String courseId;
+  final String title;
+  final List<String> questionIds;
+  final int index;
+  final int score;
+
+  const LastQuiz(
+    this.courseId,
+    this.title,
+    this.questionIds,
+    this.index,
+    this.score,
+  );
+
+  static LastQuiz? read(Box box) {
+    final m = box.get(key) as Map?;
+    if (m == null) return null;
+    return LastQuiz(
+      m['course'] as String,
+      m['title'] as String,
+      (m['ids'] as List).cast<String>(),
+      m['index'] as int,
+      m['score'] as int,
+    );
+  }
+
+  void save(Box box) => box.put(key, {
+    'course': courseId,
+    'title': title,
+    'ids': questionIds,
+    'index': index,
+    'score': score,
+  });
+
+  static void clear(Box box) => box.delete(key);
+}
+
 /// One question at a time. Tap an answer to see whether it is right and
 /// why each option is right or wrong; then go to the next question.
-class QuizScreen extends StatefulWidget {
+class QuizScreen extends ConsumerStatefulWidget {
   const QuizScreen({
     super.key,
     required this.courseId,
     required this.title,
     required this.questions,
+    this.startIndex = 0,
+    this.startScore = 0,
   });
 
   final String courseId;
   final String title;
   final List<Question> questions;
 
+  /// Where to start when resuming from Home.
+  final int startIndex;
+  final int startScore;
+
   @override
-  State<QuizScreen> createState() => _QuizScreenState();
+  ConsumerState<QuizScreen> createState() => _QuizScreenState();
 }
 
-class _QuizScreenState extends State<QuizScreen> {
-  int _index = 0;
-  int _score = 0;
+class _QuizScreenState extends ConsumerState<QuizScreen> {
+  late int _index = widget.startIndex.clamp(0, widget.questions.length);
+  late int _score = widget.startScore;
+
+  @override
+  void initState() {
+    super.initState();
+    _remember();
+  }
+
+  /// Saved at the start of each question, so Resume on Home comes back here.
+  /// A finished quiz is forgotten.
+  void _remember() {
+    final box = ref.read(uiBoxProvider);
+    if (_done) {
+      LastQuiz.clear(box);
+    } else {
+      LastQuiz(
+        widget.courseId,
+        widget.title,
+        [for (final q in widget.questions) q.id],
+        _index,
+        _score,
+      ).save(box);
+    }
+  }
 
   /// The option she chose for the current question, or null.
   int? _chosen;
@@ -47,13 +121,17 @@ class _QuizScreenState extends State<QuizScreen> {
       _index++;
       _chosen = null;
     });
+    _remember();
   }
 
-  void _restart() => setState(() {
-    _index = 0;
-    _score = 0;
-    _chosen = null;
-  });
+  void _restart() {
+    setState(() {
+      _index = 0;
+      _score = 0;
+      _chosen = null;
+    });
+    _remember();
+  }
 
   @override
   Widget build(BuildContext context) {

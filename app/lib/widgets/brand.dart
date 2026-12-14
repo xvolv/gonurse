@@ -164,14 +164,17 @@ class ListRow extends StatelessWidget {
     required this.onTap,
     this.subtitle,
     this.icon,
-    this.trailing,
+    this.corner,
+    this.cornerAtBottom = false,
   });
 
   final String title;
   final String? subtitle;
 
-  /// Optional small widget before the chevron, such as a Resume button.
-  final Widget? trailing;
+  /// Optional small button in the row's top-left corner (or bottom-left
+  /// with [cornerAtBottom]), away from the middle she taps to open.
+  final Widget? corner;
+  final bool cornerAtBottom;
 
   /// Optional small icon in the brand colour, left of the title.
   final IconData? icon;
@@ -184,43 +187,58 @@ class ListRow extends StatelessWidget {
       type: MaterialType.transparency,
       child: InkWell(
         onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(16, 14, 8, 14),
-          child: Row(
-            children: [
-              if (icon != null) ...[
-                Icon(icon, color: colors.primary, size: 24),
-                const SizedBox(width: 14),
-              ],
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: const TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.w600,
-                        height: 1.3,
-                      ),
-                    ),
-                    if (subtitle != null) ...[
-                      const SizedBox(height: 3),
-                      Text(
-                        subtitle!,
-                        style: TextStyle(
-                          fontSize: 13,
-                          color: colors.onSurfaceVariant,
-                        ),
-                      ),
-                    ],
-                  ],
-                ),
+        child: Stack(
+          children: [
+            Padding(
+              padding: EdgeInsets.fromLTRB(
+                16,
+                corner != null && !cornerAtBottom ? 38 : 14,
+                8,
+                corner != null && cornerAtBottom ? 38 : 14,
               ),
-              if (trailing != null) ...[const SizedBox(width: 8), trailing!],
-              Icon(Icons.chevron_right, color: colors.outline),
-            ],
-          ),
+              child: Row(
+                children: [
+                  if (icon != null) ...[
+                    Icon(icon, color: colors.primary, size: 24),
+                    const SizedBox(width: 14),
+                  ],
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          title,
+                          style: const TextStyle(
+                            fontSize: 16,
+                            fontWeight: FontWeight.w600,
+                            height: 1.3,
+                          ),
+                        ),
+                        if (subtitle != null) ...[
+                          const SizedBox(height: 3),
+                          Text(
+                            subtitle!,
+                            style: TextStyle(
+                              fontSize: 13,
+                              color: colors.onSurfaceVariant,
+                            ),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ),
+                  Icon(Icons.chevron_right, color: colors.outline),
+                ],
+              ),
+            ),
+            if (corner != null)
+              Positioned(
+                left: 8,
+                top: cornerAtBottom ? null : 6,
+                bottom: cornerAtBottom ? 6 : null,
+                child: corner!,
+              ),
+          ],
         ),
       ),
     );
