@@ -1,4 +1,5 @@
 # unit fn-vitals: Vital signs & pain
+sources: none
 
 ## Vital signs
 

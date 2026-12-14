@@ -1,9 +1,30 @@
 {
  "course": "Fundamentals of Nursing",
- "version": 1,
- "updated": "2026-12-13",
+ "version": 2,
+ "updated": "2026-12-14",
  "language": "en",
- "sources": {},
+ "sources": {
+  "IP slide": {
+   "file": "fundamental unit 3.pptx",
+   "pages": 125,
+   "kind": "slides"
+  },
+  "Comfort slide": {
+   "file": "fundamental unit 4.pptx",
+   "pages": 40,
+   "kind": "slides"
+  },
+  "VS slide": {
+   "file": "fundamental unit 6.pptx",
+   "pages": 120,
+   "kind": "slides"
+  },
+  "Bed slide": {
+   "file": "fundamental unit 7.pptx",
+   "pages": 76,
+   "kind": "slides"
+  }
+ },
  "units": [
   {
    "id": "fn-process",
@@ -500,6 +521,555 @@
    ]
   },
   {
+   "id": "fn-vs",
+   "title": "Taking vital signs & specimens",
+   "topics": [
+    {
+     "title": "Before any procedure",
+     "notes": [
+      {
+       "id": "fn-procedure-protocol",
+       "title": "Standard steps before, during and after a procedure; when to take vital signs",
+       "path": [
+        "Taking vital signs & specimens",
+        "Before any procedure"
+       ],
+       "links": [
+        "fn-vital-ranges",
+        "fn-temperature-routes"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A newly admitted man reports chest pain an hour after arriving on the ward. His vital signs were taken on admission, and they must be taken again now.",
+         "ref": "VS slide 9"
+        },
+        {
+         "type": "h",
+         "text": "Standard steps for every nursing procedure"
+        },
+        {
+         "type": "p",
+         "text": "Before: verify the order; identify the client by the arm band and by asking them to say their name; introduce yourself with your name and title; explain the procedure and why it is done; assess whether it is appropriate and get consent; gather the equipment; perform hand hygiene; and give privacy and comfort.",
+         "ref": "VS slide 3-4"
+        },
+        {
+         "type": "p",
+         "text": "During: involve the client and watch how well they tolerate it.",
+         "ref": "VS slide 5"
+        },
+        {
+         "type": "p",
+         "text": "After: leave the client in a comfortable position with needed items within reach, care for or dispose of the equipment, perform hand hygiene, and document.",
+         "ref": "VS slide 6"
+        },
+        {
+         "type": "h",
+         "text": "What vital signs are"
+        },
+        {
+         "type": "p",
+         "text": "Vital signs, or cardinal signs, are temperature, pulse, respiration and blood pressure (T-P-R-BP). They show how the circulatory, respiratory, nervous and endocrine systems are working, and changes from normal can warn of a problem. They give baseline data, help diagnosis, and guide treatment.",
+         "ref": "VS slide 7-8"
+        },
+        {
+         "type": "h",
+         "text": "When to take them"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "On admission, for baseline data.",
+          "When the client's condition changes or they report symptoms such as chest pain or fainting.",
+          "When ordered by a nurse or doctor.",
+          "Before and after medicines that can affect breathing or blood pressure.",
+          "Before and after surgery or an invasive diagnostic procedure.",
+          "Before and after any nursing action that could affect them, such as walking the patient.",
+          "As required by the hospital's policy."
+         ],
+         "ref": "VS slide 9"
+        },
+        {
+         "type": "p",
+         "text": "In the nurses' notes, record them in the order T, P, R, then BP.",
+         "ref": "VS slide 9"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Temperature",
+     "notes": [
+      {
+       "id": "fn-temperature-routes",
+       "title": "Body temperature: terms, factors and the four routes",
+       "path": [
+        "Taking vital signs & specimens",
+        "Temperature"
+       ],
+       "links": [
+        "fn-vital-technique",
+        "fn-pulse-sites"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A 5-year-old child needs a temperature reading. The oral route is not suitable for a child this young, so the axillary or tympanic route is used.",
+         "ref": "VS slide 27-28"
+        },
+        {
+         "type": "p",
+         "text": "Body temperature is the balance between the heat the body produces and the heat it loses. Core temperature, in the deep tissues of the chest, abdomen and head, stays nearly constant and is measured rectally or in the ear. Surface temperature, of the skin and the tissue under it, is measured orally or in the axilla.",
+         "ref": "VS slide 10"
+        },
+        {
+         "type": "h",
+         "text": "Terms"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Normal: 36–38 °C, average 37 °C (98.6 °F).",
+          "Febrile: has a fever. Afebrile: has none.",
+          "Pyrexia: 38–41 °C.",
+          "Hyperpyrexia: above 41 °C.",
+          "Hypothermia: 35 °C or below."
+         ],
+         "ref": "VS slide 11"
+        },
+        {
+         "type": "h",
+         "text": "What affects temperature"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Age: children's temperature changes more easily until puberty; elderly people are at risk of hypothermia.",
+          "Time of day: about 0.6 °C lower in the early morning than in the late afternoon and early evening.",
+          "Hard exercise raises it.",
+          "Hormones: progesterone at ovulation raises it by about 0.3–0.6 °C.",
+          "Stress raises the metabolic rate, and so the temperature."
+         ],
+         "ref": "VS slide 13-14"
+        },
+        {
+         "type": "h",
+         "text": "Rectal route"
+        },
+        {
+         "type": "p",
+         "text": "The rectal route is the most accurate and reliable. Wear gloves, give privacy, place the patient on their side (Sims' position), and lubricate the thermometer 2.5 cm above the bulb. Insert it about 2.5 cm in an infant, 3.7 cm in a child and 4 cm in an adult. Leave it 2–3 minutes, then read, clean it, and record it with an R (for example 38 °C, R).",
+         "ref": "VS slide 19-21"
+        },
+        {
+         "type": "p",
+         "text": "Do not use the rectal route after rectal or perineal surgery, with faecal impaction, with a rectal infection, or in newborns, where it can perforate the rectum.",
+         "ref": "VS slide 22"
+        },
+        {
+         "type": "h",
+         "text": "Oral route"
+        },
+        {
+         "type": "p",
+         "text": "The oral route is the most accessible and convenient. Make sure the client has had no hot or cold food or drink and has not smoked for 15–30 minutes. Shake a mercury thermometer down below 35 °C, place the bulb well under the tongue, and ask the client to close the lips, not the teeth, around it. Remove it after 3–5 minutes, wipe it, read it at eye level, then wash it in lukewarm soapy water.",
+         "ref": "VS slide 23-26"
+        },
+        {
+         "type": "p",
+         "text": "Do not use the oral route in children under 7, in mentally ill, unconscious or uncooperative patients, in severe pain, after mouth surgery, with a blocked nose, or with a nasal or gastric tube in place.",
+         "ref": "VS slide 27"
+        },
+        {
+         "type": "h",
+         "text": "Axillary route"
+        },
+        {
+         "type": "p",
+         "text": "The axillary route is the least accurate and least reliable. Make sure the axilla is dry (pat it dry if moist), place the bulb in the centre of the axilla, and hold the arm firmly against the body. Leave a mercury thermometer 8–10 minutes; an electronic one until it beeps.",
+         "ref": "VS slide 28-29"
+        },
+        {
+         "type": "h",
+         "text": "Tympanic route"
+        },
+        {
+         "type": "p",
+         "text": "A tympanic thermometer reads in 1–2 seconds. Hold the probe in your dominant hand and use the client's ear on the same side. For an adult, pull the pinna up and back; for a child under 3, pull it down and back. Advance the probe gently, press the button, and wait for the sound or light. Discard the probe cover after use.",
+         "ref": "VS slide 30-33"
+        },
+        {
+         "type": "key",
+         "text": "Most accurate: rectal. Least accurate: axillary (8–10 minutes). Ear: adult pinna up and back; child under 3 down and back.",
+         "ref": "VS slide 19, 28-32"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Pulse, respiration and blood pressure",
+     "notes": [
+      {
+       "id": "fn-pulse-sites",
+       "title": "Pulse sites, pulse characteristics and the apical pulse",
+       "path": [
+        "Taking vital signs & specimens",
+        "Pulse, respiration and blood pressure"
+       ],
+       "links": [
+        "fn-vital-technique",
+        "fn-temperature-routes"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient taking digoxin has an irregular radial pulse. The nurse counts for a full minute and checks the apical pulse with a stethoscope.",
+         "ref": "VS slide 37, 52"
+        },
+        {
+         "type": "p",
+         "text": "The pulse is the wave of blood made by each contraction of the left ventricle. It reflects the heartbeat and shows how well the heart pumps and how well blood reaches the limbs. A peripheral pulse is felt in the limbs or neck; the apical (central) pulse is heard at the apex of the heart.",
+         "ref": "VS slide 34-35"
+        },
+        {
+         "type": "h",
+         "text": "What affects the pulse"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Age: the pulse rate falls slowly with age.",
+          "Medicines: digoxin slows it; epinephrine (adrenaline) speeds it up.",
+          "Stress speeds it up through the sympathetic nervous system."
+         ],
+         "ref": "VS slide 36-37"
+        },
+        {
+         "type": "h",
+         "text": "The nine pulse sites"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Temporal: over the temporal bone, above and to the side of the eye.",
+          "Carotid: in the neck along the inner edge of the sternocleidomastoid muscle. Press lightly, and on one side only, so blood flow to the brain is not reduced.",
+          "Apical: left midclavicular line, fifth intercostal space.",
+          "Brachial: inner side of the antecubital fossa.",
+          "Radial: inner wrist, thumb side. The site used most often.",
+          "Femoral: in the groin below the inguinal ligament; may need deep palpation.",
+          "Popliteal: behind the knee.",
+          "Posterior tibial: behind the inner ankle.",
+          "Dorsalis pedis: top of the foot, between the tendons of the big toe and second toe."
+         ],
+         "ref": "VS slide 39-42"
+        },
+        {
+         "type": "p",
+         "text": "Feel pulses with the tips of the middle three fingers, using moderate pressure. The apical pulse is heard with a stethoscope.",
+         "ref": "VS slide 43"
+        },
+        {
+         "type": "h",
+         "text": "Rate, rhythm and quality"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Rate: normal adult 60–100 a minute. Bradycardia is below 60; tachycardia is above 100.",
+          "Rhythm: regular (evenly spaced beats) or irregular (dysrhythmia).",
+          "Quality (strength): absent, weak and hard to feel, full and easy to feel, or strong and bounding."
+         ],
+         "ref": "VS slide 45-46"
+        },
+        {
+         "type": "h",
+         "text": "Counting it"
+        },
+        {
+         "type": "p",
+         "text": "Count a regular pulse for 30 seconds and multiply by two. If it is abnormal in any way, count for a full minute or take the apical pulse. Record the rate, rhythm and volume, and report anything irregular.",
+         "ref": "VS slide 52"
+        },
+        {
+         "type": "p",
+         "text": "For the apical pulse, place the client supine or sitting, expose the chest, find the apex at the fifth intercostal space near the midclavicular line, and listen and count.",
+         "ref": "VS slide 53-54"
+        },
+        {
+         "type": "key",
+         "text": "Radial: most used site. Irregular pulse: count a full minute or take the apical pulse. Carotid: one side only, lightly.",
+         "ref": "VS slide 39-40, 52"
+        }
+       ]
+      },
+      {
+       "id": "fn-respiration-bp",
+       "title": "Respiration and blood pressure: measuring and terms",
+       "path": [
+        "Taking vital signs & specimens",
+        "Pulse, respiration and blood pressure"
+       ],
+       "links": [
+        "fn-vital-technique",
+        "fn-pulse-sites"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient given morphine for pain is breathing 9 times a minute. Opioids slow breathing and can lower blood pressure, so the nurse checks both.",
+         "ref": "VS slide 58, 71"
+        },
+        {
+         "type": "h",
+         "text": "Respiration"
+        },
+        {
+         "type": "p",
+         "text": "Respiration is breathing in oxygen and breathing out carbon dioxide. Costal (chest) breathing, using the chest muscles, is usual in adults; diaphragmatic (abdominal) breathing is usual in children.",
+         "ref": "VS slide 55-56"
+        },
+        {
+         "type": "p",
+         "text": "Exercise and stress increase breathing; narcotics such as morphine decrease it.",
+         "ref": "VS slide 58"
+        },
+        {
+         "type": "p",
+         "text": "Assess breathing with the client at rest, by watching the chest or abdomen rise and fall. The client should not know you are counting, as this changes the breathing. One breath in and one breath out count as one respiration. Count for 30 seconds if regular and for a full 60 seconds if irregular. A healthy adult breathes 12–20 times a minute.",
+         "ref": "VS slide 59-60, 63"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Eupnoea: normal rate and depth.",
+          "Bradypnoea: slow breathing. Tachypnoea: fast breathing.",
+          "Apnoea: breathing stops for a time.",
+          "Depth: normal, deep (large volume of air) or shallow (small volume)."
+         ],
+         "ref": "VS slide 61-62"
+        },
+        {
+         "type": "h",
+         "text": "Blood pressure"
+        },
+        {
+         "type": "p",
+         "text": "Blood pressure is the pressure of blood against the vessel walls, in mmHg. Systolic pressure is during contraction of the ventricles; diastolic pressure is when they rest. The difference between them is the pulse pressure. A high blood pressure is hypertension; a low one is hypotension.",
+         "ref": "VS slide 64-65"
+        },
+        {
+         "type": "p",
+         "text": "Blood pressure rises with age, is higher in men than women of the same age, runs in families, and can rise with birth control pills, pregnancy or hormone therapy. Narcotics lower it; diuretics lower it by reducing blood volume.",
+         "ref": "VS slide 68-71"
+        },
+        {
+         "type": "p",
+         "text": "It is usually measured at the upper arm (brachial artery), but can be taken at the thigh (popliteal), forearm (radial) or leg (posterior tibial or dorsalis pedis). Note the site, so readings can be compared.",
+         "ref": "VS slide 72"
+        },
+        {
+         "type": "h",
+         "text": "Measuring blood pressure"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Check the client has not smoked or had caffeine in the last 30 minutes.",
+          "Seat the client with the arm slightly bent, palm up, and the forearm supported at heart level. Expose the upper arm.",
+          "Wrap the deflated cuff evenly, with the centre of the bladder over the inner arm and the lower edge about 2 cm above the elbow crease.",
+          "Find the systolic pressure by palpation first: feel the radial pulse, pump the cuff until the pulse disappears, and note that reading. Deflate fully and wait 1–2 minutes.",
+          "Place the stethoscope diaphragm over the brachial pulse, and pump to about 30 mmHg above the palpated point.",
+          "Release the valve slowly, 2–3 mmHg a second. The first sound is the systolic pressure; the point where the sound muffles or disappears is the diastolic pressure.",
+          "Deflate fully, repeat if needed to confirm, then record (for example 120/80 mmHg) and report significant changes."
+         ],
+         "ref": "VS slide 74-80"
+        },
+        {
+         "type": "p",
+         "text": "Hypotension is a systolic pressure below 90 mmHg, or 20–30 mmHg below the client's usual. A systolic of 120–139 or a diastolic of 80–89 mmHg is prehypertension.",
+         "ref": "VS slide 81"
+        },
+        {
+         "type": "key",
+         "text": "Count breaths without telling the client. BP: palpate first, then pump 30 mmHg above, release 2–3 mmHg a second.",
+         "ref": "VS slide 63, 77-79"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Specimens",
+     "notes": [
+      {
+       "id": "fn-specimen-blood-stool",
+       "title": "Labelling specimens; blood, capillary and stool samples",
+       "path": [
+        "Taking vital signs & specimens",
+        "Specimens"
+       ],
+       "links": [
+        "fn-specimens",
+        "fn-procedure-protocol"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A stool sample arrives at the laboratory without the time of collection written on it. The laboratory rejects it, and the patient must give another.",
+         "ref": "VS slide 85"
+        },
+        {
+         "type": "p",
+         "text": "Specimens are samples of stool, urine, blood, sputum or other body fluids or tissues, taken for diagnosis.",
+         "ref": "VS slide 84"
+        },
+        {
+         "type": "h",
+         "text": "Labelling and general rules"
+        },
+        {
+         "type": "p",
+         "text": "Every specimen is labelled with the patient's full name, medical record number, date and time of collection, the source if needed, and the signature of the person who collected it. Without these, the laboratory will reject it.",
+         "ref": "VS slide 85"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Wear gloves.",
+          "Have a written request, and identify the patient and the type of specimen.",
+          "Explain the purpose, the type of specimen and the method to the patient.",
+          "Use the right container, with a tight cover, and do not contaminate its outside.",
+          "Send the specimen to the laboratory promptly."
+         ],
+         "ref": "VS slide 86-87"
+        },
+        {
+         "type": "h",
+         "text": "Venous blood"
+        },
+        {
+         "type": "p",
+         "text": "Venous blood is taken for tests such as a complete blood count (haemoglobin, haematocrit, red and white cell counts).",
+         "ref": "VS slide 88"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Tell the patient to fast if the test needs it, and position them comfortably.",
+          "Put on gloves and choose a large superficial vein, such as the median cubital vein. Apply the tourniquet firmly.",
+          "Clean the site with an alcohol swab and let it dry.",
+          "Insert the needle bevel up. Release the tourniquet once you are in the vein, and draw the blood.",
+          "Withdraw the needle and press on the site with dry cotton.",
+          "Put the blood into the right container (for example with anticoagulant), discard the needle into the sharps container, label it, mix gently if needed, and send it at once."
+         ],
+         "ref": "VS slide 89-95"
+        },
+        {
+         "type": "h",
+         "text": "Capillary blood"
+        },
+        {
+         "type": "p",
+         "text": "A capillary puncture takes a small amount of blood, for blood glucose or a blood film, when a vein cannot be used. Place the hand palm up, massage the finger to bring blood, clean it with alcohol, hold it firmly and prick the side of the fingertip with a sterile lancet. Fill the capillary tube between its two marks, give the patient cotton to press on the site, and dispose of the sharps safely.",
+         "ref": "VS slide 96-104"
+        },
+        {
+         "type": "h",
+         "text": "Stool"
+        },
+        {
+         "type": "p",
+         "text": "A stool sample is used for microscopy, and culture and sensitivity. The patient passes stool into a clean bedpan or commode, avoiding contamination with urine, menstrual blood or toilet paper, so they should pass urine first. For a bedridden patient, give privacy, protect the bed, and place the bedpan.",
+         "ref": "VS slide 108-110"
+        },
+        {
+         "type": "p",
+         "text": "Take about 3–5 g of formed stool, or 15–30 ml of liquid stool, with a spatula. Include any visible mucus, pus or blood. Label it and send it immediately.",
+         "ref": "VS slide 111"
+        },
+        {
+         "type": "key",
+         "text": "Unlabelled or incompletely labelled specimens are rejected. Stool: void first, include any blood, mucus or pus.",
+         "ref": "VS slide 85, 109-111"
+        }
+       ]
+      },
+      {
+       "id": "fn-specimen-urine-sputum",
+       "title": "Urine (midstream, sterile, timed) and sputum specimens",
+       "path": [
+        "Taking vital signs & specimens",
+        "Specimens"
+       ],
+       "links": [
+        "fn-specimens",
+        "fn-specimen-blood-stool"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A woman with burning on passing urine needs a urine culture. She is taught to collect a clean-catch midstream sample, so that skin organisms do not contaminate it.",
+         "ref": "VS slide 112, 116"
+        },
+        {
+         "type": "h",
+         "text": "Urine specimens"
+        },
+        {
+         "type": "p",
+         "text": "Urine is examined routinely and for culture and sensitivity. There are three types: a clean-voided (clean-catch, midstream) specimen, a sterile specimen, and a timed specimen, over a short period (1–2 hours) or a long one (24 hours).",
+         "ref": "VS slide 112"
+        },
+        {
+         "type": "p",
+         "text": "For a midstream specimen, the patient cleans the area with soap and water or antiseptic swabs, then lets the first part of the stream pass into the toilet, bedpan or urinal, and collects the middle part in the container. About 30–60 ml is needed. Hold only the outside of the container and close it tightly.",
+         "ref": "VS slide 113-116"
+        },
+        {
+         "type": "p",
+         "text": "A sterile urine specimen is taken through a catheter using aseptic technique.",
+         "ref": "VS slide 117"
+        },
+        {
+         "type": "p",
+         "text": "A timed specimen measures kidney function and urine contents, such as hormones, creatinine clearance or protein. It usually starts in the morning: the patient passes urine and this first urine is thrown away, because it has been in the bladder for some time. All urine passed for the rest of the period is then collected.",
+         "ref": "VS slide 117-119"
+        },
+        {
+         "type": "h",
+         "text": "Sputum specimens"
+        },
+        {
+         "type": "p",
+         "text": "Sputum is mucus from the lungs, bronchi and trachea, not saliva. It is collected for culture and sensitivity, for acid-fast bacilli (AFB, for TB), and to check whether treatment is working. The best time is early morning.",
+         "ref": "VS slide 105"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Teach the patient the difference between sputum and saliva, and how to cough deeply.",
+          "Sit the patient up and give mouth care with water only; toothpaste can alter the result.",
+          "Wearing gloves, ask the patient to cough deeply and spit into the container, about 15–30 ml.",
+          "Do not contaminate the outside, and close the cap tightly.",
+          "Give mouth care again, label the specimen, and send it at once.",
+          "Record the amount, colour, consistency, and any blood."
+         ],
+         "ref": "VS slide 106-107"
+        },
+        {
+         "type": "key",
+         "text": "Midstream: discard the first part of the stream. 24-hour urine: discard the first morning urine, then keep all the rest. Sputum: early morning, no toothpaste.",
+         "ref": "VS slide 105-106, 116, 119"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "fn-ip",
    "title": "Infection prevention",
    "topics": [
@@ -814,6 +1384,457 @@
         {
          "type": "key",
          "text": "PEP: start as soon as possible, best within 2 hours, no later than 72 hours, for 28 days."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-ppe",
+   "title": "Hand hygiene, PPE & injection safety",
+   "topics": [
+    {
+     "title": "Hand hygiene",
+     "notes": [
+      {
+       "id": "fn-hand-hygiene-methods",
+       "title": "The four hand hygiene methods and the surgical scrub",
+       "path": [
+        "Hand hygiene, PPE & injection safety",
+        "Hand hygiene"
+       ],
+       "links": [
+        "fn-chain-hand-hygiene",
+        "fn-ppe-items"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A nurse is about to examine a premature baby, then later scrub for a caesarean section. These need two different kinds of hand hygiene.",
+         "ref": "IP slide 25, 29"
+        },
+        {
+         "type": "p",
+         "text": "Hands are the main route of cross-infection, and hand washing is the single most important measure for reducing the spread of infection. Standard precautions have five parts: hand hygiene, personal protective equipment (PPE), patient placement, proper waste management, and instrument processing.",
+         "ref": "IP slide 17, 19"
+        },
+        {
+         "type": "p",
+         "text": "There are four hand hygiene practices: plain hand washing, hand antisepsis, antiseptic hand rub, and the surgical hand scrub.",
+         "ref": "IP slide 18"
+        },
+        {
+         "type": "h",
+         "text": "Plain hand washing"
+        },
+        {
+         "type": "p",
+         "text": "Plain hand washing uses clean water and plain soap. It removes dirt and debris and reduces transient microorganisms, the ones picked up from touching patients and surfaces.",
+         "ref": "IP slide 19"
+        },
+        {
+         "type": "p",
+         "text": "Wash your hands after arriving at work and before leaving, before and after examining any client, after touching contaminated items, after contact with blood or body fluids, before putting on gloves and after removing them, whenever hands are visibly soiled, after blowing your nose or covering a sneeze, and after using the toilet.",
+         "ref": "IP slide 20"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Wet the hands thoroughly.",
+          "Apply plain soap; an antiseptic is not needed.",
+          "Rub all areas of the hands and fingers vigorously for 10–15 seconds, paying attention to the nails and between the fingers.",
+          "Rinse thoroughly with clean water.",
+          "Dry with a paper towel or a clean, dry personal towel.",
+          "Use the paper towel to turn off the tap if there is no foot control."
+         ],
+         "ref": "IP slide 22"
+        },
+        {
+         "type": "p",
+         "text": "Common excuses for not washing include believing it is unnecessary when gloves are worn, that it damages the skin, or that it takes too much time. None of these is a reason to skip it.",
+         "ref": "IP slide 21"
+        },
+        {
+         "type": "h",
+         "text": "Hand antisepsis"
+        },
+        {
+         "type": "p",
+         "text": "Hand antisepsis is washing with a soap that contains an antiseptic (often chlorhexidine, an iodophor or triclosan). It removes dirt and reduces both transient and resident flora, the organisms that normally live in the skin.",
+         "ref": "IP slide 24"
+        },
+        {
+         "type": "p",
+         "text": "Use it before caring for highly susceptible patients (premature infants, elderly patients, people with advanced AIDS), before an invasive procedure, and when leaving the room of a patient on contact precautions (for example hepatitis A or E).",
+         "ref": "IP slide 25"
+        },
+        {
+         "type": "h",
+         "text": "Antiseptic hand rub"
+        },
+        {
+         "type": "p",
+         "text": "An alcohol-based hand rub kills transient and resident flora. It is more effective than antiseptic soap or plain soap, and quicker. But it must not be used when hands are visibly soiled, and the hands are not rinsed afterwards.",
+         "ref": "IP slide 26"
+        },
+        {
+         "type": "p",
+         "text": "A hand rub can be made by adding 2 ml of glycerine or sorbitol to 100 ml of 60–90% ethyl or isopropyl alcohol. Use about a teaspoonful (5 ml), enough to cover the whole of both hands, and rub it in, especially between the fingers and under the nails, until dry (15–30 seconds).",
+         "ref": "IP slide 27"
+        },
+        {
+         "type": "p",
+         "text": "In killing bacteria, plain soap is good, antimicrobial soap is better, and alcohol hand rub is best.",
+         "ref": "IP slide 28"
+        },
+        {
+         "type": "h",
+         "text": "Surgical hand scrub"
+        },
+        {
+         "type": "p",
+         "text": "The surgical scrub removes dirt and transient organisms and reduces resident flora for the length of the operation.",
+         "ref": "IP slide 29"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Remove rings, watches and bracelets.",
+          "Wash the hands and forearms to the elbows with soap and water, and clean the nails with a nail cleaner.",
+          "Rinse the hands and forearms.",
+          "Apply an antiseptic soap and wash all surfaces of the hands, fingers and forearms vigorously for at least 2 minutes.",
+          "Rinse with the hands held higher than the elbows, so water runs from the clean hands down to the elbows.",
+          "Keep the hands up and away from the body, touch nothing, and dry with a clean towel.",
+          "Put on sterile or high-level disinfected gloves."
+         ],
+         "ref": "IP slide 29-30"
+        },
+        {
+         "type": "key",
+         "text": "Visibly soiled hands: wash with soap and water, not hand rub. Surgical scrub: at least 2 minutes, hands held above the elbows.",
+         "ref": "IP slide 26, 29-30"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Personal protective equipment",
+     "notes": [
+      {
+       "id": "fn-ppe-items",
+       "title": "Gloves, gowns, masks, respirators and other PPE",
+       "path": [
+        "Hand hygiene, PPE & injection safety",
+        "Personal protective equipment"
+       ],
+       "links": [
+        "fn-precautions-ppe",
+        "fn-hand-hygiene-methods"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A cleaner is collecting a full sharps box, a nurse is about to dress a wound, and a scrub nurse is preparing for theatre. Each needs a different kind of glove.",
+         "ref": "IP slide 37, 40, 45"
+        },
+        {
+         "type": "p",
+         "text": "PPE includes gloves, masks and respirators, eyewear (goggles and face shields), caps, gowns, aprons and boots. The best barriers are synthetic materials that liquids cannot pass through, but these are expensive and not always available.",
+         "ref": "IP slide 32"
+        },
+        {
+         "type": "h",
+         "text": "Gloves"
+        },
+        {
+         "type": "p",
+         "text": "Gloves protect staff from infections from patients, stop staff passing their own skin flora to patients, and reduce cross-contamination between patients.",
+         "ref": "IP slide 36"
+        },
+        {
+         "type": "p",
+         "text": "Wear gloves when there is a reasonable chance of contact with blood, body fluids, mucous membranes or broken skin; for invasive procedures; and when handling soiled instruments, contaminated waste, chemicals or disinfectants. As a rule: if the risk is to the patient, use sterile gloves; if the risk is to the user, non-sterile gloves are usually enough. Do not wear gloves when they are not needed.",
+         "ref": "IP slide 37"
+        },
+        {
+         "type": "p",
+         "text": "Gloves do not replace hand hygiene. New gloves may leak (up to 4% is accepted), and latex weakens when it meets fat in wounds.",
+         "ref": "IP slide 38"
+        },
+        {
+         "type": "p",
+         "text": "Double gloving does little against needle-stick injuries but reduces blood contact with the hands. It is used for procedures with large amounts of blood or body fluid, and in orthopaedic operations with sharp bone fragments and wires.",
+         "ref": "IP slide 39"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Surgical gloves: keep nails short, choose the right size, and pull the gloves over the gown cuffs to protect the wrists.",
+          "Utility gloves: heavy gloves for cleaners and waste handlers, and for highly contaminated items including sharps.",
+          "Elbow-length gloves: when heavy exposure to body fluids is expected. If none are available, they can be made from surgical gloves."
+         ],
+         "ref": "IP slide 40, 45-46"
+        },
+        {
+         "type": "p",
+         "text": "To remove gloves: grasp the outside edge near the wrist and peel the glove away, turning it inside out. Hold it in the other gloved hand. Slide an ungloved finger under the wrist of the remaining glove and peel it off from the inside, making a bag that holds both gloves.",
+         "ref": "IP slide 41"
+        },
+        {
+         "type": "p",
+         "text": "Gloves can cause allergic reactions. Change surgical gloves from time to time in long procedures. Use water-based hand lotion to prevent dry skin; avoid oil-based and perfumed lotions, which damage gloves.",
+         "ref": "IP slide 51"
+        },
+        {
+         "type": "h",
+         "text": "Gowns and aprons"
+        },
+        {
+         "type": "p",
+         "text": "A sterile gown provides a sterile field. The person gowning touches only the inside of the gown and puts both arms into the sleeves together; the circulating nurse ties the back without touching the outside. When removing a soiled gown at the end of surgery, the outside is kept away from the clean arms and scrub suit.",
+         "ref": "IP slide 52-56"
+        },
+        {
+         "type": "p",
+         "text": "Plastic or rubber aprons are fluid-resistant and protect against splashes of blood and body fluids.",
+         "ref": "IP slide 57"
+        },
+        {
+         "type": "h",
+         "text": "Masks and respirators"
+        },
+        {
+         "type": "p",
+         "text": "A mask must cover the nose, lower face, jaw and facial hair. It holds back droplets the health worker breathes out when speaking, coughing or sneezing, and protects against splashes.",
+         "ref": "IP slide 58"
+        },
+        {
+         "type": "p",
+         "text": "A respirator (for example an N95) is a special mask with several filtering layers that fits the face tightly. It is used when the air breathed in must be filtered, such as with airborne infections like TB. It costs more than a surgical mask.",
+         "ref": "IP slide 59"
+        },
+        {
+         "type": "h",
+         "text": "Eye, head and foot protection"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Goggles or a face shield protect the eyes, mouth and face from splashes.",
+          "A cap covers the hair and scalp so skin flakes and hair do not fall into a wound in theatre.",
+          "Footwear protects against sharps and heavy objects. Cloth sandals or soft shoes should not be worn; rubber shoes protect better but must be kept clean."
+         ],
+         "ref": "IP slide 61-62"
+        },
+        {
+         "type": "key",
+         "text": "Risk to the patient: sterile gloves. Risk to you: non-sterile gloves. Gloves never replace hand hygiene.",
+         "ref": "IP slide 37-38"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Cleaning the ward",
+     "notes": [
+      {
+       "id": "fn-housekeeping",
+       "title": "Concurrent and terminal cleaning, linen processing",
+       "path": [
+        "Hand hygiene, PPE & injection safety",
+        "Cleaning the ward"
+       ],
+       "links": [
+        "fn-needlestick-waste",
+        "fn-bed-making-rules"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient has just been discharged, and the bed must be ready for a new admission. This needs terminal cleaning, not just the daily clean.",
+         "ref": "IP slide 70"
+        },
+        {
+         "type": "p",
+         "text": "The patient's unit is the space where the patient stays, with its basic furniture and equipment. Keeping it clean and orderly is part of nursing care. There are two types of cleaning: concurrent and terminal.",
+         "ref": "IP slide 67-68"
+        },
+        {
+         "type": "h",
+         "text": "Concurrent cleaning"
+        },
+        {
+         "type": "p",
+         "text": "Concurrent cleaning is the daily cleaning of the patient's room: damp mopping the floor and dusting with a damp cloth. It stops dirt building up, removes germs and dust, prevents the spread of microorganisms, keeps the unit neat, and helps the patient feel comfortable.",
+         "ref": "IP slide 69"
+        },
+        {
+         "type": "h",
+         "text": "Terminal cleaning"
+        },
+        {
+         "type": "p",
+         "text": "Terminal cleaning is cleaning the bed, bedside cabinet and the whole patient area with a detergent or germicide after the patient is discharged or transferred, before the next patient arrives. It removes dried secretions from the bed frame and rails, removes body waste from the mattress, and deodorises the bed, mattress and pillow.",
+         "ref": "IP slide 70-71"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Use only approved disinfectants or detergents.",
+          "Check the cabinet for valuables, and the linen for personal items such as dentures, contact lenses, money or jewellery.",
+          "Remove the linen carefully so organisms are not spread.",
+          "Take care cleaning under the frame and the bed springs.",
+          "Replace torn mattress or pillow covers.",
+          "Let the mattress and pillow air-dry completely before remaking the bed."
+         ],
+         "ref": "IP slide 72-73"
+        },
+        {
+         "type": "h",
+         "text": "Linen processing"
+        },
+        {
+         "type": "p",
+         "text": "Linen includes bedding and towels, cleaning cloths, caps, masks, scrub suits, surgical gowns, drapes and wrappers. Processing linen means collecting, transporting and sorting soiled linen, then washing, drying, folding or packing, storing and distributing it.",
+         "ref": "IP slide 74"
+        },
+        {
+         "type": "h",
+         "text": "Waste colour codes"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Black: non-infectious waste such as paper, packaging, food, bottles and boxes.",
+          "Yellow: infectious waste contaminated with blood, such as gauze, cotton, dressings, IV lines, blood bags, gloves and pharmaceutical waste.",
+          "Red: highly infectious anatomical and pathological waste.",
+          "Safety box: sharps. Syringes and needles go in without recapping."
+         ],
+         "ref": "IP slide 65-66"
+        },
+        {
+         "type": "key",
+         "text": "Terminal cleaning = after discharge or transfer, before the next patient. Concurrent cleaning = every day.",
+         "ref": "IP slide 69-70"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Injection safety",
+     "notes": [
+      {
+       "id": "fn-injection-safety",
+       "title": "Safe injections, risks and syringe types",
+       "path": [
+        "Hand hygiene, PPE & injection safety",
+        "Injection safety"
+       ],
+       "links": [
+        "fn-needlestick-waste",
+        "fn-med-rights",
+        "fn-injections"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient asks for \"an injection because it works faster\" for a mild cold. Giving one would be an unnecessary, and possibly unsafe, injection.",
+         "ref": "IP slide 81, 86"
+        },
+        {
+         "type": "p",
+         "text": "A safe injection does not harm the person receiving it, does not expose the provider to avoidable risk, and does not leave waste that is dangerous to others. It should be given only when there is no suitable alternative, by a skilled worker using sterile equipment.",
+         "ref": "IP slide 77"
+        },
+        {
+         "type": "h",
+         "text": "The risk from a needle-stick"
+        },
+        {
+         "type": "p",
+         "text": "After a needle-stick from an infected patient, the risk of infection is about 0.2–0.4% for HIV, 3–10% for hepatitis C, and 27–37% for hepatitis B. Hepatitis B carries by far the highest risk.",
+         "ref": "IP slide 78"
+        },
+        {
+         "type": "p",
+         "text": "In an Ethiopian survey of 40 health facilities, 74% of observed injections were unsafe, and 32% of health workers reported a needle-stick injury in the previous 12 months.",
+         "ref": "IP slide 80"
+        },
+        {
+         "type": "h",
+         "text": "Why unsafe injections happen"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Prescribers prefer injections, or believe patients do.",
+          "Injections are wrongly thought to be more effective, faster or stronger than oral drugs.",
+          "Health workers lack knowledge of the dangers, and treatment guidelines are not followed.",
+          "Informal providers give injections."
+         ],
+         "ref": "IP slide 81"
+        },
+        {
+         "type": "h",
+         "text": "Harms of unsafe injections"
+        },
+        {
+         "type": "p",
+         "text": "About 40 blood-borne pathogens can be passed by injection; hepatitis B, hepatitis C and HIV are the most common and most serious. Other harms are injection abscesses, paralysis from injecting into a nerve, and drug reactions. Health workers, patients and the community are all at risk, with health, economic and social costs.",
+         "ref": "IP slide 82-85"
+        },
+        {
+         "type": "h",
+         "text": "Best practice"
+        },
+        {
+         "type": "p",
+         "text": "Avoid unnecessary injections through rational prescribing and patient education. When an injection is needed, give it safely, respecting the nine rights: right patient, drug, formulation, injection equipment, dose, time, route, storage and method of disposal.",
+         "ref": "IP slide 86"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Use safe, clearly labelled, properly stored medicines that are in date.",
+          "Use a sterile needle and syringe from a sealed package.",
+          "Wash your hands, prepare on a clean surface, and never touch the part of the needle that enters the tissue.",
+          "Use a new sterile needle and syringe for each reconstitution, with the correct diluent.",
+          "Drop the needle and syringe into a puncture- and leak-proof container immediately after use."
+         ],
+         "ref": "IP slide 87-88"
+        },
+        {
+         "type": "h",
+         "text": "Types of syringe"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Auto-disable: cannot be reused, but costs more than standard disposables and has no needle protection.",
+          "Automatically retractable: the needle pulls into the barrel after use; cannot be reused and protects the worker, but is the most expensive.",
+          "Standard disposable: cheap and widely available, but can be reused without sterilisation and has no safety feature, so it carries a high risk of infection.",
+          "Reusable: cheapest, but needs sterilisation and maintenance and can be reused unsterilised."
+         ],
+         "ref": "IP slide 89-92"
+        },
+        {
+         "type": "h",
+         "text": "The safety box"
+        },
+        {
+         "type": "p",
+         "text": "A safety box is a puncture- and leak-resistant container for needles, lancets, scalpels and suture needles. Keep it within arm's reach of where sharps are used. Never shake it to make room, and do not place it in busy walkways where people can bump into it.",
+         "ref": "IP slide 94"
+        },
+        {
+         "type": "key",
+         "text": "Needle-stick risk: hepatitis B 27–37%, hepatitis C 3–10%, HIV 0.2–0.4%. Never recap; drop sharps straight into the safety box.",
+         "ref": "IP slide 78, 94"
         }
        ]
       }
@@ -1925,6 +2946,447 @@
         {
          "type": "key",
          "text": "24-hour urine: discard the first void, keep the last one."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fn-comfort",
+   "title": "Comfort devices & bed making",
+   "topics": [
+    {
+     "title": "Comfort and safety devices",
+     "notes": [
+      {
+       "id": "fn-comfort-devices",
+       "title": "Comfort and safety devices: rings, footboard, pillows, bed cradle, side rails",
+       "path": [
+        "Comfort devices & bed making",
+        "Comfort and safety devices"
+       ],
+       "links": [
+        "fn-pressure-ulcers",
+        "fn-splints-sandbags"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "An unconscious patient has been in bed for a week. The nurse uses a footboard to prevent foot drop, raises the side rails, and places rings under the heels and elbows to protect the bony points.",
+         "ref": "Comfort slide 7, 11, 25"
+        },
+        {
+         "type": "p",
+         "text": "Safety is protecting a person from harm, such as injury. Many patients cannot keep themselves safe because of a lowered level of consciousness, loss of movement, or confused thinking. Comfort is a feeling of physical and mental well-being, free from worry, fear and pain. Comfort devices are mechanical aids that make the patient more comfortable.",
+         "ref": "Comfort slide 3-4"
+        },
+        {
+         "type": "h",
+         "text": "Causes of discomfort"
+        },
+        {
+         "type": "p",
+         "text": "Pain, weakness, wrinkled or wet sheets, delayed attention to personal needs, lack of exercise, heat or cold, bright light and glare, fear and anxiety, feeling insecure, lack of sleep, an awkward position, and indigestion or irregular bowels.",
+         "ref": "Comfort slide 5"
+        },
+        {
+         "type": "p",
+         "text": "The aims of comfort and safety care are to relieve pain and worry, give a comfortable position and bed, keep up the patient's morale, and allow as much rest and sleep as possible.",
+         "ref": "Comfort slide 6"
+        },
+        {
+         "type": "h",
+         "text": "Cotton rings and air rings"
+        },
+        {
+         "type": "p",
+         "text": "A cotton ring is a small ring of cotton wrapped in bandage or gauze, with a hole in the middle. An air ring is a plastic ring filled with air and covered with a pillowcase. Both lift a bony point off the bed, relieving pressure on the heel, elbow, back of the head, or buttocks and hip, to prevent pressure sores and improve circulation. They are used for bedridden and unconscious patients. The size of a cotton ring depends on the part it is for.",
+         "ref": "Comfort slide 7-8, 17-18"
+        },
+        {
+         "type": "h",
+         "text": "Footboard"
+        },
+        {
+         "type": "p",
+         "text": "A footboard is a flat board of wood or plastic at the foot of the bed. It keeps the feet in a natural position at a right angle, prevents foot drop, keeps the weight of the bedclothes off the feet, and stops the patient sliding down the bed. It is used for unconscious, fractured and bedridden patients.",
+         "ref": "Comfort slide 10-11"
+        },
+        {
+         "type": "p",
+         "text": "Move the patient up the bed to make room, fold back the top linen to expose the feet, and fix the board under the mattress. Adjust it so the feet rest comfortably against it, padding with a folded blanket if it cannot be adjusted. If there are no side supports, place a sandbag or pillow beside each foot to keep it at 90°. Fold the linen over the board and tuck it in.",
+         "ref": "Comfort slide 13-14"
+        },
+        {
+         "type": "h",
+         "text": "Pillows"
+        },
+        {
+         "type": "p",
+         "text": "Pillows give comfort and support and help position the patient. They are placed under the head, under the back, between the knees, at the foot of the bed, or under the arm, to raise a part, support the patient on their side, and relieve pressure on the skin.",
+         "ref": "Comfort slide 15-16"
+        },
+        {
+         "type": "h",
+         "text": "Bed cradle"
+        },
+        {
+         "type": "p",
+         "text": "A bed cradle (Anderson frame), usually a curved metal frame, keeps the top bedclothes off the feet, legs, abdomen or chest. It is used for fractures and soft-tissue injuries, burns and some skin lesions, to dry a plaster cast with heat, and, as an electric cradle, to give warmth in shock. Fix it to the bed with gauze or bandage on both sides and cover it with the top linen and a small blanket.",
+         "ref": "Comfort slide 20-22"
+        },
+        {
+         "type": "h",
+         "text": "Side rails"
+        },
+        {
+         "type": "p",
+         "text": "Full or half side rails on beds and stretchers prevent falls, and help a weak patient turn. They usually have high, middle and low positions. Use them for unconscious, weak, confused or elderly patients, small children, patients with seizures, after surgery until the patient wakes from anaesthesia, and during position changes and procedures. Lock them securely, out of the patient's reach.",
+         "ref": "Comfort slide 23-26"
+        },
+        {
+         "type": "h",
+         "text": "Back rest"
+        },
+        {
+         "type": "p",
+         "text": "A back rest raises and supports the head and back. Because the patient tends to slide down the bed, a footboard is often used with it.",
+         "ref": "Comfort slide 38"
+        },
+        {
+         "type": "key",
+         "text": "Footboard: prevents foot drop and sliding down the bed. Bed cradle: keeps bedclothes off burns, fractures and wet casts.",
+         "ref": "Comfort slide 10, 21"
+        }
+       ]
+      },
+      {
+       "id": "fn-splints-sandbags",
+       "title": "Splints, sandbags and the fracture board",
+       "path": [
+        "Comfort devices & bed making",
+        "Comfort and safety devices"
+       ],
+       "links": [
+        "fn-comfort-devices",
+        "fn-special-beds"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A man with a fractured forearm is splinted before transfer. Afterwards his fingers are cold and he complains of tingling: the splint or bandage is too tight.",
+         "ref": "Comfort slide 35"
+        },
+        {
+         "type": "h",
+         "text": "Sandbags"
+        },
+        {
+         "type": "p",
+         "text": "Sandbags are canvas, rubber or plastic bags filled with sand and sewn closed. Covered with a towel and placed on each side of a limb, they support and immobilise it, as in a fracture or amputation, prevent foot drop or wrist drop, prevent contractures, and relieve discomfort.",
+         "ref": "Comfort slide 27-28"
+        },
+        {
+         "type": "h",
+         "text": "Splints"
+        },
+        {
+         "type": "p",
+         "text": "A splint is applied to an arm, leg or the trunk to keep an injured part still. It stops movement, prevents further damage when moving the patient, rests the part, relieves pain and helps healing. Splints can be wooden, metal, wire (cut and bent to shape), or plaster of Paris; they can also be made locally.",
+         "ref": "Comfort slide 30-31"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Choose a splint strong enough, and long and wide enough.",
+          "Pad it with cotton wool to prevent discomfort and pressure damage.",
+          "Choose one that fits the natural curve of the limb.",
+          "Fix it with bandages above and below the injury, never directly over the injured part.",
+          "Immobilise the joints above and below the injury.",
+          "Remove rings, bracelets and watches first, because the limb may swell."
+         ],
+         "ref": "Comfort slide 34-35"
+        },
+        {
+         "type": "p",
+         "text": "Afterwards, check the limb for good circulation, a pulse, colour changes, and numbness or tingling.",
+         "ref": "Comfort slide 35"
+        },
+        {
+         "type": "h",
+         "text": "Fracture board"
+        },
+        {
+         "type": "p",
+         "text": "A fracture board placed under the mattress keeps the bed firm, maintains good body alignment, stops the bed sagging, and supports the patient with a fractured spine, hip or leg.",
+         "ref": "Comfort slide 36-37"
+        },
+        {
+         "type": "key",
+         "text": "Splint: joints above and below the injury, padded, bandaged above and below, never over it. Then check pulse, colour and sensation.",
+         "ref": "Comfort slide 34-35"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Bed making",
+     "notes": [
+      {
+       "id": "fn-bed-making-rules",
+       "title": "Bed making: rules, order of linen, stripping and mitred corners",
+       "path": [
+        "Comfort devices & bed making",
+        "Bed making"
+       ],
+       "links": [
+        "fn-housekeeping",
+        "fn-bed-types"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A student nurse shakes a soiled sheet out over the floor. This spreads organisms from secretions into the air: soiled linen is never shaken.",
+         "ref": "Bed slide 4"
+        },
+        {
+         "type": "p",
+         "text": "Bed making prepares a bed in which the patient can be comfortable.",
+         "ref": "Bed slide 2"
+        },
+        {
+         "type": "h",
+         "text": "Order of the bedding"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Mattress cover",
+          "Bottom sheet",
+          "Rubber (mackintosh) sheet",
+          "Cotton draw sheet",
+          "Top sheet",
+          "Blanket",
+          "Pillowcase",
+          "Bedspread"
+         ],
+         "ref": "Bed slide 2-3"
+        },
+        {
+         "type": "h",
+         "text": "General rules"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Wash your hands after handling a patient's bed linen. Soiled linen carries organisms that can spread by hands and uniforms.",
+          "Hold soiled linen away from your uniform.",
+          "Never put one patient's linen, even for a moment, on another patient's bed.",
+          "Put soiled linen straight into a linen hamper or a pillowcase, never on the floor.",
+          "Never shake soiled linen in the air.",
+          "Gather all the linen you need before starting, to save trips.",
+          "Finish one side of the bed as completely as possible before moving to the other.",
+          "Tuck bedding under the mattress with your palms facing down, to protect your nails.",
+          "Do not use a pillow for babies.",
+          "Turn the mattress often enough to stop it sagging."
+         ],
+         "ref": "Bed slide 3-6"
+        },
+        {
+         "type": "h",
+         "text": "Stripping a bed"
+        },
+        {
+         "type": "p",
+         "text": "Stripping is removing the linen from a bed that has been used. It prevents cross-contamination, airs the bed, and prepares it for remaking. Never put bedding on the floor; use gloves if the bed is soiled. Woollen blankets do not go into the soiled hamper: they are washed or dry-cleaned carefully, or aired in direct sunlight.",
+         "ref": "Bed slide 7-8"
+        },
+        {
+         "type": "h",
+         "text": "Mitring a corner"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Facing the side of the bed, lift the edge of the sheet and lay it on the bed, making a triangular fold.",
+          "With palms down, tuck the lower part of the sheet hanging at the side under the mattress.",
+          "Bring the triangular fold down over the side of the mattress and tuck it smoothly under."
+         ],
+         "ref": "Bed slide 15-16"
+        },
+        {
+         "type": "p",
+         "text": "The bottom sheet goes right side up, and the top sheet goes wrong side up so that when it is folded back over the blanket the right side shows. The rubber draw sheet must be completely covered by the cotton draw sheet. A bed must be smooth and free of wrinkles, which cause pressure points.",
+         "ref": "Bed slide 15-18"
+        },
+        {
+         "type": "key",
+         "text": "Never shake soiled linen or put it on the floor. Finish one side before the other. Palms down when tucking.",
+         "ref": "Bed slide 4-6"
+        }
+       ]
+      },
+      {
+       "id": "fn-bed-types",
+       "title": "Closed, open and occupied beds",
+       "path": [
+        "Comfort devices & bed making",
+        "Bed making"
+       ],
+       "links": [
+        "fn-bed-making-rules",
+        "fn-special-beds"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A bedridden patient's sheets are wet. The nurse changes them with the patient in the bed, turning the patient towards herself, never away, so the patient cannot fall out.",
+         "ref": "Bed slide 32"
+        },
+        {
+         "type": "h",
+         "text": "Closed bed"
+        },
+        {
+         "type": "p",
+         "text": "A closed bed is a clean, smooth bed prepared for a new admission. The top sheet, blanket and bedspread are drawn up to the top of the bed and under the pillow. It keeps the bed clean until a patient arrives.",
+         "ref": "Bed slide 9-10"
+        },
+        {
+         "type": "p",
+         "text": "Before making it, clean the bedside locker and chair, then wipe the mattress with Savlon or Dettol solution and dry it, working on one side from top to centre and centre to bottom, gathering dust to the bottom, then the other side.",
+         "ref": "Bed slide 12-14"
+        },
+        {
+         "type": "h",
+         "text": "Open bed"
+        },
+        {
+         "type": "p",
+         "text": "An open bed is made the same way, but the top covers are folded back so an ambulatory patient can get in easily. It gives a clean, comfortable bed, reduces infection, and prevents pressure sores by avoiding wrinkles.",
+         "ref": "Bed slide 20-21"
+        },
+        {
+         "type": "h",
+         "text": "Occupied bed"
+        },
+        {
+         "type": "p",
+         "text": "An occupied bed is made with a weak or bedridden patient in it. It keeps the patient clean and comfortable, helps circulation, and saves the patient's energy.",
+         "ref": "Bed slide 28-29"
+        },
+        {
+         "type": "steps",
+         "items": [
+          "Explain to the patient, close windows and doors, and lay the bed flat if possible.",
+          "Loosen all the bedding, starting at the head of the bed.",
+          "Help the patient bend their knees. With one hand over the shoulder and one over the knees, turn the patient towards you. Never turn a helpless patient away from you.",
+          "Go to the other side, loosen the bedding, and roll the dirty bottom sheet close to the patient.",
+          "Lay the clean bottom sheet, roll its far half close to the patient, then tuck and mitre the near side. Add the rubber and draw sheet if needed.",
+          "Turn the patient towards you onto the clean sheet. Go to the other side, give back care, and remove the dirty sheet into a pillowcase, not onto the floor.",
+          "Unroll the clean linen, tuck it tightly and mitre the corners. Give a back rub before turning the patient onto their back.",
+          "Place the clean top sheet over the old one and pull the dirty one out from the foot of the bed. Replace the blanket and bedspread.",
+          "Change the pillowcase, loosen the top bedding over the toes, and make sure the patient is comfortable."
+         ],
+         "ref": "Bed slide 31-37"
+        },
+        {
+         "type": "key",
+         "text": "Occupied bed: always turn the patient towards you. Closed bed = waiting for a new admission; open bed = for a patient who can walk.",
+         "ref": "Bed slide 9, 20, 32"
+        }
+       ]
+      },
+      {
+       "id": "fn-special-beds",
+       "title": "Cardiac, post-operative, amputation, fracture beds and the crib",
+       "path": [
+        "Comfort devices & bed making",
+        "Bed making"
+       ],
+       "links": [
+        "fn-bed-types",
+        "fn-splints-sandbags"
+       ],
+       "blocks": [
+        {
+         "type": "p",
+         "text": "A patient is due back from theatre after a general anaesthetic. The nurse prepares a post-operative bed with the top linen fanfolded to one side, extra rubber sheets, and suction and oxygen ready.",
+         "ref": "Bed slide 46-57"
+        },
+        {
+         "type": "h",
+         "text": "Cardiac bed"
+        },
+        {
+         "type": "p",
+         "text": "A cardiac bed is for a patient with heart disease or breathlessness, to make breathing easier with little strain. Raise the head of the bed into semi-Fowler's position, or use 4–6 extra pillows on an ordinary bed. Add a footrest so the patient does not slide down, and place an over-bed table with a pillow on it so the patient can lean forward and rest the arms. Have oxygen ready.",
+         "ref": "Bed slide 38-39, 44"
+        },
+        {
+         "type": "h",
+         "text": "Post-operative (anaesthetic) bed"
+        },
+        {
+         "type": "p",
+         "text": "This bed receives a patient after surgery under general anaesthesia. It makes transfer from the stretcher easy, protects the bed from blood, vomit and drainage, and keeps the patient warm.",
+         "ref": "Bed slide 46-47"
+        },
+        {
+         "type": "list",
+         "items": [
+          "Put one rubber sheet and draw sheet where the operation site will lie, and another across the head of the bed to protect it from vomit.",
+          "Do not tuck in the top linen: fold it to the side away from the stretcher, or fanfold it to the foot of the bed.",
+          "In cold weather, warm the bed with hot water bottles, never above 50 °C, and remove them before the patient is placed in it.",
+          "Keep pillows nearby but not on the bed until it is safe for the patient to have one.",
+          "Have ready: suction machine and sterile catheters, oxygen, airway, vital signs equipment, emergency drugs, an IV stand, an emesis basin and tissues."
+         ],
+         "ref": "Bed slide 48-57"
+        },
+        {
+         "type": "p",
+         "text": "When the patient arrives, move them into bed and cover them quickly, then check their condition, the operation site, urine and vital signs.",
+         "ref": "Bed slide 58"
+        },
+        {
+         "type": "h",
+         "text": "Amputation bed"
+        },
+        {
+         "type": "p",
+         "text": "An amputation is the surgical removal of a limb or part, for example for gangrene, recurrent infection, tumours or severe trauma. The amputation (stump) bed is an ordinary bed with a cradle. The lower half of the bedding is made separately and overlaps the upper half, so the stump can be uncovered and watched for bleeding without disturbing the patient.",
+         "ref": "Bed slide 60-61, 66"
+        },
+        {
+         "type": "p",
+         "text": "Raise the stump on a soft pillow covered with mackintosh, and put sandbags on each side to stop jerking, which can cause bleeding. A cradle takes the weight of the bedclothes. Keep a tourniquet and a dressing set at the bedside.",
+         "ref": "Bed slide 63, 66-67"
+        },
+        {
+         "type": "h",
+         "text": "Fracture bed"
+        },
+        {
+         "type": "p",
+         "text": "A fracture bed is a firm, hard bed that supports broken limbs and the back and keeps the patient in position. Put the fracture board under the mattress; if the mattress is thin, add another to prevent pressure sores. Place a small rubber sheet and draw sheet where the injured part will lie, as these are easier to change than the whole bed. For a leg fracture, fold back the bedclothes at the foot, cover the good leg with a small blanket, and use a cradle. Never cover a plaster cast until it is completely dry.",
+         "ref": "Bed slide 68-72"
+        },
+        {
+         "type": "h",
+         "text": "Crib"
+        },
+        {
+         "type": "p",
+         "text": "A baby's crib is made like a closed bed, with a waterproof pad. Move the baby to the foot of the bed while changing the head end, then back. When finished, raise the side rails.",
+         "ref": "Bed slide 74-76"
+        },
+        {
+         "type": "key",
+         "text": "Post-operative bed: top linen not tucked, folded away from the stretcher. Amputation bed: split bedding to watch the stump; sandbags against jerking.",
+         "ref": "Bed slide 55, 66"
         }
        ]
       }
