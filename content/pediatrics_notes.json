@@ -1,9 +1,15 @@
 {
  "course": "Pediatrics & Child Health Nursing",
- "version": 1,
- "updated": "2026-12-13",
+ "version": 2,
+ "updated": "2026-12-14",
  "language": "en",
- "sources": {},
+ "sources": {
+  "Notes p.": {
+   "file": "Pediatrics_Notes.pdf",
+   "pages": 21,
+   "kind": "page"
+  }
+ },
  "units": [
   {
    "id": "pd-grow",
@@ -25,7 +31,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A mother brings her 9-month-old for a check. The baby sits alone, crawls and says \"mama\", but she worries because he cannot walk yet. Knowing the normal milestones lets the nurse reassure her: he is right on time."
+         "text": "A mother brings her 9-month-old for a check. The baby sits alone, crawls and says \"mama\", but she worries because he cannot walk yet. Knowing the normal milestones lets the nurse reassure her: he is right on time.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -41,11 +48,13 @@
           "Crawls, stands holding on, pincer grasp, fear of strangers: about 9 months.",
           "Walks alone and says a few single words: about 12 months.",
           "Joins 2 words and runs: about 2 years."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "A child who is not walking at 18 months, or who has lost skills he had, is referred for a developmental assessment."
+         "text": "A child who is not walking at 18 months, or who has lost skills he had, is referred for a developmental assessment.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -59,7 +68,8 @@
           "The posterior fontanelle closes by about 2 months; the anterior fontanelle closes by 12–18 months.",
           "The first tooth appears at about 6 months.",
           "Estimated weight for ages 1–10 years: (age in years + 4) × 2 kg."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -67,15 +77,18 @@
         },
         {
          "type": "p",
-         "text": "Plot the weight on the growth chart at every visit. A flat or falling curve matters more than one low value."
+         "text": "Plot the weight on the growth chart at every visit. A flat or falling curve matters more than one low value.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "When the milestones are within the normal range, reassure the mother, and teach her to play and talk with the baby."
+         "text": "When the milestones are within the normal range, reassure the mother, and teach her to play and talk with the baby.",
+         "ref": "Notes p.1"
         },
         {
          "type": "key",
-         "text": "Sits at 6–8 months, walks at about 12 months. Birth weight triples by 1 year."
+         "text": "Sits at 6–8 months, walks at about 12 months. Birth weight triples by 1 year.",
+         "ref": "Notes p.1"
         }
        ]
       }
@@ -98,7 +111,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 6-week-old baby comes for her first clinic vaccine visit. She received BCG and OPV at birth. Today she starts the 6-, 10- and 14-week series."
+         "text": "A 6-week-old baby comes for her first clinic vaccine visit. She received BCG and OPV at birth. Today she starts the 6-, 10- and 14-week series.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -113,15 +127,18 @@
           "14 weeks: Pentavalent 3, OPV3, PCV3, IPV.",
           "9 months: Measles 1.",
           "15 months: Measles 2."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Pentavalent vaccine = DPT + hepatitis B + Hib."
+         "text": "Pentavalent vaccine = DPT + hepatitis B + Hib.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Rota vaccine is given by mouth, not injected."
+         "text": "Rota vaccine is given by mouth, not injected.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -134,15 +151,18 @@
           "The minimum interval between doses of the same vaccine is 4 weeks.",
           "During an outbreak, measles vaccine can be given from 6 months, but the 9-month dose must still be given.",
           "A child who missed BCG at birth can still get it in infancy."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "A fully immunised child has received all doses up to Measles 1 before the first birthday."
+         "text": "A fully immunised child has received all doses up to Measles 1 before the first birthday.",
+         "ref": "Notes p.2"
         },
         {
          "type": "key",
-         "text": "6, 10, 14 weeks: Pentavalent, OPV, PCV (and Rota at 6 and 10; IPV at 14). Measles at 9 and 15 months."
+         "text": "6, 10, 14 weeks: Pentavalent, OPV, PCV (and Rota at 6 and 10; IPV at 14). Measles at 9 and 15 months.",
+         "ref": "Notes p.1"
         }
        ]
       },
@@ -159,7 +179,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 4-month-old with a mild cough, a runny nose and a temperature of 37.8 °C comes for Pentavalent 3. His mother asks whether he should wait. He should not: a mild illness is not a reason to delay vaccination."
+         "text": "A 4-month-old with a mild cough, a runny nose and a temperature of 37.8 °C comes for Pentavalent 3. His mother asks whether he should wait. He should not: a mild illness is not a reason to delay vaccination.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -172,7 +193,8 @@
           "A severe allergic reaction (anaphylaxis) to a previous dose: do not give that vaccine again.",
           "Symptomatic HIV/AIDS: do not give BCG.",
           "A very sick child who needs referral: refer first, and vaccinate afterwards."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -185,7 +207,8 @@
           "Do not freeze pentavalent, PCV, IPV or Td. If one may have frozen, do the shake test; if it fails, discard the vaccine.",
           "Reconstituted BCG and measles vaccines are discarded 6 hours after mixing, or at the end of the session.",
           "Vaccine vial monitor: if the inner square is the same colour as the outer circle or darker, discard the vial."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -198,7 +221,8 @@
           "BCG: intradermal.",
           "Pentavalent, PCV and IPV: intramuscular, in the outer thigh.",
           "OPV and Rota: by mouth."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -206,11 +230,13 @@
         },
         {
          "type": "p",
-         "text": "A small lump appears at 2–3 weeks, becomes a small ulcer, and heals with a scar by about 3 months. This is normal. Do not cover it or put anything on it."
+         "text": "A small lump appears at 2–3 weeks, becomes a small ulcer, and heals with a scar by about 3 months. This is normal. Do not cover it or put anything on it.",
+         "ref": "Notes p.2"
         },
         {
          "type": "key",
-         "text": "Mild illness is not a reason to delay vaccines. Keep vaccines at +2 to +8 °C."
+         "text": "Mild illness is not a reason to delay vaccines. Keep vaccines at +2 to +8 °C.",
+         "ref": "Notes p.2"
         }
        ]
       }
@@ -239,7 +265,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 2-year-old with fever for 3 days vomits everything he takes, including breast milk. He is awake and alert. Even so, vomiting everything is a general danger sign, and he needs urgent referral."
+         "text": "A 2-year-old with fever for 3 days vomits everything he takes, including breast milk. He is awake and alert. Even so, vomiting everything is a general danger sign, and he needs urgent referral.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -253,15 +280,18 @@
           "Has had convulsions during this illness.",
           "Lethargic or unconscious.",
           "Convulsing now."
-         ]
+         ],
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Any one danger sign gives a severe (pink) classification and urgent referral."
+         "text": "Any one danger sign gives a severe (pink) classification and urgent referral.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Vomiting \"sometimes\" is not a danger sign. Vomiting everything is."
+         "text": "Vomiting \"sometimes\" is not a danger sign. Vomiting everything is.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -273,11 +303,13 @@
           "Pink: pre-referral treatment and urgent referral.",
           "Yellow: specific treatment at the health facility, and home care.",
           "Green: home care advice."
-         ]
+         ],
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Check the danger signs first in every sick child. Then classify each main symptom separately (cough or difficult breathing, diarrhoea, fever, ear problem), and then check for malnutrition, anaemia, immunisation and feeding."
+         "text": "Check the danger signs first in every sick child. Then classify each main symptom separately (cough or difficult breathing, diarrhoea, fever, ear problem), and then check for malnutrition, anaemia, immunisation and feeding.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -285,15 +317,18 @@
         },
         {
          "type": "p",
-         "text": "Give the first dose of the drugs needed (for example an antibiotic or artesunate), treat or prevent low blood sugar, and keep the child warm."
+         "text": "Give the first dose of the drugs needed (for example an antibiotic or artesunate), treat or prevent low blood sugar, and keep the child warm.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "A child who is convulsing now: protect him, clear the airway, give an anticonvulsant as the chart says, then refer."
+         "text": "A child who is convulsing now: protect him, clear the airway, give an anticonvulsant as the chart says, then refer.",
+         "ref": "Notes p.3"
         },
         {
          "type": "key",
-         "text": "Any one general danger sign = pink = urgent referral after pre-referral treatment."
+         "text": "Any one general danger sign = pink = urgent referral after pre-referral treatment.",
+         "ref": "Notes p.3"
         }
        ]
       },
@@ -311,7 +346,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 3-week-old is brought because she has not been feeding well since yesterday. Her temperature is 38.0 °C and she breathes 66 times a minute. In a young infant, these signs mean very severe disease."
+         "text": "A 3-week-old is brought because she has not been feeding well since yesterday. Her temperature is 38.0 °C and she breathes 66 times a minute. In a young infant, these signs mean very severe disease.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -319,7 +355,8 @@
         },
         {
          "type": "p",
-         "text": "Very severe disease (possible serious bacterial infection) is any of:"
+         "text": "Very severe disease (possible serious bacterial infection) is any of:",
+         "ref": "Notes p.3"
         },
         {
          "type": "list",
@@ -331,23 +368,28 @@
           "severe chest indrawing",
           "temperature of 37.5 °C or more",
           "temperature below 35.5 °C"
-         ]
+         ],
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "In a young infant, fever and low temperature are both serious."
+         "text": "In a young infant, fever and low temperature are both serious.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Fast breathing (60 or more) alone in an infant aged 7–59 days is pneumonia: give oral amoxicillin and follow up."
+         "text": "Fast breathing (60 or more) alone in an infant aged 7–59 days is pneumonia: give oral amoxicillin and follow up.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "A red umbilicus or one draining pus, or skin pustules, is a local bacterial infection: home treatment and follow-up."
+         "text": "A red umbilicus or one draining pus, or skin pustules, is a local bacterial infection: home treatment and follow-up.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Jaundice in the first 24 hours, or yellow palms and soles, is severe jaundice: refer."
+         "text": "Jaundice in the first 24 hours, or yellow palms and soles, is severe jaundice: refer.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -355,15 +397,18 @@
         },
         {
          "type": "p",
-         "text": "Count the breathing for a full minute; if it is 60 or more, count again."
+         "text": "Count the breathing for a full minute; if it is 60 or more, count again.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "For very severe disease: give the first dose of IM ampicillin plus gentamicin, prevent low blood sugar (breast milk or sugar water), keep the baby warm (skin-to-skin), and refer urgently."
+         "text": "For very severe disease: give the first dose of IM ampicillin plus gentamicin, prevent low blood sugar (breast milk or sugar water), keep the baby warm (skin-to-skin), and refer urgently.",
+         "ref": "Notes p.3"
         },
         {
          "type": "key",
-         "text": "Young infant: temperature 37.5 °C or more, or below 35.5 °C, is very severe disease."
+         "text": "Young infant: temperature 37.5 °C or more, or below 35.5 °C, is very severe disease.",
+         "ref": "Notes p.3"
         }
        ]
       }
@@ -386,7 +431,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An 8-month-old has had a cough for 3 days. He is calm, breathes 54 times a minute, has no chest indrawing and no danger signs. For his age, 50 or more is fast breathing, so he has pneumonia."
+         "text": "An 8-month-old has had a cough for 3 days. He is calm, breathes 54 times a minute, has no chest indrawing and no danger signs. For his age, 50 or more is fast breathing, so he has pneumonia.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -398,15 +444,18 @@
           "Under 2 months: 60 or more a minute.",
           "2–12 months: 50 or more.",
           "12 months to 5 years: 40 or more."
-         ]
+         ],
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Count for one full minute while the child is calm."
+         "text": "Count for one full minute while the child is calm.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Chest indrawing means the lower chest wall goes in when the child breathes in."
+         "text": "Chest indrawing means the lower chest wall goes in when the child breathes in.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -418,11 +467,13 @@
           "Any danger sign, stridor in a calm child, or SpO2 below 90%: severe pneumonia or very severe disease. Give the first dose of antibiotic and refer urgently.",
           "Fast breathing or chest indrawing: pneumonia. Give oral amoxicillin and follow up in 3 days.",
           "No fast breathing and no indrawing: cough or cold. Home care and a remedy to soothe the throat."
-         ]
+         ],
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "A cough for more than 14 days needs assessment for TB, asthma and other causes."
+         "text": "A cough for more than 14 days needs assessment for TB, asthma and other causes.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -430,11 +481,13 @@
         },
         {
          "type": "p",
-         "text": "Finish the antibiotic and keep breastfeeding. Come back immediately if the child cannot drink, gets sicker, or breathes worse."
+         "text": "Finish the antibiotic and keep breastfeeding. Come back immediately if the child cannot drink, gets sicker, or breathes worse.",
+         "ref": "Notes p.4"
         },
         {
          "type": "key",
-         "text": "Fast breathing: 60 under 2 months, 50 at 2–12 months, 40 at 1–5 years."
+         "text": "Fast breathing: 60 under 2 months, 50 at 2–12 months, 40 at 1–5 years.",
+         "ref": "Notes p.4"
         }
        ]
       }
@@ -456,7 +509,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 14-month-old weighing 10 kg has had diarrhoea for 2 days. He is irritable, has sunken eyes, drinks eagerly, and his skin pinch goes back slowly. He has some dehydration and needs Plan B."
+         "text": "A 14-month-old weighing 10 kg has had diarrhoea for 2 days. He is irritable, has sunken eyes, drinks eagerly, and his skin pinch goes back slowly. He has some dehydration and needs Plan B.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -468,7 +522,8 @@
           "Severe dehydration (Plan C): two of: lethargic or unconscious; sunken eyes; not able to drink or drinking poorly; skin pinch goes back very slowly (over 2 seconds).",
           "Some dehydration (Plan B): two of: restless or irritable; sunken eyes; drinks eagerly or thirsty; skin pinch goes back slowly.",
           "No dehydration (Plan A): not enough signs for the other two."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -476,42 +531,51 @@
         },
         {
          "type": "p",
-         "text": "Plan A: give extra fluid after each loose stool: 50–100 ml under 2 years, and 100–200 ml from 2 years."
+         "text": "Plan A: give extra fluid after each loose stool: 50–100 ml under 2 years, and 100–200 ml from 2 years.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Plan B: ORS 75 ml/kg over 4 hours in the facility, then reassess. For this 10 kg child, that is 750 ml."
+         "text": "Plan B: ORS 75 ml/kg over 4 hours in the facility, then reassess. For this 10 kg child, that is 750 ml.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Plan C: IV Ringer's lactate (or normal saline) 100 ml/kg."
+         "text": "Plan C: IV Ringer's lactate (or normal saline) 100 ml/kg.",
+         "ref": "Notes p.5"
         },
         {
          "type": "list",
          "items": [
           "Under 12 months: 30 ml/kg in 1 hour, then 70 ml/kg in 5 hours.",
           "12 months to 5 years: 30 ml/kg in 30 minutes, then 70 ml/kg in 2½ hours."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "If a child on Plan C can drink, give ORS while the drip is being set up. If no IV is possible, give ORS by nasogastric tube at 20 ml/kg an hour for 6 hours, or refer urgently."
+         "text": "If a child on Plan C can drink, give ORS while the drip is being set up. If no IV is possible, give ORS by nasogastric tube at 20 ml/kg an hour for 6 hours, or refer urgently.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Keep breastfeeding during all the plans."
+         "text": "Keep breastfeeding during all the plans.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Give zinc for 10 days: 10 mg daily at 2–6 months, and 20 mg daily from 6 months."
+         "text": "Give zinc for 10 days: 10 mg daily at 2–6 months, and 20 mg daily from 6 months.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Antibiotics are not for watery diarrhoea, and anti-diarrhoeal drugs are not given to children."
+         "text": "Antibiotics are not for watery diarrhoea, and anti-diarrhoeal drugs are not given to children.",
+         "ref": "Notes p.5"
         },
         {
          "type": "key",
-         "text": "Plan B = ORS 75 ml/kg over 4 hours. Plan C = IV fluid 100 ml/kg."
+         "text": "Plan B = ORS 75 ml/kg over 4 hours. Plan C = IV fluid 100 ml/kg.",
+         "ref": "Notes p.5"
         }
        ]
       },
@@ -528,7 +592,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 3-year-old has had loose stools for 16 days, with no signs of dehydration. Another child has had diarrhoea with visible blood for 2 days. The first has persistent diarrhoea; the second has dysentery."
+         "text": "A 3-year-old has had loose stools for 16 days, with no signs of dehydration. Another child has had diarrhoea with visible blood for 2 days. The first has persistent diarrhoea; the second has dysentery.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -540,11 +605,13 @@
           "Diarrhoea for 14 days or more, with dehydration: severe persistent diarrhoea. Treat the dehydration, then refer.",
           "Diarrhoea for 14 days or more, without dehydration: persistent diarrhoea. Give feeding advice and multivitamins and minerals (with zinc), and follow up in 5 days.",
           "Blood in the stool: dysentery. Give oral ciprofloxacin for 3 days and follow up in 3 days."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Dysentery in a young infant, or in a child with severe malnutrition, is referred."
+         "text": "Dysentery in a young infant, or in a child with severe malnutrition, is referred.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -552,15 +619,18 @@
         },
         {
          "type": "p",
-         "text": "Treat dehydration first in any child with diarrhoea, and give zinc for 10 days in all diarrhoea."
+         "text": "Treat dehydration first in any child with diarrhoea, and give zinc for 10 days in all diarrhoea.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Long diarrhoea damages the gut and causes malnutrition, so feeding is the main treatment in persistent diarrhoea: continue breastfeeding, give small, frequent feeds, and reduce animal milk if it makes the diarrhoea worse."
+         "text": "Long diarrhoea damages the gut and causes malnutrition, so feeding is the main treatment in persistent diarrhoea: continue breastfeeding, give small, frequent feeds, and reduce animal milk if it makes the diarrhoea worse.",
+         "ref": "Notes p.5"
         },
         {
          "type": "key",
-         "text": "Blood in the stool = dysentery: ciprofloxacin for 3 days."
+         "text": "Blood in the stool = dysentery: ciprofloxacin for 3 days.",
+         "ref": "Notes p.5"
         }
        ]
       }
@@ -583,7 +653,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 4-year-old from a malarious area has had fever for 2 days, with no danger signs and no stiff neck. The RDT is positive for P. falciparum. He has malaria that can be treated at home."
+         "text": "A 4-year-old from a malarious area has had fever for 2 days, with no danger signs and no stiff neck. The RDT is positive for P. falciparum. He has malaria that can be treated at home.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -595,15 +666,18 @@
           "Fever with any danger sign or a stiff neck: very severe febrile disease. Give pre-referral artesunate, the first dose of an antibiotic and paracetamol, prevent low blood sugar, and refer urgently.",
           "Fever with a positive RDT or blood film and no danger sign: malaria. Give an oral antimalarial at home. For P. falciparum this is artemether-lumefantrine (AL).",
           "Fever with a negative test: look for other causes, such as pneumonia, an ear infection, measles or a urinary infection."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Severe malaria is treated with IV or IM artesunate."
+         "text": "Severe malaria is treated with IV or IM artesunate.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Signs of severe malaria in a child: convulsions, deep breathing (acidosis), severe pallor, low blood sugar, and being unable to sit or drink."
+         "text": "Signs of severe malaria in a child: convulsions, deep breathing (acidosis), severe pallor, low blood sugar, and being unable to sit or drink.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -616,11 +690,13 @@
           "Give AL with food or breast milk, and give the first dose in the clinic.",
           "Give paracetamol for fever over 38.5 °C.",
           "Teach the mother to come back if the fever continues after 3 days or danger signs appear."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "key",
-         "text": "Test before treating: RDT in every child with fever in malaria areas."
+         "text": "Test before treating: RDT in every child with fever in malaria areas.",
+         "ref": "Notes p.6"
         }
        ]
       },
@@ -637,7 +713,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An unvaccinated 18-month-old has fever, red eyes, a runny nose and a cough, then a red rash that starts behind the ears and spreads over the body. This is measles."
+         "text": "An unvaccinated 18-month-old has fever, red eyes, a runny nose and a cough, then a red rash that starts behind the ears and spreads over the body. This is measles.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -645,14 +722,16 @@
         },
         {
          "type": "p",
-         "text": "Fever with a generalised rash, plus a cough, runny nose or red eyes, is measles. Koplik spots (white spots inside the cheeks) appear before the rash."
+         "text": "Fever with a generalised rash, plus a cough, runny nose or red eyes, is measles. Koplik spots (white spots inside the cheeks) appear before the rash.",
+         "ref": "Notes p.6"
         },
         {
          "type": "list",
          "items": [
           "Measles with any danger sign, clouding of the cornea, or deep or extensive mouth ulcers: severe complicated measles. Give vitamin A and an antibiotic, and refer.",
           "Pus draining from the eye, or mouth ulcers that are not deep: measles with eye or mouth complications. Give vitamin A, treat the eye and mouth, and follow up."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -664,7 +743,8 @@
           "Dose: 50,000 IU under 6 months; 100,000 IU at 6–11 months; 200,000 IU from 12 months.",
           "Give it on day 1 and day 2. If there are eye signs, give a third dose 2–4 weeks later.",
           "Routine vitamin A is given every 6 months from 6 to 59 months."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -676,11 +756,13 @@
           "Isolate the child, because measles spreads through the air.",
           "For pus in the eye, use tetracycline eye ointment. For mouth ulcers, use gentian violet, and keep feeding.",
           "Watch for complications: pneumonia (the main cause of death), diarrhoea, malnutrition, eye damage and encephalitis."
-         ]
+         ],
+         "ref": "Notes p.7"
         },
         {
          "type": "key",
-         "text": "Measles: vitamin A on day 1 and day 2. Pneumonia is the main cause of death."
+         "text": "Measles: vitamin A on day 1 and day 2. Pneumonia is the main cause of death.",
+         "ref": "Notes p.7"
         }
        ]
       }
@@ -708,7 +790,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 2-year-old has a MUAC of 11.0 cm, no oedema and no danger signs, and he is alert. He eats the RUTF given to him in the clinic. He has severe acute malnutrition, but he can be treated at home."
+         "text": "A 2-year-old has a MUAC of 11.0 cm, no oedema and no danger signs, and he is alert. He eats the RUTF given to him in the clinic. He has severe acute malnutrition, but he can be treated at home.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -716,7 +799,8 @@
         },
         {
          "type": "p",
-         "text": "Severe acute malnutrition (SAM) in children aged 6–59 months is any of:"
+         "text": "Severe acute malnutrition (SAM) in children aged 6–59 months is any of:",
+         "ref": "Notes p.8"
         },
         {
          "type": "list",
@@ -724,11 +808,13 @@
           "MUAC below 11.5 cm",
           "weight-for-height below −3 Z-score",
           "bilateral pitting oedema"
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Moderate acute malnutrition (MAM) is a MUAC of 11.5 to below 12.5 cm, or weight-for-height between −3 and −2 Z-score. It is treated with supplementary feeding."
+         "text": "Moderate acute malnutrition (MAM) is a MUAC of 11.5 to below 12.5 cm, or weight-for-height between −3 and −2 Z-score. It is treated with supplementary feeding.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -736,7 +822,8 @@
         },
         {
          "type": "p",
-         "text": "Press your thumbs on the top of both feet for 3 seconds. If a dent stays, there is oedema."
+         "text": "Press your thumbs on the top of both feet for 3 seconds. If a dent stays, there is oedema.",
+         "ref": "Notes p.8"
         },
         {
          "type": "list",
@@ -744,7 +831,8 @@
           "+: both feet.",
           "++: feet and lower legs, hands or lower arms.",
           "+++: generalised, including the face."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -752,11 +840,13 @@
         },
         {
          "type": "p",
-         "text": "SAM with a passed appetite test and no medical complication is treated as an outpatient (OTP) with RUTF."
+         "text": "SAM with a passed appetite test and no medical complication is treated as an outpatient (OTP) with RUTF.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "SAM with a failed appetite test, a medical complication (a danger sign, pneumonia, dehydration and so on), severe oedema (+++), or oedema with severe wasting is treated in an inpatient stabilisation centre. An infant under 6 months with SAM is also treated as an inpatient."
+         "text": "SAM with a failed appetite test, a medical complication (a danger sign, pneumonia, dehydration and so on), severe oedema (+++), or oedema with severe wasting is treated in an inpatient stabilisation centre. An infant under 6 months with SAM is also treated as an inpatient.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -764,15 +854,18 @@
         },
         {
          "type": "p",
-         "text": "Appetite test: give RUTF in a quiet place with the caregiver. If the child eats the amount required for his weight, he passes."
+         "text": "Appetite test: give RUTF in a quiet place with the caregiver. If the child eats the amount required for his weight, he passes.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "OTP care: RUTF, a routine antibiotic (amoxicillin), and weekly follow-up."
+         "text": "OTP care: RUTF, a routine antibiotic (amoxicillin), and weekly follow-up.",
+         "ref": "Notes p.8"
         },
         {
          "type": "key",
-         "text": "SAM + passes appetite test + no complications = outpatient RUTF."
+         "text": "SAM + passes appetite test + no complications = outpatient RUTF.",
+         "ref": "Notes p.8"
         }
        ]
       }
@@ -795,7 +888,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 20-month-old with oedema of the feet, legs and face (+++) is admitted. His axillary temperature is 34.8 °C and his blood sugar is 45 mg/dl. He is hypothermic and hypoglycaemic, and both must be treated first."
+         "text": "A 20-month-old with oedema of the feet, legs and face (+++) is admitted. His axillary temperature is 34.8 °C and his blood sugar is 45 mg/dl. He is hypothermic and hypoglycaemic, and both must be treated first.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -814,7 +908,8 @@
           "Catch-up growth.",
           "Stimulation and emotional support.",
           "Prepare for follow-up."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -822,15 +917,18 @@
         },
         {
          "type": "p",
-         "text": "In the stabilisation phase, give F-75 (low in protein and energy), in small feeds every 2–3 hours, day and night."
+         "text": "In the stabilisation phase, give F-75 (low in protein and energy), in small feeds every 2–3 hours, day and night.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "When the appetite returns and the oedema is going down, move on (transition) to RUTF or F-100 for rehabilitation."
+         "text": "When the appetite returns and the oedema is going down, move on (transition) to RUTF or F-100 for rehabilitation.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Fast feeding with high-protein milk early on causes refeeding problems and heart failure."
+         "text": "Fast feeding with high-protein milk early on causes refeeding problems and heart failure.",
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -838,31 +936,38 @@
         },
         {
          "type": "p",
-         "text": "Hypoglycaemia is a blood sugar below 3 mmol/L (54 mg/dl). A conscious child gets 50 ml of 10% glucose or sugar water by mouth or NG tube, then a feed. An unconscious child gets IV 10% glucose 5 ml/kg."
+         "text": "Hypoglycaemia is a blood sugar below 3 mmol/L (54 mg/dl). A conscious child gets 50 ml of 10% glucose or sugar water by mouth or NG tube, then a feed. An unconscious child gets IV 10% glucose 5 ml/kg.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Hypothermia is an axillary temperature below 35.0 °C or a rectal temperature below 35.5 °C. Warm the child skin-to-skin with the mother (kangaroo method), cover the head, keep the room warm, and feed."
+         "text": "Hypothermia is an axillary temperature below 35.0 °C or a rectal temperature below 35.5 °C. Warm the child skin-to-skin with the mother (kangaroo method), cover the head, keep the room warm, and feed.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Dehydration is treated with ReSoMal by mouth or NG tube, slowly. IV fluids are used only for shock."
+         "text": "Dehydration is treated with ReSoMal by mouth or NG tube, slowly. IV fluids are used only for shock.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Give antibiotics to all children with SAM, even without signs of infection."
+         "text": "Give antibiotics to all children with SAM, even without signs of infection.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Do not give iron in the stabilisation phase; start it in rehabilitation."
+         "text": "Do not give iron in the stabilisation phase; start it in rehabilitation.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Oedema in SAM is not treated with diuretics."
+         "text": "Oedema in SAM is not treated with diuretics.",
+         "ref": "Notes p.9"
         },
         {
          "type": "key",
-         "text": "Stabilisation: F-75, small feeds every 2–3 hours. No iron, no diuretics. Antibiotics for all."
+         "text": "Stabilisation: F-75, small feeds every 2–3 hours. No iron, no diuretics. Antibiotics for all.",
+         "ref": "Notes p.9"
         }
        ]
       }
@@ -890,7 +995,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A term baby is born limp and not breathing after a long labour. The midwife dries him, and he still does not breathe. Within the first minute he must be ventilated."
+         "text": "A term baby is born limp and not breathing after a long labour. The midwife dries him, and he still does not breathe. Within the first minute he must be ventilated.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -898,7 +1004,8 @@
         },
         {
          "type": "p",
-         "text": "Within 60 seconds of birth, a baby who is not breathing must be ventilated. Do not wait for the 1-minute APGAR score to start ventilation."
+         "text": "Within 60 seconds of birth, a baby who is not breathing must be ventilated. Do not wait for the 1-minute APGAR score to start ventilation.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -911,15 +1018,18 @@
           "If he is not breathing or only gasping, clear the airway if there are secretions, cut the cord, and start bag-and-mask ventilation.",
           "If the heart rate is below 100, continue ventilation, check that the chest rises, and fix the mask and the position.",
           "If the heart rate is below 60 after 30 seconds of good ventilation, start chest compressions at 3 compressions to 1 breath."
-         ]
+         ],
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Place the head in a neutral, slightly extended (\"sniffing\") position. Suction the mouth first, then the nose, and only if secretions block the airway."
+         "text": "Place the head in a neutral, slightly extended (\"sniffing\") position. Suction the mouth first, then the nose, and only if secretions block the airway.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Do not hold the baby upside down or slap him."
+         "text": "Do not hold the baby upside down or slap him.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -931,11 +1041,13 @@
           "Ventilation rate: 40–60 breaths a minute, starting with room air for term babies.",
           "Normal newborn heart rate: 100–160 (many use 120–160). Normal breathing: 30–60 a minute.",
           "APGAR at 1 and 5 minutes: 7–10 normal; 4–6 moderate; 0–3 severe."
-         ]
+         ],
+         "ref": "Notes p.10"
         },
         {
          "type": "key",
-         "text": "Not breathing after drying: bag-and-mask within the first minute. Heart rate below 60: compressions 3:1."
+         "text": "Not breathing after drying: bag-and-mask within the first minute. Heart rate below 60: compressions 3:1.",
+         "ref": "Notes p.10"
         }
        ]
       }
@@ -957,7 +1069,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 16-hour-old baby looks yellow on the face and chest, and the mother's blood group is O. Jaundice in the first 24 hours is never physiological."
+         "text": "A 16-hour-old baby looks yellow on the face and chest, and the mother's blood group is O. Jaundice in the first 24 hours is never physiological.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -965,23 +1078,28 @@
         },
         {
          "type": "p",
-         "text": "Physiological jaundice appears after 24 hours, peaks on days 3–5 and is gone by 2 weeks (3 weeks in preterm babies). The baby is well."
+         "text": "Physiological jaundice appears after 24 hours, peaks on days 3–5 and is gone by 2 weeks (3 weeks in preterm babies). The baby is well.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Pathological jaundice is any of: appearing in the first 24 hours; rising fast; yellow palms and soles; lasting beyond 2 weeks in a term baby (3 weeks in a preterm baby); or a sick baby."
+         "text": "Pathological jaundice is any of: appearing in the first 24 hours; rising fast; yellow palms and soles; lasting beyond 2 weeks in a term baby (3 weeks in a preterm baby); or a sick baby.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Jaundice in the first 24 hours suggests haemolysis (ABO or Rh incompatibility) or infection. Check the bilirubin urgently and refer for phototherapy."
+         "text": "Jaundice in the first 24 hours suggests haemolysis (ABO or Rh incompatibility) or infection. Check the bilirubin urgently and refer for phototherapy.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Long-lasting jaundice with pale stools and dark urine suggests a blocked bile duct (biliary obstruction). Refer."
+         "text": "Long-lasting jaundice with pale stools and dark urine suggests a blocked bile duct (biliary obstruction). Refer.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Warning signs of kernicterus: poor sucking, lethargy, a high-pitched cry, arching of the back and convulsions."
+         "text": "Warning signs of kernicterus: poor sucking, lethargy, a high-pitched cry, arching of the back and convulsions.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -994,15 +1112,18 @@
           "Turn the baby every 2–3 hours, and keep the lights at the right distance.",
           "Continue frequent breastfeeding, and watch the temperature, hydration and stools.",
           "Put no oils or lotions on the skin, and check the bilirubin as ordered."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Sunlight and herbal remedies do not replace phototherapy. Stopping breastfeeding is not the treatment."
+         "text": "Sunlight and herbal remedies do not replace phototherapy. Stopping breastfeeding is not the treatment.",
+         "ref": "Notes p.11"
         },
         {
          "type": "key",
-         "text": "Jaundice in the first 24 hours is pathological: urgent bilirubin and phototherapy."
+         "text": "Jaundice in the first 24 hours is pathological: urgent bilirubin and phototherapy.",
+         "ref": "Notes p.10"
         }
        ]
       },
@@ -1020,7 +1141,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 5-day-old was born after the membranes had ruptured 24 hours before delivery. Now she is lethargic, feeding poorly, and her temperature is 35.3 °C. These vague signs are how sepsis shows in a newborn."
+         "text": "A 5-day-old was born after the membranes had ruptured 24 hours before delivery. Now she is lethargic, feeding poorly, and her temperature is 35.3 °C. These vague signs are how sepsis shows in a newborn.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1028,7 +1150,8 @@
         },
         {
          "type": "p",
-         "text": "Membranes ruptured for more than 18 hours, maternal fever, foul-smelling liquor, preterm birth, and an unclean delivery or cord care."
+         "text": "Membranes ruptured for more than 18 hours, maternal fever, foul-smelling liquor, preterm birth, and an unclean delivery or cord care.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1036,15 +1159,18 @@
         },
         {
          "type": "p",
-         "text": "The signs are vague: poor feeding, lethargy, fever or low temperature, fast breathing, chest indrawing, convulsions and a bulging fontanelle."
+         "text": "The signs are vague: poor feeding, lethargy, fever or low temperature, fast breathing, chest indrawing, convulsions and a bulging fontanelle.",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Newborns cannot localise infection, so a low temperature is as serious as fever."
+         "text": "Newborns cannot localise infection, so a low temperature is as serious as fever.",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Redness spreading from the umbilicus onto the skin is a serious infection: refer."
+         "text": "Redness spreading from the umbilicus onto the skin is a serious infection: refer.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1052,22 +1178,26 @@
         },
         {
          "type": "p",
-         "text": "Any sign of very severe disease is treated as sepsis with IV or IM ampicillin plus gentamicin."
+         "text": "Any sign of very severe disease is treated as sepsis with IV or IM ampicillin plus gentamicin.",
+         "ref": "Notes p.11"
         },
         {
          "type": "list",
          "items": [
           "Give the first antibiotic doses without delay. Take a blood culture if available, but do not wait for it.",
           "Keep the baby warm, prevent hypoglycaemia, and continue breast milk (by cup or tube if she is too weak to suck)."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Hand washing is the most important way to prevent neonatal sepsis."
+         "text": "Hand washing is the most important way to prevent neonatal sepsis.",
+         "ref": "Notes p.11"
         },
         {
          "type": "key",
-         "text": "Newborn sepsis: low temperature is as serious as fever. Ampicillin + gentamicin without delay."
+         "text": "Newborn sepsis: low temperature is as serious as fever. Ampicillin + gentamicin without delay.",
+         "ref": "Notes p.11"
         }
        ]
       }
@@ -1090,7 +1220,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A baby born at 33 weeks weighs 1700 g. She is stable and breathing well, but her axillary temperature is 35.8 °C. She is moderately hypothermic and needs warmth now, best given by Kangaroo Mother Care."
+         "text": "A baby born at 33 weeks weighs 1700 g. She is stable and breathing well, but her axillary temperature is 35.8 °C. She is moderately hypothermic and needs warmth now, best given by Kangaroo Mother Care.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1103,7 +1234,8 @@
           "36.0–36.4 °C: mild hypothermia (cold stress). 32.0–35.9 °C: moderate. Below 32 °C: severe.",
           "Low birth weight: below 2500 g. Very low: below 1500 g. Extremely low: below 1000 g.",
           "Preterm: born before 37 weeks."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1111,11 +1243,13 @@
         },
         {
          "type": "p",
-         "text": "Small babies lose heat fast. They also get hypoglycaemia, infection, jaundice, breathing problems and apnoea."
+         "text": "Small babies lose heat fast. They also get hypoglycaemia, infection, jaundice, breathing problems and apnoea.",
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "A baby born before 34 weeks often cannot suck well, so she is fed expressed breast milk by cup or NG tube."
+         "text": "A baby born before 34 weeks often cannot suck well, so she is fed expressed breast milk by cup or NG tube.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1123,7 +1257,8 @@
         },
         {
          "type": "p",
-         "text": "Dry the baby immediately, put her skin-to-skin, cover the head, keep the room warm, and delay the bath for at least 24 hours. Bathing a small baby soon after birth causes hypothermia."
+         "text": "Dry the baby immediately, put her skin-to-skin, cover the head, keep the room warm, and delay the bath for at least 24 hours. Bathing a small baby soon after birth causes hypothermia.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1131,19 +1266,23 @@
         },
         {
          "type": "p",
-         "text": "Start KMC for low birth weight babies as soon as possible. The naked baby (with a nappy and cap) lies upright on the mother's bare chest between the breasts, in a frog position, with the head turned to the side, and covered. It continues day and night."
+         "text": "Start KMC for low birth weight babies as soon as possible. The naked baby (with a nappy and cap) lies upright on the mother's bare chest between the breasts, in a frog position, with the head turned to the side, and covered. It continues day and night.",
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "Give exclusive breastfeeding, and check the temperature, breathing and feeding often."
+         "text": "Give exclusive breastfeeding, and check the temperature, breathing and feeding often.",
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "At birth every baby gets vitamin K IM, tetracycline eye ointment, and chlorhexidine on the cord."
+         "text": "At birth every baby gets vitamin K IM, tetracycline eye ointment, and chlorhexidine on the cord.",
+         "ref": "Notes p.12"
         },
         {
          "type": "key",
-         "text": "Low birth weight: Kangaroo Mother Care as soon as possible; no bath for at least 24 hours."
+         "text": "Low birth weight: Kangaroo Mother Care as soon as possible; no bath for at least 24 hours.",
+         "ref": "Notes p.12"
         }
        ]
       }
@@ -1171,7 +1310,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 3-month-old sweats and tires during feeds, breathes fast and gains weight poorly. A loud, harsh murmur is heard at the lower left sternal border. He probably has a ventricular septal defect causing heart failure."
+         "text": "A 3-month-old sweats and tires during feeds, breathes fast and gains weight poorly. A loud, harsh murmur is heard at the lower left sternal border. He probably has a ventricular septal defect causing heart failure.",
+         "ref": "Notes p.13"
         },
         {
          "type": "h",
@@ -1179,7 +1319,8 @@
         },
         {
          "type": "p",
-         "text": "Acyanotic defects (left-to-right shunts) are VSD, ASD and PDA. They send extra blood to the lungs, causing heart failure and chest infections."
+         "text": "Acyanotic defects (left-to-right shunts) are VSD, ASD and PDA. They send extra blood to the lungs, causing heart failure and chest infections.",
+         "ref": "Notes p.13"
         },
         {
          "type": "list",
@@ -1187,15 +1328,18 @@
           "VSD: the most common defect. A harsh holosystolic murmur at the lower left sternal border.",
           "ASD: often no symptoms in childhood. A fixed split second heart sound.",
           "PDA: common in preterm babies. A continuous \"machinery\" murmur and bounding pulses."
-         ]
+         ],
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "Cyanotic defects (right-to-left shunts), such as tetralogy of Fallot and transposition, make a \"blue baby\"."
+         "text": "Cyanotic defects (right-to-left shunts), such as tetralogy of Fallot and transposition, make a \"blue baby\".",
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "Strong arm pulses with weak or absent femoral pulses suggest coarctation of the aorta."
+         "text": "Strong arm pulses with weak or absent femoral pulses suggest coarctation of the aorta.",
+         "ref": "Notes p.13"
         },
         {
          "type": "h",
@@ -1203,19 +1347,23 @@
         },
         {
          "type": "p",
-         "text": "Signs: sweating and tiring with feeds, fast breathing, poor weight gain and an enlarged liver."
+         "text": "Signs: sweating and tiring with feeds, fast breathing, poor weight gain and an enlarged liver.",
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "Care: small, frequent feeds with rest in between, a semi-upright position, daily weighing, watching for chest infections, and keeping immunisations up to date."
+         "text": "Care: small, frequent feeds with rest in between, a semi-upright position, daily weighing, watching for chest infections, and keeping immunisations up to date.",
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "A PDA in a preterm baby may close with indomethacin or ibuprofen as ordered."
+         "text": "A PDA in a preterm baby may close with indomethacin or ibuprofen as ordered.",
+         "ref": "Notes p.13"
         },
         {
          "type": "key",
-         "text": "VSD is the most common defect. Infant heart failure: sweating and tiring with feeds."
+         "text": "VSD is the most common defect. Infant heart failure: sweating and tiring with feeds.",
+         "ref": "Notes p.13"
         }
        ]
       },
@@ -1232,7 +1380,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 14-month-old with known heart disease suddenly becomes very blue and breathes fast while crying. At home he often squats after playing. He has tetralogy of Fallot and is having a tet spell."
+         "text": "A 14-month-old with known heart disease suddenly becomes very blue and breathes fast while crying. At home he often squats after playing. He has tetralogy of Fallot and is having a tet spell.",
+         "ref": "Notes p.13"
         },
         {
          "type": "h",
@@ -1245,23 +1394,28 @@
           "Pulmonary stenosis.",
           "Overriding aorta.",
           "Right ventricular hypertrophy."
-         ]
+         ],
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "On X-ray the heart is \"boot-shaped\"."
+         "text": "On X-ray the heart is \"boot-shaped\".",
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "Squatting raises the resistance in the legs, which sends more blood to the lungs, so the child feels better."
+         "text": "Squatting raises the resistance in the legs, which sends more blood to the lungs, so the child feels better.",
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "A tet spell is sudden deep cyanosis with fast breathing and irritability; the child may faint. It often happens on crying, feeding or passing stool."
+         "text": "A tet spell is sudden deep cyanosis with fast breathing and irritability; the child may faint. It often happens on crying, feeding or passing stool.",
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "Long-standing cyanosis causes clubbing and polycythaemia, with a risk of stroke when the child is dehydrated."
+         "text": "Long-standing cyanosis causes clubbing and polycythaemia, with a risk of stroke when the child is dehydrated.",
+         "ref": "Notes p.13"
         },
         {
          "type": "h",
@@ -1273,15 +1427,18 @@
           "During a tet spell, put the child in the knee-chest position (or hold him over your shoulder with his knees bent).",
           "Keep him calm, give oxygen, and give morphine and other drugs as ordered.",
           "Prevent dehydration (from fever or diarrhoea) and treat infections early."
-         ]
+         ],
+         "ref": "Notes p.13"
         },
         {
          "type": "p",
-         "text": "The definitive treatment is surgery."
+         "text": "The definitive treatment is surgery.",
+         "ref": "Notes p.13"
         },
         {
          "type": "key",
-         "text": "Tet spell: knee-chest position, calm, oxygen."
+         "text": "Tet spell: knee-chest position, calm, oxygen.",
+         "ref": "Notes p.13"
         }
        ]
       },
@@ -1298,7 +1455,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 10-year-old had an untreated sore throat 3 weeks ago. Now he has fever and painful, swollen joints: first the knee, then the ankle, then the elbow. He has rheumatic fever."
+         "text": "A 10-year-old had an untreated sore throat 3 weeks ago. Now he has fever and painful, swollen joints: first the knee, then the ankle, then the elbow. He has rheumatic fever.",
+         "ref": "Notes p.14"
         },
         {
          "type": "h",
@@ -1306,11 +1464,13 @@
         },
         {
          "type": "p",
-         "text": "Rheumatic fever follows a group A streptococcal throat infection by 2–4 weeks, mostly at ages 5–15."
+         "text": "Rheumatic fever follows a group A streptococcal throat infection by 2–4 weeks, mostly at ages 5–15.",
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "Major signs:"
+         "text": "Major signs:",
+         "ref": "Notes p.14"
         },
         {
          "type": "list",
@@ -1320,19 +1480,23 @@
           "chorea",
           "erythema marginatum",
           "subcutaneous nodules"
-         ]
+         ],
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "Minor signs: fever, joint pain, a raised ESR or CRP, and a prolonged PR interval."
+         "text": "Minor signs: fever, joint pain, a raised ESR or CRP, and a prolonged PR interval.",
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "The diagnosis needs evidence of a strep infection plus 2 major signs, or 1 major and 2 minor signs."
+         "text": "The diagnosis needs evidence of a strep infection plus 2 major signs, or 1 major and 2 minor signs.",
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "The arthritis leaves no permanent joint damage. The heart is the danger: carditis can lead to rheumatic heart disease with mitral valve damage."
+         "text": "The arthritis leaves no permanent joint damage. The heart is the danger: carditis can lead to rheumatic heart disease with mitral valve damage.",
+         "ref": "Notes p.14"
         },
         {
          "type": "h",
@@ -1345,11 +1509,13 @@
           "Aspirin or another anti-inflammatory as ordered for the arthritis, and penicillin to clear the strep.",
           "Secondary prevention: benzathine penicillin IM every 3–4 weeks for years, as prescribed.",
           "Primary prevention: treat every strep sore throat with penicillin."
-         ]
+         ],
+         "ref": "Notes p.14"
         },
         {
          "type": "key",
-         "text": "Rheumatic fever: the joints recover, the heart may not. Benzathine penicillin every 3–4 weeks."
+         "text": "Rheumatic fever: the joints recover, the heart may not. Benzathine penicillin every 3–4 weeks.",
+         "ref": "Notes p.14"
         }
        ]
       }
@@ -1372,7 +1538,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 4-year-old has a sudden high fever, drools, cannot swallow, sits leaning forward with the mouth open, and has a muffled voice, without a cough. This is epiglottitis, an airway emergency."
+         "text": "A 4-year-old has a sudden high fever, drools, cannot swallow, sits leaning forward with the mouth open, and has a muffled voice, without a cough. This is epiglottitis, an airway emergency.",
+         "ref": "Notes p.14"
         },
         {
          "type": "h",
@@ -1380,19 +1547,23 @@
         },
         {
          "type": "p",
-         "text": "Croup (viral, 6 months–3 years): a barking cough, hoarse voice and stridor. It starts slowly, with mild fever, and is worse at night."
+         "text": "Croup (viral, 6 months–3 years): a barking cough, hoarse voice and stridor. It starts slowly, with mild fever, and is worse at night.",
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "Epiglottitis (bacterial, Hib): sudden high fever, drooling, difficulty swallowing, sitting in the tripod position, a muffled voice and a toxic look, usually without a cough. The Hib vaccine (in pentavalent) has made it rare."
+         "text": "Epiglottitis (bacterial, Hib): sudden high fever, drooling, difficulty swallowing, sitting in the tripod position, a muffled voice and a toxic look, usually without a cough. The Hib vaccine (in pentavalent) has made it rare.",
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "Bronchiolitis (viral, RSV, under 2 years): after a runny nose, cough, wheeze, fast breathing, chest indrawing and crackles."
+         "text": "Bronchiolitis (viral, RSV, under 2 years): after a runny nose, cough, wheeze, fast breathing, chest indrawing and crackles.",
+         "ref": "Notes p.14"
         },
         {
          "type": "p",
-         "text": "Stridor in a calm child is a severe IMNCI classification: refer."
+         "text": "Stridor in a calm child is a severe IMNCI classification: refer.",
+         "ref": "Notes p.15"
         },
         {
          "type": "h",
@@ -1400,19 +1571,23 @@
         },
         {
          "type": "p",
-         "text": "Epiglottitis: do not look in the throat with a tongue depressor and do not lay the child down. Keep him calm on his mother's lap, prepare for an emergency airway, and give IV antibiotics."
+         "text": "Epiglottitis: do not look in the throat with a tongue depressor and do not lay the child down. Keep him calm on his mother's lap, prepare for an emergency airway, and give IV antibiotics.",
+         "ref": "Notes p.15"
         },
         {
          "type": "p",
-         "text": "Croup: keep the child calm and give a steroid (dexamethasone) as ordered. For severe stridor at rest, give nebulised adrenaline and oxygen."
+         "text": "Croup: keep the child calm and give a steroid (dexamethasone) as ordered. For severe stridor at rest, give nebulised adrenaline and oxygen.",
+         "ref": "Notes p.15"
         },
         {
          "type": "p",
-         "text": "Bronchiolitis: oxygen if the saturation is low, gentle nasal suction, and small, frequent feeds. Antibiotics are not routine."
+         "text": "Bronchiolitis: oxygen if the saturation is low, gentle nasal suction, and small, frequent feeds. Antibiotics are not routine.",
+         "ref": "Notes p.15"
         },
         {
          "type": "key",
-         "text": "Epiglottitis: never examine the throat with a tongue depressor, never lay the child down."
+         "text": "Epiglottitis: never examine the throat with a tongue depressor, never lay the child down.",
+         "ref": "Notes p.15"
         }
        ]
       },
@@ -1429,7 +1604,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 7-year-old with repeated night cough and wheeze arrives breathless, speaking in short phrases, with wheeze on both sides. He is having an asthma attack."
+         "text": "A 7-year-old with repeated night cough and wheeze arrives breathless, speaking in short phrases, with wheeze on both sides. He is having an asthma attack.",
+         "ref": "Notes p.15"
         },
         {
          "type": "h",
@@ -1437,11 +1613,13 @@
         },
         {
          "type": "p",
-         "text": "Repeated wheeze and cough, worse at night or with triggers (dust, smoke, cold, infection, exercise), suggest asthma. Wheeze that improves with a rapid-acting bronchodilator supports the diagnosis."
+         "text": "Repeated wheeze and cough, worse at night or with triggers (dust, smoke, cold, infection, exercise), suggest asthma. Wheeze that improves with a rapid-acting bronchodilator supports the diagnosis.",
+         "ref": "Notes p.15"
         },
         {
          "type": "p",
-         "text": "A silent chest, cyanosis, being too breathless to talk, and drowsiness are life-threatening signs. A quiet chest in a breathless child is not improvement: the airflow is too low to make a wheeze."
+         "text": "A silent chest, cyanosis, being too breathless to talk, and drowsiness are life-threatening signs. A quiet chest in a breathless child is not improvement: the airflow is too low to make a wheeze.",
+         "ref": "Notes p.15"
         },
         {
          "type": "h",
@@ -1453,15 +1631,18 @@
           "Sit the child upright, and give oxygen if the saturation is low.",
           "Give inhaled salbutamol (by spacer or nebuliser) as ordered, and reassess after each dose.",
           "In a moderate to severe attack, give an oral or IV steroid as ordered."
-         ]
+         ],
+         "ref": "Notes p.15"
         },
         {
          "type": "p",
-         "text": "Long-term care: a daily controller (inhaled steroid), rinsing the mouth after use, avoiding triggers, and teaching use of the inhaler with a spacer."
+         "text": "Long-term care: a daily controller (inhaled steroid), rinsing the mouth after use, avoiding triggers, and teaching use of the inhaler with a spacer.",
+         "ref": "Notes p.15"
         },
         {
          "type": "key",
-         "text": "A silent chest in a breathless child is life-threatening, not improvement."
+         "text": "A silent chest in a breathless child is life-threatening, not improvement.",
+         "ref": "Notes p.15"
         }
        ]
       }
@@ -1483,7 +1664,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 9-year-old had a sore throat 2 weeks ago. Now his eyes are puffy in the morning, his urine is cola-coloured and scanty, and his blood pressure is 140/95. He has acute glomerulonephritis."
+         "text": "A 9-year-old had a sore throat 2 weeks ago. Now his eyes are puffy in the morning, his urine is cola-coloured and scanty, and his blood pressure is 140/95. He has acute glomerulonephritis.",
+         "ref": "Notes p.16"
         },
         {
          "type": "h",
@@ -1491,15 +1673,18 @@
         },
         {
          "type": "p",
-         "text": "Acute glomerulonephritis (AGN) follows a strep throat infection by 1–2 weeks, or a skin infection by 3–6 weeks, in school-age children. It causes swelling of the face and around the eyes, haematuria (smoky or cola-coloured urine), hypertension, oliguria and mild proteinuria."
+         "text": "Acute glomerulonephritis (AGN) follows a strep throat infection by 1–2 weeks, or a skin infection by 3–6 weeks, in school-age children. It causes swelling of the face and around the eyes, haematuria (smoky or cola-coloured urine), hypertension, oliguria and mild proteinuria.",
+         "ref": "Notes p.16"
         },
         {
          "type": "p",
-         "text": "Nephrotic syndrome usually affects children aged 2–6. It causes massive proteinuria (3+ to 4+), low albumin, generalised oedema (face, abdomen, scrotum), high cholesterol and frothy urine. The blood pressure is usually normal."
+         "text": "Nephrotic syndrome usually affects children aged 2–6. It causes massive proteinuria (3+ to 4+), low albumin, generalised oedema (face, abdomen, scrotum), high cholesterol and frothy urine. The blood pressure is usually normal.",
+         "ref": "Notes p.16"
         },
         {
          "type": "p",
-         "text": "The key difference: AGN has blood in the urine and high blood pressure; nephrotic syndrome has heavy protein loss and massive oedema."
+         "text": "The key difference: AGN has blood in the urine and high blood pressure; nephrotic syndrome has heavy protein loss and massive oedema.",
+         "ref": "Notes p.16"
         },
         {
          "type": "h",
@@ -1507,11 +1692,13 @@
         },
         {
          "type": "p",
-         "text": "Bed rest in the acute phase, salt and fluid restriction, daily weight, monitoring of blood pressure and intake and output, penicillin for the strep, and a diuretic or antihypertensive as ordered."
+         "text": "Bed rest in the acute phase, salt and fluid restriction, daily weight, monitoring of blood pressure and intake and output, penicillin for the strep, and a diuretic or antihypertensive as ordered.",
+         "ref": "Notes p.16"
         },
         {
          "type": "p",
-         "text": "Headache, vomiting and convulsions are danger signs of hypertensive encephalopathy."
+         "text": "Headache, vomiting and convulsions are danger signs of hypertensive encephalopathy.",
+         "ref": "Notes p.16"
         },
         {
          "type": "h",
@@ -1519,15 +1706,18 @@
         },
         {
          "type": "p",
-         "text": "Prednisolone as ordered, salt restriction while there is oedema, a normal protein diet, skin care, daily weight, and urine dipstick for protein."
+         "text": "Prednisolone as ordered, salt restriction while there is oedema, a normal protein diet, skin care, daily weight, and urine dipstick for protein.",
+         "ref": "Notes p.16"
         },
         {
          "type": "p",
-         "text": "Children with nephrotic syndrome are at high risk of infection (peritonitis) and blood clots."
+         "text": "Children with nephrotic syndrome are at high risk of infection (peritonitis) and blood clots.",
+         "ref": "Notes p.16"
         },
         {
          "type": "key",
-         "text": "AGN: blood in urine + high BP. Nephrotic: heavy protein + massive oedema."
+         "text": "AGN: blood in urine + high BP. Nephrotic: heavy protein + massive oedema.",
+         "ref": "Notes p.16"
         }
        ]
       }
@@ -1556,7 +1746,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An 18-month-old with a temperature of 39.5 °C from a cold has a 3-minute generalised seizure. Afterwards he is sleepy, but he wakes normally within an hour. This is a simple febrile seizure."
+         "text": "An 18-month-old with a temperature of 39.5 °C from a cold has a 3-minute generalised seizure. Afterwards he is sleepy, but he wakes normally within an hour. This is a simple febrile seizure.",
+         "ref": "Notes p.17"
         },
         {
          "type": "h",
@@ -1564,15 +1755,18 @@
         },
         {
          "type": "p",
-         "text": "A simple febrile seizure happens between 6 months and 5 years of age, with fever. It is generalised, lasts under 15 minutes, happens once in 24 hours, and the child returns to normal."
+         "text": "A simple febrile seizure happens between 6 months and 5 years of age, with fever. It is generalised, lasts under 15 minutes, happens once in 24 hours, and the child returns to normal.",
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "A complex febrile seizure is focal, lasts over 15 minutes, or repeats within 24 hours. It needs more investigation."
+         "text": "A complex febrile seizure is focal, lasts over 15 minutes, or repeats within 24 hours. It needs more investigation.",
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "Always rule out meningitis (stiff neck, bulging fontanelle, poor recovery) and malaria."
+         "text": "Always rule out meningitis (stiff neck, bulging fontanelle, poor recovery) and malaria.",
+         "ref": "Notes p.17"
         },
         {
          "type": "h",
@@ -1585,19 +1779,23 @@
           "Put nothing in the mouth, and do not hold him down.",
           "If the seizure lasts over 5 minutes, give diazepam as ordered (rectal, 0.5 mg/kg), give oxygen and check the blood sugar.",
           "Afterwards, give paracetamol for comfort and treat the cause of the fever."
-         ]
+         ],
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "Paracetamol makes the child comfortable but does not prevent the next febrile seizure. Cold water baths and alcohol rubs are not recommended."
+         "text": "Paracetamol makes the child comfortable but does not prevent the next febrile seizure. Cold water baths and alcohol rubs are not recommended.",
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "Teach the parents that febrile seizures are usually harmless but may happen again, the first aid steps, and when to come urgently."
+         "text": "Teach the parents that febrile seizures are usually harmless but may happen again, the first aid steps, and when to come urgently.",
+         "ref": "Notes p.17"
         },
         {
          "type": "key",
-         "text": "Simple febrile seizure: under 15 minutes, once in 24 hours, back to normal. Always rule out meningitis."
+         "text": "Simple febrile seizure: under 15 minutes, once in 24 hours, back to normal. Always rule out meningitis.",
+         "ref": "Notes p.17"
         }
        ]
       },
@@ -1615,7 +1813,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 7-month-old has fever, is irritable, refuses the breast and has a high-pitched cry. The anterior fontanelle is bulging. He probably has meningitis."
+         "text": "A 7-month-old has fever, is irritable, refuses the breast and has a high-pitched cry. The anterior fontanelle is bulging. He probably has meningitis.",
+         "ref": "Notes p.17"
         },
         {
          "type": "h",
@@ -1623,19 +1822,23 @@
         },
         {
          "type": "p",
-         "text": "In infants: a bulging fontanelle, irritability, poor feeding, a high-pitched cry, fever or low temperature, and convulsions. A stiff neck is often absent."
+         "text": "In infants: a bulging fontanelle, irritability, poor feeding, a high-pitched cry, fever or low temperature, and convulsions. A stiff neck is often absent.",
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "In older children: headache, vomiting, a stiff neck, Kernig and Brudzinski signs, photophobia and convulsions."
+         "text": "In older children: headache, vomiting, a stiff neck, Kernig and Brudzinski signs, photophobia and convulsions.",
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "A purple rash that does not blanch, with fever, suggests meningococcal disease: an emergency."
+         "text": "A purple rash that does not blanch, with fever, suggests meningococcal disease: an emergency.",
+         "ref": "Notes p.17"
         },
         {
          "type": "p",
-         "text": "A sunken fontanelle means dehydration; a bulging fontanelle means raised pressure."
+         "text": "A sunken fontanelle means dehydration; a bulging fontanelle means raised pressure.",
+         "ref": "Notes p.18"
         },
         {
          "type": "h",
@@ -1643,7 +1846,8 @@
         },
         {
          "type": "p",
-         "text": "The diagnosis is made by lumbar puncture (CSF). If there are signs of raised pressure, the doctor decides before the LP."
+         "text": "The diagnosis is made by lumbar puncture (CSF). If there are signs of raised pressure, the doctor decides before the LP.",
+         "ref": "Notes p.17"
         },
         {
          "type": "list",
@@ -1652,11 +1856,13 @@
           "Use droplet isolation for the first 24 hours of antibiotics.",
           "Keep the room quiet and dim, monitor consciousness, vital signs and seizures, and measure the head circumference in infants.",
           "Later, check hearing: deafness is a common complication."
-         ]
+         ],
+         "ref": "Notes p.17"
         },
         {
          "type": "key",
-         "text": "Infant meningitis: bulging fontanelle; the stiff neck is often absent. Antibiotics without delay."
+         "text": "Infant meningitis: bulging fontanelle; the stiff neck is often absent. Antibiotics without delay.",
+         "ref": "Notes p.17"
         }
        ]
       },
@@ -1673,7 +1879,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A newborn has a sac on the lower back covered by a thin membrane. Over the following weeks, his head grows quickly. He has a myelomeningocele with hydrocephalus."
+         "text": "A newborn has a sac on the lower back covered by a thin membrane. Over the following weeks, his head grows quickly. He has a myelomeningocele with hydrocephalus.",
+         "ref": "Notes p.18"
         },
         {
          "type": "h",
@@ -1681,11 +1888,13 @@
         },
         {
          "type": "p",
-         "text": "Myelomeningocele (spina bifida): a sac that contains the spinal cord and nerves. It causes leg weakness and bladder and bowel problems, and often comes with hydrocephalus."
+         "text": "Myelomeningocele (spina bifida): a sac that contains the spinal cord and nerves. It causes leg weakness and bladder and bowel problems, and often comes with hydrocephalus.",
+         "ref": "Notes p.18"
         },
         {
          "type": "p",
-         "text": "Hydrocephalus in infants: the head grows fast, the fontanelle bulges and is tense, the sutures are wide, the scalp veins stand out, the eyes look \"sunset\", and the baby vomits and has a high-pitched cry. It is treated with a ventriculoperitoneal (VP) shunt."
+         "text": "Hydrocephalus in infants: the head grows fast, the fontanelle bulges and is tense, the sutures are wide, the scalp veins stand out, the eyes look \"sunset\", and the baby vomits and has a high-pitched cry. It is treated with a ventriculoperitoneal (VP) shunt.",
+         "ref": "Notes p.18"
         },
         {
          "type": "h",
@@ -1697,15 +1906,18 @@
           "Cover the sac with sterile gauze moistened with normal saline. Keep the baby prone, put no pressure on the sac, and protect it from faeces and urine. Laying the baby on the back damages the sac.",
           "Measure the head circumference daily.",
           "After a VP shunt, watch for blockage (signs of raised pressure) and infection (fever, redness along the tube)."
-         ]
+         ],
+         "ref": "Notes p.18"
         },
         {
          "type": "p",
-         "text": "Prevention: folic acid before and in early pregnancy."
+         "text": "Prevention: folic acid before and in early pregnancy.",
+         "ref": "Notes p.18"
         },
         {
          "type": "key",
-         "text": "Myelomeningocele: keep the baby prone, sac covered with sterile saline-moistened gauze."
+         "text": "Myelomeningocele: keep the baby prone, sac covered with sterile saline-moistened gauze.",
+         "ref": "Notes p.18"
         }
        ]
       }
@@ -1725,7 +1937,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 6-year-old with sickle cell disease has severe pain in his legs and back after a day of vomiting and fever. Dehydration and infection have triggered a pain crisis."
+         "text": "A 6-year-old with sickle cell disease has severe pain in his legs and back after a day of vomiting and fever. Dehydration and infection have triggered a pain crisis.",
+         "ref": "Notes p.18"
         },
         {
          "type": "h",
@@ -1733,7 +1946,8 @@
         },
         {
          "type": "p",
-         "text": "Triggers include dehydration, infection, cold, low oxygen and stress."
+         "text": "Triggers include dehydration, infection, cold, low oxygen and stress.",
+         "ref": "Notes p.18"
         },
         {
          "type": "list",
@@ -1741,7 +1955,8 @@
           "Vaso-occlusive (pain) crisis: the most common. Infants get painful, swollen hands and feet (dactylitis).",
           "Splenic sequestration: sudden pallor, a big spleen and shock. An emergency.",
           "Acute chest syndrome: chest pain, fever, fast breathing and low oxygen. An emergency."
-         ]
+         ],
+         "ref": "Notes p.18"
         },
         {
          "type": "h",
@@ -1749,15 +1964,18 @@
         },
         {
          "type": "p",
-         "text": "Give fluids (by mouth or IV) to rehydrate, pain relief as ordered (strong pain may need morphine), keep the child warm, give oxygen if the saturation is low, and treat infection. Do not use cold compresses."
+         "text": "Give fluids (by mouth or IV) to rehydrate, pain relief as ordered (strong pain may need morphine), keep the child warm, give oxygen if the saturation is low, and treat infection. Do not use cold compresses.",
+         "ref": "Notes p.19"
         },
         {
          "type": "p",
-         "text": "Prevention: folic acid, penicillin prophylaxis, vaccines, plenty of fluids and avoiding cold."
+         "text": "Prevention: folic acid, penicillin prophylaxis, vaccines, plenty of fluids and avoiding cold.",
+         "ref": "Notes p.19"
         },
         {
          "type": "key",
-         "text": "Sickle cell pain crisis: fluids, pain relief, warmth. No cold compresses."
+         "text": "Sickle cell pain crisis: fluids, pain relief, warmth. No cold compresses.",
+         "ref": "Notes p.19"
         }
        ]
       }
@@ -1777,7 +1995,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 6-week-old is brought by her HIV-positive mother, who is on ART. The baby is breastfeeding and well. Today she needs her first HIV test and cotrimoxazole."
+         "text": "A 6-week-old is brought by her HIV-positive mother, who is on ART. The baby is breastfeeding and well. Today she needs her first HIV test and cotrimoxazole.",
+         "ref": "Notes p.19"
         },
         {
          "type": "h",
@@ -1785,7 +2004,8 @@
         },
         {
          "type": "p",
-         "text": "In an infant under 18 months, antibody (rapid) tests can be positive because of the mother's antibodies, so DNA PCR is used. A positive rapid antibody test at 6 months does not prove the infant is infected."
+         "text": "In an infant under 18 months, antibody (rapid) tests can be positive because of the mother's antibodies, so DNA PCR is used. A positive rapid antibody test at 6 months does not prove the infant is infected.",
+         "ref": "Notes p.19"
         },
         {
          "type": "list",
@@ -1793,7 +2013,8 @@
           "The first DNA PCR (dried blood spot) is done at 6 weeks.",
           "If it is positive, start ART immediately and send a second sample to confirm.",
           "The final status is decided by an antibody test at 18 months and after breastfeeding stops."
-         ]
+         ],
+         "ref": "Notes p.19"
         },
         {
          "type": "h",
@@ -1801,11 +2022,13 @@
         },
         {
          "type": "p",
-         "text": "All HIV-exposed infants receive ARV prophylaxis from birth (nevirapine; high-risk infants get extended or dual prophylaxis as the guideline says)."
+         "text": "All HIV-exposed infants receive ARV prophylaxis from birth (nevirapine; high-risk infants get extended or dual prophylaxis as the guideline says).",
+         "ref": "Notes p.19"
         },
         {
          "type": "p",
-         "text": "Start cotrimoxazole prophylaxis at 6 weeks, and continue until HIV has been excluded after breastfeeding ends."
+         "text": "Start cotrimoxazole prophylaxis at 6 weeks, and continue until HIV has been excluded after breastfeeding ends.",
+         "ref": "Notes p.19"
         },
         {
          "type": "h",
@@ -1817,11 +2040,13 @@
           "Support exclusive breastfeeding for 6 months with the mother on ART, then add complementary foods.",
           "Give all routine vaccines. BCG can be given at birth to a well HIV-exposed baby.",
           "Monitor growth and treat infections early."
-         ]
+         ],
+         "ref": "Notes p.19"
         },
         {
          "type": "key",
-         "text": "Infants under 18 months: test with DNA PCR at 6 weeks, not antibody tests. Cotrimoxazole from 6 weeks."
+         "text": "Infants under 18 months: test with DNA PCR at 6 weeks, not antibody tests. Cotrimoxazole from 6 weeks.",
+         "ref": "Notes p.19"
         }
        ]
       }
@@ -1849,7 +2074,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 2-year-old drank kerosene from a soda bottle 20 minutes ago. He is coughing and breathing fast, because some of the kerosene has reached his lungs."
+         "text": "A 2-year-old drank kerosene from a soda bottle 20 minutes ago. He is coughing and breathing fast, because some of the kerosene has reached his lungs.",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1862,11 +2088,13 @@
           "Corrosives (acids, bleach, caustic soda): do not induce vomiting, and do not try to neutralise them.",
           "Organophosphates: pinpoint pupils, drooling, sweating, a slow pulse and wheeze. Remove the clothes, wash the skin, and give atropine as ordered.",
           "For many poisons swallowed within the last hour, activated charcoal 1 g/kg is given as ordered. It is not used for kerosene, corrosives or iron."
-         ]
+         ],
+         "ref": "Notes p.20"
         },
         {
          "type": "p",
-         "text": "Prevention: keep chemicals in their labelled original containers, out of children's reach."
+         "text": "Prevention: keep chemicals in their labelled original containers, out of children's reach.",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1874,7 +2102,8 @@
         },
         {
          "type": "p",
-         "text": "A toddler who suddenly chokes and coughs while eating or playing, and then has a one-sided wheeze or reduced air entry, has probably aspirated a foreign body."
+         "text": "A toddler who suddenly chokes and coughs while eating or playing, and then has a one-sided wheeze or reduced air entry, has probably aspirated a foreign body.",
+         "ref": "Notes p.20"
         },
         {
          "type": "list",
@@ -1882,19 +2111,23 @@
           "Choking but coughing well: encourage coughing and do not interfere.",
           "Choking with an ineffective cough, under 1 year: 5 back blows, then 5 chest thrusts.",
           "Choking with an ineffective cough, over 1 year: back blows, then abdominal thrusts."
-         ]
+         ],
+         "ref": "Notes p.20"
         },
         {
          "type": "p",
-         "text": "No blind finger sweeps. The object is removed by bronchoscopy in hospital."
+         "text": "No blind finger sweeps. The object is removed by bronchoscopy in hospital.",
+         "ref": "Notes p.20"
         },
         {
          "type": "p",
-         "text": "Do not give nuts to small children."
+         "text": "Do not give nuts to small children.",
+         "ref": "Notes p.20"
         },
         {
          "type": "key",
-         "text": "Kerosene or corrosives: never induce vomiting."
+         "text": "Kerosene or corrosives: never induce vomiting.",
+         "ref": "Notes p.20"
         }
        ]
       }
@@ -1916,7 +2149,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 12 kg child is ordered paracetamol 15 mg/kg. The syrup contains 120 mg in 5 ml. How much syrup does the nurse give?"
+         "text": "A 12 kg child is ordered paracetamol 15 mg/kg. The syrup contains 120 mg in 5 ml. How much syrup does the nurse give?",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1928,11 +2162,13 @@
           "Dose (mg) = ordered mg/kg × weight (kg).",
           "Volume to give = (dose needed ÷ stock strength) × stock volume.",
           "If the weight is unknown and the child is 1–10 years old, estimate it: (age + 4) × 2 kg."
-         ]
+         ],
+         "ref": "Notes p.20"
         },
         {
          "type": "p",
-         "text": "Always check whether the order is per dose or per day. If it is per day, divide by the number of doses."
+         "text": "Always check whether the order is per dose or per day. If it is per day, divide by the number of doses.",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1940,7 +2176,8 @@
         },
         {
          "type": "p",
-         "text": "15 mg/kg × 12 kg = 180 mg. 180 ÷ 120 × 5 ml = 7.5 ml."
+         "text": "15 mg/kg × 12 kg = 180 mg. 180 ÷ 120 × 5 ml = 7.5 ml.",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1948,11 +2185,13 @@
         },
         {
          "type": "p",
-         "text": "Fluid per day = 100 ml/kg for the first 10 kg + 50 ml/kg for the next 10 kg + 20 ml/kg for each kg above 20."
+         "text": "Fluid per day = 100 ml/kg for the first 10 kg + 50 ml/kg for the next 10 kg + 20 ml/kg for each kg above 20.",
+         "ref": "Notes p.20"
         },
         {
          "type": "p",
-         "text": "For a 15 kg child: 1000 + 250 = 1250 ml per day."
+         "text": "For a 15 kg child: 1000 + 250 = 1250 ml per day.",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1960,7 +2199,8 @@
         },
         {
          "type": "p",
-         "text": "Drops per minute = volume (ml) × drop factor ÷ time (minutes). With a microdrip set (60 drops/ml), drops per minute = ml per hour."
+         "text": "Drops per minute = volume (ml) × drop factor ÷ time (minutes). With a microdrip set (60 drops/ml), drops per minute = ml per hour.",
+         "ref": "Notes p.20"
         },
         {
          "type": "h",
@@ -1968,11 +2208,13 @@
         },
         {
          "type": "p",
-         "text": "Mixing up mg and ml, and mixing up the dose per day with the dose per dose. Always double-check: a child's dose should never be more than the adult dose."
+         "text": "Mixing up mg and ml, and mixing up the dose per day with the dose per dose. Always double-check: a child's dose should never be more than the adult dose.",
+         "ref": "Notes p.21"
         },
         {
          "type": "key",
-         "text": "Maintenance fluids: 100 ml/kg for the first 10 kg, 50 ml/kg for the next 10, 20 ml/kg above 20."
+         "text": "Maintenance fluids: 100 ml/kg for the first 10 kg, 50 ml/kg for the next 10, 20 ml/kg above 20.",
+         "ref": "Notes p.20"
         }
        ]
       }
@@ -1992,7 +2234,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 4-month-old is brought with a swollen thigh. The father says the baby \"rolled off the bed\" 3 days ago. The X-ray shows a spiral fracture of the femur and old rib fractures. The injuries do not fit the story or the baby's development."
+         "text": "A 4-month-old is brought with a swollen thigh. The father says the baby \"rolled off the bed\" 3 days ago. The X-ray shows a spiral fracture of the femur and old rib fractures. The injuries do not fit the story or the baby's development.",
+         "ref": "Notes p.21"
         },
         {
          "type": "h",
@@ -2008,7 +2251,8 @@
           "An infant with fits, vomiting and drowsiness but no outside injury: think of shaken baby syndrome (bleeding in the brain and retina).",
           "An STI or genital injury in a young child: sexual abuse.",
           "A dirty, underweight child with untreated illness and missed vaccines: neglect."
-         ]
+         ],
+         "ref": "Notes p.21"
         },
         {
          "type": "h",
@@ -2021,11 +2265,13 @@
           "Interview the child (if able) and the caregivers separately, and record the child's own words.",
           "Document exactly what you see and hear, objectively, and draw or measure the injuries.",
           "Report according to the hospital protocol and the law. Do not accuse the caregiver."
-         ]
+         ],
+         "ref": "Notes p.21"
         },
         {
          "type": "key",
-         "text": "An injury that does not fit the story or the child's development: suspect abuse, document, report."
+         "text": "An injury that does not fit the story or the child's development: suspect abuse, document, report.",
+         "ref": "Notes p.21"
         }
        ]
       }

@@ -1,9 +1,15 @@
 {
  "course": "Research Methods, Biostatistics & Epidemiology",
- "version": 1,
- "updated": "2026-12-13",
+ "version": 2,
+ "updated": "2026-12-14",
  "language": "en",
- "sources": {},
+ "sources": {
+  "Notes p.": {
+   "file": "Research_Biostatistics_Notes.pdf",
+   "pages": 12,
+   "kind": "page"
+  }
+ },
  "units": [
   {
    "id": "rs-process",
@@ -26,7 +32,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A nurse notices that many mothers at her health centre stop exclusive breastfeeding early, and she wants to find out why. To answer a question like this in a trustworthy way, research follows a fixed series of steps."
+         "text": "A nurse notices that many mothers at her health centre stop exclusive breastfeeding early, and she wants to find out why. To answer a question like this in a trustworthy way, research follows a fixed series of steps.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -42,7 +49,8 @@
           "Get ethical clearance, then collect the data.",
           "Analyse and interpret the data.",
           "Write the report and disseminate (share) the findings."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -50,11 +58,13 @@
         },
         {
          "type": "p",
-         "text": "Reviewing the literature shows what is already known, finds the gap that the new study can fill, avoids repeating work that has already been done, and supports the choice of methods."
+         "text": "Reviewing the literature shows what is already known, finds the gap that the new study can fill, avoids repeating work that has already been done, and supports the choice of methods.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "A primary source is the original study, written by the researchers who did it. A secondary source is someone else's summary of studies, such as a textbook or a review."
+         "text": "A primary source is the original study, written by the researchers who did it. A secondary source is someone else's summary of studies, such as a textbook or a review.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -65,15 +75,18 @@
          "items": [
           "Vancouver style: numbers in the text, and the reference list in the order the sources were first cited. It is common in the health sciences.",
           "APA or Harvard style: the author and year in the text, and the reference list in alphabetical order."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Using other people's work or words without citing them is plagiarism."
+         "text": "Using other people's work or words without citing them is plagiarism.",
+         "ref": "Notes p.1"
         },
         {
          "type": "key",
-         "text": "The research process: problem, literature review, objectives, methods, ethical clearance and data collection, analysis, report and dissemination."
+         "text": "The research process: problem, literature review, objectives, methods, ethical clearance and data collection, analysis, report and dissemination.",
+         "ref": "Notes p.1"
         }
        ]
       },
@@ -91,7 +104,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Consider a study titled \"Magnitude and factors associated with perinatal asphyxia among newborns in Hospital X, 2024\". Its objectives say exactly what the study will find out."
+         "text": "Consider a study titled \"Magnitude and factors associated with perinatal asphyxia among newborns in Hospital X, 2024\". Its objectives say exactly what the study will find out.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -99,15 +113,18 @@
         },
         {
          "type": "p",
-         "text": "The general objective is the overall aim of the study. It is one sentence and matches the title."
+         "text": "The general objective is the overall aim of the study. It is one sentence and matches the title.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "The specific objectives break the general objective into smaller parts that can each be measured."
+         "text": "The specific objectives break the general objective into smaller parts that can each be measured.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Good objectives are SMART:"
+         "text": "Good objectives are SMART:",
+         "ref": "Notes p.1"
         },
         {
          "type": "list",
@@ -117,11 +134,13 @@
           "Achievable",
           "Relevant",
           "Time-bound"
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Use action verbs that can be measured: to assess, to determine, to identify, to describe, to compare. Avoid vague verbs such as to know, to understand, to study, to appreciate or to believe."
+         "text": "Use action verbs that can be measured: to assess, to determine, to identify, to describe, to compare. Avoid vague verbs such as to know, to understand, to study, to appreciate or to believe.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -133,19 +152,23 @@
           "General: To assess the magnitude and factors associated with perinatal asphyxia among newborns in Hospital X, 2024.",
           "Specific 1: To determine the prevalence of perinatal asphyxia among newborns in Hospital X, 2024.",
           "Specific 2: To identify factors associated with perinatal asphyxia among newborns in Hospital X, 2024."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "A specific objective must say what is measured, in whom, where and when."
+         "text": "A specific objective must say what is measured, in whom, where and when.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Recommendations and interventions, such as \"to reduce asphyxia\", are not study objectives."
+         "text": "Recommendations and interventions, such as \"to reduce asphyxia\", are not study objectives.",
+         "ref": "Notes p.2"
         },
         {
          "type": "key",
-         "text": "A specific objective names WHAT, WHO, WHERE and WHEN, with a measurable verb."
+         "text": "A specific objective names WHAT, WHO, WHERE and WHEN, with a measurable verb.",
+         "ref": "Notes p.2"
         }
        ]
       },
@@ -163,7 +186,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Suppose a study tests whether mothers who attended antenatal care (ANC) are more likely to give birth in a health facility. Before the study, the researcher states hypotheses and names the variables."
+         "text": "Suppose a study tests whether mothers who attended antenatal care (ANC) are more likely to give birth in a health facility. Before the study, the researcher states hypotheses and names the variables.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -171,15 +195,18 @@
         },
         {
          "type": "p",
-         "text": "The null hypothesis (H0) says there is no difference or no association: \"ANC attendance has no association with facility delivery.\""
+         "text": "The null hypothesis (H0) says there is no difference or no association: \"ANC attendance has no association with facility delivery.\"",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "The alternative hypothesis (H1) says there is a difference or an association."
+         "text": "The alternative hypothesis (H1) says there is a difference or an association.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Statistical tests test the null hypothesis."
+         "text": "Statistical tests test the null hypothesis.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -191,7 +218,8 @@
           "Type I error (α): rejecting a null hypothesis that is true. This is a false positive.",
           "Type II error (β): failing to reject a null hypothesis that is false. This is a false negative.",
           "Power = 1 − β."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -203,19 +231,23 @@
           "The independent variable is the cause or exposure, here ANC attendance.",
           "The dependent variable is the outcome, here facility delivery.",
           "A confounding variable is linked to both the exposure and the outcome and distorts the true link between them, for example distance to the facility or education."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Confounders are controlled by randomisation, restriction, matching, stratification or multivariable analysis."
+         "text": "Confounders are controlled by randomisation, restriction, matching, stratification or multivariable analysis.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "The outcome is always the dependent variable: it \"depends\" on the exposure."
+         "text": "The outcome is always the dependent variable: it \"depends\" on the exposure.",
+         "ref": "Notes p.2"
         },
         {
          "type": "key",
-         "text": "Tests test the null hypothesis. The outcome is the dependent variable."
+         "text": "Tests test the null hypothesis. The outcome is the dependent variable.",
+         "ref": "Notes p.2"
         }
        ]
       }
@@ -237,7 +269,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A data collector tells a mother she will lose free child health services if she refuses to join a study. This breaks the basic rules of research ethics: taking part must always be the person's free choice."
+         "text": "A data collector tells a mother she will lose free child health services if she refuses to join a study. This breaks the basic rules of research ethics: taking part must always be the person's free choice.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -250,11 +283,13 @@
           "Beneficence: maximise benefit.",
           "Non-maleficence: do no harm.",
           "Justice: select participants fairly, and share burdens and benefits fairly."
-         ]
+         ],
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "A study needs ethical clearance from an Institutional Review Board (IRB) before data collection starts."
+         "text": "A study needs ethical clearance from an Institutional Review Board (IRB) before data collection starts.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -262,15 +297,18 @@
         },
         {
          "type": "p",
-         "text": "Explain the purpose, procedures, risks, benefits and duration of the study in a language the person understands."
+         "text": "Explain the purpose, procedures, risks, benefits and duration of the study in a language the person understands.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Taking part is voluntary. A participant can withdraw at any time without losing any services."
+         "text": "Taking part is voluntary. A participant can withdraw at any time without losing any services.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "For children, get consent from a parent or guardian, plus assent from the child if they are old enough."
+         "text": "For children, get consent from a parent or guardian, plus assent from the child if they are old enough.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -278,19 +316,23 @@
         },
         {
          "type": "p",
-         "text": "Confidentiality means the researcher knows who the participant is but does not disclose it, for example by using codes and locking the data away."
+         "text": "Confidentiality means the researcher knows who the participant is but does not disclose it, for example by using codes and locking the data away.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Anonymity means that even the researcher cannot link the data to a person, because no names are collected."
+         "text": "Anonymity means that even the researcher cannot link the data to a person, because no names are collected.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Vulnerable groups, such as children, prisoners, people with mental illness and pregnant women, need extra protection."
+         "text": "Vulnerable groups, such as children, prisoners, people with mental illness and pregnant women, need extra protection.",
+         "ref": "Notes p.3"
         },
         {
          "type": "key",
-         "text": "Participants may refuse or withdraw at any time without losing any services."
+         "text": "Participants may refuse or withdraw at any time without losing any services.",
+         "ref": "Notes p.3"
         }
        ]
       }
@@ -319,7 +361,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A researcher surveys 400 mothers once, during one month, to find out how many practise exclusive breastfeeding and which factors go with it. This is a cross-sectional study, the most common design in student research."
+         "text": "A researcher surveys 400 mothers once, during one month, to find out how many practise exclusive breastfeeding and which factors go with it. This is a cross-sectional study, the most common design in student research.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -327,15 +370,18 @@
         },
         {
          "type": "p",
-         "text": "In a cross-sectional study the exposure and the outcome are measured at the same time, at one point. It gives the prevalence of a condition."
+         "text": "In a cross-sectional study the exposure and the outcome are measured at the same time, at one point. It gives the prevalence of a condition.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Because everything is measured at once, it cannot show which came first (temporality). That makes it weak for proving cause."
+         "text": "Because everything is measured at once, it cannot show which came first (temporality). That makes it weak for proving cause.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "A title such as \"Magnitude and associated factors … at one time\" describes a cross-sectional study."
+         "text": "A title such as \"Magnitude and associated factors … at one time\" describes a cross-sectional study.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -343,7 +389,8 @@
         },
         {
          "type": "p",
-         "text": "Descriptive studies describe who is affected, where and when. They include case reports, case series and cross-sectional surveys."
+         "text": "Descriptive studies describe who is affected, where and when. They include case reports, case series and cross-sectional surveys.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -351,11 +398,13 @@
         },
         {
          "type": "p",
-         "text": "In an ecological study the unit of study is a group or a population, not individuals. An example is comparing countries' salt intake with their stroke rates."
+         "text": "In an ecological study the unit of study is a group or a population, not individuals. An example is comparing countries' salt intake with their stroke rates.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "The ecological fallacy is the mistake of applying findings about groups to individuals."
+         "text": "The ecological fallacy is the mistake of applying findings about groups to individuals.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -363,15 +412,18 @@
         },
         {
          "type": "p",
-         "text": "Qualitative research explores experiences and beliefs, the \"why\" and the \"how\". It uses in-depth interviews, focus group discussions and key informant interviews, chooses participants by purposive sampling, and stops collecting data at saturation (when no new ideas come up)."
+         "text": "Qualitative research explores experiences and beliefs, the \"why\" and the \"how\". It uses in-depth interviews, focus group discussions and key informant interviews, chooses participants by purposive sampling, and stops collecting data at saturation (when no new ideas come up).",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Words such as \"perceptions\", \"lived experience\" or \"focus group\" point to a qualitative study."
+         "text": "Words such as \"perceptions\", \"lived experience\" or \"focus group\" point to a qualitative study.",
+         "ref": "Notes p.4"
         },
         {
          "type": "key",
-         "text": "Cross-sectional = exposure and outcome measured at the same time; it gives prevalence but cannot show which came first."
+         "text": "Cross-sectional = exposure and outcome measured at the same time; it gives prevalence but cannot show which came first.",
+         "ref": "Notes p.4"
         }
        ]
       },
@@ -390,7 +442,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A researcher chooses 100 people with colon cancer and 200 people without it, then asks both groups about how much fruit they ate in the past. This is a case-control study."
+         "text": "A researcher chooses 100 people with colon cancer and 200 people without it, then asks both groups about how much fruit they ate in the past. This is a case-control study.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -398,11 +451,13 @@
         },
         {
          "type": "p",
-         "text": "A case-control study starts with the outcome: the cases have the disease and the controls do not. It then looks back in time for the exposure."
+         "text": "A case-control study starts with the outcome: the cases have the disease and the controls do not. It then looks back in time for the exposure.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Its measure of association is the odds ratio (OR)."
+         "text": "Its measure of association is the odds ratio (OR).",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -410,15 +465,18 @@
         },
         {
          "type": "p",
-         "text": "It is good for rare diseases and for diseases with a long latency. It is fast and cheap, and it can study many exposures at once."
+         "text": "It is good for rare diseases and for diseases with a long latency. It is fast and cheap, and it can study many exposures at once.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "It cannot calculate incidence or relative risk."
+         "text": "It cannot calculate incidence or relative risk.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Its main weaknesses are recall bias (cases remember their exposures better than controls) and bias in how the controls are selected. The controls should come from the same population as the cases, and matching can control confounders."
+         "text": "Its main weaknesses are recall bias (cases remember their exposures better than controls) and bias in how the controls are selected. The controls should come from the same population as the cases, and matching can control confounders.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -426,15 +484,18 @@
         },
         {
          "type": "p",
-         "text": "A study that compares people with and without the disease is a case-control study, even if it uses the word \"compare\"."
+         "text": "A study that compares people with and without the disease is a case-control study, even if it uses the word \"compare\".",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Looking back in time does not make a study a cohort. A retrospective cohort starts from the exposure; a case-control study starts from the disease."
+         "text": "Looking back in time does not make a study a cohort. A retrospective cohort starts from the exposure; a case-control study starts from the disease.",
+         "ref": "Notes p.4"
         },
         {
          "type": "key",
-         "text": "Case-control starts from the disease and looks back for the exposure. It gives an odds ratio."
+         "text": "Case-control starts from the disease and looks back for the exposure. It gives an odds ratio.",
+         "ref": "Notes p.4"
         }
        ]
       },
@@ -452,7 +513,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A researcher enrols 1000 smokers and 1000 non-smokers, all free of lung disease, and follows them for 10 years. This is a cohort study."
+         "text": "A researcher enrols 1000 smokers and 1000 non-smokers, all free of lung disease, and follows them for 10 years. This is a cohort study.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -460,11 +522,13 @@
         },
         {
          "type": "p",
-         "text": "A cohort study starts with the exposure: an exposed group and an unexposed group, all free of the disease. It then follows them to see who develops the outcome."
+         "text": "A cohort study starts with the exposure: an exposed group and an unexposed group, all free of the disease. It then follows them to see who develops the outcome.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "It gives incidence, so its measures of association are the relative risk (RR) and the attributable risk. It shows temporality: the exposure comes before the outcome."
+         "text": "It gives incidence, so its measures of association are the relative risk (RR) and the attributable risk. It shows temporality: the exposure comes before the outcome.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -472,11 +536,13 @@
         },
         {
          "type": "p",
-         "text": "It is good for rare exposures and can study many outcomes."
+         "text": "It is good for rare exposures and can study many outcomes.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "It is long and costly, people are lost to follow-up, and it is not good for rare diseases."
+         "text": "It is long and costly, people are lost to follow-up, and it is not good for rare diseases.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -484,15 +550,18 @@
         },
         {
          "type": "p",
-         "text": "A prospective cohort starts now and follows people into the future."
+         "text": "A prospective cohort starts now and follows people into the future.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "A retrospective (historical) cohort uses past records of exposure and outcome, but it still starts from the exposure."
+         "text": "A retrospective (historical) cohort uses past records of exposure and outcome, but it still starts from the exposure.",
+         "ref": "Notes p.5"
         },
         {
          "type": "key",
-         "text": "If the study starts from the exposure, it is a cohort. If it starts from the disease, it is case-control."
+         "text": "If the study starts from the exposure, it is a cohort. If it starts from the disease, it is case-control.",
+         "ref": "Notes p.5"
         }
        ]
       },
@@ -510,7 +579,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Pregnant women are randomly assigned to receive either a new iron tablet or the standard tablet, and their haemoglobin is measured after 12 weeks. This is a randomised controlled trial (RCT)."
+         "text": "Pregnant women are randomly assigned to receive either a new iron tablet or the standard tablet, and their haemoglobin is measured after 12 weeks. This is a randomised controlled trial (RCT).",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -518,27 +588,33 @@
         },
         {
          "type": "p",
-         "text": "In an experimental study the researcher assigns the intervention."
+         "text": "In an experimental study the researcher assigns the intervention.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Randomisation gives each person an equal chance of being in each group. This balances both the known and the unknown confounders between the groups."
+         "text": "Randomisation gives each person an equal chance of being in each group. This balances both the known and the unknown confounders between the groups.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "The control group receives a placebo or the standard treatment."
+         "text": "The control group receives a placebo or the standard treatment.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Blinding: in a single-blind study the participant does not know which group they are in; in a double-blind study neither the participant nor the investigator knows."
+         "text": "Blinding: in a single-blind study the participant does not know which group they are in; in a double-blind study neither the participant nor the investigator knows.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "The RCT is the strongest design for proving cause and effect (the gold standard)."
+         "text": "The RCT is the strongest design for proving cause and effect (the gold standard).",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Its limits are cost and ethics: a researcher cannot assign a harmful exposure such as smoking."
+         "text": "Its limits are cost and ethics: a researcher cannot assign a harmful exposure such as smoking.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -546,15 +622,18 @@
         },
         {
          "type": "p",
-         "text": "If the researcher only observes and does not assign anything, the study is observational, not an RCT."
+         "text": "If the researcher only observes and does not assign anything, the study is observational, not an RCT.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Random selection (sampling people for a study) is different from random allocation (assigning them to groups)."
+         "text": "Random selection (sampling people for a study) is different from random allocation (assigning them to groups).",
+         "ref": "Notes p.5"
         },
         {
          "type": "key",
-         "text": "RCT: the researcher assigns the intervention at random. It is the gold standard for cause and effect."
+         "text": "RCT: the researcher assigns the intervention at random. It is the gold standard for cause and effect.",
+         "ref": "Notes p.5"
         }
        ]
       }
@@ -578,7 +657,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Measures of association show how strongly an exposure is linked to an outcome. Which measure is used depends on the study design."
+         "text": "Measures of association show how strongly an exposure is linked to an outcome. Which measure is used depends on the study design.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -591,7 +671,8 @@
           "In a case-control study, use the odds ratio (OR) = (a × d) ÷ (b × c).",
           "An RR or OR of 1 means no association. Above 1, the exposure is a risk factor. Below 1, it is protective.",
           "Attributable risk (AR) = incidence in the exposed − incidence in the unexposed. It is the number of extra cases caused by the exposure."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -599,7 +680,8 @@
         },
         {
          "type": "p",
-         "text": "A cohort follows 1000 smokers and 1000 non-smokers. 30 smokers and 10 non-smokers develop the disease."
+         "text": "A cohort follows 1000 smokers and 1000 non-smokers. 30 smokers and 10 non-smokers develop the disease.",
+         "ref": "Notes p.6"
         },
         {
          "type": "list",
@@ -607,7 +689,8 @@
           "Incidence in smokers = 30 ÷ 1000 = 30 per 1000. In non-smokers = 10 ÷ 1000 = 10 per 1000.",
           "RR = 30 ÷ 10 = 3: smokers have 3 times the risk.",
           "AR = 30 − 10 = 20 per 1000: 20 cases per 1000 smokers are due to smoking."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -615,11 +698,13 @@
         },
         {
          "type": "p",
-         "text": "Among the cases, 40 were exposed (a) and 60 unexposed (c). Among the controls, 20 were exposed (b) and 80 unexposed (d)."
+         "text": "Among the cases, 40 were exposed (a) and 60 unexposed (c). Among the controls, 20 were exposed (b) and 80 unexposed (d).",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "OR = (40 × 80) ÷ (20 × 60) = 3200 ÷ 1200 = 2.67."
+         "text": "OR = (40 × 80) ÷ (20 × 60) = 3200 ÷ 1200 = 2.67.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -627,15 +712,18 @@
         },
         {
          "type": "p",
-         "text": "These criteria help judge whether an association is causal: strength, consistency, specificity, temporality, biological gradient (dose–response), plausibility, coherence, experiment and analogy."
+         "text": "These criteria help judge whether an association is causal: strength, consistency, specificity, temporality, biological gradient (dose–response), plausibility, coherence, experiment and analogy.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Temporality, meaning the exposure comes before the outcome, is the only essential criterion."
+         "text": "Temporality, meaning the exposure comes before the outcome, is the only essential criterion.",
+         "ref": "Notes p.6"
         },
         {
          "type": "key",
-         "text": "RR or OR of 1 = no association; above 1 = risk factor; below 1 = protective."
+         "text": "RR or OR of 1 = no association; above 1 = risk factor; below 1 = protective.",
+         "ref": "Notes p.6"
         }
        ]
       }
@@ -664,7 +752,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A researcher has a list of 1200 households and needs 200 of them. She picks a random number from 1 to 6, then takes every 6th household. This is one of the probability sampling methods."
+         "text": "A researcher has a list of 1200 households and needs 200 of them. She picks a random number from 1 to 6, then takes every 6th household. This is one of the probability sampling methods.",
+         "ref": "Notes p.7"
         },
         {
          "type": "h",
@@ -672,7 +761,8 @@
         },
         {
          "type": "p",
-         "text": "In probability sampling every unit has a known chance of being selected, and that chance is not zero. Because of this, the results can be generalised to the whole population."
+         "text": "In probability sampling every unit has a known chance of being selected, and that chance is not zero. Because of this, the results can be generalised to the whole population.",
+         "ref": "Notes p.7"
         },
         {
          "type": "h",
@@ -686,7 +776,8 @@
           "Stratified: divide the population into similar groups (strata, for example urban and rural, or by sex), then sample randomly from each stratum.",
           "Cluster: randomly select whole groups (villages, schools, kebeles) and study everyone in them.",
           "Multistage: sampling in stages, for example districts, then kebeles, then households."
-         ]
+         ],
+         "ref": "Notes p.7"
         },
         {
          "type": "h",
@@ -694,15 +785,18 @@
         },
         {
          "type": "p",
-         "text": "k = N ÷ n = 1200 ÷ 200 = 6. With a random start between 1 and 6, say 4, the sample is households 4, 10, 16, 22 and so on."
+         "text": "k = N ÷ n = 1200 ÷ 200 = 6. With a random start between 1 and 6, say 4, the sample is households 4, 10, 16, 22 and so on.",
+         "ref": "Notes p.7"
         },
         {
          "type": "p",
-         "text": "The difference between stratified and cluster sampling is a common exam point: in stratified sampling you sample from every group; in cluster sampling you sample some groups and take all their members."
+         "text": "The difference between stratified and cluster sampling is a common exam point: in stratified sampling you sample from every group; in cluster sampling you sample some groups and take all their members.",
+         "ref": "Notes p.7"
         },
         {
          "type": "key",
-         "text": "Stratified = some people from every group. Cluster = all people from some groups."
+         "text": "Stratified = some people from every group. Cluster = all people from some groups.",
+         "ref": "Notes p.7"
         }
        ]
       },
@@ -720,11 +814,13 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A researcher studying people who inject drugs finds a few participants, then asks each of them to refer others they know. This is snowball sampling, a non-probability method."
+         "text": "A researcher studying people who inject drugs finds a few participants, then asks each of them to refer others they know. This is snowball sampling, a non-probability method.",
+         "ref": "Notes p.7"
         },
         {
          "type": "p",
-         "text": "In non-probability sampling the selection is not random, so the results cannot safely be generalised to the whole population."
+         "text": "In non-probability sampling the selection is not random, so the results cannot safely be generalised to the whole population.",
+         "ref": "Notes p.7"
         },
         {
          "type": "h",
@@ -737,15 +833,18 @@
           "Purposive (judgemental): the researcher chooses people who have specific knowledge or experience. It is common in qualitative studies.",
           "Snowball: participants recruit others. It is used for hidden or hard-to-reach groups, such as drug users or sex workers.",
           "Quota: fixed numbers are filled for each category (for example 50 men and 50 women), without random selection."
-         ]
+         ],
+         "ref": "Notes p.7"
         },
         {
          "type": "p",
-         "text": "Quota sampling looks like stratified sampling, but the selection inside each group is not random."
+         "text": "Quota sampling looks like stratified sampling, but the selection inside each group is not random.",
+         "ref": "Notes p.7"
         },
         {
          "type": "key",
-         "text": "Snowball sampling reaches hidden groups; purposive sampling is typical of qualitative research."
+         "text": "Snowball sampling reaches hidden groups; purposive sampling is typical of qualitative research.",
+         "ref": "Notes p.7"
         }
        ]
       }
@@ -767,7 +866,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A researcher wants to estimate the prevalence of anaemia. A previous study found 40%. She wants 95% confidence and a 4% margin of error. The single population proportion formula tells her how many people to include."
+         "text": "A researcher wants to estimate the prevalence of anaemia. A previous study found 40%. She wants 95% confidence and a 4% margin of error. The single population proportion formula tells her how many people to include.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -775,7 +875,8 @@
         },
         {
          "type": "p",
-         "text": "n = Z² × p × (1 − p) ÷ d²"
+         "text": "n = Z² × p × (1 − p) ÷ d²",
+         "ref": "Notes p.8"
         },
         {
          "type": "list",
@@ -783,23 +884,28 @@
           "Z = 1.96 for 95% confidence.",
           "p = the expected proportion, taken from a previous study.",
           "d = the margin of error."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "If there is no previous study, use p = 50% (0.5). This gives the largest sample."
+         "text": "If there is no previous study, use p = 50% (0.5). This gives the largest sample.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Then add extra people for non-response, often 10%."
+         "text": "Then add extra people for non-response, often 10%.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "If the total population (N) is under 10,000, apply the correction: nf = n ÷ (1 + n/N)."
+         "text": "If the total population (N) is under 10,000, apply the correction: nf = n ÷ (1 + n/N).",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Always write proportions as decimals: 40% = 0.4 and 4% = 0.04."
+         "text": "Always write proportions as decimals: 40% = 0.4 and 4% = 0.04.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -811,7 +917,8 @@
           "n = 1.96² × 0.4 × 0.6 ÷ 0.04²",
           "= 3.8416 × 0.24 ÷ 0.0016 = 0.922 ÷ 0.0016 ≈ 576",
           "Adding 10% for non-response: 576 × 1.1 = 633.6, so 634 people."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -822,11 +929,13 @@
          "items": [
           "n = 1.96² × 0.5 × 0.5 ÷ 0.05² = 3.8416 × 0.25 ÷ 0.0025 ≈ 384",
           "If the population is only 1000: nf = 384 ÷ (1 + 384/1000) = 384 ÷ 1.384 = 277.5, so 278 people."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "key",
-         "text": "n = Z² × p × (1 − p) ÷ d², with Z = 1.96 and p = 0.5 when no previous study exists."
+         "text": "n = Z² × p × (1 − p) ÷ d², with Z = 1.96 and p = 0.5 when no previous study exists.",
+         "ref": "Notes p.8"
         }
        ]
       }
@@ -848,7 +957,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Before the main survey, a researcher tries her questionnaire on a small group of similar people in a nearby district. This pretest finds problems in the tool before it is used for real."
+         "text": "Before the main survey, a researcher tries her questionnaire on a small group of similar people in a nearby district. This pretest finds problems in the tool before it is used for real.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -856,15 +966,18 @@
         },
         {
          "type": "p",
-         "text": "Tools include structured questionnaires (filled in by an interviewer or by the participant), checklists, observation, interview guides (for qualitative studies) and record reviews."
+         "text": "Tools include structured questionnaires (filled in by an interviewer or by the participant), checklists, observation, interview guides (for qualitative studies) and record reviews.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Primary data are collected by the researcher. Secondary data come from existing records, registers or reports such as the DHS."
+         "text": "Primary data are collected by the researcher. Secondary data come from existing records, registers or reports such as the DHS.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Translate the tool into the local language, then translate it back into English to check that the meaning has not changed."
+         "text": "Translate the tool into the local language, then translate it back into English to check that the meaning has not changed.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -872,15 +985,18 @@
         },
         {
          "type": "p",
-         "text": "Validity means the tool measures what it is meant to measure (accuracy)."
+         "text": "Validity means the tool measures what it is meant to measure (accuracy).",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Reliability means the tool gives the same result when it is used again (consistency, precision)."
+         "text": "Reliability means the tool gives the same result when it is used again (consistency, precision).",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "A tool can be reliable without being valid, but a valid tool must also be reliable. For example, a weighing scale that always reads 2 kg too high is reliable (consistent) but not valid."
+         "text": "A tool can be reliable without being valid, but a valid tool must also be reliable. For example, a weighing scale that always reads 2 kg too high is reliable (consistent) but not valid.",
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -888,15 +1004,18 @@
         },
         {
          "type": "p",
-         "text": "Pretest the tool on a small group, commonly about 5% of the sample, outside the study area. This finds unclear questions and timing problems, and the tool is then revised."
+         "text": "Pretest the tool on a small group, commonly about 5% of the sample, outside the study area. This finds unclear questions and timing problems, and the tool is then revised.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Train the data collectors, and have supervisors check the questionnaires for completeness every day."
+         "text": "Train the data collectors, and have supervisors check the questionnaires for completeness every day.",
+         "ref": "Notes p.9"
         },
         {
          "type": "key",
-         "text": "Validity = accuracy; reliability = consistency. Pretest outside the study area on about 5% of the sample."
+         "text": "Validity = accuracy; reliability = consistency. Pretest outside the study area on about 5% of the sample.",
+         "ref": "Notes p.8"
         }
        ]
       }
@@ -919,11 +1038,13 @@
        "blocks": [
         {
          "type": "p",
-         "text": "In a case-control study, mothers of babies with birth defects remember the medicines they took in pregnancy much better than mothers of healthy babies. This difference in memory distorts the results: it is recall bias."
+         "text": "In a case-control study, mothers of babies with birth defects remember the medicines they took in pregnancy much better than mothers of healthy babies. This difference in memory distorts the results: it is recall bias.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Bias is a systematic error that gives a wrong estimate."
+         "text": "Bias is a systematic error that gives a wrong estimate.",
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -937,11 +1058,13 @@
           "Recall bias: cases remember past exposures differently from controls. It is typical of case-control studies.",
           "Interviewer bias: the interviewer asks or records differently depending on the participant's group.",
           "Hawthorne effect: people change their behaviour because they know they are being observed."
-         ]
+         ],
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Confounding is different from bias: a third factor linked with both the exposure and the outcome mixes up their effect."
+         "text": "Confounding is different from bias: a third factor linked with both the exposure and the outcome mixes up their effect.",
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -949,15 +1072,18 @@
         },
         {
          "type": "p",
-         "text": "Bias is reduced by random sampling, blinding, standard tools, trained interviewers and a high response rate."
+         "text": "Bias is reduced by random sampling, blinding, standard tools, trained interviewers and a high response rate.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Confounding is controlled by randomisation, restriction, matching, and stratified or multivariable analysis."
+         "text": "Confounding is controlled by randomisation, restriction, matching, and stratified or multivariable analysis.",
+         "ref": "Notes p.9"
         },
         {
          "type": "key",
-         "text": "Recall bias belongs to case-control studies; the Hawthorne effect means people change because they are watched."
+         "text": "Recall bias belongs to case-control studies; the Hawthorne effect means people change because they are watched.",
+         "ref": "Notes p.9"
         }
        ]
       }
@@ -986,7 +1112,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A town has 10,000 people. On 1 January, 200 of them have diabetes. During the year, 98 new cases appear among the 9,800 people who did not have diabetes. These numbers give two different measures: prevalence and incidence."
+         "text": "A town has 10,000 people. On 1 January, 200 of them have diabetes. During the year, 98 new cases appear among the 9,800 people who did not have diabetes. These numbers give two different measures: prevalence and incidence.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -994,19 +1121,23 @@
         },
         {
          "type": "p",
-         "text": "Prevalence counts all existing cases, old and new, at a given time, divided by the total population. It comes from cross-sectional studies."
+         "text": "Prevalence counts all existing cases, old and new, at a given time, divided by the total population. It comes from cross-sectional studies.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Incidence counts the new cases during a period, divided by the population at risk (the people free of the disease at the start). It comes from cohort studies."
+         "text": "Incidence counts the new cases during a period, divided by the population at risk (the people free of the disease at the start). It comes from cohort studies.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "For incidence, the denominator leaves out people who already have the disease."
+         "text": "For incidence, the denominator leaves out people who already have the disease.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Prevalence ≈ incidence × duration of the disease. So when people live longer with a disease that is not cured (for example HIV on ART), prevalence rises even if incidence stays the same."
+         "text": "Prevalence ≈ incidence × duration of the disease. So when people live longer with a disease that is not cured (for example HIV on ART), prevalence rises even if incidence stays the same.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -1017,11 +1148,13 @@
          "items": [
           "Prevalence on 1 January = 200 ÷ 10,000 = 0.02 = 2%.",
           "Incidence during the year = 98 ÷ 9,800 = 0.01 = 10 per 1000 at risk."
-         ]
+         ],
+         "ref": "Notes p.10"
         },
         {
          "type": "key",
-         "text": "Prevalence = all cases ÷ whole population. Incidence = new cases ÷ population at risk."
+         "text": "Prevalence = all cases ÷ whole population. Incidence = new cases ÷ population at risk.",
+         "ref": "Notes p.10"
         }
        ]
       },
@@ -1038,7 +1171,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A district has a mid-year population of 200,000. In one year there were 4,000 live births, 120 infant deaths and 12 maternal deaths. Vital rates turn such counts into numbers that can be compared between places and years."
+         "text": "A district has a mid-year population of 200,000. In one year there were 4,000 live births, 120 infant deaths and 12 maternal deaths. Vital rates turn such counts into numbers that can be compared between places and years.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -1053,15 +1187,18 @@
           "Maternal mortality ratio (MMR) = maternal deaths ÷ live births × 100,000.",
           "Case fatality rate (CFR) = deaths from a disease ÷ cases of that disease × 100.",
           "Attack rate = people who became ill ÷ people exposed × 100. It is used in outbreaks."
-         ]
+         ],
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "The IMR and MMR use live births as the denominator, not the total population."
+         "text": "The IMR and MMR use live births as the denominator, not the total population.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "The CFR measures how deadly a disease is, not how common it is."
+         "text": "The CFR measures how deadly a disease is, not how common it is.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -1075,11 +1212,13 @@
           "MMR = 12 ÷ 4,000 × 100,000 = 300 per 100,000 live births.",
           "CFR: 50 cholera cases and 5 deaths give 5 ÷ 50 × 100 = 10%.",
           "Attack rate: 200 people ate at a wedding and 60 got sick, giving 60 ÷ 200 × 100 = 30%."
-         ]
+         ],
+         "ref": "Notes p.10"
         },
         {
          "type": "key",
-         "text": "IMR and MMR are divided by live births; MMR is per 100,000."
+         "text": "IMR and MMR are divided by live births; MMR is per 100,000.",
+         "ref": "Notes p.10"
         }
        ]
       }
@@ -1099,7 +1238,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A new rapid test is used on 1000 people. 100 of them truly have the disease. The test is positive in 90 of these, and also in 40 people who do not have the disease. Four measures describe how good the test is."
+         "text": "A new rapid test is used on 1000 people. 100 of them truly have the disease. The test is positive in 90 of these, and also in 40 people who do not have the disease. Four measures describe how good the test is.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1112,15 +1252,18 @@
           "Specificity = TN ÷ (TN + FP): how well the test clears people who are truly healthy. A highly specific test gives few false positives.",
           "Positive predictive value (PPV) = TP ÷ all positive tests.",
           "Negative predictive value (NPV) = TN ÷ all negative tests."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "(TP = true positives, FN = false negatives, FP = false positives, TN = true negatives.)"
+         "text": "(TP = true positives, FN = false negatives, FP = false positives, TN = true negatives.)",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "The PPV rises when the disease becomes more common (higher prevalence). Sensitivity and specificity do not change with prevalence."
+         "text": "The PPV rises when the disease becomes more common (higher prevalence). Sensitivity and specificity do not change with prevalence.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1132,7 +1275,8 @@
           "TP = 90, FN = 100 − 90 = 10, FP = 40, TN = 900 − 40 = 860.",
           "Sensitivity = 90 ÷ 100 = 90%. Specificity = 860 ÷ 900 = 95.6%.",
           "PPV = 90 ÷ (90 + 40) = 90 ÷ 130 = 69.2%. NPV = 860 ÷ (860 + 10) = 860 ÷ 870 = 98.9%."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1140,19 +1284,23 @@
         },
         {
          "type": "p",
-         "text": "Lead-time bias: screening finds the disease earlier, so survival counted from diagnosis looks longer, but the person dies at the same time."
+         "text": "Lead-time bias: screening finds the disease earlier, so survival counted from diagnosis looks longer, but the person dies at the same time.",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Length-time bias: screening picks up more slow-growing, milder cases, so screened cases seem to do better."
+         "text": "Length-time bias: screening picks up more slow-growing, milder cases, so screened cases seem to do better.",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Screening is secondary prevention (early detection). Primary prevention stops the disease from happening; tertiary prevention limits disability."
+         "text": "Screening is secondary prevention (early detection). Primary prevention stops the disease from happening; tertiary prevention limits disability.",
+         "ref": "Notes p.11"
         },
         {
          "type": "key",
-         "text": "Sensitivity and specificity do not change with prevalence; PPV rises as prevalence rises."
+         "text": "Sensitivity and specificity do not change with prevalence; PPV rises as prevalence rises.",
+         "ref": "Notes p.11"
         }
        ]
       }
@@ -1174,7 +1322,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "Five patients stay in hospital for 2, 3, 3, 4 and 28 days. Describing data like these needs two things: knowing the type of variable, and choosing the right summary."
+         "text": "Five patients stay in hospital for 2, 3, 3, 4 and 28 days. Describing data like these needs two things: knowing the type of variable, and choosing the right summary.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1187,7 +1336,8 @@
           "Ordinal: ordered categories with unequal gaps, such as pain (mild, moderate, severe), education level or cancer stage.",
           "Interval: equal gaps but no true zero, such as temperature in °C.",
           "Ratio: equal gaps with a true zero, such as weight, height, age, income or haemoglobin."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1201,11 +1351,13 @@
           "Mode = the most frequent value.",
           "Range = the highest value − the lowest.",
           "Standard deviation (SD) = the spread of the values around the mean."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "For normal (symmetric) data, report the mean and SD. For skewed data or data with outliers, report the median and interquartile range. For nominal data, report the mode and percentages."
+         "text": "For normal (symmetric) data, report the mean and SD. For skewed data or data with outliers, report the median and interquartile range. For nominal data, report the mode and percentages.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1216,15 +1368,18 @@
          "items": [
           "Mean = (2 + 3 + 3 + 4 + 28) ÷ 5 = 40 ÷ 5 = 8 days.",
           "Median = 3 (the middle value). Mode = 3. Range = 28 − 2 = 26."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "The outlier (28) pulls the mean up, so the median (3) describes a typical stay better."
+         "text": "The outlier (28) pulls the mean up, so the median (3) describes a typical stay better.",
+         "ref": "Notes p.12"
         },
         {
          "type": "key",
-         "text": "Skewed data or outliers: use the median, not the mean."
+         "text": "Skewed data or outliers: use the median, not the mean.",
+         "ref": "Notes p.12"
         }
        ]
       },
@@ -1242,7 +1397,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A study reports: \"ANC visits and facility delivery: AOR = 2.5, 95% CI 1.4–4.3, p = 0.002.\" Reading this sentence needs the p-value and the confidence interval."
+         "text": "A study reports: \"ANC visits and facility delivery: AOR = 2.5, 95% CI 1.4–4.3, p = 0.002.\" Reading this sentence needs the p-value and the confidence interval.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1250,11 +1406,13 @@
         },
         {
          "type": "p",
-         "text": "The p-value is the probability of getting a result this extreme if the null hypothesis were true."
+         "text": "The p-value is the probability of getting a result this extreme if the null hypothesis were true.",
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "At α = 0.05, a p-value below 0.05 is statistically significant, and H0 is rejected. A p-value of 0.05 or more is not significant, and H0 is not rejected."
+         "text": "At α = 0.05, a p-value below 0.05 is statistically significant, and H0 is rejected. A p-value of 0.05 or more is not significant, and H0 is not rejected.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1262,7 +1420,8 @@
         },
         {
          "type": "p",
-         "text": "A 95% confidence interval (CI) is a range that likely contains the true value in the population."
+         "text": "A 95% confidence interval (CI) is a range that likely contains the true value in the population.",
+         "ref": "Notes p.12"
         },
         {
          "type": "list",
@@ -1270,7 +1429,8 @@
           "For an OR or RR, a CI that includes 1 is not significant. A CI entirely above 1 shows a risk factor; entirely below 1, a protective factor.",
           "For a difference in means, a CI that includes 0 is not significant.",
           "A narrow CI is more precise, usually because the sample is larger."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1278,15 +1438,18 @@
         },
         {
          "type": "p",
-         "text": "The AOR of 2.5 means women with ANC visits had 2.5 times the odds of facility delivery. The CI of 1.4–4.3 does not include 1, and p = 0.002 is below 0.05, so the result is significant."
+         "text": "The AOR of 2.5 means women with ANC visits had 2.5 times the odds of facility delivery. The CI of 1.4–4.3 does not include 1, and p = 0.002 is below 0.05, so the result is significant.",
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "Statistical significance does not prove cause, and it does not mean the effect is large."
+         "text": "Statistical significance does not prove cause, and it does not mean the effect is large.",
+         "ref": "Notes p.12"
         },
         {
          "type": "key",
-         "text": "For an OR or RR, a 95% CI that includes 1 means the result is not significant."
+         "text": "For an OR or RR, a 95% CI that includes 1 means the result is not significant.",
+         "ref": "Notes p.12"
         }
        ]
       }

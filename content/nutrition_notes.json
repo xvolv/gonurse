@@ -1,9 +1,15 @@
 {
  "course": "Nutrition",
- "version": 1,
- "updated": "2026-12-13",
+ "version": 2,
+ "updated": "2026-12-14",
  "language": "en",
- "sources": {},
+ "sources": {
+  "Notes p.": {
+   "file": "Nutrition_Notes.pdf",
+   "pages": 13,
+   "kind": "page"
+  }
+ },
  "units": [
   {
    "id": "nu-nutrients",
@@ -25,7 +31,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient has a large abdominal wound after surgery. The nurse teaches him to eat eggs, beans, meat and milk every day, because his body needs protein to repair the wound."
+         "text": "A patient has a large abdominal wound after surgery. The nurse teaches him to eat eggs, beans, meat and milk every day, because his body needs protein to repair the wound.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -33,27 +40,33 @@
         },
         {
          "type": "p",
-         "text": "Macronutrients give energy: carbohydrate, protein and fat."
+         "text": "Macronutrients give energy: carbohydrate, protein and fat.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Carbohydrate is the main and cheapest source of energy."
+         "text": "Carbohydrate is the main and cheapest source of energy.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Fat stores energy and carries the fat-soluble vitamins A, D, E and K."
+         "text": "Fat stores energy and carries the fat-soluble vitamins A, D, E and K.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Protein builds and repairs tissue; makes enzymes, hormones and antibodies; and keeps up albumin, which holds fluid inside the blood vessels."
+         "text": "Protein builds and repairs tissue; makes enzymes, hormones and antibodies; and keeps up albumin, which holds fluid inside the blood vessels.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Essential amino acids are the ones the body cannot make, so they must come from food. There are 9."
+         "text": "Essential amino acids are the ones the body cannot make, so they must come from food. There are 9.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Animal foods give complete protein. Cereals and legumes eaten together (for example injera with shiro) give a better mix than either alone."
+         "text": "Animal foods give complete protein. Cereals and legumes eaten together (for example injera with shiro) give a better mix than either alone.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -66,11 +79,13 @@
           "Protein: 4 kcal/g.",
           "Fat: 9 kcal/g.",
           "Alcohol: 7 kcal/g."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "For example, 10 g of fat = 10 × 9 = 90 kcal, and 10 g of sugar = 10 × 4 = 40 kcal. Fat, not protein, gives the most energy per gram."
+         "text": "For example, 10 g of fat = 10 × 9 = 90 kcal, and 10 g of sugar = 10 × 4 = 40 kcal. Fat, not protein, gives the most energy per gram.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -78,15 +93,18 @@
         },
         {
          "type": "p",
-         "text": "Too little protein lowers albumin, which leads to oedema, slow wound healing, infection and wound breakdown."
+         "text": "Too little protein lowers albumin, which leads to oedema, slow wound healing, infection and wound breakdown.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Healing also needs vitamin C (for collagen) and zinc."
+         "text": "Healing also needs vitamin C (for collagen) and zinc.",
+         "ref": "Notes p.1"
         },
         {
          "type": "key",
-         "text": "Fat gives 9 kcal/g; carbohydrate and protein give 4 kcal/g."
+         "text": "Fat gives 9 kcal/g; carbohydrate and protein give 4 kcal/g.",
+         "ref": "Notes p.1"
         }
        ]
       }
@@ -108,7 +126,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 3-year-old cannot see well in the evening; his mother says he bumps into things at dusk. Small foamy white patches are seen on the white of his eye. He has vitamin A deficiency."
+         "text": "A 3-year-old cannot see well in the evening; his mother says he bumps into things at dusk. Small foamy white patches are seen on the white of his eye. He has vitamin A deficiency.",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -116,11 +135,13 @@
         },
         {
          "type": "p",
-         "text": "Vitamin A keeps the eyes, skin and mucous membranes healthy and supports immunity. Deficiency raises the risk of death from measles and diarrhoea."
+         "text": "Vitamin A keeps the eyes, skin and mucous membranes healthy and supports immunity. Deficiency raises the risk of death from measles and diarrhoea.",
+         "ref": "Notes p.1"
         },
         {
          "type": "p",
-         "text": "Food sources: liver, eggs, milk, dark green leaves, and orange or yellow fruits and vegetables (carrot, mango, papaya)."
+         "text": "Food sources: liver, eggs, milk, dark green leaves, and orange or yellow fruits and vegetables (carrot, mango, papaya).",
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -134,7 +155,8 @@
           "Bitot spots: foamy patches on the conjunctiva, a sign that comes later.",
           "Dry cornea.",
           "Corneal ulcer and keratomalacia (softening of the cornea): the most severe stage, leading to permanent blindness."
-         ]
+         ],
+         "ref": "Notes p.1"
         },
         {
          "type": "h",
@@ -145,15 +167,18 @@
          "items": [
           "6–11 months: 100,000 IU once.",
           "12–59 months: 200,000 IU every 6 months."
-         ]
+         ],
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Children with xerophthalmia or measles get treatment doses: on day 1 and day 2, and again on day 14 for xerophthalmia."
+         "text": "Children with xerophthalmia or measles get treatment doses: on day 1 and day 2, and again on day 14 for xerophthalmia.",
+         "ref": "Notes p.2"
         },
         {
          "type": "key",
-         "text": "Night blindness is the earliest sign; keratomalacia is the most severe."
+         "text": "Night blindness is the earliest sign; keratomalacia is the most severe.",
+         "ref": "Notes p.2"
         }
        ]
       },
@@ -168,7 +193,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An 18-month-old who is kept indoors all day has bowed legs, wide wrists and bumps along the ribs. Without sunlight, he has not made enough vitamin D, and he has rickets."
+         "text": "An 18-month-old who is kept indoors all day has bowed legs, wide wrists and bumps along the ribs. Without sunlight, he has not made enough vitamin D, and he has rickets.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -176,19 +202,23 @@
         },
         {
          "type": "p",
-         "text": "Vitamin D helps the body absorb calcium and phosphate, which make bones strong. Its main source is sunlight on the skin."
+         "text": "Vitamin D helps the body absorb calcium and phosphate, which make bones strong. Its main source is sunlight on the skin.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Deficiency causes rickets in children and osteomalacia (soft bones) in adults."
+         "text": "Deficiency causes rickets in children and osteomalacia (soft bones) in adults.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Signs of rickets: bowed legs or knock knees, wide wrists, a rachitic rosary (bumps on the ribs), a soft skull, late closure of the fontanelle, and late teeth."
+         "text": "Signs of rickets: bowed legs or knock knees, wide wrists, a rachitic rosary (bumps on the ribs), a soft skull, late closure of the fontanelle, and late teeth.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "To prevent rickets, give sunlight exposure and foods rich in vitamin D and calcium (milk, eggs, fish)."
+         "text": "To prevent rickets, give sunlight exposure and foods rich in vitamin D and calcium (milk, eggs, fish).",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -196,15 +226,18 @@
         },
         {
          "type": "p",
-         "text": "Vitamin K is needed to make clotting factors. Newborns have little vitamin K, so they are at risk of vitamin K deficiency bleeding (haemorrhagic disease of the newborn): bleeding from the cord, gut or skin in the first days of life."
+         "text": "Vitamin K is needed to make clotting factors. Newborns have little vitamin K, so they are at risk of vitamin K deficiency bleeding (haemorrhagic disease of the newborn): bleeding from the cord, gut or skin in the first days of life.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "Give every newborn vitamin K 1 mg IM in the thigh soon after birth."
+         "text": "Give every newborn vitamin K 1 mg IM in the thigh soon after birth.",
+         "ref": "Notes p.2"
         },
         {
          "type": "key",
-         "text": "Every newborn: vitamin K 1 mg IM soon after birth."
+         "text": "Every newborn: vitamin K 1 mg IM soon after birth.",
+         "ref": "Notes p.2"
         }
        ]
       },
@@ -221,7 +254,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A man with long-term heavy alcohol use is confused, walks unsteadily and has abnormal eye movements. He has Wernicke encephalopathy from thiamine deficiency."
+         "text": "A man with long-term heavy alcohol use is confused, walks unsteadily and has abnormal eye movements. He has Wernicke encephalopathy from thiamine deficiency.",
+         "ref": "Notes p.2"
         },
         {
          "type": "h",
@@ -229,15 +263,18 @@
         },
         {
          "type": "p",
-         "text": "Thiamine deficiency causes beriberi. Wet beriberi causes heart failure and oedema; dry beriberi causes nerve damage and weak legs."
+         "text": "Thiamine deficiency causes beriberi. Wet beriberi causes heart failure and oedema; dry beriberi causes nerve damage and weak legs.",
+         "ref": "Notes p.2"
         },
         {
          "type": "p",
-         "text": "In people who drink heavily, thiamine deficiency causes Wernicke encephalopathy: confusion, ataxia and problems with eye movements."
+         "text": "In people who drink heavily, thiamine deficiency causes Wernicke encephalopathy: confusion, ataxia and problems with eye movements.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "In an alcoholic patient, give thiamine before glucose, because giving glucose first can make Wernicke encephalopathy worse."
+         "text": "In an alcoholic patient, give thiamine before glucose, because giving glucose first can make Wernicke encephalopathy worse.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -245,11 +282,13 @@
         },
         {
          "type": "p",
-         "text": "Niacin deficiency causes pellagra, remembered as the 3 Ds: Dermatitis (on sun-exposed skin), Diarrhoea and Dementia. The 4th D is Death."
+         "text": "Niacin deficiency causes pellagra, remembered as the 3 Ds: Dermatitis (on sun-exposed skin), Diarrhoea and Dementia. The 4th D is Death.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Pellagra is linked to diets based mainly on maize."
+         "text": "Pellagra is linked to diets based mainly on maize.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -257,19 +296,23 @@
         },
         {
          "type": "p",
-         "text": "Vitamin C deficiency causes scurvy: bleeding, swollen gums, small bleeds in the skin around hair follicles, easy bruising and poor wound healing."
+         "text": "Vitamin C deficiency causes scurvy: bleeding, swollen gums, small bleeds in the skin around hair follicles, easy bruising and poor wound healing.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Sources are citrus fruit, tomato, guava and green leaves. Heat destroys vitamin C."
+         "text": "Sources are citrus fruit, tomato, guava and green leaves. Heat destroys vitamin C.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Bleeding gums with poor wound healing point to scurvy (vitamin C), not vitamin K deficiency."
+         "text": "Bleeding gums with poor wound healing point to scurvy (vitamin C), not vitamin K deficiency.",
+         "ref": "Notes p.3"
         },
         {
          "type": "key",
-         "text": "Alcoholic patient: thiamine before glucose. Pellagra = dermatitis, diarrhoea, dementia."
+         "text": "Alcoholic patient: thiamine before glucose. Pellagra = dermatitis, diarrhoea, dementia.",
+         "ref": "Notes p.3"
         }
        ]
       }
@@ -289,7 +332,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A pregnant woman at 16 weeks is pale and tired. Her haemoglobin is 9.5 g/dl, and she drinks coffee with every meal. She is anaemic, and the coffee is reducing how much iron she absorbs."
+         "text": "A pregnant woman at 16 weeks is pale and tired. Her haemoglobin is 9.5 g/dl, and she drinks coffee with every meal. She is anaemic, and the coffee is reducing how much iron she absorbs.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -297,19 +341,23 @@
         },
         {
          "type": "p",
-         "text": "Folic acid taken before conception and in early pregnancy prevents neural tube defects (spina bifida, anencephaly)."
+         "text": "Folic acid taken before conception and in early pregnancy prevents neural tube defects (spina bifida, anencephaly).",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Iron deficiency causes small, pale red cells (microcytic hypochromic anaemia), with pallor, fatigue, spoon-shaped nails and pica."
+         "text": "Iron deficiency causes small, pale red cells (microcytic hypochromic anaemia), with pallor, fatigue, spoon-shaped nails and pica.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Anaemia in pregnancy is a haemoglobin below 11 g/dl."
+         "text": "Anaemia in pregnancy is a haemoglobin below 11 g/dl.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Iron sources are red meat, liver, legumes and dark green leaves. Vitamin C increases iron absorption; tea and coffee reduce it."
+         "text": "Iron sources are red meat, liver, legumes and dark green leaves. Vitamin C increases iron absorption; tea and coffee reduce it.",
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -321,7 +369,8 @@
           "Daily iron–folic acid in pregnancy (WHO): 30–60 mg of elemental iron plus 400 µg (0.4 mg) of folic acid.",
           "A pregnant woman needs one extra meal a day; a breastfeeding woman needs two extra meals a day.",
           "Extra energy is about 300 kcal a day in later pregnancy and about 500 kcal a day during breastfeeding."
-         ]
+         ],
+         "ref": "Notes p.3"
         },
         {
          "type": "h",
@@ -329,15 +378,18 @@
         },
         {
          "type": "p",
-         "text": "Take iron between meals or with fruit, and avoid tea and coffee near meals. The stools may turn black, which is normal."
+         "text": "Take iron between meals or with fruit, and avoid tea and coffee near meals. The stools may turn black, which is normal.",
+         "ref": "Notes p.3"
         },
         {
          "type": "p",
-         "text": "Use iodised salt, eat a variety of foods, and avoid alcohol."
+         "text": "Use iodised salt, eat a variety of foods, and avoid alcohol.",
+         "ref": "Notes p.3"
         },
         {
          "type": "key",
-         "text": "Anaemia in pregnancy = Hb below 11 g/dl. Tea and coffee reduce iron absorption; vitamin C increases it."
+         "text": "Anaemia in pregnancy = Hb below 11 g/dl. Tea and coffee reduce iron absorption; vitamin C increases it.",
+         "ref": "Notes p.3"
         }
        ]
       },
@@ -352,7 +404,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "In a highland village, many women have a swelling at the front of the neck. Families use unpackaged salt that is left open in the sun, so the iodine is lost."
+         "text": "In a highland village, many women have a swelling at the front of the neck. Families use unpackaged salt that is left open in the sun, so the iodine is lost.",
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -360,22 +413,26 @@
         },
         {
          "type": "p",
-         "text": "Iodine is needed to make thyroid hormone. Deficiency causes goitre (an enlarged thyroid) and hypothyroidism."
+         "text": "Iodine is needed to make thyroid hormone. Deficiency causes goitre (an enlarged thyroid) and hypothyroidism.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Iodine deficiency in pregnancy causes cretinism in the baby (permanent intellectual disability and short stature), miscarriage and stillbirth. This brain damage cannot be reversed, so iodine deficiency must be prevented before and during pregnancy."
+         "text": "Iodine deficiency in pregnancy causes cretinism in the baby (permanent intellectual disability and short stature), miscarriage and stillbirth. This brain damage cannot be reversed, so iodine deficiency must be prevented before and during pregnancy.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "Prevention is universal use of iodised salt:"
+         "text": "Prevention is universal use of iodised salt:",
+         "ref": "Notes p.4"
         },
         {
          "type": "list",
          "items": [
           "Store iodised salt in a closed container, away from sunlight and moisture.",
           "Add salt at the end of cooking, because long boiling loses iodine."
-         ]
+         ],
+         "ref": "Notes p.4"
         },
         {
          "type": "h",
@@ -383,15 +440,18 @@
         },
         {
          "type": "p",
-         "text": "Zinc supports growth, immunity, wound healing and taste. Deficiency causes poor growth, infections, poor healing and skin lesions."
+         "text": "Zinc supports growth, immunity, wound healing and taste. Deficiency causes poor growth, infections, poor healing and skin lesions.",
+         "ref": "Notes p.4"
         },
         {
          "type": "p",
-         "text": "A child with diarrhoea gets ORS plus zinc for 10–14 days: 10 mg a day under 6 months, and 20 mg a day from 6 months."
+         "text": "A child with diarrhoea gets ORS plus zinc for 10–14 days: 10 mg a day under 6 months, and 20 mg a day from 6 months.",
+         "ref": "Notes p.4"
         },
         {
          "type": "key",
-         "text": "Diarrhoea: ORS plus zinc for 10–14 days (10 mg under 6 months, 20 mg from 6 months)."
+         "text": "Diarrhoea: ORS plus zinc for 10–14 days (10 mg under 6 months, 20 mg from 6 months).",
+         "ref": "Notes p.4"
         }
        ]
       }
@@ -419,7 +479,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "An adult woman weighs 45 kg and is 1.60 m tall. She says she eats once a day. A full nutritional assessment uses four kinds of information, remembered as ABCD."
+         "text": "An adult woman weighs 45 kg and is 1.60 m tall. She says she eats once a day. A full nutritional assessment uses four kinds of information, remembered as ABCD.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -432,11 +493,13 @@
           "B = Biochemical: haemoglobin, albumin, blood glucose, stool for parasites.",
           "C = Clinical: signs on the hair, eyes, skin, gums and nails, and oedema.",
           "D = Dietary: 24-hour recall, food frequency and food diary."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "A pale conjunctiva is a clinical (C) finding; a haemoglobin result is biochemical (B)."
+         "text": "A pale conjunctiva is a clinical (C) finding; a haemoglobin result is biochemical (B).",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -444,11 +507,13 @@
         },
         {
          "type": "p",
-         "text": "BMI = weight (kg) ÷ height (m)²."
+         "text": "BMI = weight (kg) ÷ height (m)².",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "For this woman: 45 ÷ (1.60 × 1.60) = 45 ÷ 2.56 = 17.6 kg/m², which is mild underweight."
+         "text": "For this woman: 45 ÷ (1.60 × 1.60) = 45 ÷ 2.56 = 17.6 kg/m², which is mild underweight.",
+         "ref": "Notes p.5"
         },
         {
          "type": "list",
@@ -459,15 +524,18 @@
           "18.5–24.9: normal.",
           "25–29.9: overweight.",
           "30 or more: obese."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "BMI is not used in pregnancy; MUAC is used instead."
+         "text": "BMI is not used in pregnancy; MUAC is used instead.",
+         "ref": "Notes p.5"
         },
         {
          "type": "key",
-         "text": "BMI = kg ÷ m². Normal is 18.5–24.9. In pregnancy use MUAC."
+         "text": "BMI = kg ÷ m². Normal is 18.5–24.9. In pregnancy use MUAC.",
+         "ref": "Notes p.5"
         }
        ]
       },
@@ -485,7 +553,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 2-year-old has a MUAC of 11.2 cm and no oedema. Another child, aged 14 months, has a MUAC of 12.0 cm. MUAC classifies both quickly."
+         "text": "A 2-year-old has a MUAC of 11.2 cm and no oedema. Another child, aged 14 months, has a MUAC of 12.0 cm. MUAC classifies both quickly.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -493,11 +562,13 @@
         },
         {
          "type": "p",
-         "text": "MUAC is measured on the left upper arm, at the midpoint between the shoulder and the elbow."
+         "text": "MUAC is measured on the left upper arm, at the midpoint between the shoulder and the elbow.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "In children aged 6–59 months:"
+         "text": "In children aged 6–59 months:",
+         "ref": "Notes p.5"
         },
         {
          "type": "list",
@@ -505,23 +576,28 @@
           "Below 11.5 cm: severe acute malnutrition (SAM).",
           "11.5–12.4 cm: moderate acute malnutrition (MAM).",
           "12.5 cm or more: normal."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "So the first child has SAM and the second has MAM."
+         "text": "So the first child has SAM and the second has MAM.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "SAM is diagnosed by any one of: MUAC below 11.5 cm, weight-for-height below −3 Z-score, or bilateral pitting oedema. MAM is MUAC 11.5 to below 12.5 cm, or weight-for-height from −3 to below −2 Z-score."
+         "text": "SAM is diagnosed by any one of: MUAC below 11.5 cm, weight-for-height below −3 Z-score, or bilateral pitting oedema. MAM is MUAC 11.5 to below 12.5 cm, or weight-for-height from −3 to below −2 Z-score.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "Bilateral pitting oedema means SAM even if the MUAC and weight look normal."
+         "text": "Bilateral pitting oedema means SAM even if the MUAC and weight look normal.",
+         "ref": "Notes p.5"
         },
         {
          "type": "p",
-         "text": "A pregnant or breastfeeding woman with a MUAC below 23 cm is acutely malnourished and is enrolled in supplementary feeding."
+         "text": "A pregnant or breastfeeding woman with a MUAC below 23 cm is acutely malnourished and is enrolled in supplementary feeding.",
+         "ref": "Notes p.5"
         },
         {
          "type": "h",
@@ -533,11 +609,13 @@
           "Stunting: low height-for-age. It shows chronic malnutrition.",
           "Wasting: low weight-for-height. It shows acute malnutrition.",
           "Underweight: low weight-for-age."
-         ]
+         ],
+         "ref": "Notes p.5"
         },
         {
          "type": "key",
-         "text": "MUAC below 11.5 cm or bilateral pitting oedema = SAM."
+         "text": "MUAC below 11.5 cm or bilateral pitting oedema = SAM.",
+         "ref": "Notes p.5"
         }
        ]
       }
@@ -560,7 +638,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 2-year-old who was weaned when a new baby was born has a swollen face and feet, patches of peeling skin, and thin, pale hair. He is miserable and apathetic. He has kwashiorkor."
+         "text": "A 2-year-old who was weaned when a new baby was born has a swollen face and feet, patches of peeling skin, and thin, pale hair. He is miserable and apathetic. He has kwashiorkor.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -568,19 +647,23 @@
         },
         {
          "type": "p",
-         "text": "Kwashiorkor: oedema (bilateral pitting), a moon face, \"flaky paint\" skin, sparse pale hair that pulls out easily, an enlarged fatty liver, apathy or irritability, and poor appetite."
+         "text": "Kwashiorkor: oedema (bilateral pitting), a moon face, \"flaky paint\" skin, sparse pale hair that pulls out easily, an enlarged fatty liver, apathy or irritability, and poor appetite.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Marasmus: severe wasting with no oedema, an \"old man\" face, loose skin folds and visible ribs. The child is often alert and hungry."
+         "text": "Marasmus: severe wasting with no oedema, an \"old man\" face, loose skin folds and visible ribs. The child is often alert and hungry.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Marasmic-kwashiorkor: severe wasting plus oedema."
+         "text": "Marasmic-kwashiorkor: severe wasting plus oedema.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Oedema can hide weight loss, so a child with kwashiorkor may weigh close to normal."
+         "text": "Oedema can hide weight loss, so a child with kwashiorkor may weigh close to normal.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -593,7 +676,8 @@
           "60–80% without oedema: underweight.",
           "Below 60% without oedema: marasmus.",
           "Below 60% with oedema: marasmic-kwashiorkor."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -601,15 +685,18 @@
         },
         {
          "type": "p",
-         "text": "Kwashiorkor is linked with too little protein compared with energy, together with infection and oxidative stress. Albumin falls, causing oedema."
+         "text": "Kwashiorkor is linked with too little protein compared with energy, together with infection and oxidative stress. Albumin falls, causing oedema.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "Marasmus is an overall shortage of energy and nutrients, so the body uses up its fat and muscle."
+         "text": "Marasmus is an overall shortage of energy and nutrients, so the body uses up its fat and muscle.",
+         "ref": "Notes p.6"
         },
         {
          "type": "key",
-         "text": "Kwashiorkor has oedema; marasmus has severe wasting without oedema."
+         "text": "Kwashiorkor has oedema; marasmus has severe wasting without oedema.",
+         "ref": "Notes p.6"
         }
        ]
       },
@@ -627,7 +714,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A child with SAM and poor appetite is admitted. On day 3 of feeding he becomes weak and breathless, and his phosphate is very low. He has refeeding syndrome."
+         "text": "A child with SAM and poor appetite is admitted. On day 3 of feeding he becomes weak and breathless, and his phosphate is very low. He has refeeding syndrome.",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -635,7 +723,8 @@
         },
         {
          "type": "p",
-         "text": "SAM with medical complications, severe oedema (+++), or a failed appetite test needs inpatient care. A child with a good appetite and no complications is treated as an outpatient with RUTF (ready-to-use therapeutic food)."
+         "text": "SAM with medical complications, severe oedema (+++), or a failed appetite test needs inpatient care. A child with a good appetite and no complications is treated as an outpatient with RUTF (ready-to-use therapeutic food).",
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -648,7 +737,8 @@
           "Transition and rehabilitation: F-100 or RUTF.",
           "First prevent and treat hypoglycaemia, hypothermia and dehydration, and give routine antibiotics.",
           "Do not give iron in the stabilisation phase."
-         ]
+         ],
+         "ref": "Notes p.6"
         },
         {
          "type": "h",
@@ -656,23 +746,28 @@
         },
         {
          "type": "p",
-         "text": "Feeding a starved patient too fast makes insulin rise, which moves phosphate, potassium and magnesium into the cells."
+         "text": "Feeding a starved patient too fast makes insulin rise, which moves phosphate, potassium and magnesium into the cells.",
+         "ref": "Notes p.6"
         },
         {
          "type": "p",
-         "text": "The hallmark is low phosphate. There is also low potassium, low magnesium, fluid overload and heart failure."
+         "text": "The hallmark is low phosphate. There is also low potassium, low magnesium, fluid overload and heart failure.",
+         "ref": "Notes p.7"
         },
         {
          "type": "p",
-         "text": "People at high risk: SAM, prolonged starvation, chronic alcoholism and anorexia nervosa."
+         "text": "People at high risk: SAM, prolonged starvation, chronic alcoholism and anorexia nervosa.",
+         "ref": "Notes p.7"
         },
         {
          "type": "p",
-         "text": "Start feeding slowly and increase it gradually, while monitoring electrolytes, weight, oedema and breathing. In high-risk adults, give thiamine before or with feeding."
+         "text": "Start feeding slowly and increase it gradually, while monitoring electrolytes, weight, oedema and breathing. In high-risk adults, give thiamine before or with feeding.",
+         "ref": "Notes p.7"
         },
         {
          "type": "key",
-         "text": "Refeeding syndrome: the hallmark is low phosphate. Start F-75 slowly; no iron in stabilisation."
+         "text": "Refeeding syndrome: the hallmark is low phosphate. Start F-75 slowly; no iron in stabilisation.",
+         "ref": "Notes p.7"
         }
        ]
       }
@@ -701,7 +796,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A mother gave birth to a healthy baby 20 minutes ago. Her mother-in-law wants to give the baby butter and water first, and to throw away the yellow first milk. The nurse explains why the baby should go to the breast now, and why that first milk is precious."
+         "text": "A mother gave birth to a healthy baby 20 minutes ago. Her mother-in-law wants to give the baby butter and water first, and to throw away the yellow first milk. The nurse explains why the baby should go to the breast now, and why that first milk is precious.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -715,7 +811,8 @@
           "Breastfeed exclusively for the first 6 months: breast milk only, with no water, butter, tea or other foods. Medicines, vitamins and ORS are allowed.",
           "Breastfeed on demand, day and night (8 or more times in 24 hours in the early weeks).",
           "Continue breastfeeding to 2 years or beyond."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -723,15 +820,18 @@
         },
         {
          "type": "p",
-         "text": "Breast milk protects against diarrhoea and pneumonia. Pre-lacteal feeds (anything given before breast milk) bring germs and reduce the milk supply."
+         "text": "Breast milk protects against diarrhoea and pneumonia. Pre-lacteal feeds (anything given before breast milk) bring germs and reduce the milk supply.",
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Babies under 6 months do not need water, even in hot weather; breast milk is enough."
+         "text": "Babies under 6 months do not need water, even in hot weather; breast milk is enough.",
+         "ref": "Notes p.8"
         },
         {
          "type": "key",
-         "text": "Breastfeed within 1 hour, give colostrum, and give breast milk only for 6 months."
+         "text": "Breastfeed within 1 hour, give colostrum, and give breast milk only for 6 months.",
+         "ref": "Notes p.8"
         }
        ]
       },
@@ -748,7 +848,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A mother has sore, cracked nipples. The baby's mouth covers only the nipple, and his cheeks pull in while he sucks. He is poorly attached, and she needs help to re-attach him."
+         "text": "A mother has sore, cracked nipples. The baby's mouth covers only the nipple, and his cheeks pull in while he sucks. He is poorly attached, and she needs help to re-attach him.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -761,7 +862,8 @@
           "The body is close to the mother.",
           "The whole body is supported, not only the head and neck.",
           "The baby faces the breast, with the nose opposite the nipple."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -774,11 +876,13 @@
           "The mouth is wide open.",
           "The lower lip is turned outwards.",
           "The chin touches the breast."
-         ]
+         ],
+         "ref": "Notes p.8"
         },
         {
          "type": "p",
-         "text": "Sore nipples, cheeks pulled in, and clicking sounds are signs of poor attachment."
+         "text": "Sore nipples, cheeks pulled in, and clicking sounds are signs of poor attachment.",
+         "ref": "Notes p.8"
         },
         {
          "type": "h",
@@ -786,15 +890,18 @@
         },
         {
          "type": "p",
-         "text": "Express milk into a clean, covered container. It keeps at room temperature for about 6–8 hours, and in a refrigerator for about 3 days."
+         "text": "Express milk into a clean, covered container. It keeps at room temperature for about 6–8 hours, and in a refrigerator for about 3 days.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Feed it with a clean cup, not a bottle. Do not boil it or microwave it; warm it in a bowl of warm water."
+         "text": "Feed it with a clean cup, not a bottle. Do not boil it or microwave it; warm it in a bowl of warm water.",
+         "ref": "Notes p.9"
         },
         {
          "type": "key",
-         "text": "Good attachment: mouth wide, lower lip out, chin on the breast, more areola above than below."
+         "text": "Good attachment: mouth wide, lower lip out, chin on the breast, more areola above than below.",
+         "ref": "Notes p.8"
         }
        ]
       },
@@ -811,7 +918,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A 3-day-old baby's mother died after the delivery, and the grandmother will feed the baby with infant formula. Formula must be made carefully, because mistakes cause infection, malnutrition or dehydration."
+         "text": "A 3-day-old baby's mother died after the delivery, and the grandmother will feed the baby with infant formula. Formula must be made carefully, because mistakes cause infection, malnutrition or dehydration.",
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -819,11 +927,13 @@
         },
         {
          "type": "p",
-         "text": "Commercial infant formula is used only when breast milk is not available, for example when the mother has died or for a medical reason. Wet nursing or donor breast milk are options where they are safe and acceptable."
+         "text": "Commercial infant formula is used only when breast milk is not available, for example when the mother has died or for a medical reason. Wet nursing or donor breast milk are options where they are safe and acceptable.",
+         "ref": "Notes p.9"
         },
         {
          "type": "p",
-         "text": "Infants under 12 months should not be given unmodified cow's milk as their main drink."
+         "text": "Infants under 12 months should not be given unmodified cow's milk as their main drink.",
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -837,11 +947,13 @@
           "Measure the water first, then add the exact number of level scoops shown on the tin. Never dilute or concentrate the feed: too much water causes malnutrition, and too much powder causes dehydration and strains the kidneys.",
           "Cool the feed quickly under running water, and test a drop on the inside of the wrist; it should be lukewarm.",
           "Feed with a clean cup. Make a fresh feed each time, and throw away leftovers after 2 hours."
-         ]
+         ],
+         "ref": "Notes p.9"
         },
         {
          "type": "key",
-         "text": "Make formula with water at 70 °C or more, exact level scoops, and a cup, not a bottle."
+         "text": "Make formula with water at 70 °C or more, exact level scoops, and a cup, not a bottle.",
+         "ref": "Notes p.9"
         }
        ]
       }
@@ -863,7 +975,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "The mother of a 7-month-old gives only thin, watery porridge once a day, plus breast milk. The baby is not getting enough energy or variety."
+         "text": "The mother of a 7-month-old gives only thin, watery porridge once a day, plus breast milk. The baby is not getting enough energy or variety.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -871,14 +984,16 @@
         },
         {
          "type": "p",
-         "text": "Start complementary foods at 6 months (180 days), while continuing breastfeeding."
+         "text": "Start complementary foods at 6 months (180 days), while continuing breastfeeding.",
+         "ref": "Notes p.9"
         },
         {
          "type": "list",
          "items": [
           "6–8 months: 2–3 meals a day.",
           "9–23 months: 3–4 meals a day, plus 1–2 snacks as needed."
-         ]
+         ],
+         "ref": "Notes p.9"
         },
         {
          "type": "h",
@@ -886,15 +1001,18 @@
         },
         {
          "type": "p",
-         "text": "Food should be thick enough to stay on the spoon. Give mashed food at 6 months, finger foods by about 8 months, and family food by 12 months. Thin, watery porridge fills the stomach but gives little energy."
+         "text": "Food should be thick enough to stay on the spoon. Give mashed food at 6 months, finger foods by about 8 months, and family food by 12 months. Thin, watery porridge fills the stomach but gives little energy.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Aim for at least 5 of the 8 food groups every day: breast milk; grains and roots; legumes and nuts; dairy; flesh foods; eggs; vitamin A-rich fruits and vegetables; other fruits and vegetables."
+         "text": "Aim for at least 5 of the 8 food groups every day: breast milk; grains and roots; legumes and nuts; dairy; flesh foods; eggs; vitamin A-rich fruits and vegetables; other fruits and vegetables.",
+         "ref": "Notes p.10"
         },
         {
          "type": "p",
-         "text": "Enrich porridge with legumes, egg, milk, oil or animal-source foods."
+         "text": "Enrich porridge with legumes, egg, milk, oil or animal-source foods.",
+         "ref": "Notes p.10"
         },
         {
          "type": "h",
@@ -906,11 +1024,13 @@
           "Responsive feeding: feed slowly and patiently, encourage the child, and do not force.",
           "Hygiene: wash hands, use clean utensils, and serve food right after cooking.",
           "During illness, offer more fluids and breastfeeds, and give an extra meal each day after recovery."
-         ]
+         ],
+         "ref": "Notes p.10"
         },
         {
          "type": "key",
-         "text": "From 6 months: thick food, 5 of 8 food groups, while breastfeeding continues."
+         "text": "From 6 months: thick food, 5 of 8 food groups, while breastfeeding continues.",
+         "ref": "Notes p.10"
         }
        ]
       }
@@ -938,7 +1058,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient with type 2 diabetes and hypertension asks what he should eat. He loves sweet tea and adds extra salt to his food. Both habits need to change."
+         "text": "A patient with type 2 diabetes and hypertension asks what he should eat. He loves sweet tea and adds extra salt to his food. Both habits need to change.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -951,7 +1072,8 @@
           "Choose complex, high-fibre carbohydrates: whole grains, legumes and vegetables.",
           "Limit simple sugars (sweets, soft drinks, sugar in tea) and saturated fat.",
           "A simple plate guide: half vegetables, a quarter starch and a quarter protein."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -959,7 +1081,8 @@
         },
         {
          "type": "p",
-         "text": "WHO advises adults to take less than 5 g of salt (2 g of sodium) a day."
+         "text": "WHO advises adults to take less than 5 g of salt (2 g of sodium) a day.",
+         "ref": "Notes p.11"
         },
         {
          "type": "list",
@@ -967,15 +1090,18 @@
           "Do not add salt at the table, and limit processed, canned, salted and smoked foods.",
           "Use herbs, spices and lemon for flavour.",
           "Heart failure may also need fluid restriction as ordered, with daily weighing."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Salt substitutes often contain potassium, which is dangerous in kidney failure or with potassium-sparing drugs."
+         "text": "Salt substitutes often contain potassium, which is dangerous in kidney failure or with potassium-sparing drugs.",
+         "ref": "Notes p.11"
         },
         {
          "type": "key",
-         "text": "Less than 5 g of salt a day. Salt substitutes contain potassium."
+         "text": "Less than 5 g of salt a day. Salt substitutes contain potassium.",
+         "ref": "Notes p.11"
         }
        ]
       },
@@ -993,7 +1119,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "A patient with chronic kidney disease, not on dialysis, has a high potassium and oedema. His diet must limit what his kidneys cannot remove."
+         "text": "A patient with chronic kidney disease, not on dialysis, has a high potassium and oedema. His diet must limit what his kidneys cannot remove.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1005,11 +1132,13 @@
           "Limit protein (using high-quality protein), sodium, potassium, phosphorus and fluid, as ordered.",
           "High-potassium foods to limit include banana, orange, potato, tomato and avocado.",
           "Give enough energy from carbohydrate and fat, so that protein is not burned for energy."
-         ]
+         ],
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "On dialysis, protein needs go up, because protein is lost during dialysis."
+         "text": "On dialysis, protein needs go up, because protein is lost during dialysis.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1017,11 +1146,13 @@
         },
         {
          "type": "p",
-         "text": "Cirrhosis with ascites needs a low-sodium diet, enough energy, and no alcohol."
+         "text": "Cirrhosis with ascites needs a low-sodium diet, enough energy, and no alcohol.",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "Hepatic encephalopathy is treated with lactulose. Classic teaching restricts protein during acute encephalopathy, but protein is not restricted in the long term."
+         "text": "Hepatic encephalopathy is treated with lactulose. Classic teaching restricts protein during acute encephalopathy, but protein is not restricted in the long term.",
+         "ref": "Notes p.11"
         },
         {
          "type": "h",
@@ -1029,15 +1160,18 @@
         },
         {
          "type": "p",
-         "text": "A high-protein diet is used for burns, wounds, pressure ulcers, surgery, infection, malnutrition and TB."
+         "text": "A high-protein diet is used for burns, wounds, pressure ulcers, surgery, infection, malnutrition and TB.",
+         "ref": "Notes p.11"
         },
         {
          "type": "p",
-         "text": "It is not used in advanced kidney failure without dialysis, or in acute hepatic encephalopathy."
+         "text": "It is not used in advanced kidney failure without dialysis, or in acute hepatic encephalopathy.",
+         "ref": "Notes p.11"
         },
         {
          "type": "key",
-         "text": "Kidney disease without dialysis: limit protein and potassium. On dialysis, protein needs go up."
+         "text": "Kidney disease without dialysis: limit protein and potassium. On dialysis, protein needs go up.",
+         "ref": "Notes p.11"
         }
        ]
       }
@@ -1057,7 +1191,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "On day 1 after abdominal surgery, bowel sounds return, and the order is \"clear liquid diet, advance as tolerated\". The nurse needs to know what each diet includes."
+         "text": "On day 1 after abdominal surgery, bowel sounds return, and the order is \"clear liquid diet, advance as tolerated\". The nurse needs to know what each diet includes.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1069,11 +1204,13 @@
           "Clear liquid diet: see-through liquids that leave little residue, such as water, clear broth, clear fruit juice (apple), plain tea and gelatin.",
           "Full liquid diet: clear liquids plus milk, cream soups, custard, yoghurt drinks and ice cream.",
           "The usual progression is clear liquid → full liquid → soft → regular."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "If the gut works, use enteral feeding (by mouth or by tube). Parenteral (IV) feeding is used only when the gut cannot be used."
+         "text": "If the gut works, use enteral feeding (by mouth or by tube). Parenteral (IV) feeding is used only when the gut cannot be used.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1085,7 +1222,8 @@
           "Confirm the tube's position before each feed. An X-ray is the most accurate check; at the bedside, an aspirate pH of 5.5 or less suggests the stomach.",
           "Raise the head of the bed 30–45° during feeding and for about 30–60 minutes afterwards, to prevent aspiration.",
           "Flush the tube with water before and after feeds and drugs."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1097,11 +1235,13 @@
           "It is usually given through a central line, with strict asepsis because of the risk of sepsis.",
           "Monitor blood glucose (for hyperglycaemia), electrolytes and weight.",
           "Do not stop it suddenly, as this causes rebound hypoglycaemia; taper it as ordered."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "key",
-         "text": "If the gut works, use it. Parenteral feeding: strict asepsis, watch glucose, never stop suddenly."
+         "text": "If the gut works, use it. Parenteral feeding: strict asepsis, watch glucose, never stop suddenly.",
+         "ref": "Notes p.12"
         }
        ]
       }
@@ -1121,7 +1261,8 @@
        "blocks": [
         {
          "type": "p",
-         "text": "After a wedding, many guests have vomiting and diarrhoea. Cooked meat had been left out at room temperature overnight, giving bacteria time to multiply."
+         "text": "After a wedding, many guests have vomiting and diarrhoea. Cooked meat had been left out at room temperature overnight, giving bacteria time to multiply.",
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1135,7 +1276,8 @@
           "Cook thoroughly, especially meat, eggs, poultry and seafood.",
           "Keep food at safe temperatures.",
           "Use safe water and safe raw materials, and wash fruits and vegetables."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "h",
@@ -1147,15 +1289,18 @@
           "The danger zone is 5 °C to 60 °C, where bacteria multiply fast.",
           "Do not leave cooked food at room temperature for more than 2 hours.",
           "Keep cold food below 5 °C and hot food above 60 °C."
-         ]
+         ],
+         "ref": "Notes p.12"
         },
         {
          "type": "p",
-         "text": "Raw or undercooked meat (such as kitfo or tere sega) carries a risk of tapeworm, toxoplasmosis and bacterial infection."
+         "text": "Raw or undercooked meat (such as kitfo or tere sega) carries a risk of tapeworm, toxoplasmosis and bacterial infection.",
+         "ref": "Notes p.13"
         },
         {
          "type": "key",
-         "text": "Danger zone: 5–60 °C. Cooked food no more than 2 hours at room temperature."
+         "text": "Danger zone: 5–60 °C. Cooked food no more than 2 hours at room temperature.",
+         "ref": "Notes p.12"
         }
        ]
       }

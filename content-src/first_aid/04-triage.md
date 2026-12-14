@@ -5,7 +5,7 @@
 ### note fa-triage-start: Mass casualty triage: START and colour codes
 links: fa-transport
 
-A bus crash leaves 15 people injured, and the nurse is the first health worker there. She cannot treat everyone at once. Triage sorts the casualties so that those who can be saved, and need help most urgently, are treated first. START is a quick method for doing this.
+A bus crash leaves 15 people injured, and the nurse is the first health worker there. She cannot treat everyone at once. Triage sorts the casualties so that those who can be saved, and need help most urgently, are treated first. START is a quick method for doing this. {Notes p.12}
 
 #### The four colours
 
@@ -13,6 +13,7 @@ A bus crash leaves 15 people injured, and the nurse is the first health worker t
 - Yellow = delayed: serious, but stable for now.
 - Green = minor: the walking wounded.
 - Black = dead, or expected to die.
+{Notes p.12}
 
 #### The START steps
 
@@ -22,21 +23,22 @@ A bus crash leaves 15 people injured, and the nurse is the first health worker t
 4. Perfusion: capillary refill longer than 2 seconds, or no radial pulse: red.
 5. Mental status: cannot follow simple commands: red.
 6. A casualty who passes all these steps is yellow.
+{Notes p.12}
 
 #### During triage
 
-While doing START, only open airways and stop major bleeding, then move on to the next casualty. Repeat the triage often, because casualties can get worse.
+While doing START, only open airways and stop major bleeding, then move on to the next casualty. Repeat the triage often, because casualties can get worse. {Notes p.12}
 
-The loudest patient is not always the sickest. A quiet patient may be critical.
+The loudest patient is not always the sickest. A quiet patient may be critical. {Notes p.12}
 
-! START: walking = green; not breathing after opening the airway = black; breathing over 30, capillary refill over 2 seconds or not obeying commands = red.
+! START: walking = green; not breathing after opening the airway = black; breathing over 30, capillary refill over 2 seconds or not obeying commands = red. {Notes p.12}
 
 ## Transport
 
 ### note fa-transport: Positioning and transporting casualties
 links: fa-fractures-spine, fa-bleeding-shock
 
-A nurse is arranging transport for several casualties to a hospital 40 km away. How each person lies during the journey depends on their problem.
+A nurse is arranging transport for several casualties to a hospital 40 km away. How each person lies during the journey depends on their problem. {Notes p.12}
 
 #### The right position
 
@@ -46,6 +48,7 @@ A nurse is arranging transport for several casualties to a hospital 40 km away. 
 - Conscious with breathing difficulty (for example asthma or heart failure): sitting up.
 - Late pregnancy: tilted or lying on the left side.
 - Head injury, conscious: head and shoulders slightly raised, if no spinal injury is suspected.
+{Notes p.12}
 
 #### Moving the casualty
 
@@ -53,5 +56,6 @@ A nurse is arranging transport for several casualties to a hospital 40 km away. 
 2. Move the casualty only when necessary, with enough helpers and a proper lifting technique.
 3. Watch the airway, breathing, pulse and level of consciousness throughout. Write down the times and the care given.
 4. Hand over clearly to the receiving staff: what happened, what you found, what treatment you gave, and any changes.
+{Notes p.12}
 
-! Late pregnancy travels tilted to the left side; breathing difficulty travels sitting up.
+! Late pregnancy travels tilted to the left side; breathing difficulty travels sitting up. {Notes p.12}
