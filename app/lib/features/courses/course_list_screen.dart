@@ -36,7 +36,7 @@ class CourseListScreen extends ConsumerWidget {
                 if (!read && ref.watch(questionsProvider(c.id)).isEmpty)
                   ListCard(
                     key: ValueKey('course-${c.id}'),
-                    icon: Icons.fact_check_rounded,
+                    icon: Icons.fact_check_outlined,
                     title: c.course.course,
                     subtitle: 'Questions coming soon',
                   )
@@ -44,8 +44,8 @@ class CourseListScreen extends ConsumerWidget {
                   ListCard(
                     key: ValueKey('course-${c.id}'),
                     icon: read
-                        ? Icons.menu_book_rounded
-                        : Icons.fact_check_rounded,
+                        ? Icons.menu_book_outlined
+                        : Icons.fact_check_outlined,
                     accent: read ? colors.primary : colors.secondary,
                     title: c.course.course,
                     subtitle: read
@@ -69,8 +69,8 @@ class CourseListScreen extends ConsumerWidget {
                   ListCard(
                     key: ValueKey('course-$id'),
                     icon: read
-                        ? Icons.menu_book_rounded
-                        : Icons.fact_check_rounded,
+                        ? Icons.menu_book_outlined
+                        : Icons.fact_check_outlined,
                     title: name,
                     subtitle: read
                         ? 'Notes coming soon'

@@ -20,7 +20,7 @@ class ListCard extends StatelessWidget {
   final String? subtitle;
   final IconData? icon;
 
-  /// Colour of the icon square; the brand red by default.
+  /// Colour of the icon; the brand red by default.
   final Color? accent;
   final Widget? trailing;
 
@@ -40,13 +40,9 @@ class ListCard extends StatelessWidget {
           child: Row(
             children: [
               if (icon != null) ...[
-                Container(
-                  width: 44,
-                  height: 44,
-                  color: color,
-                  child: Icon(icon, color: Colors.white, size: 24),
-                ),
-                const SizedBox(width: 14),
+                // A plain line icon, no filled box behind it.
+                Icon(icon, color: color, size: 26),
+                const SizedBox(width: 16),
               ],
               Expanded(
                 child: Column(
