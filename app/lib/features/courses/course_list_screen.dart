@@ -109,8 +109,8 @@ class CourseListScreen extends ConsumerWidget {
 }
 
 /// Two (or more) tabs across the full width, each with an outline icon,
-/// split by a thin line. The chosen tab has a red dashed underline that
-/// slides with the page. Uses the surrounding [DefaultTabController].
+/// split by a thin line. The chosen tab has a red underline that slides
+/// with the page. Uses the surrounding [DefaultTabController].
 class DashedTabs extends StatelessWidget {
   const DashedTabs({super.key, required this.tabs});
 
@@ -154,7 +154,7 @@ class DashedTabs extends StatelessWidget {
                   ],
                 ),
               ),
-              // The dashed underline under the chosen half.
+              // The underline under the chosen half.
               LayoutBuilder(
                 builder: (context, box) {
                   final part = box.maxWidth / tabs.length;
@@ -167,14 +167,7 @@ class DashedTabs extends StatelessWidget {
                           width: part,
                           top: 0,
                           bottom: 0,
-                          child: CustomPaint(
-                            painter: _Dashes(
-                              color: colors.primary,
-                              thickness: 2.5,
-                              dash: 8,
-                              gap: 5,
-                            ),
-                          ),
+                          child: ColoredBox(color: colors.primary),
                         ),
                       ],
                     ),
@@ -233,35 +226,4 @@ class _Tab extends StatelessWidget {
       ),
     );
   }
-}
-
-/// A horizontal dashed line through the middle of its box.
-class _Dashes extends CustomPainter {
-  _Dashes({
-    required this.color,
-    this.thickness = 1,
-    this.dash = 4,
-    this.gap = 4,
-  });
-
-  final Color color;
-  final double thickness;
-  final double dash;
-  final double gap;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final paint = Paint()
-      ..color = color
-      ..strokeWidth = thickness;
-    final length = size.width;
-    final mid = size.height / 2;
-    for (var d = 0.0; d < length; d += dash + gap) {
-      final end = (d + dash).clamp(0.0, length);
-      canvas.drawLine(Offset(d, mid), Offset(end, mid), paint);
-    }
-  }
-
-  @override
-  bool shouldRepaint(_Dashes old) => old.color != color;
 }
