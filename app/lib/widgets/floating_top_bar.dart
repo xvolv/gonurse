@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'segment_text.dart';
 
 import '../features/settings/settings_button.dart';
+import '../features/shell/app_shell.dart';
 import 'ecg_line.dart';
 
 /// A white top bar that floats like the bottom dock: a rounded pill with
@@ -106,13 +107,23 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
   Widget build(BuildContext context) => FloatingTopBar(
     title: Row(
       children: [
-        ClipOval(
-          child: Image.asset(
-            'assets/logo.png',
-            width: 40,
-            height: 40,
-            fit: BoxFit.cover,
-            semanticLabel: 'GoNurse',
+        // Tapping the logo goes Home, like the Home icon in the dock.
+        Semantics(
+          button: true,
+          label: 'Home',
+          child: InkWell(
+            key: const ValueKey('logo-home'),
+            customBorder: const CircleBorder(),
+            onTap: () => AppShell.select(context, AppTab.home),
+            child: ClipOval(
+              child: Image.asset(
+                'assets/logo.png',
+                width: 40,
+                height: 40,
+                fit: BoxFit.cover,
+                semanticLabel: 'GoNurse',
+              ),
+            ),
           ),
         ),
         if (label case final label?) ...[
