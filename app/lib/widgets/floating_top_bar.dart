@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import 'segment_text.dart';
+
 import '../features/settings/settings_button.dart';
 import 'ecg_line.dart';
 
@@ -131,16 +133,11 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
                         height: 22,
                       ),
                       const SizedBox(height: 3),
-                      Text(
+                      SegmentText(
                         'ace your exit exam',
                         key: const ValueKey('slogan'),
-                        maxLines: 1,
-                        style: TextStyle(
-                          fontFamily: 'DSEG14',
-                          fontSize: 8.5,
-                          letterSpacing: 0.8,
-                          color: Theme.of(context).colorScheme.primary,
-                        ),
+                        height: 8,
+                        color: Theme.of(context).colorScheme.primary,
                       ),
                     ],
                   )

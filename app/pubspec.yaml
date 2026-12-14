@@ -72,12 +72,6 @@ flutter:
     - assets/logo.png
     - assets/ai/
 
-  # Digital LED lettering for the Home slogan (SIL Open Font License,
-  # see assets/fonts/DSEG-LICENSE.txt).
-  fonts:
-    - family: DSEG14
-      fonts:
-        - asset: assets/fonts/DSEG14Classic-Regular.ttf
 
 
   # An image asset can refer to one or more resolution-specific "variants", see
