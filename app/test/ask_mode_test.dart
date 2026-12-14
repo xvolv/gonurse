@@ -10,7 +10,6 @@ import 'package:gonurse/config.dart';
 import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/features/ask/ai_target.dart';
 import 'package:gonurse/features/ask/ask_action.dart';
-import 'package:gonurse/features/ask/ask_button.dart';
 import 'package:gonurse/features/ask/prompt_templates.dart';
 import 'package:gonurse/features/reader/reader_screen.dart';
 import 'package:gonurse/models/course.dart';
@@ -229,10 +228,10 @@ void main() {
     bool isSelected(WidgetTester tester, int n) =>
         (decoration(tester, n).color!.a * 255).round() == 170;
 
-    AskAiButton askButton(WidgetTester tester) =>
-        tester.widget<AskAiButton>(find.byType(AskAiButton));
-
-    final count = find.byKey(const ValueKey('ask-count'));
+    // The ChatGPT and DeepSeek logos shown above the last selected line.
+    final logos = find.byKey(const ValueKey('ask-ai'));
+    final chatGpt = find.byKey(const ValueKey('ask-chatGpt'));
+    final deepSeek = find.byKey(const ValueKey('ask-deepSeek'));
 
     testWidgets('double-tap selects, double-tap again unselects; '
         'single tap does nothing', (tester) async {
@@ -247,36 +246,36 @@ void main() {
       expect(isSelected(tester, 2), isFalse);
     });
 
-    testWidgets('the AI button is greyed out until lines are selected, '
-        'then shows how many; × clears', (tester) async {
+    testWidgets('the AI logos show only while lines are selected; '
+        '× clears', (tester) async {
       await pumpReader(tester);
-      expect(askButton(tester).count, 0);
-      expect(count, findsNothing);
+      expect(logos, findsNothing);
       expect(find.byKey(const ValueKey('clear-selection')), findsNothing);
-
-      // Tapping it with nothing selected sends nothing.
-      await tester.tap(find.byType(AskAiButton));
-      await tester.pumpAndSettle();
-      expect(opened, isEmpty);
 
       await doubleTap(tester, 1);
       await doubleTap(tester, 3);
-      expect(askButton(tester).count, 2);
-      expect(tester.widget<Text>(count).data, '2');
+      expect(logos, findsOneWidget, reason: 'one pair, at the last line');
+      expect(chatGpt, findsOneWidget);
+      expect(deepSeek, findsOneWidget);
+      // Just above the last selected line.
+      expect(
+        tester.getBottomRight(logos).dy,
+        lessThanOrEqualTo(tester.getTopLeft(find.text(line(3).text)).dy),
+      );
 
       await tester.tap(find.byKey(const ValueKey('clear-selection')));
       await tester.pumpAndSettle();
-      expect(askButton(tester).count, 0);
+      expect(logos, findsNothing);
       expect(isSelected(tester, 1), isFalse);
       expect(find.byKey(const ValueKey('clear-selection')), findsNothing);
     });
 
-    testWidgets('tap sends all selected lines in note order to ChatGPT, '
+    testWidgets('the ChatGPT logo sends all selected lines in note order, '
         'copies them, and clears the selection', (tester) async {
       await pumpReader(tester);
       await doubleTap(tester, 3);
       await doubleTap(tester, 1);
-      await tester.tap(find.byType(AskAiButton));
+      await tester.tap(chatGpt);
       await tester.pump();
 
       final prompt = buildPrompt(
@@ -295,16 +294,16 @@ void main() {
         'lines': [line(1).n, line(3).n],
       });
       await tester.pumpAndSettle();
-      expect(askButton(tester).count, 0);
+      expect(logos, findsNothing);
       expect(isSelected(tester, 1), isFalse);
     });
 
-    testWidgets('long-press the AI button: the chosen mode is used once', (
+    testWidgets('long-press a logo: the chosen mode is used once', (
       tester,
     ) async {
       await pumpReader(tester);
       await doubleTap(tester, 2);
-      await tester.longPress(find.byType(AskAiButton));
+      await tester.longPress(chatGpt);
       await tester.pumpAndSettle();
       expect(find.text('Explain in Amharic'), findsOneWidget);
       expect(find.text('Simpler'), findsOneWidget);
@@ -315,7 +314,7 @@ void main() {
 
       // The next plain tap is back to "Explain in Amharic".
       await doubleTap(tester, 2);
-      await tester.tap(find.byType(AskAiButton));
+      await tester.tap(chatGpt);
       await tester.pumpAndSettle();
       expect(clipboard, startsWith('በአማርኛ ብቻ መልስ።'));
     });
@@ -326,20 +325,20 @@ void main() {
       uiBox.put('prompt_explain', '${'x' * 6000}\n{text}');
       await pumpReader(tester);
       await doubleTap(tester, 1);
-      await tester.tap(find.byType(AskAiButton));
+      await tester.tap(chatGpt);
       await tester.pump();
       expect(opened, [Uri.parse(chatGptUrl)]);
       expect(clipboard, endsWith(line(1).text));
       expect(find.text(AiTarget.chatGpt.copiedToast), findsOneWidget);
     });
 
-    testWidgets('with DeepSeek chosen: same selection, copy and open', (
+    testWidgets('the DeepSeek logo: same selection, copy and open', (
       tester,
     ) async {
       await pumpReader(tester, ai: AiTarget.deepSeek);
       await doubleTap(tester, 2);
       await doubleTap(tester, 1);
-      await tester.tap(find.byType(AskAiButton));
+      await tester.tap(deepSeek);
       await tester.pump();
       expect(
         clipboard,
@@ -355,15 +354,15 @@ void main() {
     testWidgets('swiping to another note clears the selection', (tester) async {
       await pumpReader(tester);
       await doubleTap(tester, 1);
-      expect(askButton(tester).count, 1);
+      expect(logos, findsOneWidget);
 
       await tester.fling(find.byType(PageView), const Offset(-400, 0), 2000);
       await tester.pumpAndSettle();
-      expect(askButton(tester).count, 0);
+      expect(logos, findsNothing);
 
       await tester.fling(find.byType(PageView), const Offset(400, 0), 2000);
       await tester.pumpAndSettle();
-      expect(askButton(tester).count, 0);
+      expect(logos, findsNothing);
       expect(isSelected(tester, 1), isFalse);
     });
 
@@ -373,7 +372,7 @@ void main() {
       await pumpReader(tester);
       await doubleTap(tester, 2);
       await doubleTap(tester, 3);
-      await tester.tap(find.byType(AskAiButton));
+      await tester.tap(chatGpt);
       await tester.pumpAndSettle();
 
       final highlight = Theme.of(
@@ -408,7 +407,7 @@ void main() {
         await pumpReader(tester, ai: AiTarget.deepSeek);
         clipboardFails = true;
         await doubleTap(tester, 1);
-        await tester.tap(find.byType(AskAiButton));
+        await tester.tap(deepSeek);
         await tester.pumpAndSettle();
 
         final prompt = buildPrompt(
@@ -437,7 +436,7 @@ void main() {
       await pumpReader(tester);
       clipboardFails = true;
       await doubleTap(tester, 1);
-      await tester.tap(find.byType(AskAiButton));
+      await tester.tap(chatGpt);
       await tester.pumpAndSettle();
       expect(find.byType(SelectableText), findsNothing);
       expect(opened.single.queryParameters['q'], isNotEmpty);
