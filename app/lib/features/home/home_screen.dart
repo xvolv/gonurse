@@ -154,7 +154,7 @@ class _LatestNews extends ConsumerWidget {
 }
 
 /// The note she was last reading, if any.
-/// A small "Resume" button in the Study Notes row's top-left corner: opens the note she
+/// A small "Resume" button in the Study Notes row's top-right corner: opens the note she
 /// read last, at the same place. Hidden until she has read something.
 class _ResumeButton extends ConsumerWidget {
   const _ResumeButton(this.courses);

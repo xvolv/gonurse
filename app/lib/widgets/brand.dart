@@ -171,7 +171,7 @@ class ListRow extends StatelessWidget {
   final String title;
   final String? subtitle;
 
-  /// Optional small button in the row's top-left corner (or bottom-left
+  /// Optional small button in the row's top-right corner (or bottom-left
   /// with [cornerAtBottom]), away from the middle she taps to open.
   final Widget? corner;
   final bool cornerAtBottom;
@@ -233,7 +233,9 @@ class ListRow extends StatelessWidget {
             ),
             if (corner != null)
               Positioned(
-                left: 8,
+                // Top-right, or bottom-left with cornerAtBottom.
+                left: cornerAtBottom ? 8 : null,
+                right: cornerAtBottom ? null : 8,
                 top: cornerAtBottom ? null : 6,
                 bottom: cornerAtBottom ? 6 : null,
                 child: corner!,
