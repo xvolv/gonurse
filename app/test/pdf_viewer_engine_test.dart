@@ -212,4 +212,53 @@ void main() {
     await tester.runAsync(() => waitFor(() => status() == 'Not found'));
     expect(status(), 'Not found');
   });
+
+  testWidgets('while the pen is on, two fingers move the pages and draw '
+      'nothing', (tester) async {
+    if (!engine) return;
+    tester.view.physicalSize = const Size(600, 1000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final file = File('../files/Asthma.pdf').absolute.path;
+    await tester.runAsync(() async {
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [uiBoxProvider.overrideWithValue(box)],
+          child: MaterialApp(
+            home: PdfReaderScreen(
+              doc: 'my:two',
+              title: 'Asthma',
+              file: file,
+              initialPage: 1,
+            ),
+          ),
+        ),
+      );
+      for (var i = 0; i < 40; i++) {
+        await Future<void>.delayed(const Duration(milliseconds: 100));
+        await tester.pump();
+        if (find.textContaining(' of ').evaluate().isNotEmpty) break;
+      }
+    });
+    await tester.tap(find.byKey(const ValueKey('mark-pen')));
+    await tester.pump();
+    await tester.tap(find.byKey(const ValueKey('mark-pen')));
+    await tester.pump();
+    final layer = tester.getRect(find.byKey(const ValueKey('pdf-mark-layer')));
+    final a = await tester.startGesture(layer.center + const Offset(-60, 300));
+    final b = await tester.startGesture(layer.center + const Offset(60, 300));
+    for (var i = 0; i < 30; i++) {
+      await a.moveBy(const Offset(0, -40));
+      await b.moveBy(const Offset(0, -40));
+      await tester.pump();
+    }
+    await a.up();
+    await b.up();
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 300)),
+    );
+    await tester.pump();
+    expect(find.text('Page 1 of 33'), findsNothing, reason: 'moved on');
+    expect(PdfStore.markedPages(box, 'my:two'), isEmpty, reason: 'no ink');
+  });
 }
