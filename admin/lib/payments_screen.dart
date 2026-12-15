@@ -213,7 +213,10 @@ class _PaymentRow extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 2),
-                    Text('${p['tx_id']}  ·  ${p['phone']}'),
+                    Text(
+                      '${p['tx_id'] ?? (p['screenshot'] != null ? 'SCREENSHOT' : '-')}'
+                      '  ·  ${p['phone']}',
+                    ),
                     Text(
                       when(p['created_at']),
                       style: const TextStyle(fontSize: 12),
@@ -250,11 +253,53 @@ class PaymentSheet extends StatefulWidget {
 
 class _PaymentSheetState extends State<PaymentSheet> {
   bool _busy = false;
-  late final Future<Map<String, dynamic>?> _sms = db
-      .from('sms')
-      .select()
-      .eq('tx_id', widget.p['tx_id'] as String)
-      .maybeSingle();
+
+  /// The Telebirr SMS with this payment's number (none for a screenshot).
+  late final Future<Map<String, dynamic>?> _sms = widget.p['tx_id'] == null
+      ? Future.value(null)
+      : db
+            .from('sms')
+            .select()
+            .eq('tx_id', widget.p['tx_id'] as String)
+            .maybeSingle();
+
+  /// For a screenshot: a link to see it (private, valid for an hour).
+  late final Future<String?> _shotUrl = widget.p['screenshot'] == null
+      ? Future.value(null)
+      : db.storage
+            .from('receipts')
+            .createSignedUrl(widget.p['screenshot'] as String, 3600)
+            .then<String?>((u) => u)
+            .catchError((_) => null);
+
+  /// For a screenshot: the last week's SMS that no payment has claimed,
+  /// newest first, to pick the one in the picture.
+  late final Future<List<Map<String, dynamic>>> _unclaimed =
+      widget.p['screenshot'] == null
+      ? Future.value(const [])
+      : () async {
+          final since = DateTime.now()
+              .subtract(const Duration(days: 7))
+              .toUtc()
+              .toIso8601String();
+          final sms = await db
+              .from('sms')
+              .select()
+              .gte('created_at', since)
+              .order('created_at', ascending: false);
+          final used = await db
+              .from('payments')
+              .select('tx_id')
+              .not('tx_id', 'is', null);
+          final taken = {for (final u in used) u['tx_id']};
+          return [
+            for (final m in sms)
+              if (!taken.contains(m['tx_id'])) m,
+          ];
+        }();
+
+  /// The SMS chosen for a screenshot.
+  String? _pickedTx;
 
   Future<void> _run(
     String action,
@@ -338,52 +383,154 @@ class _PaymentSheetState extends State<PaymentSheet> {
             if (p['reason'] != null) Text('${p['reason']}'),
             const SizedBox(height: 12),
             _Info('Phone', '${p['phone']}'),
-            _Info('Transaction', '${p['tx_id']}'),
+            if (p['tx_id'] != null) _Info('Transaction', '${p['tx_id']}'),
             _Info('Phone ID', '${p['device_code']}'),
             _Info('Sent', when(p['created_at'])),
             if (p['decided_at'] != null)
               _Info('Decided', '${when(p['decided_at'])} (${p['decided_by']})'),
             if ((p['old_devices'] as List?)?.isNotEmpty ?? false)
               _Info('Old phones', (p['old_devices'] as List).join(', ')),
-            const SizedBox(height: 12),
-            const Text(
-              'TELEBIRR SMS',
-              style: TextStyle(
-                fontSize: 12,
-                fontWeight: FontWeight.w700,
-                letterSpacing: 1,
+            if (p['sms_text'] != null) ...[
+              const SizedBox(height: 12),
+              const _Heading('WHAT THEY PASTED'),
+              DecoratedBox(
+                decoration: BoxDecoration(
+                  border: Border.all(color: colors.outlineVariant),
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.all(10),
+                  child: SelectableText('${p['sms_text']}'),
+                ),
               ),
-            ),
-            const SizedBox(height: 6),
-            FutureBuilder(
-              future: _sms,
-              builder: (context, snap) {
-                if (snap.connectionState != ConnectionState.done) {
-                  return const LinearProgressIndicator();
-                }
-                final sms = snap.data;
-                if (sms == null) {
-                  return Text(
-                    'No SMS with this transaction number yet.',
-                    style: TextStyle(color: colors.error),
+            ],
+            if (p['screenshot'] != null) ...[
+              const SizedBox(height: 12),
+              const _Heading('THEIR SCREENSHOT'),
+              FutureBuilder(
+                future: _shotUrl,
+                builder: (context, snap) {
+                  if (snap.connectionState != ConnectionState.done) {
+                    return const LinearProgressIndicator();
+                  }
+                  final url = snap.data;
+                  if (url == null) {
+                    return Text(
+                      'Could not load the screenshot.',
+                      style: TextStyle(color: colors.error),
+                    );
+                  }
+                  return GestureDetector(
+                    onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute(
+                        builder: (_) => Scaffold(
+                          appBar: AppBar(title: Text('${p['name']}')),
+                          body: InteractiveViewer(
+                            maxScale: 5,
+                            child: Center(child: Image.network(url)),
+                          ),
+                        ),
+                      ),
+                    ),
+                    child: Container(
+                      constraints: const BoxConstraints(maxHeight: 360),
+                      decoration: BoxDecoration(
+                        border: Border.all(color: colors.outlineVariant),
+                      ),
+                      child: Image.network(url, fit: BoxFit.contain),
+                    ),
                   );
-                }
-                return Text(
-                  '${birr(sms['amount'] as num?)} from ${sms['payer']}, '
-                  '${when(sms['paid_at'] ?? sms['created_at'])}',
-                  style: const TextStyle(fontWeight: FontWeight.w600),
-                );
-              },
-            ),
+                },
+              ),
+              const SizedBox(height: 4),
+              const Text(
+                'Tap the picture to zoom.',
+                style: TextStyle(fontSize: 12),
+              ),
+            ],
+            const SizedBox(height: 12),
+            if (p['screenshot'] != null && status != 'approved') ...[
+              const _Heading('WHICH TELEBIRR SMS IS IT?'),
+              FutureBuilder(
+                future: _unclaimed,
+                builder: (context, snap) {
+                  if (snap.connectionState != ConnectionState.done) {
+                    return const LinearProgressIndicator();
+                  }
+                  final list = snap.data ?? const [];
+                  if (list.isEmpty) {
+                    return Text(
+                      'No unclaimed SMS in the last 7 days. Wait for the '
+                      'Telebirr SMS, or reject.',
+                      style: TextStyle(color: colors.error),
+                    );
+                  }
+                  return RadioGroup<String>(
+                    groupValue: _pickedTx,
+                    onChanged: (v) => setState(() => _pickedTx = v),
+                    child: Column(
+                      children: [
+                        for (final m in list)
+                          RadioListTile<String>(
+                            contentPadding: EdgeInsets.zero,
+                            value: '${m['tx_id']}',
+                            title: Text(
+                              '${birr(m['amount'] as num?)}  ·  ${m['tx_id']}',
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                            subtitle: Text(
+                              '${m['payer'] ?? ''}  ${when(m['paid_at'] ?? m['created_at'])}',
+                            ),
+                          ),
+                      ],
+                    ),
+                  );
+                },
+              ),
+            ] else ...[
+              const Text(
+                'TELEBIRR SMS',
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 1,
+                ),
+              ),
+              const SizedBox(height: 6),
+              FutureBuilder(
+                future: _sms,
+                builder: (context, snap) {
+                  if (snap.connectionState != ConnectionState.done) {
+                    return const LinearProgressIndicator();
+                  }
+                  final sms = snap.data;
+                  if (sms == null) {
+                    return Text(
+                      'No SMS with this transaction number yet.',
+                      style: TextStyle(color: colors.error),
+                    );
+                  }
+                  return Text(
+                    '${birr(sms['amount'] as num?)} from ${sms['payer']}, '
+                    '${when(sms['paid_at'] ?? sms['created_at'])}',
+                    style: const TextStyle(fontWeight: FontWeight.w600),
+                  );
+                },
+              ),
+            ],
             const SizedBox(height: 20),
             if (status != 'approved')
               FilledButton.icon(
                 style: square,
                 icon: const Icon(Icons.check),
                 label: const Text('Approve'),
-                onPressed: _busy
+                onPressed:
+                    _busy || (p['screenshot'] != null && _pickedTx == null)
                     ? null
-                    : () => _run('approve', {}, 'Approved. Their app unlocks.'),
+                    : () => _run('approve', {
+                        'tx_id': ?_pickedTx,
+                      }, 'Approved. Their app unlocks.'),
               ),
             if (status != 'rejected' && status != 'approved') ...[
               const SizedBox(height: 8),
@@ -473,6 +620,25 @@ class _Info extends StatelessWidget {
         ),
         Expanded(child: SelectableText(value)),
       ],
+    ),
+  );
+}
+
+class _Heading extends StatelessWidget {
+  const _Heading(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 6),
+    child: Text(
+      text,
+      style: const TextStyle(
+        fontSize: 12,
+        fontWeight: FontWeight.w700,
+        letterSpacing: 1,
+      ),
     ),
   );
 }

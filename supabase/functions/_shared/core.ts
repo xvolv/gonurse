@@ -88,6 +88,24 @@ export function parseSms(body: string) {
   };
 }
 
+/**
+ * Finds the transaction number in a Telebirr SMS a student pasted: their
+ * own "You have transferred ETB 100.00 to ... Your transaction number is
+ * DLF8MEEZVM", the receipt link (.../receipt/DLF8MEEZVM), or the Amharic
+ * SMS, where it is the only 10-character code with letters and digits.
+ */
+export function findTxId(text: string): string | null {
+  const t = text.toUpperCase();
+  const labelled = t.match(
+    /TRANSACTION\s*(?:NUMBER|NO\.?|ID)\s*(?:IS|:)?\s*([A-Z0-9]{8,14})/,
+  )?.[1];
+  if (labelled && /\d/.test(labelled) && /[A-Z]/.test(labelled)) {
+    return labelled;
+  }
+  const codes = t.match(/(?<![A-Z0-9])[A-Z0-9]{10}(?![A-Z0-9])/g) ?? [];
+  return codes.find((c) => /[A-Z]/.test(c) && /\d/.test(c)) ?? null;
+}
+
 /** Removes the balance: the admin's balance is nobody's business. */
 export const redact = (body: string) =>
   body.replace(

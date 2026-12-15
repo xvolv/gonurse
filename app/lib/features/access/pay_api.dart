@@ -60,13 +60,23 @@ class PayState {
   final String? txId;
   final String? unlockCode;
 
-  const PayState(this.status, {this.reason, this.txId, this.unlockCode});
+  /// Sent as a screenshot (the admin checks it by hand).
+  final bool screenshot;
+
+  const PayState(
+    this.status, {
+    this.reason,
+    this.txId,
+    this.unlockCode,
+    this.screenshot = false,
+  });
 
   factory PayState.fromJson(Map json) => PayState(
     PayStatus.values.asNameMap()[json['status']] ?? PayStatus.none,
     reason: json['reason'] as String?,
     txId: json['tx_id'] as String?,
     unlockCode: json['unlock_code'] as String?,
+    screenshot: json['screenshot'] == true,
   );
 }
 
@@ -103,32 +113,34 @@ class PayApi {
   Future<PayState> status(String deviceCode) =>
       _call({'action': 'status', 'device_code': deviceCode});
 
+  /// Sends the proof: the whole Telebirr SMS ([smsText]) or a screenshot
+  /// ([screenshot], PNG or JPEG bytes).
   Future<PayState> submit({
     required String deviceCode,
     required String name,
     required String phone,
-    required String txId,
+    String? smsText,
+    List<int>? screenshot,
   }) => _call({
     'action': 'submit',
     'device_code': deviceCode,
     'name': name,
     'phone': phone,
-    'tx_id': txId,
-  });
+    'sms_text': ?smsText,
+    if (screenshot != null) 'screenshot': base64Encode(screenshot),
+  }, timeout: screenshot == null ? 20 : 60);
 
-  Future<PayState> _call(Map<String, String> body) async {
+  Future<PayState> _call(Map<String, String> body, {int timeout = 20}) async {
     final res = await _client
         .post(
           Uri.parse('$supabaseUrl/functions/v1/pay'),
           headers: _headers,
           body: jsonEncode(body),
         )
-        .timeout(const Duration(seconds: 20));
+        .timeout(Duration(seconds: timeout));
     final json = jsonDecode(res.body) as Map;
     if (res.statusCode != 200) {
-      throw PayError(
-        json['message'] as String? ?? 'Something went wrong. Try again.',
-      );
+      throw PayError(json['message'] as String? ?? 'ችግር ተፈጥሯል። እንደገና ይሞክሩ።');
     }
     return PayState.fromJson(json);
   }
@@ -206,4 +218,23 @@ Future<void> applyPayState(
     await Access.clearCode(box);
     setUnlocked(false);
   }
+}
+
+/// The Telebirr transaction number in a pasted SMS, or null; the same rule
+/// as the server's (supabase/functions/_shared/core.ts findTxId), used to
+/// show her what was found before she sends.
+String? findTxId(String text) {
+  final t = text.toUpperCase();
+  final labelled = RegExp(
+    r'TRANSACTION\s*(?:NUMBER|NO\.?|ID)\s*(?:IS|:)?\s*([A-Z0-9]{8,14})',
+  ).firstMatch(t)?.group(1);
+  bool mixed(String c) =>
+      RegExp('[A-Z]').hasMatch(c) && RegExp(r'\d').hasMatch(c);
+  if (labelled != null && mixed(labelled)) return labelled;
+  for (final m in RegExp(
+    r'(?<![A-Z0-9])[A-Z0-9]{10}(?![A-Z0-9])',
+  ).allMatches(t)) {
+    if (mixed(m.group(0)!)) return m.group(0);
+  }
+  return null;
 }

@@ -63,6 +63,19 @@ Deno.serve(async (req) => {
       const { data: p } = await db.from("payments").select("*")
         .eq("id", body.id).single();
       if (!p) return json({ error: "no such payment" }, 404);
+      // A screenshot is approved with the Telebirr SMS the admin matched it
+      // to, so that transaction can't unlock another phone too.
+      if (body.tx_id) {
+        const tx = normalize(body.tx_id);
+        const { data: other } = await db.from("payments").select("id")
+          .eq("tx_id", tx).neq("id", p.id).maybeSingle();
+        if (other) {
+          return json({ error: "That SMS was already used by another payment" }, 409);
+        }
+        const { error } = await db.from("payments").update({ tx_id: tx })
+          .eq("id", p.id);
+        if (error) return json({ error: error.message }, 500);
+      }
       await approve(p.id, p.device_code, "admin");
       return json({ ok: true });
     }
