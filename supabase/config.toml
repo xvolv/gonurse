@@ -1,0 +1,7 @@
+project_id = "gonurse"
+
+[functions.pay]
+verify_jwt = false
+
+[functions.admin]
+verify_jwt = false
