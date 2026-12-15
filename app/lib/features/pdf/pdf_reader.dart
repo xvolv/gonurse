@@ -218,21 +218,7 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     if (_text.containsKey(page) || !_ready) return;
     _text[page] = null;
     try {
-      final p = _controller.pages[page - 1];
-      final t = await p.loadStructuredText();
-      final boxes = [
-        for (final c in t.charRects)
-          () {
-            final r = c.toRect(page: p);
-            return Rect.fromLTRB(
-              r.left / p.width,
-              r.top / p.height,
-              r.right / p.width,
-              r.bottom / p.height,
-            );
-          }(),
-      ];
-      final text = PageText(t.fullText, boxes);
+      final text = await pageTextOf(_controller.pages[page - 1]);
       _text[page] = text.isEmpty ? null : text;
     } catch (_) {
       _text[page] = null;
@@ -922,4 +908,22 @@ class _ContentsSheetState extends State<_ContentsSheet> {
       ),
     );
   }
+}
+
+/// The letters on [page] and their boxes as page shares, for the text
+/// highlighter.
+Future<PageText> pageTextOf(PdfPage page) async {
+  final t = await page.loadStructuredText();
+  return PageText(t.fullText, [
+    for (final c in t.charRects)
+      () {
+        final r = c.toRect(page: page);
+        return Rect.fromLTRB(
+          r.left / page.width,
+          r.top / page.height,
+          r.right / page.width,
+          r.bottom / page.height,
+        );
+      }(),
+  ]);
 }
