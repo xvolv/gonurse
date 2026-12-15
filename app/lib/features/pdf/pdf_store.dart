@@ -32,6 +32,37 @@ abstract final class PdfStore {
   static String _bookmarksKey(String doc) => 'pdf_bookmarks:$doc';
   static String _marksKey(String doc, int page) => 'pdf_marks:$doc:$page';
   static String _marksPrefix(String doc) => 'pdf_marks:$doc:';
+  static String _notesKey(String doc) => 'pdf_notes:$doc';
+
+  /// Her typed notes, by page.
+  static Map<int, String> notes(Box box, String doc) {
+    final m = box.get(_notesKey(doc)) as Map?;
+    final notes = <int, String>{
+      for (final e in (m ?? const {}).entries)
+        ?int.tryParse('${e.key}'): '${e.value}',
+    };
+    return Map.fromEntries(
+      notes.entries.toList()..sort((a, b) => a.key.compareTo(b.key)),
+    );
+  }
+
+  static String? note(Box box, String doc, int page) => notes(box, doc)[page];
+
+  /// Keeps [text] as the note on [page]; empty text removes it.
+  static void setNote(Box box, String doc, int page, String text) {
+    final all = notes(box, doc);
+    final clean = text.trim();
+    if (clean.isEmpty) {
+      all.remove(page);
+    } else {
+      all[page] = clean;
+    }
+    all.isEmpty
+        ? box.delete(_notesKey(doc))
+        : box.put(_notesKey(doc), {
+            for (final e in all.entries) '${e.key}': e.value,
+          });
+  }
 
   static List<PdfBookmark> bookmarks(Box box, String doc) => [
     for (final m in (box.get(_bookmarksKey(doc)) as List?) ?? const [])
@@ -89,6 +120,7 @@ abstract final class PdfStore {
   /// Forgets everything about [doc] (when the PDF is deleted).
   static Future<void> forget(Box box, String doc) => box.deleteAll([
     _bookmarksKey(doc),
+    _notesKey(doc),
     for (final p in markedPages(box, doc)) _marksKey(doc, p),
   ]);
 }

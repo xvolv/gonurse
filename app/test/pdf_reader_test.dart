@@ -43,7 +43,9 @@ void main() {
       expect(PdfStore.marks(box, 'my:a', 3).first.points, s.points);
 
       PdfStore.toggleBookmark(box, 'my:a', 5);
+      PdfStore.setNote(box, 'my:a', 5, 'x');
       await PdfStore.forget(box, 'my:a');
+      expect(PdfStore.notes(box, 'my:a'), isEmpty);
       expect(PdfStore.markedPages(box, 'my:a'), isEmpty);
       expect(PdfStore.bookmarks(box, 'my:a'), isEmpty);
       expect(PdfStore.markedPages(box, 'my:b'), [1], reason: 'others kept');
@@ -216,6 +218,39 @@ void main() {
       await tap(tester, find.text('Save'));
       expect(find.text('Rule of nines'), findsOneWidget);
       expect(PdfStore.bookmarks(box, 'my:t').single.label, 'Rule of nines');
+    });
+
+    testWidgets('a note on a page: shown on that page, listed, edited, '
+        'deleted', (tester) async {
+      await open(tester);
+      expect(find.byKey(const ValueKey('pdf-note-bar')), findsNothing);
+      await tap(tester, find.byKey(const ValueKey('pdf-more')));
+      await tap(tester, find.text('Write a note on this page'));
+      await tester.enterText(
+        find.byKey(const ValueKey('pdf-note-field')),
+        'Asked in 2023',
+      );
+      await tap(tester, find.byKey(const ValueKey('pdf-note-save')));
+      expect(PdfStore.note(box, 'my:t', 7), 'Asked in 2023');
+      expect(find.text('Asked in 2023'), findsOneWidget, reason: 'on page');
+
+      turnPage(8);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('pdf-note-bar')), findsNothing);
+      turnPage(7);
+      await tester.pumpAndSettle();
+
+      await tap(tester, find.byKey(const ValueKey('pdf-more')));
+      await tap(tester, find.text('Contents and bookmarks'));
+      await tap(tester, find.text('Notes (1)'));
+      expect(find.byKey(const ValueKey('pdf-note-7')), findsOneWidget);
+      await tester.tapAt(const Offset(10, 10)); // close the sheet
+      await tester.pumpAndSettle();
+
+      await tap(tester, find.byKey(const ValueKey('pdf-note-bar')));
+      await tap(tester, find.byKey(const ValueKey('pdf-note-delete')));
+      expect(PdfStore.note(box, 'my:t', 7), isNull);
+      expect(find.byKey(const ValueKey('pdf-note-bar')), findsNothing);
     });
 
     testWidgets('go to a page: only pages the file has', (tester) async {

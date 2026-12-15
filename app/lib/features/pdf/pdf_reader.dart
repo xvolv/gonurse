@@ -472,6 +472,21 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     ),
   );
 
+  // Page notes ---------------------------------------------------------
+
+  Future<void> _editNote(int page) async {
+    final text = await showDialog<String>(
+      context: context,
+      builder: (_) => _NoteDialog(
+        title: 'Note on ${widget.unit.toLowerCase()} $page',
+        text: PdfStore.note(_box, widget.doc, page) ?? '',
+      ),
+    );
+    if (text == null) return;
+    PdfStore.setNote(_box, widget.doc, page, text);
+    _refresh();
+  }
+
   // Sheets ------------------------------------------------------------
 
   Future<void> _openContents() async {
@@ -513,6 +528,7 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     final colors = Theme.of(context).colorScheme;
     final night = _night;
     final marked = PdfStore.isBookmarked(_box, widget.doc, _page);
+    final pageNote = PdfStore.note(_box, widget.doc, _page);
     final view = ref.watch(pdfViewBuilderProvider)(
       PdfViewConfig(
         asset: widget.asset,
@@ -581,9 +597,21 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
               'page' => _askPage(),
               'night' => _setNight(!night),
               'send' => widget.onSend?.call(),
+              'note' => _editNote(_page),
               _ => null,
             },
             itemBuilder: (_) => [
+              PopupMenuItem(
+                value: 'note',
+                child: ListTile(
+                  leading: const Icon(Icons.sticky_note_2_outlined),
+                  title: Text(
+                    pageNote == null
+                        ? 'Write a note on this ${widget.unit.toLowerCase()}'
+                        : 'Edit the note on this ${widget.unit.toLowerCase()}',
+                  ),
+                ),
+              ),
               const PopupMenuItem(
                 value: 'contents',
                 child: ListTile(
@@ -643,6 +671,16 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
             child: Stack(
               children: [
                 Positioned.fill(child: view),
+                if (pageNote != null && !_searching)
+                  Positioned(
+                    left: 12,
+                    right: 64,
+                    top: 8,
+                    child: _NoteBar(
+                      text: pageNote,
+                      onTap: () => _editNote(_page),
+                    ),
+                  ),
                 if (_marking)
                   Positioned.fill(
                     child: Listener(
@@ -883,6 +921,7 @@ class _ContentsSheetState extends State<_ContentsSheet> {
     final colors = Theme.of(context).colorScheme;
     final bookmarks = PdfStore.bookmarks(widget.box, widget.doc);
     final markedPages = PdfStore.markedPages(widget.box, widget.doc);
+    final notes = PdfStore.notes(widget.box, widget.doc);
     final flat = <(int, PdfOutlineNode)>[];
     void walk(List<PdfOutlineNode> nodes, int depth) {
       for (final n in nodes) {
@@ -902,7 +941,7 @@ class _ContentsSheetState extends State<_ContentsSheet> {
     );
 
     return DefaultTabController(
-      length: 4,
+      length: 5,
       initialIndex: widget.outline.isEmpty && bookmarks.isNotEmpty ? 1 : 0,
       child: SizedBox(
         height: MediaQuery.sizeOf(context).height * 0.7,
@@ -914,6 +953,7 @@ class _ContentsSheetState extends State<_ContentsSheet> {
               tabs: [
                 const Tab(text: 'Contents'),
                 Tab(text: 'Bookmarks (${bookmarks.length})'),
+                Tab(text: 'Notes (${notes.length})'),
                 Tab(text: 'Marked (${markedPages.length})'),
                 const Tab(text: 'Pages'),
               ],
@@ -996,6 +1036,31 @@ class _ContentsSheetState extends State<_ContentsSheet> {
                                     ),
                                   ],
                                 ),
+                              ),
+                          ],
+                        ),
+                  notes.isEmpty
+                      ? empty(
+                          'No notes yet. Use More, then Write a note, to keep '
+                          'a thought on a ${widget.unit.toLowerCase()}.',
+                        )
+                      : ListView(
+                          children: [
+                            for (final MapEntry(key: p, value: text)
+                                in notes.entries)
+                              ListTile(
+                                key: ValueKey('pdf-note-$p'),
+                                leading: Icon(
+                                  Icons.sticky_note_2_outlined,
+                                  color: colors.primary,
+                                ),
+                                title: Text('${widget.unit} $p'),
+                                subtitle: Text(
+                                  text,
+                                  maxLines: 3,
+                                  overflow: TextOverflow.ellipsis,
+                                ),
+                                onTap: () => widget.onPage(p),
                               ),
                           ],
                         ),
@@ -1146,3 +1211,101 @@ String pdfPromptText(String text) => text
     .replaceAll(RegExp(r'-\s*\n\s*'), '-')
     .replaceAll(RegExp(r'\s+'), ' ')
     .trim();
+
+/// Her note on the page she is on, over the top of the page. Tap to edit.
+class _NoteBar extends StatelessWidget {
+  const _NoteBar({required this.text, required this.onTap});
+
+  final String text;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Material(
+      key: const ValueKey('pdf-note-bar'),
+      color: Theme.of(context).cardTheme.color ?? colors.surface,
+      elevation: 3,
+      shape: Border(left: BorderSide(color: colors.primary, width: 3)),
+      child: InkWell(
+        onTap: onTap,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+          child: Row(
+            children: [
+              Icon(
+                Icons.sticky_note_2_outlined,
+                size: 18,
+                color: colors.primary,
+              ),
+              const SizedBox(width: 8),
+              Expanded(
+                child: Text(
+                  text,
+                  maxLines: 2,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(fontSize: 14, height: 1.35),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Writes or changes a page note; clearing the text and saving removes it.
+class _NoteDialog extends StatefulWidget {
+  const _NoteDialog({required this.title, required this.text});
+
+  final String title;
+  final String text;
+
+  @override
+  State<_NoteDialog> createState() => _NoteDialogState();
+}
+
+class _NoteDialogState extends State<_NoteDialog> {
+  late final _field = TextEditingController(text: widget.text);
+
+  @override
+  void dispose() {
+    _field.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => AlertDialog(
+    title: Text(widget.title),
+    content: TextField(
+      key: const ValueKey('pdf-note-field'),
+      controller: _field,
+      autofocus: true,
+      minLines: 3,
+      maxLines: 8,
+      textCapitalization: TextCapitalization.sentences,
+      decoration: const InputDecoration(
+        hintText: 'e.g. Asked in the 2023 exam',
+        border: OutlineInputBorder(borderRadius: BorderRadius.zero),
+      ),
+    ),
+    actions: [
+      if (widget.text.isNotEmpty)
+        TextButton(
+          key: const ValueKey('pdf-note-delete'),
+          onPressed: () => Navigator.pop(context, ''),
+          child: const Text('Delete'),
+        ),
+      TextButton(
+        onPressed: () => Navigator.pop(context),
+        child: const Text('Cancel'),
+      ),
+      FilledButton(
+        key: const ValueKey('pdf-note-save'),
+        onPressed: () => Navigator.pop(context, _field.text),
+        child: const Text('Save'),
+      ),
+    ],
+  );
+}
