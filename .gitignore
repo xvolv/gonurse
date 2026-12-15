@@ -10,3 +10,6 @@ Thumbs.db
 build/
 .flutter-plugins
 .flutter-plugins-dependencies
+
+# Supabase CLI local state
+supabase/.temp/
