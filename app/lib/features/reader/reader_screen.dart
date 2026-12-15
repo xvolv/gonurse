@@ -13,6 +13,7 @@ import '../ask/ai_target.dart';
 import '../ask/ask_action.dart';
 import '../ask/ask_button.dart';
 import '../ask/prompt_templates.dart';
+import 'draggable_pen.dart';
 import 'marks.dart';
 import 'note_page.dart';
 import '../../widgets/floating_top_bar.dart';
@@ -226,20 +227,6 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
           ),
         ],
       ),
-      floatingActionButton: _pen != null
-          ? null
-          // Just the pen, floating: no button box behind it.
-          : IconButton(
-              key: const ValueKey('mark-pen'),
-              tooltip: 'Mark this note',
-              iconSize: 36,
-              color: Theme.of(context).colorScheme.primary,
-              onPressed: () => setState(() {
-                _selected.clear();
-                _pen = _lastPen;
-              }),
-              icon: const Icon(Icons.draw),
-            ),
       bottomNavigationBar: _pen == null
           ? null
           : SafeArea(
@@ -263,47 +250,61 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
                 ),
               ),
             ),
-      body: PageView.builder(
-        controller: _pages,
-        // While marking, one finger draws instead of turning the page.
-        physics: _pen == null ? null : const NeverScrollableScrollPhysics(),
-        itemCount: notes.length,
-        onPageChanged: (i) {
-          // The selection belongs to one note.
-          setState(() {
-            _index = i;
-            _selected.clear();
-          });
-          _save(notes[i].id, 0);
-        },
-        itemBuilder: (context, i) => NotePage(
-          key: ValueKey(notes[i].id),
-          course: course,
-          note: notes[i],
-          nextNote: i + 1 < notes.length ? notes[i + 1] : null,
-          initialOffset: notes[i].id == widget.noteId
-              ? widget.initialOffset
-              : 0,
-          onScrolled: (offset) => _save(notes[i].id, offset),
-          onOpenNote: (id) {
-            final target = notes.indexWhere((n) => n.id == id);
-            if (target >= 0) _pages.jumpToPage(target);
-          },
-          selectedLines: i == _index ? _selected : const {},
-          selectionActions: i == _index && _selected.isNotEmpty && _pen == null
-              ? AskAiChoices(
-                  onSend: (target, mode) => _send(notes[i], target, mode),
-                )
-              : null,
-          onToggleLine: _toggle,
-          highlightedLines: _highlight?.noteId == notes[i].id
-              ? _highlight!.lines
-              : const {},
-          marks: _marksOf(notes[i].id),
-          onMarks: (m) => _setMarks(notes[i].id, m),
-          pen: i == _index ? _pen : null,
-        ),
+      body: Stack(
+        children: [
+          Positioned.fill(child: _notes(course, notes)),
+          if (_pen == null)
+            Positioned.fill(
+              child: DraggablePen(
+                box: ref.read(uiBoxProvider),
+                onTap: () => setState(() {
+                  _selected.clear();
+                  _pen = _lastPen;
+                }),
+              ),
+            ),
+        ],
       ),
     );
   }
+
+  Widget _notes(Course course, List<Note> notes) => PageView.builder(
+    controller: _pages,
+    // While marking, one finger draws instead of turning the page.
+    physics: _pen == null ? null : const NeverScrollableScrollPhysics(),
+    itemCount: notes.length,
+    onPageChanged: (i) {
+      // The selection belongs to one note.
+      setState(() {
+        _index = i;
+        _selected.clear();
+      });
+      _save(notes[i].id, 0);
+    },
+    itemBuilder: (context, i) => NotePage(
+      key: ValueKey(notes[i].id),
+      course: course,
+      note: notes[i],
+      nextNote: i + 1 < notes.length ? notes[i + 1] : null,
+      initialOffset: notes[i].id == widget.noteId ? widget.initialOffset : 0,
+      onScrolled: (offset) => _save(notes[i].id, offset),
+      onOpenNote: (id) {
+        final target = notes.indexWhere((n) => n.id == id);
+        if (target >= 0) _pages.jumpToPage(target);
+      },
+      selectedLines: i == _index ? _selected : const {},
+      selectionActions: i == _index && _selected.isNotEmpty && _pen == null
+          ? AskAiChoices(
+              onSend: (target, mode) => _send(notes[i], target, mode),
+            )
+          : null,
+      onToggleLine: _toggle,
+      highlightedLines: _highlight?.noteId == notes[i].id
+          ? _highlight!.lines
+          : const {},
+      marks: _marksOf(notes[i].id),
+      onMarks: (m) => _setMarks(notes[i].id, m),
+      pen: i == _index ? _pen : null,
+    ),
+  );
 }
