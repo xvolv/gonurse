@@ -5,6 +5,8 @@ import '../../config.dart';
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
+import '../access/access.dart';
+import '../access/unlock_screen.dart';
 import '../exam/exam_setup_screen.dart';
 import '../exam/question.dart';
 import '../my_pdfs/my_pdfs_screen.dart';
@@ -55,13 +57,23 @@ class CourseListScreen extends ConsumerWidget {
                             ref.watch(questionsProvider(c.id)).length,
                             'question',
                           ),
-                    onTap: () => Navigator.of(context).push(
-                      MaterialPageRoute(
-                        builder: (_) => read
-                            ? CourseScreen(courseId: c.id)
-                            : ExamSetupScreen(courseId: c.id),
-                      ),
-                    ),
+                    // Locked courses show a lock and open the Unlock screen.
+                    trailing: ref.watch(courseOpenProvider(c.id))
+                        ? null
+                        : Icon(
+                            Icons.lock_outline,
+                            key: ValueKey('course-lock-${c.id}'),
+                            color: colors.secondary,
+                          ),
+                    onTap: () => ref.read(courseOpenProvider(c.id))
+                        ? Navigator.of(context).push(
+                            MaterialPageRoute(
+                              builder: (_) => read
+                                  ? CourseScreen(courseId: c.id)
+                                  : ExamSetupScreen(courseId: c.id),
+                            ),
+                          )
+                        : openUnlock(context),
                   ),
               for (final MapEntry(key: id, value: name)
                   in plannedCourses.entries)

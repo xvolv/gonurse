@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../access/access.dart';
+import '../access/unlock_screen.dart';
+
 import '../../data/providers.dart';
 import '../../models/course.dart';
 import '../../widgets/brand.dart';
-import '../access/access.dart';
 import '../reader/reader_screen.dart';
 import 'unit_screen.dart';
 import '../../widgets/floating_top_bar.dart';
@@ -30,6 +32,9 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (!ref.watch(courseOpenProvider(widget.courseId))) {
+      return const LockedCourse();
+    }
     final course = ref.watch(courseProvider(widget.courseId));
     if (course == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
@@ -77,7 +82,6 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
         itemBuilder: (context, i) => _UnitCard(
           number: i + 1,
           unit: course.units[i],
-          locked: !ref.watch(unlockedProvider) && i > 0,
           onTap: () => Navigator.of(context).push(
             MaterialPageRoute(
               builder: (_) => UnitScreen(
@@ -97,14 +101,10 @@ class _UnitCard extends StatelessWidget {
     required this.number,
     required this.unit,
     required this.onTap,
-    this.locked = false,
   });
 
   final int number;
   final Unit unit;
-
-  /// Shows a small lock: only a preview of its notes is open.
-  final bool locked;
   final VoidCallback onTap;
 
   @override
@@ -121,27 +121,14 @@ class _UnitCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               // A small plain label, no box behind it.
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      'UNIT $number',
-                      style: TextStyle(
-                        fontSize: 11.5,
-                        fontWeight: FontWeight.w700,
-                        letterSpacing: 1.2,
-                        color: colors.primary,
-                      ),
-                    ),
-                  ),
-                  if (locked)
-                    Icon(
-                      Icons.lock_outline,
-                      key: ValueKey('unit-lock-${unit.id}'),
-                      size: 15,
-                      color: colors.secondary,
-                    ),
-                ],
+              Text(
+                'UNIT $number',
+                style: TextStyle(
+                  fontSize: 11.5,
+                  fontWeight: FontWeight.w700,
+                  letterSpacing: 1.2,
+                  color: colors.primary,
+                ),
               ),
               const SizedBox(height: 6),
               Expanded(

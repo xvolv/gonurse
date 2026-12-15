@@ -2,6 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
+import '../access/access.dart';
+import '../access/unlock_screen.dart';
 import 'package:hive/hive.dart';
 
 import '../../data/providers.dart';
@@ -189,6 +192,9 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (!ref.watch(courseOpenProvider(widget.courseId))) {
+      return const LockedCourse();
+    }
     final course = ref.watch(courseProvider(widget.courseId));
     if (course == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));

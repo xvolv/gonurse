@@ -5,6 +5,7 @@ import 'package:hive_flutter/hive_flutter.dart';
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
+import '../access/access.dart';
 import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
@@ -167,15 +168,20 @@ class _ResumeButton extends ConsumerWidget {
     // Rebuilds when she reads something else and comes back.
     return ValueListenableBuilder(
       valueListenable: box.listenable(keys: [LastPosition.key]),
-      builder: (context, box, _) => _button(context, LastPosition.read(box)),
+      builder: (context, box, _) =>
+          _button(context, ref, LastPosition.read(box)),
     );
   }
 
-  Widget _button(BuildContext context, LastPosition? last) {
+  Widget _button(BuildContext context, WidgetRef ref, LastPosition? last) {
     if (last == null) return const SizedBox.shrink();
     final entry = courses.where((c) => c.id == last.courseId).firstOrNull;
     final note = entry?.course.notesById[last.noteId];
     if (note == null) return const SizedBox.shrink();
+    // Read before it was locked: nothing to resume.
+    if (!ref.watch(courseOpenProvider(last.courseId))) {
+      return const SizedBox.shrink();
+    }
     void open() => Navigator.of(context).push(
       MaterialPageRoute(
         builder: (_) => ReaderScreen(
@@ -206,7 +212,9 @@ class _ResumeQuizButton extends ConsumerWidget {
       valueListenable: box.listenable(keys: [LastQuiz.key]),
       builder: (context, box, _) {
         final last = LastQuiz.read(box);
-        if (last == null) return const SizedBox.shrink();
+        if (last == null || !ref.watch(courseOpenProvider(last.courseId))) {
+          return const SizedBox.shrink();
+        }
         final byId = {
           for (final q in ref.watch(questionsProvider(last.courseId))) q.id: q,
         };

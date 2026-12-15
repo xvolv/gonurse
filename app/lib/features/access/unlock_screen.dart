@@ -259,3 +259,56 @@ class _Line extends StatelessWidget {
     title: Text(text, style: const TextStyle(fontSize: 15)),
   );
 }
+
+/// Shown instead of a locked course's screens, in case one is reached by a
+/// path other than the course list (an old Resume button, a link).
+class LockedCourse extends StatelessWidget {
+  const LockedCourse({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Scaffold(
+      appBar: const PageTopBar(title: Text('Locked')),
+      body: Center(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 420),
+            child: Column(
+              key: const ValueKey('course-locked'),
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Icon(Icons.lock_outline, size: 48, color: colors.primary),
+                const SizedBox(height: 14),
+                const Text(
+                  'This course is locked',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(fontSize: 19, fontWeight: FontWeight.w700),
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  'Unlock GoNurse to open every course and practise every '
+                  'question.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: colors.onSurfaceVariant),
+                ),
+                const SizedBox(height: 20),
+                FilledButton.icon(
+                  key: const ValueKey('locked-unlock'),
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size.fromHeight(50),
+                    shape: const RoundedRectangleBorder(),
+                  ),
+                  icon: const Icon(Icons.lock_open),
+                  label: const Text('Unlock'),
+                  onPressed: () => openUnlock(context),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

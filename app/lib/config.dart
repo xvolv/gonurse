@@ -41,3 +41,6 @@ String notesFile(String courseId) => '${courseId}_notes.json';
 const payPrice = '';
 const payTelebirr = '';
 const payTelegram = '';
+
+/// The one course open before unlocking; every other course is locked.
+const freeCourse = 'fundamentals';

@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../access/access.dart';
+import '../access/unlock_screen.dart';
+
 import '../../data/providers.dart';
 import '../../models/course.dart';
 import '../../widgets/brand.dart';
@@ -18,6 +21,7 @@ class UnitScreen extends ConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    if (!ref.watch(courseOpenProvider(courseId))) return const LockedCourse();
     final course = ref.watch(courseProvider(courseId));
     final unit = course?.units.where((u) => u.id == unitId).firstOrNull;
     if (course == null || unit == null) {

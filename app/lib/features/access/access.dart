@@ -6,7 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive/hive.dart';
 
-import '../../models/course.dart';
+import '../../config.dart';
 
 /// Locks the app to a preview until it is unlocked.
 ///
@@ -108,18 +108,8 @@ final deviceCodeProvider = Provider<String>((ref) => '');
 /// mostly read whole notes; the lock's own tests override it to false.
 final unlockedProvider = StateProvider<bool>((ref) => true);
 
-/// The free preview while locked: the first unit of every course in full,
-/// and the first few blocks of every other note.
-extension Preview on Course {
-  /// The unit that is open in full before unlocking.
-  String? get freeUnitId => units.isEmpty ? null : units.first.id;
-
-  bool isFreeNote(String noteId) {
-    final free = units.isEmpty ? null : units.first;
-    if (free == null) return false;
-    return free.topics.any((t) => t.notes.any((n) => n.id == noteId));
-  }
-}
-
-/// Blocks of a locked note shown before the unlock panel.
-const previewBlocks = 4;
+/// Whether a course can be opened: every course once unlocked, otherwise
+/// only [freeCourse].
+final courseOpenProvider = Provider.family<bool, String>(
+  (ref, courseId) => ref.watch(unlockedProvider) || courseId == freeCourse,
+);

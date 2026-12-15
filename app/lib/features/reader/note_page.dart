@@ -4,8 +4,6 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/ref_parser.dart';
 import '../../data/settings.dart';
 import '../../models/course.dart';
-import '../access/access.dart';
-import '../access/unlock_screen.dart';
 import '../pdf/open_source.dart';
 import 'marks.dart';
 
@@ -80,11 +78,7 @@ class _NotePageState extends ConsumerState<NotePage> {
     final course = widget.course;
     final related = [for (final id in note.links) ?course.notesById[id]];
     final next = widget.nextNote;
-    final locked = !ref.watch(unlockedProvider) && !course.isFreeNote(note.id);
-    final blocks = locked
-        ? note.blocks.take(previewBlocks).toList()
-        : note.blocks;
-    final lastSelected = blocks
+    final lastSelected = note.blocks
         .where((b) => widget.selectedLines.contains(b.n))
         .lastOrNull;
 
@@ -129,7 +123,7 @@ class _NotePageState extends ConsumerState<NotePage> {
                         ),
                       ),
                       const SizedBox(height: 8),
-                      for (final block in blocks) ...[
+                      for (final block in note.blocks) ...[
                         if (block == lastSelected &&
                             widget.selectionActions != null)
                           Padding(
@@ -150,12 +144,9 @@ class _NotePageState extends ConsumerState<NotePage> {
                               ? null
                               : () => widget.onToggleLine(block.n),
                           sourceKeys: course.sources.keys,
-                          onRefs: (refs) => locked
-                              ? openUnlock(context)
-                              : openRefs(context, course, refs),
+                          onRefs: (refs) => openRefs(context, course, refs),
                         ),
                       ],
-                      if (locked) const _LockedRest(),
                       if (related.isNotEmpty) ...[
                         const _Label('Related notes'),
                         for (final r in related)
@@ -423,54 +414,4 @@ class _Item extends StatelessWidget {
       ],
     ),
   );
-}
-
-/// Ends a locked note's preview: the rest is behind the unlock.
-class _LockedRest extends StatelessWidget {
-  const _LockedRest();
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-    return Padding(
-      padding: const EdgeInsets.only(top: 20),
-      child: DecoratedBox(
-        key: const ValueKey('note-locked'),
-        decoration: BoxDecoration(
-          border: Border.all(color: colors.outlineVariant),
-        ),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
-          child: Column(
-            children: [
-              Icon(Icons.lock_outline, size: 32, color: colors.primary),
-              const SizedBox(height: 10),
-              const Text(
-                'The rest of this note is locked',
-                textAlign: TextAlign.center,
-                style: TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
-              ),
-              const SizedBox(height: 4),
-              Text(
-                'Unlock GoNurse to read every note and practise every question.',
-                textAlign: TextAlign.center,
-                style: TextStyle(color: colors.onSurfaceVariant),
-              ),
-              const SizedBox(height: 16),
-              FilledButton.icon(
-                key: const ValueKey('note-unlock'),
-                style: FilledButton.styleFrom(
-                  minimumSize: const Size.fromHeight(48),
-                  shape: const RoundedRectangleBorder(),
-                ),
-                icon: const Icon(Icons.lock_open),
-                label: const Text('Unlock'),
-                onPressed: () => openUnlock(context),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
 }
