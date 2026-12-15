@@ -47,10 +47,12 @@ class _LoginScreenState extends State<LoginScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
-                  Icon(
-                    Icons.admin_panel_settings_outlined,
-                    size: 48,
-                    color: colors.primary,
+                  Center(
+                    child: Image.asset(
+                      'assets/admin.png',
+                      width: 96,
+                      height: 96,
+                    ),
                   ),
                   const SizedBox(height: 12),
                   const Text(
