@@ -125,9 +125,7 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     if (!mounted) return;
     setState(() {
       _pages = pages;
-      if (_ready) {
-        _searcher ??= PdfTextSearcher(_controller)..addListener(_refresh);
-      }
+      _makeSearcher();
     });
     widget.onPageCount?.call(pages);
   }
@@ -361,7 +359,17 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
 
   // Search ------------------------------------------------------------
 
+  /// The searcher reads the open document, so it is made once that is
+  /// ready: when the page count comes, or when search opens.
+  PdfTextSearcher? _makeSearcher() {
+    if (_searcher == null && _ready) {
+      _searcher = PdfTextSearcher(_controller)..addListener(_refresh);
+    }
+    return _searcher;
+  }
+
   void _openSearch() => setState(() {
+    _makeSearcher();
     _searching = true;
     _pen = null;
   });
@@ -621,11 +629,13 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
               searcher: _searcher,
               onChanged: (q) {
                 final t = q.trim();
+                final searcher = _makeSearcher();
                 if (t.isEmpty) {
-                  _searcher?.resetTextSearch();
+                  searcher?.resetTextSearch();
                 } else {
-                  _searcher?.startTextSearch(t);
+                  searcher?.startTextSearch(t);
                 }
+                _refresh();
               },
               onClose: _closeSearch,
             ),
@@ -710,8 +720,13 @@ class _SearchBar extends StatelessWidget {
     final s = searcher;
     final count = s?.matches.length ?? 0;
     final index = s?.currentIndex;
+    final query = controller.text.trim();
+    // Typing starts the search a moment later: until then, not "Not found".
+    final waiting = query.isNotEmpty && s?.pattern != query;
     final status = s == null
         ? ''
+        : waiting
+        ? 'Searching'
         : s.isSearching
         ? 'Searching page ${s.searchingPageNumber ?? ''}'
               '${s.totalPageCount == null ? '' : ' of ${s.totalPageCount}'}'
