@@ -122,23 +122,6 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                 : Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      const SectionLabel('What you get'),
-                      const ListGroup(
-                        children: [
-                          _Line(
-                            Icons.menu_book_outlined,
-                            'Every note in every course',
-                          ),
-                          _Line(
-                            Icons.fact_check_outlined,
-                            'Every practice question',
-                          ),
-                          _Line(
-                            Icons.all_inclusive,
-                            'Pay once, yours for good',
-                          ),
-                        ],
-                      ),
                       if (_waiting)
                         _Waiting(state: state!, telegram: shop.telegram)
                       else ...[
