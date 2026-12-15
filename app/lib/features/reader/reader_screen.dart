@@ -228,15 +228,17 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       ),
       floatingActionButton: _pen != null
           ? null
-          : FloatingActionButton(
+          // Just the pen, floating: no button box behind it.
+          : IconButton(
               key: const ValueKey('mark-pen'),
               tooltip: 'Mark this note',
-              shape: const RoundedRectangleBorder(),
+              iconSize: 36,
+              color: Theme.of(context).colorScheme.primary,
               onPressed: () => setState(() {
                 _selected.clear();
                 _pen = _lastPen;
               }),
-              child: const Icon(Icons.draw),
+              icon: const Icon(Icons.draw),
             ),
       bottomNavigationBar: _pen == null
           ? null
