@@ -5,6 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../../data/providers.dart';
+import '../pdf/pdf_store.dart';
 
 /// A PDF she added herself. The file is copied into the app, so it stays
 /// readable offline even if the original is moved or deleted.
@@ -20,6 +21,9 @@ class MyPdf {
   /// Size of the copy on the phone, in bytes.
   final int bytes;
 
+  /// When she last opened it (null: never).
+  final DateTime? opened;
+
   const MyPdf({
     required this.id,
     required this.name,
@@ -27,18 +31,33 @@ class MyPdf {
     this.page = 1,
     this.pages = 0,
     this.bytes = 0,
+    this.opened,
   });
+
+  /// How far she is, from 0 to 1 (0 until opened).
+  double get progress =>
+      pages <= 1 ? 0 : ((page - 1) / (pages - 1)).clamp(0, 1);
+
+  /// Names it in the PDF store (bookmarks, marks).
+  String get doc => 'my:$id';
 
   /// The copy's file name inside the app's PDF folder.
   String get fileName => '$id.pdf';
 
-  MyPdf copyWith({String? name, int? page, int? pages, int? bytes}) => MyPdf(
+  MyPdf copyWith({
+    String? name,
+    int? page,
+    int? pages,
+    int? bytes,
+    DateTime? opened,
+  }) => MyPdf(
     id: id,
     name: name ?? this.name,
     added: added,
     page: page ?? this.page,
     pages: pages ?? this.pages,
     bytes: bytes ?? this.bytes,
+    opened: opened ?? this.opened,
   );
 
   Map<String, dynamic> toJson() => {
@@ -48,6 +67,7 @@ class MyPdf {
     'page': page,
     'pages': pages,
     'bytes': bytes,
+    if (opened != null) 'opened': opened!.toIso8601String(),
   };
 
   factory MyPdf.fromJson(Map json) => MyPdf(
@@ -57,6 +77,7 @@ class MyPdf {
     page: json['page'] as int? ?? 1,
     pages: json['pages'] as int? ?? 0,
     bytes: json['bytes'] as int? ?? 0,
+    opened: DateTime.tryParse(json['opened'] as String? ?? ''),
   );
 }
 
@@ -197,9 +218,16 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
     ]);
   }
 
+  /// Notes that she opened it now, for "Continue reading".
+  void opened(MyPdf pdf) => _save([
+    for (final p in state)
+      p.id == pdf.id ? p.copyWith(opened: DateTime.now()) : p,
+  ]);
+
   Future<void> delete(MyPdf pdf) async {
     final file = await fileOf(pdf);
     if (file.existsSync()) await file.delete();
+    await PdfStore.forget(ref.read(uiBoxProvider), pdf.doc);
     _save([
       for (final p in state)
         if (p.id != pdf.id) p,

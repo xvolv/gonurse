@@ -56,15 +56,9 @@ void main() {
     tearDown(() => uiBox.close());
 
     // Stands in for pdfrx, which needs PDFium (not available in tests).
-    Widget fakePdfView({
-      String? asset,
-      String? file,
-      required int initialPage,
-      required ValueChanged<int> onPageChanged,
-      ValueChanged<int>? onPageCount,
-    }) {
-      shown.add((asset!, initialPage));
-      turnPage = onPageChanged;
+    Widget fakePdfView(PdfViewConfig c) {
+      shown.add((c.asset!, c.initialPage));
+      turnPage = c.onPageChanged;
       return const Center(child: Text('PDF'));
     }
 

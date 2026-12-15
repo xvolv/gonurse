@@ -33,16 +33,10 @@ void main() {
     dir.deleteSync(recursive: true);
   });
 
-  Widget fakePdfView({
-    String? asset,
-    String? file,
-    required int initialPage,
-    required ValueChanged<int> onPageChanged,
-    ValueChanged<int>? onPageCount,
-  }) {
-    shown.add((file!, initialPage));
-    turnPage = onPageChanged;
-    setCount = onPageCount;
+  Widget fakePdfView(PdfViewConfig c) {
+    shown.add((c.file!, c.initialPage));
+    turnPage = c.onPageChanged;
+    setCount = c.onPageCount;
     return const Center(child: Text('PDF'));
   }
 

@@ -5,7 +5,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../widgets/brand.dart';
 import '../news/news_screen.dart' show formatDate;
-import '../pdf/pdf_screen.dart';
+import '../pdf/pdf_reader.dart';
 import 'my_pdfs.dart';
 import '../../widgets/floating_top_bar.dart';
 
@@ -266,6 +266,12 @@ class _MyPdfScreenState extends ConsumerState<MyPdfScreen> {
       ref.read(myPdfsProvider).where((p) => p.id == widget.pdfId).firstOrNull;
 
   @override
+  void initState() {
+    super.initState();
+    ref.read(myPdfsProvider.notifier).opened(_start);
+  }
+
+  @override
   Widget build(BuildContext context) {
     final pdf =
         ref
@@ -274,59 +280,45 @@ class _MyPdfScreenState extends ConsumerState<MyPdfScreen> {
             .firstOrNull ??
         _start;
     final notifier = ref.read(myPdfsProvider.notifier);
-    return Scaffold(
-      appBar: PageTopBar(
-        title: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(
-              pdf.name,
-              overflow: TextOverflow.ellipsis,
-              style: const TextStyle(fontSize: 16),
+    return FutureBuilder<File>(
+      future: _file,
+      builder: (context, snap) {
+        final file = snap.data;
+        if (file == null || !file.existsSync()) {
+          return Scaffold(
+            appBar: PageTopBar(title: Text(pdf.name)),
+            body: Center(
+              child: file == null
+                  ? const CircularProgressIndicator()
+                  : const Padding(
+                      padding: EdgeInsets.all(24),
+                      child: Text(
+                        'This PDF is missing. Delete it and add it again.',
+                        textAlign: TextAlign.center,
+                        style: TextStyle(fontSize: 16),
+                      ),
+                    ),
             ),
-            if (pdf.pages > 0)
-              Text(
-                'Page ${pdf.page} of ${pdf.pages}',
-                style: const TextStyle(fontSize: 13),
-              ),
-          ],
-        ),
-      ),
-      body: FutureBuilder<File>(
-        future: _file,
-        builder: (context, snap) {
-          final file = snap.data;
-          if (file == null) {
-            return const Center(child: CircularProgressIndicator());
-          }
-          if (!file.existsSync()) {
-            return const Center(
-              child: Padding(
-                padding: EdgeInsets.all(24),
-                child: Text(
-                  'This PDF is missing. Delete it and add it again.',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(fontSize: 16),
-                ),
-              ),
-            );
-          }
-          return ref.watch(pdfViewBuilderProvider)(
-            file: file.path,
-            initialPage: _start.page,
-            onPageChanged: (page) {
-              if (mounted && page != _pdf?.page) {
-                notifier.setPage(pdf, page: page);
-              }
-            },
-            onPageCount: (pages) {
-              if (mounted && pages != _pdf?.pages) {
-                notifier.setPage(pdf, pages: pages);
-              }
-            },
           );
-        },
-      ),
+        }
+        return PdfReaderScreen(
+          doc: 'my:${pdf.id}',
+          title: pdf.name,
+          file: file.path,
+          initialPage: _start.page,
+          pages: pdf.pages,
+          onPage: (page) {
+            if (mounted && page != _pdf?.page) {
+              notifier.setPage(pdf, page: page);
+            }
+          },
+          onPageCount: (pages) {
+            if (mounted && pages != _pdf?.pages) {
+              notifier.setPage(pdf, pages: pages);
+            }
+          },
+        );
+      },
     );
   }
 }
