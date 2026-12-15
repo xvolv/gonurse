@@ -22,6 +22,7 @@ void main() {
   late ValueChanged<int> turnPage;
   late ValueChanged<int>? setCount;
   late int cleanups;
+  late List<(String, String)> sent;
 
   setUp(() async {
     uiBox = await Hive.openBox('ui', bytes: Uint8List(0));
@@ -29,6 +30,7 @@ void main() {
     toPick = [];
     shown = [];
     cleanups = 0;
+    sent = [];
   });
   tearDown(() async {
     await uiBox.close();
@@ -58,6 +60,9 @@ void main() {
           myPdfDirProvider.overrideWith((ref) async => dir),
           pdfViewBuilderProvider.overrideWithValue(fakePdfView),
           pdfThumbnailerProvider.overrideWithValue((_, _) async => false),
+          pdfSenderProvider.overrideWithValue(
+            (path, name) async => sent.add((path, name)),
+          ),
         ],
         child: const MaterialApp(home: CourseListScreen(mode: StudyMode.read)),
       ),
@@ -290,5 +295,19 @@ void main() {
       ).course,
       'pharmacology',
     );
+  });
+
+  testWidgets('Send hands the copy and its name to the share sheet', (
+    tester,
+  ) async {
+    await openApp(tester);
+    await tap(tester, find.text('My files'));
+    toPick = [pdf('Burns lecture.pdf', '%PDF-b')];
+    await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
+    final saved = MyPdf.fromJson((uiBox.get('my_pdfs') as List).single as Map);
+    await tap(tester, find.byKey(ValueKey('pdf-menu-${saved.id}')));
+    await tapIo(tester, find.text('Send'));
+    expect(sent.single.$1, endsWith(saved.fileName));
+    expect(sent.single.$2, 'Burns lecture');
   });
 }

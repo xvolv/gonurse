@@ -33,6 +33,7 @@ class PdfReaderScreen extends ConsumerStatefulWidget {
     this.unit = 'Page',
     this.onPage,
     this.onPageCount,
+    this.onSend,
   });
 
   /// Names this PDF in [PdfStore]: `my:<id>` or `src:<file name>`.
@@ -49,6 +50,9 @@ class PdfReaderScreen extends ConsumerStatefulWidget {
   final String unit;
   final ValueChanged<int>? onPage;
   final ValueChanged<int>? onPageCount;
+
+  /// Sends the file to another app; only her own PDFs can be sent.
+  final VoidCallback? onSend;
 
   @override
   ConsumerState<PdfReaderScreen> createState() => _PdfReaderScreenState();
@@ -568,6 +572,7 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
               'contents' => _openContents(),
               'page' => _askPage(),
               'night' => _setNight(!night),
+              'send' => widget.onSend?.call(),
               _ => null,
             },
             itemBuilder: (_) => [
@@ -596,6 +601,14 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
                   title: Text(night ? 'Day pages' : 'Night pages'),
                 ),
               ),
+              if (widget.onSend != null)
+                const PopupMenuItem(
+                  value: 'send',
+                  child: ListTile(
+                    leading: Icon(Icons.send_outlined),
+                    title: Text('Send this PDF'),
+                  ),
+                ),
             ],
           ),
         ],

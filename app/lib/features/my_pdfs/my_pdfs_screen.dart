@@ -8,6 +8,7 @@ import '../../widgets/brand.dart';
 import '../pdf/pdf_store.dart';
 import '../news/news_screen.dart' show formatDate;
 import '../pdf/pdf_reader.dart';
+import 'incoming.dart';
 import 'my_pdfs.dart';
 import '../../widgets/floating_top_bar.dart';
 
@@ -45,6 +46,19 @@ enum PdfSort {
 void openMyPdf(BuildContext context, MyPdf pdf) => Navigator.of(
   context,
 ).push(MaterialPageRoute(builder: (_) => MyPdfScreen(pdfId: pdf.id)));
+
+/// Sends one of her PDFs to another app (Telegram, Bluetooth, email).
+Future<void> sendMyPdf(BuildContext context, WidgetRef ref, MyPdf pdf) async {
+  final messenger = ScaffoldMessenger.of(context);
+  try {
+    final file = await ref.read(myPdfsProvider.notifier).fileOf(pdf);
+    await ref.read(pdfSenderProvider)(file.path, pdf.name);
+  } catch (e) {
+    messenger.showSnackBar(
+      SnackBar(content: Text('Could not send the PDF.\n$e')),
+    );
+  }
+}
 
 /// Says what adding did: "PDF added", "2 PDFs added", "Already in My
 /// files: Burns".
@@ -435,7 +449,7 @@ class _ContinueCard extends StatelessWidget {
   }
 }
 
-enum _Action { course, rename, delete }
+enum _Action { send, course, rename, delete }
 
 class _PdfRow extends ConsumerWidget {
   const _PdfRow(this.pdf, {this.courseName, this.courses = const {}});
@@ -505,11 +519,13 @@ class _PdfRow extends ConsumerWidget {
                 key: ValueKey('pdf-menu-${pdf.id}'),
                 tooltip: 'More',
                 onSelected: (a) => switch (a) {
+                  _Action.send => sendMyPdf(context, ref, pdf),
                   _Action.course => _chooseCourse(context, ref),
                   _Action.rename => _rename(context, ref),
                   _Action.delete => _delete(context, ref),
                 },
                 itemBuilder: (_) => const [
+                  PopupMenuItem(value: _Action.send, child: Text('Send')),
                   PopupMenuItem(
                     value: _Action.course,
                     child: Text('Put in a course'),
@@ -708,6 +724,7 @@ class _MyPdfScreenState extends ConsumerState<MyPdfScreen> {
           );
         }
         return PdfReaderScreen(
+          onSend: () => sendMyPdf(context, ref, pdf),
           doc: 'my:${pdf.id}',
           title: pdf.name,
           file: file.path,

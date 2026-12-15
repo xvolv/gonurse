@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The only folder other apps may read from: copies made to send a PDF. -->
+<paths>
+    <cache-path name="send" path="send/" />
+</paths>

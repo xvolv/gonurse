@@ -8,6 +8,7 @@ import android.os.Looper
 import android.provider.OpenableColumns
 import android.provider.Settings
 import android.view.WindowManager
+import androidx.core.content.FileProvider
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
@@ -50,7 +51,15 @@ class MainActivity : FlutterActivity() {
         // PDFs from other apps (see lib/features/my_pdfs/incoming.dart).
         incoming = MethodChannel(messenger, "gonurse/incoming").apply {
             setMethodCallHandler { call, result ->
-                if (call.method == "take") take(result) else result.notImplemented()
+                when (call.method) {
+                    "take" -> take(result)
+                    "send" -> send(
+                        call.argument<String>("path")!!,
+                        call.argument<String>("name")!!,
+                        result,
+                    )
+                    else -> result.notImplemented()
+                }
             }
         }
         collect(intent)
@@ -122,6 +131,42 @@ class MainActivity : FlutterActivity() {
                 }
             }
             main.post { result.success(files) }
+        }.start()
+    }
+
+    /**
+     * Opens Android's share sheet for the PDF at [path], named [name] (a
+     * copy in cache/send, the one folder shared_files.xml lets others read).
+     */
+    private fun send(path: String, name: String, result: MethodChannel.Result) {
+        val main = Handler(Looper.getMainLooper())
+        // Copying a book takes a moment: not on the main thread.
+        Thread {
+            try {
+                val dir = File(cacheDir, "send").apply {
+                    mkdirs()
+                    listFiles()?.forEach { it.delete() } // earlier sends
+                }
+                val safe = name.replace(Regex("[\\\\/:*?\"<>|]"), "_").trim().ifEmpty { "PDF" }
+                val copy = File(dir, if (safe.endsWith(".pdf", true)) safe else "$safe.pdf")
+                File(path).copyTo(copy, overwrite = true)
+                val uri = FileProvider.getUriForFile(this, "$packageName.files", copy)
+                val intent = Intent(Intent.ACTION_SEND).apply {
+                    type = "application/pdf"
+                    putExtra(Intent.EXTRA_STREAM, uri)
+                    addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+                }
+                main.post {
+                    try {
+                        startActivity(Intent.createChooser(intent, "Send $name"))
+                        result.success(true)
+                    } catch (e: Exception) {
+                        result.error("send", e.message, null)
+                    }
+                }
+            } catch (e: Exception) {
+                main.post { result.error("send", e.message, null) }
+            }
         }.start()
     }
 

@@ -24,6 +24,14 @@ final incomingPdfsProvider = Provider<Future<List<PickedPdf>> Function()>(
   },
 );
 
+/// Opens Android's share sheet to send the PDF at [path] as [name] (to
+/// Telegram, for example). A provider so tests can replace it.
+final pdfSenderProvider = Provider<Future<void> Function(String, String)>(
+  (ref) =>
+      (path, name) =>
+          _channel.invokeMethod<void>('send', {'path': path, 'name': name}),
+);
+
 /// Calls [onArrived] when a PDF comes in while the app is already open.
 void listenForIncomingPdfs(Future<void> Function() onArrived) =>
     _channel.setMethodCallHandler((call) async {
