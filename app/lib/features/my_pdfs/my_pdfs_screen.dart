@@ -73,6 +73,9 @@ class _MyPdfsListState extends ConsumerState<MyPdfsList> {
   static const _sortKey = 'my_pdfs_sort';
   String _search = '';
 
+  /// The course chip chosen: null for All, '' for Not sorted.
+  String? _course;
+
   PdfSort get _sort =>
       PdfSort.values.asNameMap()[ref.read(uiBoxProvider).get(_sortKey)] ??
       PdfSort.recent;
@@ -95,7 +98,8 @@ class _MyPdfsListState extends ConsumerState<MyPdfsList> {
     final q = _search.toLowerCase();
     final list = [
       for (final p in pdfs)
-        if (q.isEmpty || p.name.toLowerCase().contains(q)) p,
+        if (q.isEmpty || p.name.toLowerCase().contains(q))
+          if (_course == null || (p.course ?? '') == _course) p,
     ];
     DateTime read(MyPdf p) => p.opened ?? p.added;
     switch (_sort) {
@@ -122,6 +126,16 @@ class _MyPdfsListState extends ConsumerState<MyPdfsList> {
       for (final p in pdfs)
         if (p.opened != null) p,
     ]..sort((a, b) => b.opened!.compareTo(a.opened!));
+    final names = <String, String>{
+      for (final c in ref.watch(coursesProvider).valueOrNull ?? const [])
+        c.id: c.course.course,
+    };
+    // Courses that hold PDFs, in course order, and how many each.
+    final counts = <String, int>{};
+    for (final p in pdfs) {
+      counts[p.course ?? ''] = (counts[p.course ?? ''] ?? 0) + 1;
+    }
+    if (_course != null && !counts.containsKey(_course)) _course = null;
     final shown = _sorted(pdfs);
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
@@ -219,18 +233,58 @@ class _MyPdfsListState extends ConsumerState<MyPdfsList> {
                     ),
                   ],
                 ),
+                if (counts.keys.any((c) => c.isNotEmpty)) ...[
+                  const SizedBox(height: 8),
+                  SingleChildScrollView(
+                    scrollDirection: Axis.horizontal,
+                    child: Row(
+                      children: [
+                        for (final (key, label) in [
+                          (null, 'All (${pdfs.length})'),
+                          for (final id in names.keys)
+                            if (counts[id] case final n?)
+                              (id, '${names[id]} ($n)'),
+                          if (counts[''] case final n?) ('', 'Not sorted ($n)'),
+                        ])
+                          Padding(
+                            padding: const EdgeInsets.only(right: 8),
+                            child: ChoiceChip(
+                              key: ValueKey('pdf-course-${key ?? 'all'}'),
+                              shape: const RoundedRectangleBorder(),
+                              label: Text(label),
+                              selected: _course == key,
+                              onSelected: (_) => setState(() => _course = key),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
                 const SizedBox(height: 8),
                 if (shown.isEmpty)
                   Padding(
                     padding: const EdgeInsets.all(24),
                     child: Text(
-                      'No PDF named like "$_search".',
+                      _search.isEmpty
+                          ? 'No PDF here.'
+                          : 'No PDF named like "$_search".',
                       textAlign: TextAlign.center,
                       style: TextStyle(color: muted),
                     ),
                   )
                 else
-                  ListGroup(children: [for (final pdf in shown) _PdfRow(pdf)]),
+                  ListGroup(
+                    children: [
+                      for (final pdf in shown)
+                        _PdfRow(
+                          pdf,
+                          courseName: _course == null
+                              ? names[pdf.course]
+                              : null,
+                          courses: names,
+                        ),
+                    ],
+                  ),
                 Padding(
                   padding: const EdgeInsets.fromLTRB(4, 10, 4, 0),
                   child: Text(
@@ -381,12 +435,18 @@ class _ContinueCard extends StatelessWidget {
   }
 }
 
-enum _Action { rename, delete }
+enum _Action { course, rename, delete }
 
 class _PdfRow extends ConsumerWidget {
-  const _PdfRow(this.pdf);
+  const _PdfRow(this.pdf, {this.courseName, this.courses = const {}});
 
   final MyPdf pdf;
+
+  /// Shown on the row when the list isn't filtered by course.
+  final String? courseName;
+
+  /// Course ID to name, to choose from.
+  final Map<String, String> courses;
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -394,6 +454,7 @@ class _PdfRow extends ConsumerWidget {
     final box = ref.watch(uiBoxProvider);
     final bookmarks = PdfStore.bookmarks(box, pdf.doc).length;
     final where = [
+      ?courseName,
       pdf.pages > 0
           ? 'Page ${pdf.page} of ${pdf.pages}'
           : 'Added ${formatDate(pdf.added)}',
@@ -444,10 +505,15 @@ class _PdfRow extends ConsumerWidget {
                 key: ValueKey('pdf-menu-${pdf.id}'),
                 tooltip: 'More',
                 onSelected: (a) => switch (a) {
+                  _Action.course => _chooseCourse(context, ref),
                   _Action.rename => _rename(context, ref),
                   _Action.delete => _delete(context, ref),
                 },
                 itemBuilder: (_) => const [
+                  PopupMenuItem(
+                    value: _Action.course,
+                    child: Text('Put in a course'),
+                  ),
                   PopupMenuItem(value: _Action.rename, child: Text('Rename')),
                   PopupMenuItem(value: _Action.delete, child: Text('Delete')),
                 ],
@@ -457,6 +523,57 @@ class _PdfRow extends ConsumerWidget {
         ),
       ),
     );
+  }
+
+  Future<void> _chooseCourse(BuildContext context, WidgetRef ref) async {
+    final colors = Theme.of(context).colorScheme;
+    // Returns ('', ) for none: a record, so "no answer" stays null.
+    final chosen = await showModalBottomSheet<(String?,)>(
+      context: context,
+      showDragHandle: true,
+      isScrollControlled: true,
+      builder: (sheet) => SafeArea(
+        child: ConstrainedBox(
+          constraints: BoxConstraints(
+            maxHeight: MediaQuery.sizeOf(sheet).height * 0.7,
+          ),
+          child: ListView(
+            shrinkWrap: true,
+            children: [
+              Padding(
+                padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
+                child: Text(
+                  'Put "${pdf.name}" in',
+                  style: const TextStyle(
+                    fontSize: 17,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+              for (final MapEntry(key: id, value: name) in courses.entries)
+                ListTile(
+                  key: ValueKey('pdf-put-$id'),
+                  title: Text(name),
+                  trailing: pdf.course == id
+                      ? Icon(Icons.check, color: colors.primary)
+                      : null,
+                  onTap: () => Navigator.pop(sheet, (id,)),
+                ),
+              ListTile(
+                title: const Text('No course'),
+                trailing: pdf.course == null
+                    ? Icon(Icons.check, color: colors.primary)
+                    : null,
+                onTap: () => Navigator.pop(sheet, (null,)),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+    if (chosen != null) {
+      ref.read(myPdfsProvider.notifier).setCourse(pdf, chosen.$1);
+    }
   }
 
   Future<void> _rename(BuildContext context, WidgetRef ref) async {

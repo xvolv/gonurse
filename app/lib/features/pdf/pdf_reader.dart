@@ -10,6 +10,7 @@ import '../ask/ask_action.dart';
 import '../ask/ask_button.dart';
 import '../ask/prompt_templates.dart';
 import '../../widgets/floating_top_bar.dart';
+import '../../widgets/keep_screen_on.dart';
 import '../reader/draggable_pen.dart';
 import '../reader/marks.dart';
 import 'pdf_store.dart';
@@ -94,7 +95,14 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
   }
 
   @override
+  void initState() {
+    super.initState();
+    readingStarted();
+  }
+
+  @override
   void dispose() {
+    readingEnded();
     _searcher?.removeListener(_refresh);
     _searcher?.dispose();
     _query.dispose();

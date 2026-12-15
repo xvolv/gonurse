@@ -254,4 +254,41 @@ void main() {
     expect(shown.single.$1, endsWith(saved.fileName), reason: 'opened');
     expect(find.text('Saved in Library, My files'), findsOneWidget);
   });
+
+  testWidgets('put a PDF in a course; the course chips show only its PDFs', (
+    tester,
+  ) async {
+    await openApp(tester);
+    await tap(tester, find.text('My files'));
+    toPick = [pdf('Drug cards.pdf', '1'), pdf('Past paper.pdf', '22')];
+    await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
+    expect(find.byKey(const ValueKey('pdf-course-all')), findsNothing);
+
+    final cards = MyPdf.fromJson(
+      (uiBox.get('my_pdfs') as List).firstWhere(
+            (m) => (m as Map)['name'] == 'Drug cards',
+          )
+          as Map,
+    );
+    await tap(tester, find.byKey(ValueKey('pdf-menu-${cards.id}')));
+    await tap(tester, find.text('Put in a course'));
+    await tap(tester, find.byKey(const ValueKey('pdf-put-pharmacology')));
+
+    expect(find.byKey(const ValueKey('pdf-course-all')), findsOneWidget);
+    await tap(tester, find.byKey(const ValueKey('pdf-course-pharmacology')));
+    expect(find.text('Drug cards'), findsOneWidget);
+    expect(find.text('Past paper'), findsNothing);
+    await tap(tester, find.byKey(const ValueKey('pdf-course-')));
+    expect(find.text('Drug cards'), findsNothing);
+    expect(find.text('Past paper'), findsOneWidget);
+    expect(
+      MyPdf.fromJson(
+        (uiBox.get('my_pdfs') as List).firstWhere(
+              (m) => (m as Map)['name'] == 'Drug cards',
+            )
+            as Map,
+      ).course,
+      'pharmacology',
+    );
+  });
 }

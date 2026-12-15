@@ -15,6 +15,7 @@ import '../ask/ask_button.dart';
 import '../ask/prompt_templates.dart';
 import 'draggable_pen.dart';
 import 'marks.dart';
+import '../../widgets/keep_screen_on.dart';
 import 'note_page.dart';
 import '../../widgets/floating_top_bar.dart';
 
@@ -98,6 +99,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     _pages = PageController(initialPage: _index);
     _save(widget.noteId, widget.initialOffset);
     _lifecycle = AppLifecycleListener(onResume: _showPendingHighlight);
+    readingStarted();
     // Also covers the app being closed while she was in the AI app.
     WidgetsBinding.instance.addPostFrameCallback(
       (_) => _showPendingHighlight(),
@@ -106,6 +108,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
 
   @override
   void dispose() {
+    readingEnded();
     _lifecycle.dispose();
     _highlightTimer?.cancel();
     _justAsked?.cancel();

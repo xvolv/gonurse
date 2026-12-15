@@ -26,6 +26,9 @@ class MyPdf {
   /// When she last opened it (null: never).
   final DateTime? opened;
 
+  /// The course she put it in (a course ID), or null.
+  final String? course;
+
   const MyPdf({
     required this.id,
     required this.name,
@@ -34,6 +37,7 @@ class MyPdf {
     this.pages = 0,
     this.bytes = 0,
     this.opened,
+    this.course,
   });
 
   /// How far she is, from 0 to 1 (0 until opened).
@@ -55,6 +59,8 @@ class MyPdf {
     int? pages,
     int? bytes,
     DateTime? opened,
+    String? course,
+    bool noCourse = false,
   }) => MyPdf(
     id: id,
     name: name ?? this.name,
@@ -63,6 +69,7 @@ class MyPdf {
     pages: pages ?? this.pages,
     bytes: bytes ?? this.bytes,
     opened: opened ?? this.opened,
+    course: noCourse ? null : course ?? this.course,
   );
 
   Map<String, dynamic> toJson() => {
@@ -73,6 +80,7 @@ class MyPdf {
     'pages': pages,
     'bytes': bytes,
     if (opened != null) 'opened': opened!.toIso8601String(),
+    if (course != null) 'course': course,
   };
 
   factory MyPdf.fromJson(Map json) => MyPdf(
@@ -83,6 +91,7 @@ class MyPdf {
     pages: json['pages'] as int? ?? 0,
     bytes: json['bytes'] as int? ?? 0,
     opened: DateTime.tryParse(json['opened'] as String? ?? ''),
+    course: json['course'] as String?,
   );
 }
 
@@ -309,6 +318,12 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
         p.id == pdf.id ? p.copyWith(page: page, pages: pages) : p,
     ]);
   }
+
+  /// Puts it in a course (null: in none).
+  void setCourse(MyPdf pdf, String? course) => _save([
+    for (final p in state)
+      p.id == pdf.id ? p.copyWith(course: course, noCourse: course == null) : p,
+  ]);
 
   /// Notes that she opened it now, for "Continue reading".
   void opened(MyPdf pdf) => _save([
