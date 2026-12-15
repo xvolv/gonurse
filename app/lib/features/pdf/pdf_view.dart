@@ -15,6 +15,7 @@ class PdfViewConfig {
     this.controller,
     this.pagePaint = const [],
     this.night = false,
+    this.customizeMenu,
   }) : assert((asset == null) != (file == null), 'give asset or file');
 
   /// A bundled PDF, or [file], a PDF on the phone.
@@ -32,6 +33,9 @@ class PdfViewConfig {
 
   /// Dark pages for reading at night.
   final bool night;
+
+  /// Adds to the menu shown on selected text (Copy): Ask AI.
+  final PdfViewerContextMenuUpdateMenuItemsFunction? customizeMenu;
 }
 
 typedef PdfViewBuilder = Widget Function(PdfViewConfig config);
@@ -58,6 +62,7 @@ Widget _pdfrxView(PdfViewConfig c) {
       if (page != null) c.onPageChanged(page);
     },
     pagePaintCallbacks: c.pagePaint,
+    customizeContextMenuItems: c.customizeMenu,
     viewerOverlayBuilder: c.controller == null
         ? null
         : (context, size, handleLinkTap) => [

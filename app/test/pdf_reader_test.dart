@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -115,6 +113,18 @@ void main() {
         isEmpty,
       );
     });
+  });
+
+  test('Ask AI: selected PDF text becomes one paragraph', () {
+    expect(
+      pdfPromptText('Burns are classi-\nfied by depth  and\n  extent.\n'),
+      'Burns are classified by depth and extent.',
+    );
+    expect(
+      pdfPromptText('Beta-\nBlockers'),
+      'Beta-Blockers',
+      reason: 'a capital after the hyphen: a real hyphen, kept',
+    );
   });
 
   test('night ink: painting the turned colour shows the real one', () {

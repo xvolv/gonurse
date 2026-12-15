@@ -75,13 +75,30 @@ Future<void> askAboutLines({
     note,
     lines,
   );
+  AskPending(note.id, {
+    for (final l in lines) l.n,
+  }).save(ref.read(uiBoxProvider));
+  return askWithPrompt(
+    context: context,
+    ref: ref,
+    prompt: prompt,
+    target: target,
+  );
+}
+
+/// Copies [prompt] and opens the chosen AI (with the prompt filled in if it
+/// supports that; the copy is then a backup). Call straight from the tap
+/// handler: the copy must start inside it.
+Future<void> askWithPrompt({
+  required BuildContext context,
+  required WidgetRef ref,
+  required String prompt,
+  AiTarget? target,
+}) async {
   final AiTarget ai = target ?? ref.read(aiTargetProvider);
   final uri = ai.uriFor(prompt);
   final prefilled = ai.prefills(prompt);
   final copy = Clipboard.setData(ClipboardData(text: prompt));
-  AskPending(note.id, {
-    for (final l in lines) l.n,
-  }).save(ref.read(uiBoxProvider));
 
   try {
     await copy;

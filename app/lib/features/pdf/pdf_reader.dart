@@ -6,6 +6,9 @@ import 'package:hive/hive.dart';
 import 'package:pdfrx/pdfrx.dart';
 
 import '../../data/providers.dart';
+import '../ask/ask_action.dart';
+import '../ask/ask_button.dart';
+import '../ask/prompt_templates.dart';
 import '../../widgets/floating_top_bar.dart';
 import '../reader/draggable_pen.dart';
 import '../reader/marks.dart';
@@ -357,6 +360,92 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     _repaint();
   }
 
+  // Ask AI ------------------------------------------------------------
+
+  /// Adds "Ask AI" next to Copy on selected text.
+  void _customizeMenu(
+    PdfViewerContextMenuBuilderParams params,
+    List<ContextMenuButtonItem> items,
+  ) {
+    items.add(
+      ContextMenuButtonItem(
+        label: 'Ask AI',
+        onPressed: () async {
+          final text = await params.textSelectionDelegate.getSelectedText();
+          params.dismissContextMenu();
+          if (mounted && text.trim().isNotEmpty) _askAi(text);
+        },
+      ),
+    );
+  }
+
+  /// The prompt for [text] from this file: one paragraph (the PDF's line
+  /// breaks are only where its lines ended), with the file and page as the
+  /// topic.
+  String _prompt(AskMode mode, String text) {
+    return fillTemplate(
+      ref.read(promptTemplatesProvider)[mode]!,
+      topic: '${widget.title}, ${widget.unit.toLowerCase()} $_page',
+      text: joinLines([pdfPromptText(text)]),
+    );
+  }
+
+  Future<void> _askAi(String text) => showModalBottomSheet<void>(
+    context: context,
+    showDragHandle: true,
+    builder: (sheet) => SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            const Text(
+              'Ask AI about this',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              text.replaceAll(RegExp(r'\s+'), ' ').trim(),
+              maxLines: 4,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(
+                height: 1.4,
+                color: Theme.of(sheet).colorScheme.onSurfaceVariant,
+              ),
+            ),
+            const SizedBox(height: 16),
+            Align(
+              alignment: Alignment.centerRight,
+              child: AskAiChoices(
+                onSend: (target, mode) {
+                  // The copy starts inside the tap, as it must.
+                  askWithPrompt(
+                    context: context,
+                    ref: ref,
+                    prompt: _prompt(mode, text),
+                    target: target,
+                  );
+                  Navigator.pop(sheet);
+                },
+              ),
+            ),
+            const SizedBox(height: 6),
+            Text(
+              'Tap an AI for the Amharic explanation; hold it for more '
+              'choices.',
+              textAlign: TextAlign.right,
+              style: TextStyle(
+                fontSize: 12.5,
+                color: Theme.of(sheet).colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+
   // Sheets ------------------------------------------------------------
 
   Future<void> _openContents() async {
@@ -372,6 +461,9 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
       showDragHandle: true,
       builder: (_) => _ContentsSheet(
         outline: outline,
+        document: _ready ? _controller.document : null,
+        pages: _pages,
+        current: _page,
         doc: widget.doc,
         box: _box,
         unit: widget.unit,
@@ -404,6 +496,7 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
         onPageCount: _onPageCount,
         controller: _controller,
         night: night,
+        customizeMenu: _customizeMenu,
         pagePaint: [?_searcher?.pageTextMatchPaintCallback, _paintPage],
       ),
     );
@@ -716,6 +809,9 @@ class _GoToPageDialogState extends State<_GoToPageDialog> {
 class _ContentsSheet extends StatefulWidget {
   const _ContentsSheet({
     required this.outline,
+    required this.document,
+    required this.pages,
+    required this.current,
     required this.doc,
     required this.box,
     required this.unit,
@@ -724,6 +820,11 @@ class _ContentsSheet extends StatefulWidget {
   });
 
   final List<PdfOutlineNode> outline;
+
+  /// The open file, for the page pictures (null in tests).
+  final PdfDocument? document;
+  final int pages;
+  final int current;
   final String doc;
   final Box box;
   final String unit;
@@ -759,17 +860,20 @@ class _ContentsSheetState extends State<_ContentsSheet> {
     );
 
     return DefaultTabController(
-      length: 3,
+      length: 4,
       initialIndex: widget.outline.isEmpty && bookmarks.isNotEmpty ? 1 : 0,
       child: SizedBox(
         height: MediaQuery.sizeOf(context).height * 0.7,
         child: Column(
           children: [
             TabBar(
+              isScrollable: true,
+              tabAlignment: TabAlignment.start,
               tabs: [
                 const Tab(text: 'Contents'),
                 Tab(text: 'Bookmarks (${bookmarks.length})'),
                 Tab(text: 'Marked (${markedPages.length})'),
+                const Tab(text: 'Pages'),
               ],
             ),
             Expanded(
@@ -871,12 +975,76 @@ class _ContentsSheetState extends State<_ContentsSheet> {
                               ),
                           ],
                         ),
+                  _pagesGrid(context),
                 ],
               ),
             ),
           ],
         ),
       ),
+    );
+  }
+
+  /// Every page as a small picture; tap one to go there.
+  Widget _pagesGrid(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final doc = widget.document;
+    if (doc == null || widget.pages == 0) {
+      return Center(
+        child: Text(
+          'Pages show once the file is open.',
+          style: TextStyle(color: colors.onSurfaceVariant),
+        ),
+      );
+    }
+    return GridView.builder(
+      padding: const EdgeInsets.all(12),
+      // Open near the page she is on.
+      controller: ScrollController(
+        initialScrollOffset: ((widget.current - 1) ~/ 3) * 190.0,
+      ),
+      gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+        crossAxisCount: 3,
+        mainAxisSpacing: 12,
+        crossAxisSpacing: 12,
+        mainAxisExtent: 178,
+      ),
+      itemCount: widget.pages,
+      itemBuilder: (context, i) {
+        final here = i + 1 == widget.current;
+        return InkWell(
+          onTap: () => widget.onPage(i + 1),
+          child: Column(
+            children: [
+              Expanded(
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    border: Border.all(
+                      color: here ? colors.primary : colors.outlineVariant,
+                      width: here ? 2 : 1,
+                    ),
+                  ),
+                  child: PdfPageView(
+                    document: doc,
+                    pageNumber: i + 1,
+                    maximumDpi: 40,
+                  ),
+                ),
+              ),
+              const SizedBox(height: 4),
+              Text(
+                '${i + 1}',
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: here ? FontWeight.w700 : FontWeight.w400,
+                  color: here ? colors.primary : colors.onSurfaceVariant,
+                ),
+              ),
+            ],
+          ),
+        );
+      },
     );
   }
 
@@ -927,3 +1095,12 @@ Future<PageText> pageTextOf(PdfPage page) async {
       }(),
   ]);
 }
+
+/// Text selected in a PDF as one paragraph: the PDF breaks lines only where
+/// its lines ended, and splits words there with a hyphen.
+String pdfPromptText(String text) => text
+    .replaceAll(RegExp(r'(?<=[a-z])-\s*\n\s*(?=[a-z])'), '')
+    // "Beta-" then "Blockers": a real hyphen, kept, no space.
+    .replaceAll(RegExp(r'-\s*\n\s*'), '-')
+    .replaceAll(RegExp(r'\s+'), ' ')
+    .trim();
