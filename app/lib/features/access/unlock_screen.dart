@@ -1,20 +1,23 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import '../../config.dart';
 import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
 import 'access.dart';
+import 'pay_api.dart';
 
 /// Opens the Unlock screen.
 void openUnlock(BuildContext context) => Navigator.of(
   context,
 ).push(MaterialPageRoute(builder: (_) => const UnlockScreen()));
 
-/// Pay, send the device code, enter the unlock code.
+/// Pay with Telebirr, enter name, phone and the transaction number, then
+/// wait: the server approves (or the admin does) and the app unlocks.
 class UnlockScreen extends ConsumerStatefulWidget {
   const UnlockScreen({super.key});
 
@@ -23,47 +26,90 @@ class UnlockScreen extends ConsumerStatefulWidget {
 }
 
 class _UnlockScreenState extends ConsumerState<UnlockScreen> {
-  final _code = TextEditingController();
-  bool _checking = false;
+  static const _contactKey = 'pay_contact';
+
+  final _name = TextEditingController();
+  final _phone = TextEditingController();
+  final _tx = TextEditingController();
+  PayState? _state;
+  bool _busy = false;
   String? _error;
+  Timer? _poll;
+
+  @override
+  void initState() {
+    super.initState();
+    final saved = ref.read(uiBoxProvider).get(_contactKey) as Map?;
+    _name.text = saved?['name'] as String? ?? '';
+    _phone.text = saved?['phone'] as String? ?? '';
+    ref.read(shopSettingsProvider.notifier).refresh();
+    _check();
+  }
 
   @override
   void dispose() {
-    _code.dispose();
+    _poll?.cancel();
+    _name.dispose();
+    _phone.dispose();
+    _tx.dispose();
     super.dispose();
   }
 
-  Future<void> _paste() async {
-    final data = await Clipboard.getData(Clipboard.kTextPlain);
-    if (data?.text case final text?) {
-      _code.text = text.trim();
-      setState(() => _error = null);
-    }
+  bool get _waiting =>
+      _state?.status == PayStatus.pending || _state?.status == PayStatus.review;
+
+  /// Asks the server; while waiting, asks again every 10 seconds.
+  Future<void> _check() async {
+    final state = await ref.read(accessSyncProvider).sync();
+    if (!mounted) return;
+    if (state != null) setState(() => _state = state);
+    _poll?.cancel();
+    if (_waiting) _poll = Timer(const Duration(seconds: 10), _check);
   }
 
-  Future<void> _unlock() async {
-    final code = _code.text.trim();
-    if (code.isEmpty) return;
-    setState(() => _checking = true);
-    final ok = await Access.verify(ref.read(deviceCodeProvider), code);
-    if (!mounted) return;
-    if (ok) {
-      await Access.saveCode(ref.read(uiBoxProvider), code);
-      ref.read(unlockedProvider.notifier).state = true;
+  Future<void> _submit() async {
+    final name = _name.text.trim();
+    final phone = _phone.text.trim();
+    final tx = _tx.text.trim();
+    if (name.isEmpty || phone.isEmpty || tx.isEmpty) {
+      setState(() => _error = 'Fill in all three.');
+      return;
     }
     setState(() {
-      _checking = false;
-      _error = ok
-          ? null
-          : 'This code is not for this phone. Check it and try again.';
+      _busy = true;
+      _error = null;
     });
+    ref.read(uiBoxProvider).put(_contactKey, {'name': name, 'phone': phone});
+    try {
+      final device = ref.read(deviceCodeProvider);
+      final state = await ref
+          .read(payApiProvider)
+          .submit(deviceCode: device, name: name, phone: phone, txId: tx);
+      await applyPayState(ref.read(uiBoxProvider), device, state, (v) {
+        ref.read(unlockedProvider.notifier).state = v;
+      });
+      if (!mounted) return;
+      setState(() => _state = state);
+      _poll?.cancel();
+      if (_waiting) _poll = Timer(const Duration(seconds: 10), _check);
+    } on PayError catch (e) {
+      if (mounted) setState(() => _error = e.message);
+    } catch (_) {
+      if (mounted) {
+        setState(() => _error = 'No internet. Connect and try again.');
+      }
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
   }
 
   @override
   Widget build(BuildContext context) {
     final unlocked = ref.watch(unlockedProvider);
+    final shop = ref.watch(shopSettingsProvider);
     final device = ref.watch(deviceCodeProvider);
     final colors = Theme.of(context).colorScheme;
+    final state = _state;
 
     return Scaffold(
       appBar: const PageTopBar(title: Text('Unlock GoNurse')),
@@ -88,78 +134,82 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                             'Every practice question',
                           ),
                           _Line(
-                            Icons.update,
-                            'New notes and questions as they come',
+                            Icons.all_inclusive,
+                            'Pay once, yours for good',
                           ),
                         ],
                       ),
-                      const SectionLabel('1  Pay'),
-                      ListGroup(
-                        children: [
-                          if (payPrice.isNotEmpty)
-                            _Line(Icons.sell_outlined, payPrice),
-                          if (payTelebirr.isNotEmpty)
-                            _Line(
-                              Icons.phone_android,
-                              'Telebirr  $payTelebirr',
-                            ),
-                          if (payPrice.isEmpty && payTelebirr.isEmpty)
-                            const _Line(
-                              Icons.chat_outlined,
-                              'Message us on Telegram for the price and how to pay',
-                            ),
-                        ],
-                      ),
-                      const SectionLabel(
-                        '2  Send us your receipt and this code',
-                      ),
-                      _DeviceCode(code: device),
-                      if (payTelegram.isNotEmpty) ...[
-                        const SizedBox(height: 8),
-                        OutlinedButton.icon(
-                          key: const ValueKey('unlock-telegram'),
-                          icon: const Icon(Icons.send_outlined),
-                          label: Text('Telegram  @$payTelegram'),
-                          onPressed: () => launchUrl(
-                            Uri.parse('https://t.me/$payTelegram'),
-                            mode: LaunchMode.externalApplication,
+                      if (_waiting)
+                        _Waiting(state: state!, telegram: shop.telegram)
+                      else ...[
+                        const SectionLabel('1  Pay with Telebirr'),
+                        _PayTo(shop: shop),
+                        const SectionLabel('2  Tell us it was you'),
+                        if (state?.status == PayStatus.rejected)
+                          _Notice(
+                            icon: Icons.error_outline,
+                            text:
+                                'Your last request was not approved'
+                                '${state?.reason == null ? '.' : ': ${state!.reason}'}',
                           ),
+                        if (state?.status == PayStatus.moved)
+                          const _Notice(
+                            icon: Icons.phonelink_erase,
+                            text:
+                                'GoNurse was moved to another phone. Pay again '
+                                'or contact us to move it back.',
+                          ),
+                        _Field(
+                          key: const ValueKey('pay-name'),
+                          controller: _name,
+                          label: 'Your full name',
+                          icon: Icons.person_outline,
+                        ),
+                        _Field(
+                          key: const ValueKey('pay-phone'),
+                          controller: _phone,
+                          label: 'Your phone number',
+                          icon: Icons.phone_outlined,
+                          keyboard: TextInputType.phone,
+                        ),
+                        _Field(
+                          key: const ValueKey('pay-tx'),
+                          controller: _tx,
+                          label: 'Transaction number',
+                          hint: 'In the Telebirr SMS, e.g. CLJ4X7Y9ZQ',
+                          icon: Icons.receipt_long_outlined,
+                          caps: true,
+                        ),
+                        if (_error != null)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 12),
+                            child: Text(
+                              _error!,
+                              key: const ValueKey('pay-error'),
+                              style: TextStyle(color: colors.error),
+                            ),
+                          ),
+                        FilledButton(
+                          key: const ValueKey('pay-submit'),
+                          style: FilledButton.styleFrom(
+                            minimumSize: const Size.fromHeight(52),
+                            shape: const RoundedRectangleBorder(),
+                          ),
+                          onPressed: _busy ? null : _submit,
+                          child: Text(_busy ? 'Sending' : 'Send'),
                         ),
                       ],
-                      const SectionLabel(
-                        '3  Enter the unlock code we send you',
-                      ),
-                      TextField(
-                        key: const ValueKey('unlock-code'),
-                        controller: _code,
-                        minLines: 1,
-                        maxLines: 3,
-                        decoration: InputDecoration(
-                          border: const OutlineInputBorder(
-                            borderRadius: BorderRadius.zero,
-                          ),
-                          hintText: 'Unlock code',
-                          errorText: _error,
-                          suffixIcon: IconButton(
-                            key: const ValueKey('unlock-paste'),
-                            tooltip: 'Paste',
-                            icon: const Icon(Icons.content_paste),
-                            onPressed: _paste,
-                          ),
+                      const SizedBox(height: 28),
+                      // For support: the admin can find or move this phone.
+                      Text(
+                        'Phone ID  $device',
+                        key: const ValueKey('device-code'),
+                        textAlign: TextAlign.center,
+                        style: TextStyle(
+                          fontSize: 12,
+                          letterSpacing: 1,
+                          color: colors.onSurfaceVariant,
                         ),
-                        onChanged: (_) {
-                          if (_error != null) setState(() => _error = null);
-                        },
-                      ),
-                      const SizedBox(height: 12),
-                      FilledButton(
-                        key: const ValueKey('unlock-button'),
-                        style: FilledButton.styleFrom(
-                          minimumSize: const Size.fromHeight(52),
-                          shape: const RoundedRectangleBorder(),
-                        ),
-                        onPressed: _checking ? null : _unlock,
-                        child: Text(_checking ? 'Checking' : 'Unlock'),
                       ),
                     ],
                   ),
@@ -168,6 +218,197 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
       ),
     );
   }
+}
+
+/// The price and the Telebirr number to pay, with a copy button.
+class _PayTo extends StatelessWidget {
+  const _PayTo({required this.shop});
+
+  final ShopSettings shop;
+
+  @override
+  Widget build(BuildContext context) {
+    if (shop.telebirr.isEmpty) {
+      return const ListGroup(
+        children: [
+          _Line(
+            Icons.wifi_off,
+            'Connect to the internet to see the price and where to pay',
+          ),
+        ],
+      );
+    }
+    return ListGroup(
+      children: [
+        if (shop.price > 0) _Line(Icons.sell_outlined, '${shop.price} birr'),
+        ListTile(
+          minTileHeight: 52,
+          leading: Icon(
+            Icons.phone_android,
+            color: Theme.of(context).colorScheme.primary,
+          ),
+          title: Text(
+            shop.telebirr,
+            key: const ValueKey('pay-telebirr'),
+            style: const TextStyle(
+              fontSize: 18,
+              fontWeight: FontWeight.w700,
+              letterSpacing: 1,
+            ),
+          ),
+          subtitle: const Text('Telebirr'),
+          trailing: IconButton(
+            tooltip: 'Copy',
+            icon: const Icon(Icons.copy),
+            onPressed: () {
+              Clipboard.setData(ClipboardData(text: shop.telebirr));
+              ScaffoldMessenger.of(
+                context,
+              ).showSnackBar(const SnackBar(content: Text('Number copied')));
+            },
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// Sent: waiting for the SMS match or the admin.
+class _Waiting extends StatelessWidget {
+  const _Waiting({required this.state, required this.telegram});
+
+  final PayState state;
+  final String telegram;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final review = state.status == PayStatus.review;
+    return Padding(
+      padding: const EdgeInsets.only(top: 24),
+      child: DecoratedBox(
+        key: const ValueKey('pay-waiting'),
+        decoration: BoxDecoration(
+          border: Border.all(color: colors.outlineVariant),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
+          child: Column(
+            children: [
+              Icon(
+                review ? Icons.manage_search : Icons.hourglass_top,
+                size: 40,
+                color: colors.primary,
+              ),
+              const SizedBox(height: 12),
+              Text(
+                review
+                    ? 'We are checking your payment'
+                    : 'Waiting for approval',
+                textAlign: TextAlign.center,
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w700,
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                review
+                    ? (state.reason ?? 'Something did not match.')
+                    : 'Usually a few minutes. You can leave this page: '
+                          'GoNurse unlocks by itself.',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: colors.onSurfaceVariant),
+              ),
+              if (state.txId != null) ...[
+                const SizedBox(height: 12),
+                Text(
+                  'Transaction  ${state.txId}',
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    letterSpacing: 1,
+                  ),
+                ),
+              ],
+              if (telegram.isNotEmpty) ...[
+                const SizedBox(height: 16),
+                OutlinedButton.icon(
+                  icon: const Icon(Icons.send_outlined),
+                  label: Text('Ask us on Telegram  @$telegram'),
+                  onPressed: () => launchUrl(
+                    Uri.parse('https://t.me/$telegram'),
+                    mode: LaunchMode.externalApplication,
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Notice extends StatelessWidget {
+  const _Notice({required this.icon, required this.text});
+
+  final IconData icon;
+  final String text;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(icon, color: colors.error, size: 20),
+          const SizedBox(width: 8),
+          Expanded(
+            child: Text(text, style: TextStyle(color: colors.error)),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _Field extends StatelessWidget {
+  const _Field({
+    super.key,
+    required this.controller,
+    required this.label,
+    required this.icon,
+    this.hint,
+    this.keyboard,
+    this.caps = false,
+  });
+
+  final TextEditingController controller;
+  final String label;
+  final String? hint;
+  final IconData icon;
+  final TextInputType? keyboard;
+  final bool caps;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 12),
+    child: TextField(
+      controller: controller,
+      keyboardType: keyboard,
+      textCapitalization: caps
+          ? TextCapitalization.characters
+          : TextCapitalization.words,
+      decoration: InputDecoration(
+        border: const OutlineInputBorder(borderRadius: BorderRadius.zero),
+        labelText: label,
+        hintText: hint,
+        prefixIcon: Icon(icon),
+      ),
+    ),
+  );
 }
 
 class _Unlocked extends StatelessWidget {
@@ -195,55 +436,6 @@ class _Unlocked extends StatelessWidget {
       ],
     ),
   );
-}
-
-/// The device code in large letters, with a copy button.
-class _DeviceCode extends StatelessWidget {
-  const _DeviceCode({required this.code});
-
-  final String code;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-    return DecoratedBox(
-      decoration: BoxDecoration(
-        color: Theme.of(context).cardTheme.color ?? colors.surface,
-        border: Border.all(color: colors.outlineVariant),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(16, 10, 6, 10),
-        child: Row(
-          children: [
-            Expanded(
-              child: SelectableText(
-                code,
-                key: const ValueKey('device-code'),
-                style: TextStyle(
-                  fontSize: 24,
-                  fontWeight: FontWeight.w800,
-                  letterSpacing: 2,
-                  color: colors.primary,
-                  fontFeatures: const [FontFeature.tabularFigures()],
-                ),
-              ),
-            ),
-            IconButton(
-              key: const ValueKey('device-code-copy'),
-              tooltip: 'Copy',
-              icon: const Icon(Icons.copy),
-              onPressed: () {
-                Clipboard.setData(ClipboardData(text: code));
-                ScaffoldMessenger.of(context).showSnackBar(
-                  const SnackBar(content: Text('Device code copied')),
-                );
-              },
-            ),
-          ],
-        ),
-      ),
-    );
-  }
 }
 
 class _Line extends StatelessWidget {

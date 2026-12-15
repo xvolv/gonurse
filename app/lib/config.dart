@@ -36,11 +36,11 @@ const sourceFilesAssetDir = 'packages/gonurse_files/files/';
 /// The notes file of a course, both bundled and on the server.
 String notesFile(String courseId) => '${courseId}_notes.json';
 
-/// Payment details shown on the Unlock screen. Leave a value empty to hide
-/// that line. [payTelegram] is a username without the @.
-const payPrice = '';
-const payTelebirr = '';
-const payTelegram = '';
+/// The GoNurse server (Supabase). The publishable key is meant to be in the
+/// app; it only allows what the database rules and functions allow.
+const supabaseUrl = 'https://nmyhemkoaldernumvdqc.supabase.co';
+const supabaseKey = 'sb_publishable_8KbV4IjY25AqVTUczef00Q_dVxHKLbz';
 
-/// The one course open before unlocking; every other course is locked.
+/// The course open before unlocking until the server's setting arrives
+/// (the admin can change it); every other course is locked.
 const freeCourse = 'pharmacology';

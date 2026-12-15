@@ -6,7 +6,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive/hive.dart';
 
-import '../../config.dart';
+import 'pay_api.dart';
 
 /// Locks the app to a preview until it is unlocked.
 ///
@@ -81,6 +81,8 @@ class Access {
   static Future<void> saveCode(Box box, String code) =>
       box.put(_codeKey, code.trim());
 
+  static Future<void> clearCode(Box box) => box.delete(_codeKey);
+
   // Crockford base32: no I, L, O or U, so the code is easy to read out.
   static const _alphabet = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
 
@@ -109,7 +111,9 @@ final deviceCodeProvider = Provider<String>((ref) => '');
 final unlockedProvider = StateProvider<bool>((ref) => true);
 
 /// Whether a course can be opened: every course once unlocked, otherwise
-/// only [freeCourse].
+/// only the free course the admin chose.
 final courseOpenProvider = Provider.family<bool, String>(
-  (ref, courseId) => ref.watch(unlockedProvider) || courseId == freeCourse,
+  (ref, courseId) =>
+      ref.watch(unlockedProvider) ||
+      courseId == ref.watch(shopSettingsProvider).freeCourse,
 );

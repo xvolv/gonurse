@@ -8,6 +8,7 @@ import 'data/content_repository.dart';
 import 'data/providers.dart';
 import 'data/settings.dart';
 import 'features/access/access.dart';
+import 'features/access/pay_api.dart';
 import 'features/shell/app_shell.dart';
 import 'features/news/news.dart';
 import 'theme.dart';
@@ -41,11 +42,24 @@ Future<void> main() async {
   );
 }
 
-class GoNurseApp extends ConsumerWidget {
+class GoNurseApp extends ConsumerStatefulWidget {
   const GoNurseApp({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<GoNurseApp> createState() => _GoNurseAppState();
+}
+
+class _GoNurseAppState extends ConsumerState<GoNurseApp> {
+  @override
+  void initState() {
+    super.initState();
+    // Unlocks a phone whose payment was approved while the app was closed
+    // (or after a reinstall), and locks one the student moved away from.
+    Future(() => ref.read(accessSyncProvider).sync());
+  }
+
+  @override
+  Widget build(BuildContext context) {
     return MaterialApp(
       title: 'GoNurse',
       debugShowCheckedModeBanner: false,
