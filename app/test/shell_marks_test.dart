@@ -155,11 +155,33 @@ void main() {
 
     final layer = find.byKey(const ValueKey('mark-layer'));
 
-    testWidgets('pen: draw, saved per note; undo removes it', (tester) async {
+    testWidgets('the pen opens on Scroll: nothing is drawn, the note still '
+        'scrolls; the pen on the bar closes it', (tester) async {
       await openReader(tester);
-      expect(layer, findsNothing, reason: 'reading: nothing to draw on');
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
       expect(find.byKey(const ValueKey('mark-done')), findsOneWidget);
+      expect(layer, findsNothing, reason: 'Scroll: nothing to draw on');
+      expect(find.textContaining('finger'), findsNothing);
+      expect(find.byKey(const ValueKey('mark-circle')), findsNothing);
+
+      final scroll = tester.state<ScrollableState>(
+        find.byWidgetPredicate(
+          (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
+        ),
+      );
+      await tester.drag(find.text(note.title).first, const Offset(0, -300));
+      await tester.pumpAndSettle();
+      expect(scroll.position.pixels, greaterThan(100));
+      expect(saved(), isEmpty);
+
+      await tap(tester, find.byKey(const ValueKey('mark-done')));
+      expect(find.byKey(const ValueKey('mark-done')), findsNothing);
+    });
+
+    testWidgets('pen: draw, saved per note; undo removes it', (tester) async {
+      await openReader(tester);
+      await tap(tester, find.byKey(const ValueKey('mark-pen')));
+      await tap(tester, find.byKey(const ValueKey('mark-pen'))); // the tool
 
       final start = tester.getTopLeft(layer) + const Offset(40, 200);
       await draw(tester, start, const Offset(150, 30));
@@ -176,36 +198,29 @@ void main() {
       expect(saved(), isEmpty);
     });
 
-    testWidgets('highlighter and circle with a colour; eraser removes; '
-        'clear asks first', (tester) async {
+    testWidgets('highlighter and pen with a colour; eraser removes; '
+        'clear removes all at once', (tester) async {
       await openReader(tester);
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
+      await tap(tester, find.byKey(const ValueKey('mark-highlighter')));
       final origin = tester.getTopLeft(layer);
 
-      await tap(tester, find.byKey(const ValueKey('mark-highlighter')));
       final blue = markColors[1];
       await tap(tester, find.byKey(ValueKey('mark-color-${blue.toARGB32()}')));
       await draw(tester, origin + const Offset(20, 150), const Offset(200, 0));
 
-      await tap(tester, find.byKey(const ValueKey('mark-circle')));
+      await tap(tester, find.byKey(const ValueKey('mark-pen')));
       await draw(tester, origin + const Offset(40, 300), const Offset(120, 60));
-      expect(saved().map((s) => s.tool), [
-        MarkTool.highlighter,
-        MarkTool.circle,
-      ]);
+      expect(saved().map((s) => s.tool), [MarkTool.highlighter, MarkTool.pen]);
       expect(saved().first.color, blue);
-      expect(saved().last.points, hasLength(2));
 
       // Rub across the highlight.
       await tap(tester, find.byKey(const ValueKey('mark-eraser')));
       await draw(tester, origin + const Offset(100, 120), const Offset(0, 60));
-      expect(saved().map((s) => s.tool), [MarkTool.circle]);
+      expect(saved().map((s) => s.tool), [MarkTool.pen]);
 
       await tap(tester, find.byKey(const ValueKey('mark-clear')));
-      await tap(tester, find.text('Cancel'));
-      expect(saved(), hasLength(1));
-      await tap(tester, find.byKey(const ValueKey('mark-clear')));
-      await tap(tester, find.byKey(const ValueKey('mark-clear-yes')));
+      expect(find.byType(AlertDialog), findsNothing);
       expect(saved(), isEmpty);
     });
 
@@ -213,6 +228,7 @@ void main() {
         'fingers scroll', (tester) async {
       await openReader(tester);
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
+      await tap(tester, find.byKey(const ValueKey('mark-pen'))); // the tool
       final origin = tester.getTopLeft(layer);
 
       // A sideways swipe draws instead of moving to the next note.

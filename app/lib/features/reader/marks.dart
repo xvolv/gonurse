@@ -6,15 +6,26 @@ import 'package:hive/hive.dart';
 
 /// What the floating pen draws with.
 enum MarkTool {
-  pen('Pen', Icons.edit_outlined),
+  /// Draws nothing: the note scrolls and pages turn as usual. The tool the
+  /// pen opens with.
+  scroll('Scroll, no marking', Icons.pan_tool_outlined),
   highlighter('Highlighter', Icons.border_color),
-  circle('Circle', Icons.circle_outlined),
-  eraser('Eraser', Icons.cleaning_services_outlined);
+  pen('Pen', Icons.edit_outlined),
+  eraser('Eraser', Icons.cleaning_services_outlined),
+
+  /// No longer offered; only so circles drawn before still show.
+  circle('Circle', Icons.circle_outlined);
 
   const MarkTool(this.label, this.icon);
 
   final String label;
   final IconData icon;
+
+  /// The tools on the bar, in order.
+  static const shown = [scroll, highlighter, pen, eraser];
+
+  /// Whether one finger on the note marks (or erases) instead of scrolling.
+  bool get marks => this != scroll;
 }
 
 /// Ink colours for the pen; the highlighter uses the same, see-through.
@@ -60,7 +71,8 @@ class Stroke {
     if (m is! Map) return null;
     final tool = MarkTool.values.asNameMap()[m['tool']];
     final flat = (m['points'] as List?)?.cast<num>() ?? const [];
-    if (tool == null || tool == MarkTool.eraser || flat.length < 2) return null;
+    if (tool == null || !tool.marks || tool == MarkTool.eraser) return null;
+    if (flat.length < 2) return null;
     return Stroke(tool, Color(m['color'] as int), [
       for (var i = 0; i + 1 < flat.length; i += 2)
         Offset(flat[i].toDouble(), flat[i + 1].toDouble()),
@@ -306,7 +318,10 @@ class _MarksPainter extends CustomPainter {
             ..color = s.color.withValues(alpha: 0.35)
             ..strokeWidth = 20
             ..strokeCap = StrokeCap.butt;
-        case MarkTool.pen || MarkTool.circle || MarkTool.eraser:
+        case MarkTool.pen ||
+            MarkTool.circle ||
+            MarkTool.eraser ||
+            MarkTool.scroll:
           paint
             ..color = s.color
             ..strokeWidth = 3;
@@ -333,7 +348,8 @@ class _MarksPainter extends CustomPainter {
   bool shouldRepaint(_MarksPainter old) => true;
 }
 
-/// The floating bar while marking: tools, colours, undo, clear, done.
+/// The bar while the pen is open: tools, colours, undo, clear, and the pen
+/// again to close it.
 class MarkToolbar extends StatelessWidget {
   const MarkToolbar({
     super.key,
@@ -362,8 +378,11 @@ class MarkToolbar extends StatelessWidget {
         tooltip: t.label,
         isSelected: on,
         style: IconButton.styleFrom(
-          shape: const RoundedRectangleBorder(),
-          backgroundColor: on ? colors.primaryContainer : null,
+          shape: RoundedRectangleBorder(
+            side: on
+                ? BorderSide(color: colors.primary, width: 2)
+                : BorderSide.none,
+          ),
           foregroundColor: on ? colors.primary : colors.onSurfaceVariant,
         ),
         icon: Icon(t.icon),
@@ -385,7 +404,7 @@ class MarkToolbar extends StatelessWidget {
             Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                for (final t in MarkTool.values) tool(t),
+                for (final t in MarkTool.shown) tool(t),
                 const SizedBox(width: 4),
                 IconButton(
                   key: const ValueKey('mark-undo'),
@@ -395,24 +414,23 @@ class MarkToolbar extends StatelessWidget {
                 ),
                 IconButton(
                   key: const ValueKey('mark-clear'),
-                  tooltip: 'Clear this note',
+                  tooltip: 'Clear all marks on this note',
                   icon: const Icon(Icons.delete_sweep_outlined),
                   onPressed: canUndo ? onClear : null,
                 ),
+                const SizedBox(width: 4),
+                // The same pen that opened the bar closes it.
                 IconButton(
                   key: const ValueKey('mark-done'),
-                  tooltip: 'Done',
-                  style: IconButton.styleFrom(
-                    shape: const RoundedRectangleBorder(),
-                    backgroundColor: colors.primary,
-                    foregroundColor: colors.onPrimary,
-                  ),
-                  icon: const Icon(Icons.check),
+                  tooltip: 'Close the pen',
+                  iconSize: 30,
+                  color: colors.primary,
+                  icon: const Icon(Icons.draw),
                   onPressed: onDone,
                 ),
               ],
             ),
-            if (pen.tool != MarkTool.eraser)
+            if (pen.tool == MarkTool.pen || pen.tool == MarkTool.highlighter)
               Padding(
                 padding: const EdgeInsets.fromLTRB(8, 2, 8, 6),
                 child: Row(
@@ -440,11 +458,6 @@ class MarkToolbar extends StatelessWidget {
                   ],
                 ),
               ),
-            const SizedBox(height: 2),
-            Text(
-              'One finger marks · two fingers scroll',
-              style: TextStyle(fontSize: 12, color: colors.onSurfaceVariant),
-            ),
             const SizedBox(height: 4),
           ],
         ),

@@ -80,6 +80,9 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   /// The floating pen: null while reading, set while marking.
   MarkPen? _pen;
 
+  /// Whether one finger marks the note now (Scroll is chosen: it doesn't).
+  bool get _marking => _pen?.tool.marks ?? false;
+
   /// The last tool and colour, so the pen reopens the way she left it.
   MarkPen _lastPen = MarkPen(MarkTool.pen, markColors.first);
 
@@ -142,27 +145,8 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     MarksStore.write(ref.read(uiBoxProvider), widget.courseId, noteId, strokes);
   }
 
-  Future<void> _clearMarks(String noteId) async {
-    final sure = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: const Text('Clear marks?'),
-        content: const Text('All your marks on this note will be removed.'),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context, false),
-            child: const Text('Cancel'),
-          ),
-          FilledButton(
-            key: const ValueKey('mark-clear-yes'),
-            onPressed: () => Navigator.pop(context, true),
-            child: const Text('Clear'),
-          ),
-        ],
-      ),
-    );
-    if (sure ?? false) _setMarks(noteId, const []);
-  }
+  /// Clears every mark on the note at once, without asking.
+  void _clearMarks(String noteId) => _setMarks(noteId, const []);
 
   void _toggle(int n) {
     setState(
@@ -259,7 +243,8 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
                 box: ref.read(uiBoxProvider),
                 onTap: () => setState(() {
                   _selected.clear();
-                  _pen = _lastPen;
+                  // Opens on Scroll: nothing is drawn until a tool is chosen.
+                  _pen = _lastPen.copyWith(tool: MarkTool.scroll);
                 }),
               ),
             ),
@@ -271,7 +256,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   Widget _notes(Course course, List<Note> notes) => PageView.builder(
     controller: _pages,
     // While marking, one finger draws instead of turning the page.
-    physics: _pen == null ? null : const NeverScrollableScrollPhysics(),
+    physics: _marking ? const NeverScrollableScrollPhysics() : null,
     itemCount: notes.length,
     onPageChanged: (i) {
       // The selection belongs to one note.
@@ -293,7 +278,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
         if (target >= 0) _pages.jumpToPage(target);
       },
       selectedLines: i == _index ? _selected : const {},
-      selectionActions: i == _index && _selected.isNotEmpty && _pen == null
+      selectionActions: i == _index && _selected.isNotEmpty && !_marking
           ? AskAiChoices(
               onSend: (target, mode) => _send(notes[i], target, mode),
             )
@@ -304,7 +289,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
           : const {},
       marks: _marksOf(notes[i].id),
       onMarks: (m) => _setMarks(notes[i].id, m),
-      pen: i == _index ? _pen : null,
+      pen: i == _index && _marking ? _pen : null,
     ),
   );
 }
