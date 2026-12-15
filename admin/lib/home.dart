@@ -1,12 +1,13 @@
 import 'package:flutter/material.dart';
 
+import 'news_screen.dart';
 import 'payments_screen.dart';
 import 'push.dart';
 import 'settings_screen.dart';
 import 'sms_bridge.dart';
 import 'sms_screen.dart';
 
-/// Payments, SMS, Settings. Also keeps the SMS reader set up: on start and
+/// Payments, SMS, News, Settings. Also keeps the SMS reader set up: on start and
 /// whenever the app comes back, it sends any Telebirr SMS it missed.
 class Home extends StatefulWidget {
   const Home({super.key});
@@ -55,7 +56,12 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
   Widget build(BuildContext context) => Scaffold(
     body: IndexedStack(
       index: _tab,
-      children: const [PaymentsScreen(), SmsScreen(), SettingsScreen()],
+      children: const [
+        PaymentsScreen(),
+        SmsScreen(),
+        NewsScreen(),
+        SettingsScreen(),
+      ],
     ),
     bottomNavigationBar: NavigationBar(
       selectedIndex: _tab,
@@ -70,6 +76,11 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
           icon: Icon(Icons.sms_outlined),
           selectedIcon: Icon(Icons.sms),
           label: 'Telebirr SMS',
+        ),
+        NavigationDestination(
+          icon: Icon(Icons.newspaper_outlined),
+          selectedIcon: Icon(Icons.newspaper),
+          label: 'News',
         ),
         NavigationDestination(
           icon: Icon(Icons.tune_outlined),

@@ -7,8 +7,9 @@ import 'package:http/http.dart' as http;
 
 import '../../config.dart';
 
-/// One news item from `news.json`. Only [id], [date] and [title] are
-/// required; the other parts show when present.
+/// One news item, a row of the `news` table in Supabase (or of the bundled
+/// `news.json`). Only [id], [date] and [title] are required; the other parts
+/// show when present.
 class NewsItem {
   final String id;
   final DateTime date;
@@ -35,6 +36,9 @@ class NewsItem {
   /// Buttons that open a web page or Telegram.
   final List<NewsLink> links;
 
+  /// Set by the admin: shown above the rest.
+  final bool pinned;
+
   const NewsItem({
     required this.id,
     required this.date,
@@ -46,6 +50,7 @@ class NewsItem {
     this.needs = const [],
     this.notice,
     this.links = const [],
+    this.pinned = false,
   });
 
   factory NewsItem.fromJson(Map<String, dynamic> json) => NewsItem(
@@ -67,6 +72,7 @@ class NewsItem {
         NewsLink.fromJson(l as Map<String, dynamic>),
       // Links without an address are left out.
     ].where((l) => l.url.isNotEmpty).toList(),
+    pinned: json['pinned'] as bool? ?? false,
   );
 }
 
@@ -122,17 +128,21 @@ class NewsLink {
   );
 }
 
-/// Parses `news.json` (`{"items": [...]}`), newest first.
+/// Parses `news.json` (`{"items": [...]}`): pinned first, then newest first.
 List<NewsItem> parseNews(String json) {
   final items = [
     for (final i in (jsonDecode(json) as Map<String, dynamic>)['items'] as List)
       NewsItem.fromJson(i as Map<String, dynamic>),
   ];
-  return items..sort((a, b) => b.date.compareTo(a.date));
+  return items..sort(
+    (a, b) =>
+        a.pinned != b.pinned ? (a.pinned ? -1 : 1) : b.date.compareTo(a.date),
+  );
 }
 
-/// News lives in `news.json` next to the notes: bundled with the app, and
-/// refreshed from [contentBaseUrl] so new items show without an app update.
+/// News lives in the `news` table in Supabase, written in the admin app and
+/// filled from Telegram. A copy is bundled for the first launch offline; the
+/// last download is kept, so news shows offline too.
 class NewsRepository {
   NewsRepository(
     this._box, {
@@ -154,14 +164,24 @@ class NewsRepository {
     return parseNews(await _loadAsset('${bundledContentDir}news.json'));
   }
 
+  /// The newest items students get; older ones stay in the admin app.
+  static const shown = 30;
+
   /// Downloads the latest news and keeps it. Throws when offline or broken;
   /// the stored news is then left as it was.
   Future<List<NewsItem>> refresh() async {
     final res = await _client
-        .get(Uri.parse('${contentBaseUrl}news.json'))
+        .get(
+          Uri.parse(
+            '$supabaseUrl/rest/v1/news?select=id,date,tag,title,body,image,'
+            'status,needs,notice,links,pinned'
+            '&order=pinned.desc,date.desc&limit=$shown',
+          ),
+          headers: const {'apikey': supabaseKey},
+        )
         .timeout(const Duration(seconds: 15));
     if (res.statusCode != 200) throw http.ClientException('${res.statusCode}');
-    final json = utf8.decode(res.bodyBytes);
+    final json = jsonEncode({'items': jsonDecode(utf8.decode(res.bodyBytes))});
     final items = parseNews(json); // Only valid news is kept.
     await _box.put(_key, json);
     return items;

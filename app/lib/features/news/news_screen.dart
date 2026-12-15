@@ -41,6 +41,7 @@ class NewsRow extends StatelessWidget {
                   children: [
                     Text(
                       [
+                        if (item.pinned) 'PINNED',
                         if (item.tag.isNotEmpty) item.tag.toUpperCase(),
                         formatDate(item.date),
                       ].join('  ·  '),

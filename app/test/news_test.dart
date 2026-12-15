@@ -43,11 +43,15 @@ void main() {
   final offline = MockClient(
     (_) async => throw const SocketException('offline'),
   );
-  MockClient serving(String json) => MockClient(
-    (req) async => req.url.path.endsWith('/news.json')
-        ? http.Response.bytes(utf8.encode(json), 200)
-        : http.Response('', 404),
-  );
+  // Supabase answers with the rows only; the tests write {"items": rows}.
+  MockClient serving(String json) => MockClient((req) async {
+    if (!req.url.path.endsWith('/rest/v1/news')) return http.Response('', 404);
+    var body = json;
+    try {
+      body = jsonEncode((jsonDecode(json) as Map)['items']);
+    } catch (_) {} // broken on purpose: served as it is
+    return http.Response.bytes(utf8.encode(body), 200);
+  });
 
   test('the bundled news.json is valid, newest first', () {
     final items = parseNews(bundled);
@@ -100,6 +104,25 @@ void main() {
       expect((await repo(offline).load()).first.title, 'Exam date announced');
     },
   );
+
+  test('pinned news comes first, then the newest', () async {
+    final items = await repo(
+      serving(
+        jsonEncode({
+          'items': [
+            {'id': 'a', 'date': '2027-03-01', 'title': 'Newest'},
+            {
+              'id': 'b',
+              'date': '2027-01-01',
+              'title': 'Pinned',
+              'pinned': true,
+            },
+          ],
+        }),
+      ),
+    ).refresh();
+    expect(items.map((i) => i.title), ['Pinned', 'Newest']);
+  });
 
   test('a broken download keeps the stored news', () async {
     await repo(serving(newsJson([('a', '2027-01-02', 'Kept')]))).refresh();
