@@ -22,7 +22,10 @@ Future<void> main() async {
   final uiBox = await Hive.openBox('ui');
   final deviceCode = await Access.deviceCode(uiBox);
   final saved = Access.savedCode(uiBox);
-  final unlocked = saved != null && await Access.verify(deviceCode, saved);
+  final paid = saved != null && await Access.verify(deviceCode, saved);
+  // Paid, but offline too long: locked until the app reaches the server.
+  final checkInDue = paid && Access.checkInDue(uiBox);
+  final unlocked = paid && !checkInDue;
 
   runApp(
     ProviderScope(
@@ -33,6 +36,7 @@ Future<void> main() async {
         uiBoxProvider.overrideWithValue(uiBox),
         deviceCodeProvider.overrideWithValue(deviceCode),
         unlockedProvider.overrideWith((ref) => unlocked),
+        checkInDueProvider.overrideWith((ref) => checkInDue),
         newsRepositoryProvider.overrideWithValue(
           NewsRepository(contentBox, loadAsset: rootBundle.loadString),
         ),

@@ -83,6 +83,28 @@ class Access {
 
   static Future<void> clearCode(Box box) => box.delete(_codeKey);
 
+  /// An unlocked phone must reach the server at least this often, so a
+  /// revoke can't be dodged by staying offline.
+  static const checkInDays = 14;
+  static const _checkKey = 'last_check_in';
+
+  static Future<void> saveCheckIn(Box box) =>
+      box.put(_checkKey, DateTime.now().millisecondsSinceEpoch);
+
+  /// True when the last successful check with the server is too old. A
+  /// phone that never checked in starts its count now.
+  static bool checkInDue(Box box) {
+    final last = box.get(_checkKey) as int?;
+    if (last == null) {
+      saveCheckIn(box);
+      return false;
+    }
+    final age = DateTime.now().difference(
+      DateTime.fromMillisecondsSinceEpoch(last),
+    );
+    return age > const Duration(days: checkInDays);
+  }
+
   // Crockford base32: no I, L, O or U, so the code is easy to read out.
   static const _alphabet = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
 
@@ -109,6 +131,10 @@ final deviceCodeProvider = Provider<String>((ref) => '');
 /// of checking the saved code, so this default only applies in tests, which
 /// mostly read whole notes; the lock's own tests override it to false.
 final unlockedProvider = StateProvider<bool>((ref) => true);
+
+/// Unlocked, but locked for now because the phone hasn't reached the server
+/// in [Access.checkInDays] days. Overridden in `main()`.
+final checkInDueProvider = StateProvider<bool>((ref) => false);
 
 /// Whether a course can be opened: every course once unlocked, otherwise
 /// only the free course the admin chose.

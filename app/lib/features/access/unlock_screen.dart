@@ -122,7 +122,9 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                 : Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      if (_waiting)
+                      if (ref.watch(checkInDueProvider))
+                        _CheckIn(onRetry: _check)
+                      else if (_waiting)
                         _Waiting(state: state!, telegram: shop.telegram)
                       else ...[
                         const SectionLabel('1  Pay with Telebirr'),
@@ -324,6 +326,59 @@ class _Waiting extends StatelessWidget {
                   ),
                 ),
               ],
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Paid, but the phone has been offline too long.
+class _CheckIn extends StatelessWidget {
+  const _CheckIn({required this.onRetry});
+
+  final VoidCallback onRetry;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(top: 24),
+      child: DecoratedBox(
+        key: const ValueKey('check-in-due'),
+        decoration: BoxDecoration(
+          border: Border.all(color: colors.outlineVariant),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
+          child: Column(
+            children: [
+              Icon(Icons.wifi_off, size: 40, color: colors.primary),
+              const SizedBox(height: 12),
+              const Text(
+                'Connect to the internet',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+              ),
+              const SizedBox(height: 6),
+              Text(
+                'GoNurse checks your purchase every '
+                '${Access.checkInDays} days. Turn on data or Wi-Fi once and '
+                'everything opens again.',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: colors.onSurfaceVariant),
+              ),
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                style: FilledButton.styleFrom(
+                  minimumSize: const Size.fromHeight(48),
+                  shape: const RoundedRectangleBorder(),
+                ),
+                icon: const Icon(Icons.refresh),
+                label: const Text('Try again'),
+                onPressed: onRetry,
+              ),
             ],
           ),
         ),

@@ -174,7 +174,10 @@ class AccessSync {
     try {
       final device = _ref.read(deviceCodeProvider);
       final state = await _ref.read(payApiProvider).status(device);
-      await applyPayState(_ref.read(uiBoxProvider), device, state, (v) {
+      final box = _ref.read(uiBoxProvider);
+      await Access.saveCheckIn(box);
+      _ref.read(checkInDueProvider.notifier).state = false;
+      await applyPayState(box, device, state, (v) {
         _ref.read(unlockedProvider.notifier).state = v;
       });
       return state;
