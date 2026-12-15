@@ -121,6 +121,7 @@ class PayApi {
     required String phone,
     String? smsText,
     List<int>? screenshot,
+    String? screenshotText,
   }) => _call({
     'action': 'submit',
     'device_code': deviceCode,
@@ -128,6 +129,7 @@ class PayApi {
     'phone': phone,
     'sms_text': ?smsText,
     if (screenshot != null) 'screenshot': base64Encode(screenshot),
+    'screenshot_text': ?screenshotText,
   }, timeout: screenshot == null ? 20 : 60);
 
   Future<PayState> _call(Map<String, String> body, {int timeout = 20}) async {

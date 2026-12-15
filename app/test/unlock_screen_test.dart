@@ -50,11 +50,13 @@ void main() {
     late Box box;
     late List<Map> sent;
     late Map<String, Object?> answer;
+    late String readText;
 
     setUp(() async {
       box = await Hive.openBox('ui', bytes: Uint8List(0));
       sent = [];
       answer = {'status': 'none'};
+      readText = '';
     });
     tearDown(() => box.close());
 
@@ -88,6 +90,7 @@ void main() {
             unlockedProvider.overrideWith((ref) => false),
             payApiProvider.overrideWithValue(PayApi(client)),
             screenshotPickerProvider.overrideWithValue(() async => png),
+            screenshotReaderProvider.overrideWithValue((_) async => readText),
           ],
           child: const MaterialApp(home: UnlockScreen()),
         ),
@@ -174,7 +177,36 @@ void main() {
       final pic = base64Decode(sent.single['screenshot'] as String);
       expect(pic.sublist(0, 4), [0x89, 0x50, 0x4e, 0x47], reason: 'a PNG');
       expect(sent.single.containsKey('sms_text'), isFalse);
+      expect(sent.single.containsKey('screenshot_text'), isFalse);
       expect(find.text('ክፍያዎን እያየን ነው'), findsOneWidget);
+    });
+
+    testWidgets('a receipt screenshot: the number is read and sent with it', (
+      tester,
+    ) async {
+      // What the text reader gives for the Telebirr receipt screen.
+      readText =
+          'Successful\n-101.00 (ETB)\nTransaction Time:\n2026/12/15 22:59:01\n'
+          'Transaction To:\nferuza\nTransaction Number:\nDLF7MF75XP';
+      await open(tester);
+      await tester.tap(find.byKey(const ValueKey('proof-screenshot')));
+      await tester.pump();
+      await fillContact(tester);
+      await tester.runAsync(() async {
+        await tester.tap(find.byKey(const ValueKey('pay-pick')));
+        for (var i = 0; i < 20; i++) {
+          await Future<void>.delayed(const Duration(milliseconds: 50));
+          await tester.pump();
+          if (find.byKey(const ValueKey('pay-shot')).evaluate().isNotEmpty) {
+            break;
+          }
+        }
+      });
+      expect(find.text('የግብይት ቁጥር ተገኝቷል: DLF7MF75XP'), findsOneWidget);
+      answer = {'status': 'pending', 'tx_id': 'DLF7MF75XP'};
+      await send(tester);
+      expect(sent.single['screenshot_text'], readText);
+      expect(sent.single['screenshot'], isNotNull);
     });
 
     testWidgets('name and phone are needed', (tester) async {

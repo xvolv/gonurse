@@ -3,6 +3,9 @@ import 'dart:typed_data' show BytesBuilder;
 import 'dart:ui' as ui;
 
 import 'package:file_picker/file_picker.dart';
+import 'package:google_mlkit_text_recognition/google_mlkit_text_recognition.dart';
+import 'package:path_provider/path_provider.dart';
+import 'dart:io' show File;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -25,6 +28,31 @@ final screenshotPickerProvider = Provider<Future<Uint8List?> Function()>(
       b.add(chunk);
     }
     return b.takeBytes();
+  },
+);
+
+/// Reads the text in a picture on the phone (no internet): the Telebirr
+/// receipt prints "Transaction Number: DLF7MF75XP", so the number can be
+/// found and matched by itself. Empty when nothing could be read. A
+/// provider so tests can replace it.
+final screenshotReaderProvider = Provider<Future<String> Function(Uint8List)>(
+  (ref) => (bytes) async {
+    final reader = TextRecognizer(script: TextRecognitionScript.latin);
+    final file = File(
+      '${(await getTemporaryDirectory()).path}/pay_screenshot.png',
+    );
+    try {
+      await file.writeAsBytes(bytes, flush: true);
+      final read = await reader.processImage(
+        InputImage.fromFilePath(file.path),
+      );
+      return read.text;
+    } catch (_) {
+      return '';
+    } finally {
+      await reader.close();
+      if (await file.exists()) await file.delete();
+    }
   },
 );
 
@@ -57,6 +85,9 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
 
   /// The screenshot, already made small enough to send.
   Uint8List? _shot;
+
+  /// The text read in it (empty if none could be read).
+  String _shotText = '';
   bool _busy = false;
   String? _error;
   Timer? _poll;
@@ -110,10 +141,15 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     if (bytes == null || !mounted) return;
     setState(() => _busy = true);
     final small = await shrinkScreenshot(bytes);
+    // Read from the full picture: small print is clearer there.
+    final text = small == null
+        ? ''
+        : await ref.read(screenshotReaderProvider)(bytes);
     if (!mounted) return;
     setState(() {
       _busy = false;
       _shot = small;
+      _shotText = text;
       _error = small == null ? 'ፎቶው አልተከፈተም። ሌላ ስክሪንሾት ይምረጡ።' : null;
     });
   }
@@ -157,6 +193,9 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
             phone: phone,
             smsText: _byScreenshot ? null : text,
             screenshot: _byScreenshot ? _shot : null,
+            screenshotText: _byScreenshot && _shotText.isNotEmpty
+                ? _shotText
+                : null,
           );
       await applyPayState(ref.read(uiBoxProvider), device, state, (v) {
         ref.read(unlockedProvider.notifier).state = v;
@@ -246,6 +285,9 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                         else
                           _Screenshot(
                             shot: _shot,
+                            txId: _shotText.isEmpty
+                                ? null
+                                : findTxId(_shotText),
                             busy: _busy,
                             onPick: _pickShot,
                           ),
@@ -848,11 +890,15 @@ class _PasteSms extends StatelessWidget {
 class _Screenshot extends StatelessWidget {
   const _Screenshot({
     required this.shot,
+    required this.txId,
     required this.busy,
     required this.onPick,
   });
 
   final Uint8List? shot;
+
+  /// The transaction number read in it, if any.
+  final String? txId;
   final bool busy;
   final VoidCallback onPick;
 
@@ -879,7 +925,33 @@ class _Screenshot extends StatelessWidget {
               fit: BoxFit.contain,
             ),
           ),
-          const SizedBox(height: 10),
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 8),
+            child: Row(
+              children: [
+                Icon(
+                  txId == null ? Icons.info_outline : Icons.check_circle,
+                  size: 20,
+                  color: txId == null
+                      ? colors.onSurfaceVariant
+                      : const Color(0xFF2E7D32),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: Text(
+                    txId == null
+                        ? 'ቁጥሩን ማንበብ አልቻልንም። ይላኩት፤ እኛ አይተን እናረጋግጣለን።'
+                        : 'የግብይት ቁጥር ተገኝቷል: $txId',
+                    key: const ValueKey('pay-shot-found'),
+                    style: const TextStyle(
+                      fontSize: 15,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
         ],
         OutlinedButton.icon(
           key: const ValueKey('pay-pick'),
