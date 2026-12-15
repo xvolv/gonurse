@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'segment_text.dart';
+import '../features/access/access_button.dart';
 
 import '../features/settings/settings_button.dart';
 import '../features/shell/app_shell.dart';
@@ -157,7 +158,7 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
         ),
       ],
     ),
-    actions: const [SettingsButton()],
+    actions: const [AccessButton(), SettingsButton()],
   );
 }
 

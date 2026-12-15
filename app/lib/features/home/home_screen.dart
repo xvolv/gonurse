@@ -6,6 +6,7 @@ import '../../data/providers.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
 import '../access/access.dart';
+import '../access/access_button.dart';
 import '../exam/question.dart';
 import '../news/news.dart';
 import '../news/news_screen.dart';
@@ -47,6 +48,7 @@ class HomeScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    const FreeVersionCard(),
                     const SectionLabel('Study'),
                     ListGroup(
                       children: [
