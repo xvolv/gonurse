@@ -35,3 +35,9 @@ const sourceFilesAssetDir = 'packages/gonurse_files/files/';
 
 /// The notes file of a course, both bundled and on the server.
 String notesFile(String courseId) => '${courseId}_notes.json';
+
+/// Payment details shown on the Unlock screen. Leave a value empty to hide
+/// that line. [payTelegram] is a username without the @.
+const payPrice = '';
+const payTelebirr = '';
+const payTelegram = '';

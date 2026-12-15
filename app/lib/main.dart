@@ -7,6 +7,7 @@ import 'package:path_provider/path_provider.dart';
 import 'data/content_repository.dart';
 import 'data/providers.dart';
 import 'data/settings.dart';
+import 'features/access/access.dart';
 import 'features/shell/app_shell.dart';
 import 'features/news/news.dart';
 import 'theme.dart';
@@ -18,6 +19,9 @@ Future<void> main() async {
   Hive.init((await getApplicationSupportDirectory()).path);
   final contentBox = await Hive.openBox(ContentRepository.boxName);
   final uiBox = await Hive.openBox('ui');
+  final deviceCode = await Access.deviceCode(uiBox);
+  final saved = Access.savedCode(uiBox);
+  final unlocked = saved != null && await Access.verify(deviceCode, saved);
 
   runApp(
     ProviderScope(
@@ -26,6 +30,8 @@ Future<void> main() async {
           ContentRepository(contentBox, loadAsset: rootBundle.loadString),
         ),
         uiBoxProvider.overrideWithValue(uiBox),
+        deviceCodeProvider.overrideWithValue(deviceCode),
+        unlockedProvider.overrideWith((ref) => unlocked),
         newsRepositoryProvider.overrideWithValue(
           NewsRepository(contentBox, loadAsset: rootBundle.loadString),
         ),

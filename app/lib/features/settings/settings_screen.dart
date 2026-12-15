@@ -4,6 +4,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../../data/content_repository.dart';
 import '../../data/providers.dart';
 import '../../data/settings.dart';
+import '../access/access.dart';
+import '../access/unlock_screen.dart';
 import '../ask/ai_target.dart';
 import '../ask/prompt_templates.dart';
 import '../../widgets/brand.dart';
@@ -39,6 +41,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
   Widget build(BuildContext context) {
     final templates = ref.watch(promptTemplatesProvider);
     final target = ref.watch(aiTargetProvider);
+    final unlocked = ref.watch(unlockedProvider);
 
     return Scaffold(
       appBar: PageTopBar(
@@ -66,6 +69,28 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                const SectionLabel('GoNurse'),
+                _Section(
+                  children: [
+                    ListTile(
+                      key: const ValueKey('settings-unlock'),
+                      contentPadding: const EdgeInsets.fromLTRB(16, 0, 12, 0),
+                      minTileHeight: 60,
+                      leading: Icon(
+                        unlocked ? Icons.verified_outlined : Icons.lock_outline,
+                      ),
+                      title: Text(unlocked ? 'Unlocked' : 'Unlock GoNurse'),
+                      subtitle: Text(
+                        unlocked
+                            ? 'Every note and question is open'
+                            : 'Preview only. Unlock every note and question',
+                      ),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => openUnlock(context),
+                    ),
+                  ],
+                ),
+
                 const SectionLabel('Appearance'),
                 _Section(children: [_ThemeRow()]),
 
