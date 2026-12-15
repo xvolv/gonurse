@@ -145,9 +145,15 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     _repaint();
   }
 
+  /// Redraws the pages (marks), and the bar (Undo, Clear).
   void _repaint() {
-    if (_ready) _controller.invalidate();
+    _invalidate();
     _refresh();
+  }
+
+  /// Redraws only the pages: cheap enough for every finger move.
+  void _invalidate() {
+    if (_ready) _controller.invalidate();
   }
 
   void _paintPage(Canvas canvas, Rect pageRect, PdfPage page) {
@@ -289,7 +295,7 @@ class _PdfReaderScreenState extends ConsumerState<PdfReaderScreen> {
     } else if (_live != null) {
       _live!.add(at);
     }
-    _repaint();
+    _invalidate();
   }
 
   void _onUp(PointerEvent e) {
