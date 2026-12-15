@@ -55,6 +55,7 @@ void main() {
           pickerCleanupProvider.overrideWithValue(() async => cleanups++),
           myPdfDirProvider.overrideWith((ref) async => dir),
           pdfViewBuilderProvider.overrideWithValue(fakePdfView),
+          pdfThumbnailerProvider.overrideWithValue((_, _) async => false),
         ],
         child: const MaterialApp(home: CourseListScreen(mode: StudyMode.read)),
       ),
@@ -86,8 +87,7 @@ void main() {
   testWidgets('Library → My PDFs: add, read where she stopped, rename, '
       'delete', (tester) async {
     await openApp(tester);
-    await tap(tester, find.byKey(const ValueKey('my-pdfs')));
-    expect(find.text('My PDFs'), findsOneWidget);
+    await tap(tester, find.text('My files'));
     expect(find.textContaining('even offline'), findsOneWidget);
 
     // Add: the file is copied into the app.
@@ -99,7 +99,7 @@ void main() {
     expect(copy.readAsStringSync(), '%PDF-burns');
 
     // Read: opens the copy on page 1; the page is remembered.
-    await tapIo(tester, find.text('Burns lecture'));
+    await tapIo(tester, find.byKey(ValueKey('pdf-${saved.id}')));
     expect(shown.last, (copy.path, 1));
     setCount!(30);
     turnPage(12);
@@ -112,7 +112,9 @@ void main() {
       findsOneWidget,
       reason: 'in the list, with its size',
     );
-    await tapIo(tester, find.text('Burns lecture'));
+    // Continue reading: the one she read last, at her page.
+    expect(find.byKey(const ValueKey('pdf-continue')), findsOneWidget);
+    await tapIo(tester, find.byKey(const ValueKey('pdf-continue')));
     expect(shown.last, (copy.path, 12), reason: 'reopens where she stopped');
     await tester.pageBack();
     await tester.pumpAndSettle();
@@ -122,7 +124,7 @@ void main() {
     await tap(tester, find.text('Rename'));
     await tester.enterText(find.byType(TextField), 'Burns (Dr. A)');
     await tap(tester, find.text('Save'));
-    expect(find.text('Burns (Dr. A)'), findsOneWidget);
+    expect(find.text('Burns (Dr. A)'), findsWidgets);
 
     // Delete: gone from the list and from the phone.
     await tap(tester, find.byKey(ValueKey('pdf-menu-${saved.id}')));
@@ -137,7 +139,7 @@ void main() {
     tester,
   ) async {
     await openApp(tester);
-    await tap(tester, find.byKey(const ValueKey('my-pdfs')));
+    await tap(tester, find.text('My files'));
 
     await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
     expect(uiBox.get('my_pdfs'), isNull, reason: 'cancelled');
@@ -145,11 +147,17 @@ void main() {
     toPick = [pdf('a.pdf', '1'), pdf('B.PDF', '2')];
     await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
     expect(find.text('2 PDFs added'), findsOneWidget);
+
+    // The same file again (same name and size) is not added twice.
+    toPick = [pdf('a.pdf', '1'), pdf('c.pdf', '3')];
+    await tapIo(tester, find.byKey(const ValueKey('add-pdf')));
+    expect(find.text('PDF added. Already in My files: a'), findsOneWidget);
+    expect(uiBox.get('my_pdfs') as List, hasLength(3));
+    expect(dir.listSync(), hasLength(3), reason: 'the copy was removed');
     final names = [
       for (final m in uiBox.get('my_pdfs') as List) (m as Map)['name'],
     ];
-    expect(names, ['B', 'a']);
-    expect(dir.listSync(), hasLength(2));
+    expect(names, ['c', 'B', 'a']);
   });
 
   testWidgets('the picker\'s temporary copy is moved in, not copied again; '
@@ -157,7 +165,7 @@ void main() {
     final temp = File('${dir.path}${Platform.pathSeparator}picker_cache.pdf')
       ..writeAsStringSync('x' * 3000);
     await openApp(tester);
-    await tap(tester, find.byKey(const ValueKey('my-pdfs')));
+    await tap(tester, find.text('My files'));
 
     toPick = [
       PickedPdf(
@@ -185,7 +193,7 @@ void main() {
 
   testWidgets('a failed copy leaves nothing behind', (tester) async {
     await openApp(tester);
-    await tap(tester, find.byKey(const ValueKey('my-pdfs')));
+    await tap(tester, find.text('My files'));
     toPick = [
       PickedPdf(
         'broken.pdf',

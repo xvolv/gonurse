@@ -3,7 +3,9 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import '../../data/providers.dart';
 import '../../widgets/brand.dart';
+import '../pdf/pdf_store.dart';
 import '../news/news_screen.dart' show formatDate;
 import '../pdf/pdf_reader.dart';
 import 'my_pdfs.dart';
@@ -28,19 +30,60 @@ class MyPdfsScreen extends StatelessWidget {
   );
 }
 
-/// Her PDFs: add, read, rename, delete. Also the My files tab of Library.
-class MyPdfsList extends ConsumerWidget {
+/// How the list is ordered.
+enum PdfSort {
+  recent('Recently read'),
+  name('Name'),
+  added('Newest added'),
+  size('Biggest first');
+
+  const PdfSort(this.label);
+  final String label;
+}
+
+/// Opens one of her PDFs in the reader.
+void openMyPdf(BuildContext context, MyPdf pdf) => Navigator.of(
+  context,
+).push(MaterialPageRoute(builder: (_) => MyPdfScreen(pdfId: pdf.id)));
+
+/// Says what adding did: "PDF added", "2 PDFs added", "Already in My
+/// files: Burns".
+void reportAdded(ScaffoldMessengerState messenger, AddResult r) {
+  final parts = [
+    if (r.added == 1) 'PDF added',
+    if (r.added > 1) '${r.added} PDFs added',
+    if (r.already.isNotEmpty) 'Already in My files: ${r.already.join(', ')}',
+  ];
+  if (parts.isEmpty) return;
+  messenger
+    ..removeCurrentSnackBar()
+    ..showSnackBar(SnackBar(content: Text(parts.join('. '))));
+}
+
+/// Her PDFs: continue reading, add, find, sort, read, rename, delete. Also
+/// the My files tab of Library.
+class MyPdfsList extends ConsumerStatefulWidget {
   const MyPdfsList({super.key});
 
-  Future<void> _add(BuildContext context, WidgetRef ref) async {
+  @override
+  ConsumerState<MyPdfsList> createState() => _MyPdfsListState();
+}
+
+class _MyPdfsListState extends ConsumerState<MyPdfsList> {
+  static const _sortKey = 'my_pdfs_sort';
+  String _search = '';
+
+  PdfSort get _sort =>
+      PdfSort.values.asNameMap()[ref.read(uiBoxProvider).get(_sortKey)] ??
+      PdfSort.recent;
+
+  Future<void> _add() async {
     final messenger = ScaffoldMessenger.of(context);
     try {
-      final n = await ref.read(myPdfsProvider.notifier).pickAndAdd();
-      if (n > 0) {
-        messenger.showSnackBar(
-          SnackBar(content: Text(n == 1 ? 'PDF added' : '$n PDFs added')),
-        );
-      }
+      reportAdded(
+        messenger,
+        await ref.read(myPdfsProvider.notifier).pickAndAdd(),
+      );
     } catch (e) {
       messenger.showSnackBar(
         SnackBar(content: Text('Could not add the PDF.\n$e')),
@@ -48,10 +91,38 @@ class MyPdfsList extends ConsumerWidget {
     }
   }
 
+  List<MyPdf> _sorted(List<MyPdf> pdfs) {
+    final q = _search.toLowerCase();
+    final list = [
+      for (final p in pdfs)
+        if (q.isEmpty || p.name.toLowerCase().contains(q)) p,
+    ];
+    DateTime read(MyPdf p) => p.opened ?? p.added;
+    switch (_sort) {
+      case PdfSort.recent:
+        list.sort((a, b) => read(b).compareTo(read(a)));
+      case PdfSort.name:
+        list.sort(
+          (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
+        );
+      case PdfSort.added:
+        list.sort((a, b) => b.added.compareTo(a.added));
+      case PdfSort.size:
+        list.sort((a, b) => b.bytes.compareTo(a.bytes));
+    }
+    return list;
+  }
+
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  Widget build(BuildContext context) {
     final pdfs = ref.watch(myPdfsProvider);
-    final muted = Theme.of(context).colorScheme.onSurfaceVariant;
+    final colors = Theme.of(context).colorScheme;
+    final muted = colors.onSurfaceVariant;
+    final last = [
+      for (final p in pdfs)
+        if (p.opened != null) p,
+    ]..sort((a, b) => b.opened!.compareTo(a.opened!));
+    final shown = _sorted(pdfs);
     return ListView(
       padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
       children: [
@@ -59,9 +130,13 @@ class MyPdfsList extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              if (last.isNotEmpty) ...[
+                _ContinueCard(last.first),
+                const SizedBox(height: 16),
+              ],
               FilledButton.icon(
                 key: const ValueKey('add-pdf'),
-                onPressed: () => _add(context, ref),
+                onPressed: _add,
                 style: FilledButton.styleFrom(
                   minimumSize: const Size.fromHeight(52),
                 ),
@@ -76,14 +151,86 @@ class MyPdfsList extends ConsumerWidget {
                   padding: const EdgeInsets.fromLTRB(8, 32, 8, 0),
                   child: Text(
                     'Add any PDF, such as a handout, a past paper or a book, '
-                    'and read it here, even offline.',
+                    'and read it here, even offline. You can also open a '
+                    'PDF from Telegram or Files with GoNurse.',
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 16, height: 1.5, color: muted),
                   ),
                 )
               else ...[
-                const SectionLabel('Your PDFs'),
-                ListGroup(children: [for (final pdf in pdfs) _PdfRow(pdf)]),
+                const SizedBox(height: 16),
+                Row(
+                  children: [
+                    if (pdfs.length >= 4)
+                      Expanded(
+                        child: TextField(
+                          key: const ValueKey('pdf-find'),
+                          decoration: const InputDecoration(
+                            prefixIcon: Icon(Icons.search),
+                            hintText: 'Find a PDF',
+                            isDense: true,
+                            border: OutlineInputBorder(
+                              borderRadius: BorderRadius.zero,
+                            ),
+                          ),
+                          onChanged: (v) => setState(() => _search = v.trim()),
+                        ),
+                      )
+                    else
+                      Expanded(
+                        child: Text(
+                          'YOUR PDFS',
+                          style: TextStyle(
+                            fontSize: 12,
+                            fontWeight: FontWeight.w700,
+                            letterSpacing: 0.9,
+                            color: colors.secondary,
+                          ),
+                        ),
+                      ),
+                    PopupMenuButton<PdfSort>(
+                      key: const ValueKey('pdf-sort'),
+                      tooltip: 'Order',
+                      initialValue: _sort,
+                      onSelected: (s) => setState(
+                        () => ref.read(uiBoxProvider).put(_sortKey, s.name),
+                      ),
+                      itemBuilder: (_) => [
+                        for (final s in PdfSort.values)
+                          PopupMenuItem(value: s, child: Text(s.label)),
+                      ],
+                      child: Padding(
+                        padding: const EdgeInsets.symmetric(
+                          horizontal: 8,
+                          vertical: 10,
+                        ),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(Icons.sort, size: 20, color: muted),
+                            const SizedBox(width: 4),
+                            Text(
+                              _sort.label,
+                              style: TextStyle(fontSize: 13, color: muted),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: 8),
+                if (shown.isEmpty)
+                  Padding(
+                    padding: const EdgeInsets.all(24),
+                    child: Text(
+                      'No PDF named like "$_search".',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(color: muted),
+                    ),
+                  )
+                else
+                  ListGroup(children: [for (final pdf in shown) _PdfRow(pdf)]),
                 Padding(
                   padding: const EdgeInsets.fromLTRB(4, 10, 4, 0),
                   child: Text(
@@ -103,6 +250,137 @@ class MyPdfsList extends ConsumerWidget {
   }
 }
 
+/// The first page of a PDF, small; a PDF icon until it is drawn.
+class PdfThumb extends ConsumerWidget {
+  const PdfThumb(this.pdf, {super.key, this.width = 44});
+
+  final MyPdf pdf;
+  final double width;
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final colors = Theme.of(context).colorScheme;
+    final file = ref.watch(pdfThumbProvider(pdf.id)).valueOrNull;
+    return Container(
+      width: width,
+      height: width * 1.3,
+      decoration: BoxDecoration(
+        color: Colors.white,
+        border: Border.all(color: colors.outlineVariant),
+      ),
+      child: file == null
+          ? Icon(Icons.picture_as_pdf_outlined, color: colors.primary)
+          : Image.file(
+              file,
+              fit: BoxFit.cover,
+              alignment: Alignment.topCenter,
+              errorBuilder: (_, _, _) =>
+                  Icon(Icons.picture_as_pdf_outlined, color: colors.primary),
+            ),
+    );
+  }
+}
+
+/// A thin line showing how far she has read.
+class _Progress extends StatelessWidget {
+  const _Progress(this.value);
+
+  final double value;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return SizedBox(
+      height: 3,
+      child: LayoutBuilder(
+        builder: (context, box) => Stack(
+          children: [
+            Positioned.fill(child: ColoredBox(color: colors.outlineVariant)),
+            Positioned(
+              left: 0,
+              top: 0,
+              bottom: 0,
+              width: box.maxWidth * value.clamp(0, 1),
+              child: ColoredBox(color: colors.primary),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// The PDF she read last, to go straight back to it.
+class _ContinueCard extends StatelessWidget {
+  const _ContinueCard(this.pdf);
+
+  final MyPdf pdf;
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: Theme.of(context).cardTheme.color,
+        border: Border.all(color: colors.outlineVariant),
+      ),
+      child: InkWell(
+        key: const ValueKey('pdf-continue'),
+        onTap: () => openMyPdf(context, pdf),
+        child: Padding(
+          padding: const EdgeInsets.all(14),
+          child: Row(
+            children: [
+              PdfThumb(pdf, width: 56),
+              const SizedBox(width: 14),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'CONTINUE READING',
+                      style: TextStyle(
+                        fontSize: 11.5,
+                        fontWeight: FontWeight.w700,
+                        letterSpacing: 0.8,
+                        color: colors.primary,
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      pdf.name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                        height: 1.3,
+                      ),
+                    ),
+                    const SizedBox(height: 6),
+                    if (pdf.pages > 0) ...[
+                      _Progress(pdf.progress),
+                      const SizedBox(height: 6),
+                      Text(
+                        'Page ${pdf.page} of ${pdf.pages}',
+                        style: TextStyle(
+                          fontSize: 13,
+                          color: colors.onSurfaceVariant,
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+              Icon(Icons.chevron_right, color: colors.outline),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 enum _Action { rename, delete }
 
 class _PdfRow extends ConsumerWidget {
@@ -113,24 +391,25 @@ class _PdfRow extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final colors = Theme.of(context).colorScheme;
+    final box = ref.watch(uiBoxProvider);
+    final bookmarks = PdfStore.bookmarks(box, pdf.doc).length;
     final where = [
       pdf.pages > 0
           ? 'Page ${pdf.page} of ${pdf.pages}'
           : 'Added ${formatDate(pdf.added)}',
       if (pdf.bytes > 0) formatSize(pdf.bytes),
+      if (bookmarks > 0) bookmarks == 1 ? '1 bookmark' : '$bookmarks bookmarks',
     ].join(' · ');
     return Material(
       type: MaterialType.transparency,
       child: InkWell(
         key: ValueKey('pdf-${pdf.id}'),
-        onTap: () => Navigator.of(
-          context,
-        ).push(MaterialPageRoute(builder: (_) => MyPdfScreen(pdfId: pdf.id))),
+        onTap: () => openMyPdf(context, pdf),
         child: Padding(
           padding: const EdgeInsets.fromLTRB(16, 10, 0, 10),
           child: Row(
             children: [
-              Icon(Icons.picture_as_pdf_outlined, color: colors.primary),
+              PdfThumb(pdf),
               const SizedBox(width: 14),
               Expanded(
                 child: Column(
@@ -154,6 +433,10 @@ class _PdfRow extends ConsumerWidget {
                         color: colors.onSurfaceVariant,
                       ),
                     ),
+                    if (pdf.pages > 0) ...[
+                      const SizedBox(height: 6),
+                      _Progress(pdf.progress),
+                    ],
                   ],
                 ),
               ),
@@ -189,7 +472,10 @@ class _PdfRow extends ConsumerWidget {
       context: context,
       builder: (context) => AlertDialog(
         title: const Text('Delete this PDF?'),
-        content: Text('"${pdf.name}" will be removed from GoNurse.'),
+        content: Text(
+          '"${pdf.name}" will be removed from GoNurse, with its bookmarks '
+          'and marks.',
+        ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
@@ -268,7 +554,10 @@ class _MyPdfScreenState extends ConsumerState<MyPdfScreen> {
   @override
   void initState() {
     super.initState();
-    ref.read(myPdfsProvider.notifier).opened(_start);
+    // After the first frame: the list must not change while building.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) ref.read(myPdfsProvider.notifier).opened(_start);
+    });
   }
 
   @override

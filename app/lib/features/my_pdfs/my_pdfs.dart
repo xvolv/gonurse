@@ -1,8 +1,10 @@
 import 'dart:io';
+import 'dart:ui' as ui;
 
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:path_provider/path_provider.dart';
+import 'package:pdfrx/pdfrx.dart';
 
 import '../../data/providers.dart';
 import '../pdf/pdf_store.dart';
@@ -43,6 +45,9 @@ class MyPdf {
 
   /// The copy's file name inside the app's PDF folder.
   String get fileName => '$id.pdf';
+
+  /// A small picture of the first page, next to the copy.
+  String get thumbName => '$id.png';
 
   MyPdf copyWith({
     String? name,
@@ -126,6 +131,72 @@ final myPdfDirProvider = FutureProvider<Directory>((ref) async {
     ..createSync(recursive: true);
 });
 
+/// Draws the first page of the PDF at [pdf] into a small PNG at [png].
+/// False when it can't (a locked or broken file). A provider so tests
+/// (which have no PDFium) can replace it.
+final pdfThumbnailerProvider =
+    Provider<Future<bool> Function(String pdf, String png)>(
+      (ref) => _renderThumbnail,
+    );
+
+Future<bool> _renderThumbnail(String pdf, String png) async {
+  await pdfrxFlutterInitialize();
+  final doc = await PdfDocument.openFile(pdf);
+  try {
+    if (doc.pages.isEmpty) return false;
+    final page = doc.pages.first;
+    const w = 180;
+    final h = (w * page.height / page.width).round().clamp(1, 4 * w);
+    final img = await page.render(
+      width: w,
+      height: h,
+      fullWidth: w.toDouble(),
+      fullHeight: h.toDouble(),
+      backgroundColor: 0xFFFFFFFF,
+    );
+    if (img == null) return false;
+    try {
+      final image = await img.createImage();
+      final data = await image.toByteData(format: ui.ImageByteFormat.png);
+      image.dispose();
+      if (data == null) return false;
+      await File(png).writeAsBytes(data.buffer.asUint8List(), flush: true);
+      return true;
+    } finally {
+      img.dispose();
+    }
+  } finally {
+    await doc.dispose();
+  }
+}
+
+/// The first-page picture of a PDF, made the first time it is asked for.
+/// Null while there is none (or the file can't be drawn).
+final pdfThumbProvider = FutureProvider.autoDispose.family<File?, String>((
+  ref,
+  id,
+) async {
+  final pdf = ref.read(myPdfsProvider).where((p) => p.id == id).firstOrNull;
+  if (pdf == null) return null;
+  final dir = await ref.read(myPdfDirProvider.future);
+  final sep = Platform.pathSeparator;
+  final png = File('${dir.path}$sep${pdf.thumbName}');
+  if (png.existsSync() && png.lengthSync() > 0) return png;
+  final source = File('${dir.path}$sep${pdf.fileName}');
+  if (!source.existsSync()) return null;
+  try {
+    final ok = await ref.read(pdfThumbnailerProvider)(source.path, png.path);
+    return ok && png.existsSync() ? png : null;
+  } catch (_) {
+    if (png.existsSync()) await png.delete();
+    return null;
+  }
+});
+
+/// What adding PDFs did: how many came in, and the names of those she had
+/// already (same name and size), which were left out.
+typedef AddResult = ({int added, List<String> already});
+
 /// Her PDFs, newest first, kept in the `ui` box.
 final myPdfsProvider = NotifierProvider<MyPdfsNotifier, List<MyPdf>>(
   MyPdfsNotifier.new,
@@ -150,11 +221,15 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
     return File('${dir.path}${Platform.pathSeparator}${pdf.fileName}');
   }
 
-  /// Opens the picker and copies each chosen PDF in. Returns how many were
-  /// added.
-  Future<int> pickAndAdd() async {
-    final picked = await ref.read(pdfPickerProvider)();
+  /// Opens the picker and copies each chosen PDF in.
+  Future<AddResult> pickAndAdd() async =>
+      add(await ref.read(pdfPickerProvider)());
+
+  /// Copies each PDF in (from the picker, or shared from another app).
+  /// One she has already (same name and size) is left out.
+  Future<AddResult> add(List<PickedPdf> picked) async {
     var added = <MyPdf>[];
+    final already = <String>[];
     for (final (i, p) in picked.indexed) {
       final pdf = MyPdf(
         id: '${DateTime.now().microsecondsSinceEpoch}$i',
@@ -169,7 +244,17 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
         if (file.existsSync()) await file.delete();
         rethrow;
       }
-      added = [pdf.copyWith(bytes: file.lengthSync()), ...added];
+      final bytes = file.lengthSync();
+      final same = [
+        ...state,
+        ...added,
+      ].where((p) => p.bytes == bytes && p.name == pdf.name);
+      if (same.isNotEmpty) {
+        await file.delete();
+        already.add(pdf.name);
+        continue;
+      }
+      added = [pdf.copyWith(bytes: bytes), ...added];
     }
     if (added.isNotEmpty) _save([...added, ...state]);
     try {
@@ -177,8 +262,16 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
     } catch (_) {
       // The cache is the phone's to clear; nothing she needs to know.
     }
-    return added.length;
+    return (added: added.length, already: already);
   }
+
+  /// The PDF she added last (for opening one shared from another app).
+  MyPdf? get newest => state.firstOrNull;
+
+  /// Her PDF with this name and size, if she has it.
+  MyPdf? find(String name, int bytes) => state
+      .where((p) => p.name == _title(name) && p.bytes == bytes)
+      .firstOrNull;
 
   /// Moves the picker's temporary copy in (no extra space); otherwise
   /// copies the bytes.
@@ -227,6 +320,10 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
   Future<void> delete(MyPdf pdf) async {
     final file = await fileOf(pdf);
     if (file.existsSync()) await file.delete();
+    final thumb = File(
+      '${file.parent.path}${Platform.pathSeparator}${pdf.thumbName}',
+    );
+    if (thumb.existsSync()) await thumb.delete();
     await PdfStore.forget(ref.read(uiBoxProvider), pdf.doc);
     _save([
       for (final p in state)
