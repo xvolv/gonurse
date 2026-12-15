@@ -26,12 +26,28 @@ class MainActivity : FlutterActivity() {
         // device code (and its unlock code) survives one (see access.dart).
         MethodChannel(messenger, "gonurse/device")
             .setMethodCallHandler { call, result ->
-                if (call.method == "androidId") {
-                    result.success(
+                when (call.method) {
+                    "androidId" -> result.success(
                         Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID)
                     )
-                } else {
-                    result.notImplemented()
+                    // Opens an installed app (DeepSeek); false when it isn't
+                    // installed, so the caller opens the website instead.
+                    "openApp" -> {
+                        val launch = packageManager.getLaunchIntentForPackage(
+                            call.arguments as String
+                        )
+                        if (launch == null) {
+                            result.success(false)
+                        } else {
+                            try {
+                                startActivity(launch.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                                result.success(true)
+                            } catch (e: Exception) {
+                                result.success(false)
+                            }
+                        }
+                    }
+                    else -> result.notImplemented()
                 }
             }
         // The screen stays on while she reads (lib/widgets/keep_screen_on.dart).

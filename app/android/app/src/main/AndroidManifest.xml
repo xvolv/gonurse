@@ -73,6 +73,8 @@
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
         </intent>
+        <!-- Ask AI opens the DeepSeek app by its package (MainActivity openApp). -->
+        <package android:name="com.deepseek.chat" />
         <!-- Ask AI opens chatgpt.com / chat.deepseek.com (url_launcher). -->
         <intent>
             <action android:name="android.intent.action.VIEW"/>

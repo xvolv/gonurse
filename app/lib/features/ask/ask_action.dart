@@ -9,11 +9,28 @@ import '../../models/course.dart';
 import 'ai_target.dart';
 import 'prompt_templates.dart';
 
+/// AI sites whose Android app doesn't open their links (so the link would
+/// open the browser): the app is opened by its package instead.
+const _appsBySite = {'chat.deepseek.com': 'com.deepseek.chat'};
+
+const _device = MethodChannel('gonurse/device');
+
 /// Opens a URL outside the app (the AI's app if installed, else the
 /// browser). A provider so tests can replace it.
 final urlOpenerProvider = Provider<Future<bool> Function(Uri)>(
-  (ref) =>
-      (uri) => launchUrl(uri, mode: LaunchMode.externalApplication),
+  (ref) => (uri) async {
+    final app = _appsBySite[uri.host];
+    if (app != null) {
+      try {
+        if (await _device.invokeMethod<bool>('openApp', app) ?? false) {
+          return true;
+        }
+      } catch (_) {
+        // No app side: the link below.
+      }
+    }
+    return launchUrl(uri, mode: LaunchMode.externalApplication);
+  },
 );
 
 /// The lines she asked about, highlighted when she comes back to the app.
