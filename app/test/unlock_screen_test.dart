@@ -106,6 +106,17 @@ void main() {
       );
     }
 
+    /// Copies [text] (as from the SMS app) and taps Paste.
+    Future<void> paste(WidgetTester tester, String text) async {
+      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+        SystemChannels.platform,
+        (call) async =>
+            call.method == 'Clipboard.getData' ? {'text': text} : null,
+      );
+      await tester.tap(find.byKey(const ValueKey('pay-paste')));
+      await tester.pumpAndSettle();
+    }
+
     Future<void> send(WidgetTester tester) async {
       await tester.ensureVisible(find.byKey(const ValueKey('pay-submit')));
       await tester.tap(find.byKey(const ValueKey('pay-submit')));
@@ -117,15 +128,9 @@ void main() {
     ) async {
       await open(tester);
       expect(find.text('GoNurseን ይክፈቱ'), findsOneWidget);
-      Clipboard.setData(const ClipboardData(text: studentSms));
-      tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
-        SystemChannels.platform,
-        (call) async =>
-            call.method == 'Clipboard.getData' ? {'text': studentSms} : null,
-      );
-      await tester.tap(find.byKey(const ValueKey('pay-paste')));
-      await tester.pumpAndSettle();
-      expect(find.text('የግብይት ቁጥር ተገኝቷል: DLF8MEEZVM'), findsOneWidget);
+      await paste(tester, studentSms);
+      expect(find.text('DLF8MEEZVM'), findsOneWidget);
+      expect(find.text('Paste again'), findsOneWidget);
 
       answer = {'status': 'pending', 'tx_id': 'DLF8MEEZVM'};
       await fillContact(tester);
@@ -138,12 +143,8 @@ void main() {
 
     testWidgets('a message without a number is not sent', (tester) async {
       await open(tester);
-      await tester.enterText(
-        find.byKey(const ValueKey('pay-sms')),
-        'I paid 100 birr',
-      );
-      await tester.pump();
-      expect(find.text('የግብይት ቁጥር አልተገኘም። ሙሉውን መልዕክት ይለጥፉ።'), findsOneWidget);
+      await paste(tester, 'I paid 100 birr');
+      expect(find.text('የግብይት ቁጥር አልተገኘም'), findsOneWidget);
       await fillContact(tester);
       await send(tester);
       expect(sent, isEmpty);
@@ -211,7 +212,7 @@ void main() {
 
     testWidgets('name and phone are needed', (tester) async {
       await open(tester);
-      await tester.enterText(find.byKey(const ValueKey('pay-sms')), studentSms);
+      await paste(tester, studentSms);
       await send(tester);
       expect(sent, isEmpty);
       expect(find.text('ስምዎንና ስልክ ቁጥርዎን ያስገቡ።'), findsOneWidget);

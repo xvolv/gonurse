@@ -127,7 +127,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     final text = (await Clipboard.getData(Clipboard.kTextPlain))?.text;
     if (!mounted) return;
     if (text == null || text.trim().isEmpty) {
-      setState(() => _error = 'ምንም አልተቀዳም። መጀመሪያ መልዕክቱን ገልብጡት (Copy)።');
+      setState(() => _error = 'መጀመሪያ የ127 መልዕክቱን Copy ያድርጉ።');
       return;
     }
     setState(() {
@@ -256,18 +256,6 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                                 'GoNurse ወደ ሌላ ስልክ ተዛውሯል። እንደገና ይክፈሉ '
                                 'ወይም ያግኙን።',
                           ),
-                        Padding(
-                          padding: const EdgeInsets.only(bottom: 12),
-                          child: Text(
-                            'ከከፈሉ በኋላ ቴሌብር ከ127 መልዕክት ይልክልዎታል። ያንን '
-                            'መልዕክት ከሁለቱ በአንዱ መንገድ ይላኩልን።',
-                            style: TextStyle(
-                              fontSize: 15,
-                              height: 1.5,
-                              color: colors.onSurfaceVariant,
-                            ),
-                          ),
-                        ),
                         _ProofChoice(
                           byScreenshot: _byScreenshot,
                           onChanged: (v) => setState(() {
@@ -277,11 +265,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                         ),
                         const SizedBox(height: 12),
                         if (!_byScreenshot)
-                          _PasteSms(
-                            controller: _sms,
-                            onPaste: _paste,
-                            onChanged: () => setState(() => _error = null),
-                          )
+                          _PasteSms(text: _sms.text, onPaste: _paste)
                         else
                           _Screenshot(
                             shot: _shot,
@@ -329,7 +313,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                             ),
                           ),
                           onPressed: _busy ? null : _submit,
-                          child: Text(_busy ? 'በመላክ ላይ...' : 'ላክ'),
+                          child: Text(_busy ? 'Sending...' : 'Send'),
                         ),
                       ],
                       const SizedBox(height: 28),
@@ -749,139 +733,96 @@ class _ProofChoice extends StatelessWidget {
 
     return Row(
       children: [
-        option(false, Icons.sms_outlined, 'መልዕክቱን ይለጥፉ', 'proof-sms'),
+        option(false, Icons.sms_outlined, 'የ127 መልዕክት', 'proof-sms'),
         const SizedBox(width: 10),
-        option(true, Icons.image_outlined, 'ስክሪንሾት ይላኩ', 'proof-screenshot'),
+        option(true, Icons.image_outlined, 'ስክሪንሾት', 'proof-screenshot'),
       ],
     );
   }
 }
 
-/// Numbered steps, short enough to follow one at a time.
-class _Steps extends StatelessWidget {
-  const _Steps(this.steps);
+/// Paste the SMS from 127: one big Paste button; once pasted, the number
+/// found and the start of the message (not the whole text: too much to
+/// read), with Paste again.
+class _PasteSms extends StatelessWidget {
+  const _PasteSms({required this.text, required this.onPaste});
 
-  final List<String> steps;
+  final String text;
+  final VoidCallback onPaste;
 
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 10),
+    final pasteStyle = OutlinedButton.styleFrom(
+      minimumSize: const Size.fromHeight(60),
+      shape: const RoundedRectangleBorder(),
+      textStyle: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
+    );
+    if (text.isEmpty) {
+      return OutlinedButton.icon(
+        key: const ValueKey('pay-paste'),
+        style: pasteStyle,
+        icon: const Icon(Icons.content_paste),
+        label: const Text('Paste'),
+        onPressed: onPaste,
+      );
+    }
+    final tx = findTxId(text);
+    final ok = tx != null;
+    return Container(
+      key: const ValueKey('pay-pasted'),
+      padding: const EdgeInsets.fromLTRB(14, 12, 6, 6),
+      decoration: BoxDecoration(
+        border: Border.all(
+          color: ok ? const Color(0xFF2E7D32) : colors.error,
+          width: 1.5,
+        ),
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          for (final (i, step) in steps.indexed)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 6),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  SizedBox(
-                    width: 24,
-                    child: Text(
-                      '${i + 1}.',
-                      style: TextStyle(
-                        fontWeight: FontWeight.w800,
-                        color: colors.primary,
-                        fontSize: 15,
-                      ),
-                    ),
-                  ),
-                  Expanded(
-                    child: Text(
-                      step,
-                      style: const TextStyle(fontSize: 15, height: 1.45),
-                    ),
-                  ),
-                ],
+          Row(
+            children: [
+              Icon(
+                ok ? Icons.check_circle : Icons.error_outline,
+                color: ok ? const Color(0xFF2E7D32) : colors.error,
               ),
+              const SizedBox(width: 10),
+              Expanded(
+                child: Text(
+                  ok ? tx : 'የግብይት ቁጥር አልተገኘም',
+                  key: const ValueKey('pay-found'),
+                  style: TextStyle(
+                    fontSize: ok ? 20 : 16,
+                    fontWeight: FontWeight.w800,
+                    letterSpacing: ok ? 1.5 : 0,
+                    color: ok ? null : colors.error,
+                  ),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 6),
+          Padding(
+            padding: const EdgeInsets.only(right: 8),
+            child: Text(
+              text,
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: TextStyle(fontSize: 13, color: colors.onSurfaceVariant),
             ),
+          ),
+          Align(
+            alignment: Alignment.centerRight,
+            child: TextButton.icon(
+              key: const ValueKey('pay-paste'),
+              icon: const Icon(Icons.content_paste, size: 18),
+              label: const Text('Paste again'),
+              onPressed: onPaste,
+            ),
+          ),
         ],
       ),
-    );
-  }
-}
-
-/// Paste the whole SMS from 127; shows the number found in it.
-class _PasteSms extends StatelessWidget {
-  const _PasteSms({
-    required this.controller,
-    required this.onPaste,
-    required this.onChanged,
-  });
-
-  final TextEditingController controller;
-  final VoidCallback onPaste;
-  final VoidCallback onChanged;
-
-  @override
-  Widget build(BuildContext context) {
-    final colors = Theme.of(context).colorScheme;
-    final text = controller.text.trim();
-    final tx = text.isEmpty ? null : findTxId(text);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        const _Steps([
-          'ከ127 የመጣውን የቴሌብር መልዕክት ይክፈቱ።',
-          'መልዕክቱን ተጭነው ይያዙና "Copy" (ቅዳ) ይንኩ።',
-          'ወደዚህ ተመልሰው ከታች "ለጥፍ" የሚለውን ይንኩ።',
-        ]),
-        OutlinedButton.icon(
-          key: const ValueKey('pay-paste'),
-          style: OutlinedButton.styleFrom(
-            minimumSize: const Size.fromHeight(50),
-            shape: const RoundedRectangleBorder(),
-            textStyle: const TextStyle(
-              fontSize: 16,
-              fontWeight: FontWeight.w700,
-            ),
-          ),
-          icon: const Icon(Icons.content_paste),
-          label: const Text('ለጥፍ'),
-          onPressed: onPaste,
-        ),
-        const SizedBox(height: 10),
-        TextField(
-          key: const ValueKey('pay-sms'),
-          controller: controller,
-          minLines: 3,
-          maxLines: 8,
-          onChanged: (_) => onChanged(),
-          decoration: const InputDecoration(
-            border: OutlineInputBorder(borderRadius: BorderRadius.zero),
-            hintText: 'የቴሌብር መልዕክቱ እዚህ ይታያል',
-          ),
-        ),
-        if (text.isNotEmpty)
-          Padding(
-            padding: const EdgeInsets.only(top: 8),
-            child: Row(
-              children: [
-                Icon(
-                  tx == null ? Icons.error_outline : Icons.check_circle,
-                  size: 20,
-                  color: tx == null ? colors.error : const Color(0xFF2E7D32),
-                ),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    tx == null
-                        ? 'የግብይት ቁጥር አልተገኘም። ሙሉውን መልዕክት ይለጥፉ።'
-                        : 'የግብይት ቁጥር ተገኝቷል: $tx',
-                    key: const ValueKey('pay-found'),
-                    style: TextStyle(
-                      fontSize: 15,
-                      fontWeight: FontWeight.w600,
-                      color: tx == null ? colors.error : null,
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          ),
-      ],
     );
   }
 }
@@ -908,11 +849,6 @@ class _Screenshot extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const _Steps([
-          'ከ127 የመጣውን መልዕክት ወይም የቴሌብር ደረሰኙን ይክፈቱ።',
-          'ስክሪንሾት ያንሱ (የድምፅ መቀነሻና የማጥፊያ ቁልፍን አንድ ላይ ይጫኑ)።',
-          'ወደዚህ ተመልሰው ከታች "ስክሪንሾት ይምረጡ" የሚለውን ይንኩ።',
-        ]),
         if (shot != null) ...[
           Container(
             constraints: const BoxConstraints(maxHeight: 320),
@@ -956,10 +892,10 @@ class _Screenshot extends StatelessWidget {
         OutlinedButton.icon(
           key: const ValueKey('pay-pick'),
           style: OutlinedButton.styleFrom(
-            minimumSize: const Size.fromHeight(50),
+            minimumSize: const Size.fromHeight(60),
             shape: const RoundedRectangleBorder(),
             textStyle: const TextStyle(
-              fontSize: 16,
+              fontSize: 17,
               fontWeight: FontWeight.w700,
             ),
           ),
