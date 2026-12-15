@@ -185,7 +185,7 @@ class AccessSync {
 }
 
 /// Saves an approved unlock code (after checking it), or clears it when the
-/// phone was moved away from.
+/// phone was moved away from or the admin revoked it.
 Future<void> applyPayState(
   Box box,
   String device,
@@ -197,7 +197,9 @@ Future<void> applyPayState(
       await Access.saveCode(box, state.unlockCode!);
       setUnlocked(true);
     }
-  } else if (state.status == PayStatus.moved) {
+  } else if (state.status == PayStatus.moved ||
+      state.status == PayStatus.rejected) {
+    // Moved to another phone, or revoked by the admin.
     await Access.clearCode(box);
     setUnlocked(false);
   }

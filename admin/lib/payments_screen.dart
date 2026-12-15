@@ -1,0 +1,478 @@
+import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
+
+import 'api.dart';
+
+const _filters = {
+  'waiting': 'Waiting',
+  'approved': 'Approved',
+  'rejected': 'Rejected',
+  'all': 'All',
+};
+
+/// Every student payment, live. Waiting (pending or review) first.
+class PaymentsScreen extends StatefulWidget {
+  const PaymentsScreen({super.key});
+
+  @override
+  State<PaymentsScreen> createState() => _PaymentsScreenState();
+}
+
+class _PaymentsScreenState extends State<PaymentsScreen> {
+  String _filter = 'waiting';
+  String _search = '';
+
+  final _stream = db
+      .from('payments')
+      .stream(primaryKey: ['id'])
+      .order('created_at', ascending: false);
+
+  bool _shows(Map p) {
+    final status = p['status'] as String;
+    final ok = switch (_filter) {
+      'waiting' => status == 'pending' || status == 'review',
+      'all' => true,
+      _ => status == _filter,
+    };
+    if (!ok) return false;
+    if (_search.isEmpty) return true;
+    final q = _search.toLowerCase();
+    return [
+      p['name'],
+      p['phone'],
+      p['tx_id'],
+      p['device_code'],
+    ].any((v) => '$v'.toLowerCase().contains(q));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return SafeArea(
+      child: StreamBuilder<List<Map<String, dynamic>>>(
+        stream: _stream,
+        builder: (context, snap) {
+          if (snap.hasError) {
+            return Center(child: Text('Could not load: ${snap.error}'));
+          }
+          final all = snap.data;
+          if (all == null) {
+            return const Center(child: CircularProgressIndicator());
+          }
+          final shown = all.where(_shows).toList();
+          final today = DateTime.now();
+          final approvedToday = all.where((p) {
+            final at = DateTime.tryParse('${p['decided_at']}')?.toLocal();
+            return p['status'] == 'approved' &&
+                at != null &&
+                at.year == today.year &&
+                at.month == today.month &&
+                at.day == today.day;
+          }).length;
+          final waiting = all
+              .where((p) => p['status'] == 'pending' || p['status'] == 'review')
+              .length;
+
+          return ListView(
+            padding: const EdgeInsets.fromLTRB(16, 16, 16, 24),
+            children: [
+              Row(
+                children: [
+                  _Stat('Waiting', '$waiting', colors.primary),
+                  const SizedBox(width: 12),
+                  _Stat('Approved today', '$approvedToday', colors.secondary),
+                  const SizedBox(width: 12),
+                  _Stat(
+                    'Students',
+                    '${all.where((p) => p['status'] == 'approved').length}',
+                    colors.onSurface,
+                  ),
+                ],
+              ),
+              const SizedBox(height: 16),
+              TextField(
+                decoration: const InputDecoration(
+                  prefixIcon: Icon(Icons.search),
+                  hintText: 'Name, phone, transaction or phone ID',
+                  border: OutlineInputBorder(borderRadius: BorderRadius.zero),
+                  isDense: true,
+                ),
+                onChanged: (v) => setState(() => _search = v.trim()),
+              ),
+              const SizedBox(height: 12),
+              Wrap(
+                spacing: 8,
+                children: [
+                  for (final MapEntry(:key, :value) in _filters.entries)
+                    ChoiceChip(
+                      shape: const RoundedRectangleBorder(),
+                      label: Text(value),
+                      selected: _filter == key,
+                      onSelected: (_) => setState(() => _filter = key),
+                    ),
+                ],
+              ),
+              const SizedBox(height: 12),
+              if (shown.isEmpty)
+                Padding(
+                  padding: const EdgeInsets.only(top: 48),
+                  child: Text(
+                    'Nothing here.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: colors.onSurfaceVariant),
+                  ),
+                ),
+              for (final p in shown) _PaymentRow(p),
+            ],
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _Stat extends StatelessWidget {
+  const _Stat(this.label, this.value, this.color);
+
+  final String label;
+  final String value;
+  final Color color;
+
+  @override
+  Widget build(BuildContext context) => Expanded(
+    child: DecoratedBox(
+      decoration: BoxDecoration(
+        border: Border.all(color: Theme.of(context).colorScheme.outlineVariant),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(12, 10, 8, 10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              value,
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w800,
+                color: color,
+              ),
+            ),
+            Text(label, style: const TextStyle(fontSize: 12)),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+String when(Object? iso) {
+  final t = DateTime.tryParse('$iso')?.toLocal();
+  return t == null ? '' : DateFormat('d MMM, HH:mm').format(t);
+}
+
+Color statusColor(BuildContext context, String status) {
+  final c = Theme.of(context).colorScheme;
+  return switch (status) {
+    'approved' => const Color(0xFF2E7D32),
+    'rejected' => c.error,
+    'review' => c.secondary,
+    _ => c.primary,
+  };
+}
+
+class _PaymentRow extends StatelessWidget {
+  const _PaymentRow(this.p);
+
+  final Map<String, dynamic> p;
+
+  @override
+  Widget build(BuildContext context) {
+    final status = p['status'] as String;
+    return Card(
+      margin: const EdgeInsets.only(bottom: 8),
+      child: InkWell(
+        onTap: () => showModalBottomSheet(
+          context: context,
+          isScrollControlled: true,
+          showDragHandle: true,
+          builder: (_) => PaymentSheet(p),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+          child: Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      '${p['name']}',
+                      style: const TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text('${p['tx_id']}  ·  ${p['phone']}'),
+                    Text(
+                      when(p['created_at']),
+                      style: const TextStyle(fontSize: 12),
+                    ),
+                  ],
+                ),
+              ),
+              Text(
+                status.toUpperCase(),
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: 1,
+                  color: statusColor(context, status),
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One payment: details, the matching Telebirr SMS, and the actions.
+class PaymentSheet extends StatefulWidget {
+  const PaymentSheet(this.p, {super.key});
+
+  final Map<String, dynamic> p;
+
+  @override
+  State<PaymentSheet> createState() => _PaymentSheetState();
+}
+
+class _PaymentSheetState extends State<PaymentSheet> {
+  bool _busy = false;
+  late final Future<Map<String, dynamic>?> _sms = db
+      .from('sms')
+      .select()
+      .eq('tx_id', widget.p['tx_id'] as String)
+      .maybeSingle();
+
+  Future<void> _run(
+    String action,
+    Map<String, Object?> args,
+    String done,
+  ) async {
+    setState(() => _busy = true);
+    try {
+      await adminAction(action, {'id': widget.p['id'], ...args});
+      if (!mounted) return;
+      Navigator.pop(context);
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(done)));
+    } catch (e) {
+      if (!mounted) return;
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text('Failed: $e')));
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  Future<String?> _ask(String title, String label) {
+    final c = TextEditingController();
+    return showDialog<String>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(title),
+        content: TextField(
+          controller: c,
+          autofocus: true,
+          decoration: InputDecoration(labelText: label),
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: const Text('Cancel'),
+          ),
+          FilledButton(
+            onPressed: () => Navigator.pop(context, c.text.trim()),
+            child: const Text('OK'),
+          ),
+        ],
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final p = widget.p;
+    final status = p['status'] as String;
+    final colors = Theme.of(context).colorScheme;
+    final square = FilledButton.styleFrom(
+      minimumSize: const Size.fromHeight(48),
+      shape: const RoundedRectangleBorder(),
+    );
+    final squareOutline = OutlinedButton.styleFrom(
+      minimumSize: const Size.fromHeight(48),
+      shape: const RoundedRectangleBorder(),
+    );
+
+    return SafeArea(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(20, 0, 20, 20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              '${p['name']}',
+              style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w800),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              status.toUpperCase(),
+              style: TextStyle(
+                fontWeight: FontWeight.w800,
+                letterSpacing: 1,
+                color: statusColor(context, status),
+              ),
+            ),
+            if (p['reason'] != null) Text('${p['reason']}'),
+            const SizedBox(height: 12),
+            _Info('Phone', '${p['phone']}'),
+            _Info('Transaction', '${p['tx_id']}'),
+            _Info('Phone ID', '${p['device_code']}'),
+            _Info('Sent', when(p['created_at'])),
+            if (p['decided_at'] != null)
+              _Info('Decided', '${when(p['decided_at'])} (${p['decided_by']})'),
+            if ((p['old_devices'] as List?)?.isNotEmpty ?? false)
+              _Info('Old phones', (p['old_devices'] as List).join(', ')),
+            const SizedBox(height: 12),
+            const Text(
+              'TELEBIRR SMS',
+              style: TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w700,
+                letterSpacing: 1,
+              ),
+            ),
+            const SizedBox(height: 6),
+            FutureBuilder(
+              future: _sms,
+              builder: (context, snap) {
+                if (snap.connectionState != ConnectionState.done) {
+                  return const LinearProgressIndicator();
+                }
+                final sms = snap.data;
+                if (sms == null) {
+                  return Text(
+                    'No SMS with this transaction number yet.',
+                    style: TextStyle(color: colors.error),
+                  );
+                }
+                return Text(
+                  '${birr(sms['amount'] as num?)} from ${sms['payer']}, '
+                  '${when(sms['paid_at'] ?? sms['created_at'])}',
+                  style: const TextStyle(fontWeight: FontWeight.w600),
+                );
+              },
+            ),
+            const SizedBox(height: 20),
+            if (status != 'approved')
+              FilledButton.icon(
+                style: square,
+                icon: const Icon(Icons.check),
+                label: const Text('Approve'),
+                onPressed: _busy
+                    ? null
+                    : () => _run('approve', {}, 'Approved. Their app unlocks.'),
+              ),
+            if (status != 'rejected' && status != 'approved') ...[
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
+                style: squareOutline,
+                icon: const Icon(Icons.close),
+                label: const Text('Reject'),
+                onPressed: _busy
+                    ? null
+                    : () async {
+                        final reason = await _ask(
+                          'Reject payment',
+                          'Reason the student sees',
+                        );
+                        if (reason != null) {
+                          await _run('reject', {'reason': reason}, 'Rejected.');
+                        }
+                      },
+              ),
+            ],
+            if (status == 'approved') ...[
+              OutlinedButton.icon(
+                style: squareOutline,
+                icon: const Icon(Icons.phonelink_setup),
+                label: const Text('Move to a new phone'),
+                onPressed: _busy
+                    ? null
+                    : () async {
+                        final code = await _ask(
+                          'Move to a new phone',
+                          'Phone ID on the new phone (Unlock screen)',
+                        );
+                        if (code != null && code.isNotEmpty) {
+                          await _run(
+                            'move',
+                            {'device_code': code},
+                            'Moved. The old phone locks when it goes online.',
+                          );
+                        }
+                      },
+              ),
+              const SizedBox(height: 8),
+              OutlinedButton.icon(
+                style: squareOutline,
+                icon: const Icon(Icons.block),
+                label: const Text('Revoke'),
+                onPressed: _busy
+                    ? null
+                    : () async {
+                        final reason = await _ask(
+                          'Revoke access',
+                          'Reason the student sees',
+                        );
+                        if (reason != null) {
+                          await _run('reject', {'reason': reason}, 'Revoked.');
+                        }
+                      },
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _Info extends StatelessWidget {
+  const _Info(this.label, this.value);
+
+  final String label;
+  final String value;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 3),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        SizedBox(
+          width: 100,
+          child: Text(
+            label,
+            style: TextStyle(
+              color: Theme.of(context).colorScheme.onSurfaceVariant,
+            ),
+          ),
+        ),
+        Expanded(child: SelectableText(value)),
+      ],
+    ),
+  );
+}
