@@ -43,4 +43,4 @@ const payTelebirr = '';
 const payTelegram = '';
 
 /// The one course open before unlocking; every other course is locked.
-const freeCourse = 'fundamentals';
+const freeCourse = 'pharmacology';
