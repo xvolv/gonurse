@@ -6,7 +6,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/features/courses/course_list_screen.dart';
+import 'package:gonurse/features/my_pdfs/incoming.dart';
 import 'package:gonurse/features/my_pdfs/my_pdfs.dart';
+import 'package:gonurse/main.dart';
 import 'package:gonurse/features/pdf/pdf_screen.dart';
 import 'package:hive/hive.dart';
 
@@ -206,5 +208,50 @@ void main() {
     expect(find.textContaining('Could not add the PDF'), findsOneWidget);
     expect(uiBox.get('my_pdfs'), isNull);
     expect(dir.listSync(), isEmpty, reason: 'no half-written file');
+  });
+
+  testWidgets('a PDF opened with GoNurse from another app is saved in My '
+      'files and opens', (tester) async {
+    tester.view.physicalSize = const Size(800, 1600);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    var arriving = <PickedPdf>[pdf('Malaria guideline.pdf', '%PDF-m')];
+    await tester.runAsync(() async {
+      await tester.pumpWidget(
+        ProviderScope(
+          overrides: [
+            contentRepositoryProvider.overrideWithValue(
+              FakeRepository({'pharmacology': loadCourse('pharmacology')}),
+            ),
+            uiBoxProvider.overrideWithValue(uiBox),
+            pickerCleanupProvider.overrideWithValue(() async {}),
+            myPdfDirProvider.overrideWith((ref) async => dir),
+            pdfViewBuilderProvider.overrideWithValue(fakePdfView),
+            pdfThumbnailerProvider.overrideWithValue((_, _) async => false),
+            incomingPdfsProvider.overrideWithValue(() async {
+              final list = arriving;
+              arriving = [];
+              return list;
+            }),
+          ],
+          child: const GoNurseApp(),
+        ),
+      );
+      await Future<void>.delayed(const Duration(milliseconds: 200));
+    });
+    // Home keeps animating, so pump a while rather than settle.
+    for (var i = 0; i < 5; i++) {
+      await tester.pump(const Duration(milliseconds: 200));
+    }
+    final saved = MyPdf.fromJson((uiBox.get('my_pdfs') as List).single as Map);
+    expect(saved.name, 'Malaria guideline');
+    // The reader finds the copy on disk, in real time.
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    );
+    await tester.pump();
+    await tester.pump();
+    expect(shown.single.$1, endsWith(saved.fileName), reason: 'opened');
+    expect(find.text('Saved in Library, My files'), findsOneWidget);
   });
 }

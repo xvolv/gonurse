@@ -1,16 +1,28 @@
 package com.gonurse.gonurse
 
+import android.content.Intent
+import android.net.Uri
+import android.os.Build
+import android.os.Handler
+import android.os.Looper
+import android.provider.OpenableColumns
 import android.provider.Settings
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.MethodChannel
+import java.io.File
 
 class MainActivity : FlutterActivity() {
-    // The Android ID stays the same across reinstalls of the app, so the
-    // device code (and its unlock code) survives one (see access.dart).
+    /** PDFs opened with or shared to GoNurse, not yet taken by Flutter. */
+    private val pending = mutableListOf<Uri>()
+    private var incoming: MethodChannel? = null
+
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gonurse/device")
+        val messenger = flutterEngine.dartExecutor.binaryMessenger
+        // The Android ID stays the same across reinstalls of the app, so the
+        // device code (and its unlock code) survives one (see access.dart).
+        MethodChannel(messenger, "gonurse/device")
             .setMethodCallHandler { call, result ->
                 if (call.method == "androidId") {
                     result.success(
@@ -20,5 +32,91 @@ class MainActivity : FlutterActivity() {
                     result.notImplemented()
                 }
             }
+        // PDFs from other apps (see lib/features/my_pdfs/incoming.dart).
+        incoming = MethodChannel(messenger, "gonurse/incoming").apply {
+            setMethodCallHandler { call, result ->
+                if (call.method == "take") take(result) else result.notImplemented()
+            }
+        }
+        collect(intent)
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        if (collect(intent)) incoming?.invokeMethod("arrived", null)
+    }
+
+    /** Keeps the PDFs an intent brings. True when there were any. */
+    private fun collect(intent: Intent?): Boolean {
+        if (intent == null) return false
+        val uris = mutableListOf<Uri>()
+        when (intent.action) {
+            Intent.ACTION_VIEW -> intent.data?.let { uris.add(it) }
+            Intent.ACTION_SEND -> stream(intent)?.let { uris.add(it) }
+            Intent.ACTION_SEND_MULTIPLE -> streams(intent)?.let { uris.addAll(it) }
+        }
+        // Handled once: a rotation or a return must not add it again.
+        intent.action = Intent.ACTION_MAIN
+        pending.addAll(uris)
+        return uris.isNotEmpty()
+    }
+
+    @Suppress("DEPRECATION")
+    private fun stream(intent: Intent): Uri? =
+        if (Build.VERSION.SDK_INT >= 33) {
+            intent.getParcelableExtra(Intent.EXTRA_STREAM, Uri::class.java)
+        } else {
+            intent.getParcelableExtra(Intent.EXTRA_STREAM)
+        }
+
+    @Suppress("DEPRECATION")
+    private fun streams(intent: Intent): List<Uri>? =
+        if (Build.VERSION.SDK_INT >= 33) {
+            intent.getParcelableArrayListExtra(Intent.EXTRA_STREAM, Uri::class.java)
+        } else {
+            intent.getParcelableArrayListExtra(Intent.EXTRA_STREAM)
+        }
+
+    /**
+     * Copies the waiting PDFs into the app's cache (off the main thread: a
+     * book can be large) and answers with [{name, path}]. Flutter then moves
+     * each copy into My files.
+     */
+    private fun take(result: MethodChannel.Result) {
+        val uris = pending.toList()
+        pending.clear()
+        if (uris.isEmpty()) {
+            result.success(emptyList<Map<String, String>>())
+            return
+        }
+        val main = Handler(Looper.getMainLooper())
+        Thread {
+            val dir = File(cacheDir, "incoming").apply { mkdirs() }
+            val files = mutableListOf<Map<String, String>>()
+            for ((i, uri) in uris.withIndex()) {
+                try {
+                    val name = displayName(uri) ?: "PDF.pdf"
+                    val out = File(dir, "${System.currentTimeMillis()}_${i}.pdf")
+                    contentResolver.openInputStream(uri)?.use { input ->
+                        out.outputStream().use { input.copyTo(it) }
+                    } ?: continue
+                    files.add(mapOf("name" to name, "path" to out.absolutePath))
+                } catch (e: Exception) {
+                    // One unreadable file must not stop the others.
+                }
+            }
+            main.post { result.success(files) }
+        }.start()
+    }
+
+    private fun displayName(uri: Uri): String? {
+        if (uri.scheme == "file") return uri.lastPathSegment
+        return try {
+            contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)
+                ?.use { c -> if (c.moveToFirst()) c.getString(0) else null }
+        } catch (e: Exception) {
+            null
+        }
     }
 }

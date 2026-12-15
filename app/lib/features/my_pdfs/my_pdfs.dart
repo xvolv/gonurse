@@ -268,10 +268,9 @@ class MyPdfsNotifier extends Notifier<List<MyPdf>> {
   /// The PDF she added last (for opening one shared from another app).
   MyPdf? get newest => state.firstOrNull;
 
-  /// Her PDF with this name and size, if she has it.
-  MyPdf? find(String name, int bytes) => state
-      .where((p) => p.name == _title(name) && p.bytes == bytes)
-      .firstOrNull;
+  /// Her PDF made from a file called [fileName], if she has one.
+  MyPdf? named(String fileName) =>
+      state.where((p) => p.name == _title(fileName)).firstOrNull;
 
   /// Moves the picker's temporary copy in (no extra space); otherwise
   /// copies the bytes.

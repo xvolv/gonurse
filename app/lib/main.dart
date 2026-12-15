@@ -10,6 +10,9 @@ import 'data/settings.dart';
 import 'features/access/access.dart';
 import 'features/access/pay_api.dart';
 import 'features/shell/app_shell.dart';
+import 'features/my_pdfs/incoming.dart';
+import 'features/my_pdfs/my_pdfs.dart';
+import 'features/my_pdfs/my_pdfs_screen.dart';
 import 'features/news/news.dart';
 import 'theme.dart';
 
@@ -54,17 +57,67 @@ class GoNurseApp extends ConsumerStatefulWidget {
 }
 
 class _GoNurseAppState extends ConsumerState<GoNurseApp> {
+  final _navigator = GlobalKey<NavigatorState>();
+  final _messenger = GlobalKey<ScaffoldMessengerState>();
+
   @override
   void initState() {
     super.initState();
+    // A PDF opened with GoNurse (or shared to it) from another app: when
+    // the app starts, and whenever one comes while it is open.
+    WidgetsBinding.instance.addPostFrameCallback((_) => _takeIncoming());
+    listenForIncomingPdfs(_takeIncoming);
     // Unlocks a phone whose payment was approved while the app was closed
     // (or after a reinstall), and locks one the student moved away from.
     Future(() => ref.read(accessSyncProvider).sync());
   }
 
+  /// Adds PDFs from other apps to My files. One PDF opens at once (the one
+  /// she has already, if it is the same file); several are listed there.
+  Future<void> _takeIncoming() async {
+    final List<PickedPdf> files;
+    try {
+      files = await ref.read(incomingPdfsProvider)();
+    } catch (_) {
+      return; // no Android side (tests, Windows)
+    }
+    if (files.isEmpty || !mounted) return;
+    final notifier = ref.read(myPdfsProvider.notifier);
+    final AddResult result;
+    try {
+      result = await notifier.add(files);
+    } catch (e) {
+      _messenger.currentState?.showSnackBar(
+        SnackBar(content: Text('Could not open the PDF.\n$e')),
+      );
+      return;
+    }
+    if (!mounted) return;
+    final one = files.length == 1
+        ? (result.added == 1
+              ? notifier.newest
+              : notifier.named(files.single.name))
+        : null;
+    final navigator = _navigator.currentState;
+    if (one != null && navigator != null) {
+      navigator.push(
+        MaterialPageRoute(builder: (_) => MyPdfScreen(pdfId: one.id)),
+      );
+      if (result.added == 1) {
+        _messenger.currentState?.showSnackBar(
+          const SnackBar(content: Text('Saved in Library, My files')),
+        );
+      }
+    } else if (_messenger.currentState case final m?) {
+      reportAdded(m, result);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      navigatorKey: _navigator,
+      scaffoldMessengerKey: _messenger,
       title: 'GoNurse',
       debugShowCheckedModeBanner: false,
       theme: buildTheme(Brightness.light),
