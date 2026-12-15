@@ -7,20 +7,45 @@ import {
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
-  const token = req.headers.get("Authorization")?.replace(/^Bearer /, "") ?? "";
-  const { data: { user } } = await db.auth.getUser(token);
-  if (!user) return json({ error: "not signed in" }, 401);
-  const { data: admin } = await db.from("admins").select("user_id")
-    .eq("user_id", user.id).maybeSingle();
-  if (!admin) return json({ error: "not an admin" }, 403);
-
   const body = await req.json();
+
+  // The admin phone's SMS reader runs while the app is closed, when the
+  // login may have expired, so it signs with its own key instead. That key
+  // can only push SMS.
+  const smsKey = req.headers.get("x-sms-key");
+  if (smsKey) {
+    if (smsKey !== Deno.env.get("SMS_PUSH_KEY") || body.action !== "sms") {
+      return json({ error: "bad key" }, 403);
+    }
+  } else {
+    const token = req.headers.get("Authorization")?.replace(/^Bearer /, "") ??
+      "";
+    const { data: { user } } = await db.auth.getUser(token);
+    if (!user) return json({ error: "not signed in" }, 401);
+    const { data: admin } = await db.from("admins").select("user_id")
+      .eq("user_id", user.id).maybeSingle();
+    if (!admin) return json({ error: "not an admin" }, 403);
+  }
+
   switch (body.action) {
+    // Given to the admin app after sign-in, for its SMS reader.
+    case "sms_key":
+      return json({ key: Deno.env.get("SMS_PUSH_KEY") });
     // A batch of SMS from the phone, live or from an inbox rescan.
     case "sms": {
       const results = [];
       for (const m of body.messages ?? []) {
+        // Only Telebirr's sender counts.
+        if (m.sender !== "127") {
+          results.push({ tx_id: null, saved: false, dup: false });
+          continue;
+        }
         const parsed = parseSms(m.body ?? "");
+        // Not a "received money" message (sent money, airtime, ads).
+        if (!parsed.tx_id) {
+          results.push({ tx_id: null, saved: false, dup: false });
+          continue;
+        }
         const { error } = await db.from("sms").insert({
           sender: m.sender,
           body: redact(m.body ?? ""),
