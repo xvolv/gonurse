@@ -1,6 +1,7 @@
 // Student app: submit a payment, or ask for this phone's status.
 // Deployed with --no-verify-jwt: students have no login.
 import { cors, db, json, normalize, tryMatch } from "../_shared/core.ts";
+import { notifyAdmins } from "../_shared/notify.ts";
 
 Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { headers: cors });
@@ -37,6 +38,18 @@ Deno.serve(async (req) => {
       if (error) return json({ error: "server", message: error.message }, 500);
     }
     await tryMatch(tx);
+    // No Telebirr SMS for it (yet): tell the admin someone is waiting.
+    if (!used) {
+      const { data: p } = await db.from("payments").select("id, status")
+        .eq("tx_id", tx).single();
+      if (p?.status === "pending") {
+        await notifyAdmins(
+          `Waiting: ${name}`,
+          `${tx}. No Telebirr SMS with this number yet.`,
+          { payment: p.id },
+        );
+      }
+    }
   }
 
   return json(await status(device));

@@ -1,5 +1,6 @@
 // Shared by the pay and admin functions.
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { notifyAdmins } from "./notify.ts";
 
 export const db = createClient(
   Deno.env.get("SUPABASE_URL")!,
@@ -130,13 +131,20 @@ export async function tryMatch(txId: string) {
   }
 
   if (problems.length) {
-    await db.from("payments").update({
-      status: "review",
-      reason: problems.join(". "),
-    }).eq("id", pay.id);
+    const reason = problems.join(". ");
+    await db.from("payments").update({ status: "review", reason })
+      .eq("id", pay.id);
+    await notifyAdmins(`Check payment: ${pay.name}`, `${txId}. ${reason}`, {
+      payment: pay.id,
+    });
     return;
   }
   await approve(pay.id, pay.device_code, "auto");
+  await notifyAdmins(
+    `Unlocked: ${pay.name}`,
+    `${sms.amount} birr, ${txId}. Approved automatically.`,
+    { payment: pay.id },
+  );
 }
 
 export async function approve(id: string, deviceCode: string, by: string) {
