@@ -1,7 +1,10 @@
 package com.gonurse.gonurse_admin
 
 import android.Manifest
+import android.app.NotificationChannel
+import android.app.NotificationManager
 import android.content.Intent
+import android.os.Bundle
 import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.PowerManager
@@ -19,6 +22,16 @@ private val SMS_PERMISSIONS = arrayOf(
 
 class MainActivity : FlutterActivity() {
     private var permissionResult: MethodChannel.Result? = null
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        // Loud channel for payment alerts (the server sends to "payments").
+        getSystemService(NotificationManager::class.java).createNotificationChannel(
+            NotificationChannel("payments", "Payments", NotificationManager.IMPORTANCE_HIGH).apply {
+                description = "New payments, automatic unlocks and payments to check"
+            }
+        )
+    }
 
     private fun hasSms() = SMS_PERMISSIONS.all {
         checkSelfPermission(it) == PackageManager.PERMISSION_GRANTED

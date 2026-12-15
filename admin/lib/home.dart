@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'payments_screen.dart';
+import 'push.dart';
 import 'settings_screen.dart';
 import 'sms_bridge.dart';
 import 'sms_screen.dart';
@@ -22,6 +23,7 @@ class _HomeState extends State<Home> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _catchUp();
+    setUpPush().catchError((_) {});
   }
 
   @override

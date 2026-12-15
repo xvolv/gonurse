@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "158401026287",
+    "project_id": "gonurse-4b9cf",
+    "storage_bucket": "gonurse-4b9cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:158401026287:android:d7bcc6ade2e73b82d7231a",
+        "android_client_info": {
+          "package_name": "com.gonurse.gonurse_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6_cmSsstAzkcGybpdPXUUUIBjcmFQ8F0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'api.dart';
 import 'config.dart';
+import 'push.dart';
 
 /// What students see on the Unlock screen, and which course is free.
 class SettingsScreen extends StatefulWidget {
@@ -123,7 +124,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
             ),
             icon: const Icon(Icons.logout),
             label: const Text('Sign out'),
-            onPressed: () => db.auth.signOut(),
+            onPressed: () async {
+              await removePush().catchError((_) {});
+              await db.auth.signOut();
+            },
           ),
         ],
       ),
