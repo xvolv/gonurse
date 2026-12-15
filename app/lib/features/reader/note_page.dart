@@ -60,6 +60,9 @@ class NotePage extends ConsumerStatefulWidget {
 }
 
 class _NotePageState extends ConsumerState<NotePage> {
+  /// The note's text, for the highlighter: it colours only letters.
+  final _textKey = GlobalKey();
+
   late final _scroll = ScrollController(
     initialScrollOffset: widget.initialOffset,
   );
@@ -102,6 +105,7 @@ class _NotePageState extends ConsumerState<NotePage> {
               Stack(
                 children: [
                   Column(
+                    key: _textKey,
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
                       Text(
@@ -171,6 +175,7 @@ class _NotePageState extends ConsumerState<NotePage> {
                       strokes: widget.marks,
                       pen: widget.pen,
                       scroll: _scroll,
+                      textKey: _textKey,
                       onChanged: (m) => widget.onMarks?.call(m),
                     ),
                   ),

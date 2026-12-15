@@ -198,11 +198,39 @@ void main() {
       expect(saved(), isEmpty);
     });
 
+    testWidgets('text highlighter: a tap colours one word; nothing outside '
+        'the text', (tester) async {
+      await openReader(tester);
+      await tap(tester, find.byKey(const ValueKey('mark-pen')));
+      await tap(tester, find.byKey(const ValueKey('mark-textHighlighter')));
+      final title = tester.getRect(find.text(note.title).first);
+      final width = tester.getSize(layer).width;
+
+      await tester.tapAt(title.topLeft + const Offset(8, 10));
+      await tester.pumpAndSettle();
+      final word = saved().single
+          .boxes(width)
+          .first
+          .shift(tester.getTopLeft(layer));
+      expect(title.inflate(1).contains(word.center), isTrue);
+      expect(word.width, lessThan(title.width));
+
+      // In the blank gap between the course label and the title: nothing.
+      final gap =
+          (tester
+                  .getRect(find.text(note.path.join('  ·  ').toUpperCase()))
+                  .bottom +
+              title.top) /
+          2;
+      await draw(tester, Offset(title.left + 20, gap), const Offset(200, 0));
+      expect(saved(), hasLength(1));
+    });
+
     testWidgets('highlighter and pen with a colour; eraser removes; '
         'clear removes all at once', (tester) async {
       await openReader(tester);
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
-      await tap(tester, find.byKey(const ValueKey('mark-highlighter')));
+      await tap(tester, find.byKey(const ValueKey('mark-textHighlighter')));
       final origin = tester.getTopLeft(layer);
 
       final blue = markColors[1];
@@ -211,8 +239,17 @@ void main() {
 
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
       await draw(tester, origin + const Offset(40, 300), const Offset(120, 60));
-      expect(saved().map((s) => s.tool), [MarkTool.highlighter, MarkTool.pen]);
+      expect(saved().map((s) => s.tool), [
+        MarkTool.textHighlighter,
+        MarkTool.pen,
+      ]);
       expect(saved().first.color, blue);
+      // Boxes around letters, one line high, not the finger's path.
+      final boxes = saved().first.boxes(tester.getSize(layer).width);
+      expect(boxes, isNotEmpty);
+      for (final r in boxes) {
+        expect(r.height, lessThan(40));
+      }
 
       // Rub across the highlight.
       await tap(tester, find.byKey(const ValueKey('mark-eraser')));

@@ -2,6 +2,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:hive/hive.dart';
 
 /// What the floating pen draws with.
@@ -9,7 +10,13 @@ enum MarkTool {
   /// Draws nothing: the note scrolls and pages turn as usual. The tool the
   /// pen opens with.
   scroll('Scroll, no marking', Icons.pan_tool_outlined),
-  highlighter('Highlighter', Icons.border_color),
+
+  /// Colours only text: the letters between where the finger starts and
+  /// stops, in reading order, like selecting text. A tap colours one word.
+  textHighlighter('Highlighter', Icons.border_color),
+
+  /// The old free-hand highlighter; only so marks made with it still show.
+  highlighter('Highlighter (free-hand)', Icons.border_color),
   pen('Pen', Icons.edit_outlined),
   eraser('Eraser', Icons.cleaning_services_outlined),
 
@@ -22,7 +29,7 @@ enum MarkTool {
   final IconData icon;
 
   /// The tools on the bar, in order.
-  static const shown = [scroll, highlighter, pen, eraser];
+  static const shown = [scroll, textHighlighter, pen, eraser];
 
   /// Whether one finger on the note marks (or erases) instead of scrolling.
   bool get marks => this != scroll;
@@ -51,7 +58,8 @@ class MarkPen {
 /// One mark on a note. Points are stored with x as a share of the note's
 /// width (0–1) and y in pixels from the top of the note, so marks stay on
 /// their words when the note scrolls. A circle keeps two points: the
-/// corners of the box it fills.
+/// corners of the box it fills. A text highlight keeps two points per box
+/// of text it covers: top left, bottom right.
 class Stroke {
   final MarkTool tool;
   final Color color;
@@ -73,6 +81,7 @@ class Stroke {
     final flat = (m['points'] as List?)?.cast<num>() ?? const [];
     if (tool == null || !tool.marks || tool == MarkTool.eraser) return null;
     if (flat.length < 2) return null;
+    if (tool == MarkTool.textHighlighter && flat.length % 4 != 0) return null;
     return Stroke(tool, Color(m['color'] as int), [
       for (var i = 0; i + 1 < flat.length; i += 2)
         Offset(flat[i].toDouble(), flat[i + 1].toDouble()),
@@ -84,8 +93,20 @@ class Stroke {
     for (final p in points) Offset(p.dx * width, p.dy),
   ];
 
+  /// The boxes of a text highlight, in pixels.
+  List<Rect> boxes(double width) {
+    final px = pixels(width);
+    return [
+      for (var i = 0; i + 1 < px.length; i += 2)
+        Rect.fromPoints(px[i], px[i + 1]),
+    ];
+  }
+
   /// Whether [at] (pixels) is within [radius] of this mark's line.
   bool touches(Offset at, double width, double radius) {
+    if (tool == MarkTool.textHighlighter) {
+      return boxes(width).any((r) => r.inflate(radius).contains(at));
+    }
     final px = pixels(width);
     final line = tool == MarkTool.circle ? _ellipse(px.first, px.last) : px;
     return line.any((p) => (p - at).distance <= radius);
@@ -143,12 +164,17 @@ class MarkLayer extends StatefulWidget {
     required this.onChanged,
     this.pen,
     this.scroll,
+    this.textKey,
   });
 
   final List<Stroke> strokes;
   final ValueChanged<List<Stroke>> onChanged;
   final MarkPen? pen;
   final ScrollController? scroll;
+
+  /// The note's text under the layer: the text highlighter colours only
+  /// the letters in it.
+  final GlobalKey? textKey;
 
   @override
   State<MarkLayer> createState() => _MarkLayerState();
@@ -160,6 +186,10 @@ class _MarkLayerState extends State<MarkLayer> {
 
   /// Strokes erased in this drag, saved once the finger lifts.
   List<Stroke>? _erasing;
+
+  /// Text highlight: where the finger went down and where it is now.
+  Offset? _textFrom;
+  Offset? _textTo;
 
   static const _eraseRadius = 16.0;
 
@@ -180,11 +210,13 @@ class _MarkLayerState extends State<MarkLayer> {
     _down.add(e.pointer);
     if (_down.length > 1) {
       // A second finger: she wants to scroll, not draw.
-      setState(() => _live = null);
+      setState(() => _live = _textFrom = _textTo = null);
       _finishErasing();
       return;
     }
-    if (widget.pen!.tool == MarkTool.eraser) {
+    if (widget.pen!.tool == MarkTool.textHighlighter) {
+      setState(() => _textFrom = _textTo = e.localPosition);
+    } else if (widget.pen!.tool == MarkTool.eraser) {
       _erasing = List.of(widget.strokes);
       _erase(e.localPosition, width);
     } else {
@@ -206,7 +238,9 @@ class _MarkLayerState extends State<MarkLayer> {
       }
       return;
     }
-    if (_erasing != null) {
+    if (_textFrom != null) {
+      setState(() => _textTo = e.localPosition);
+    } else if (_erasing != null) {
       _erase(e.localPosition, width);
     } else if (_live != null) {
       final p = _share(e.localPosition, width);
@@ -224,6 +258,18 @@ class _MarkLayerState extends State<MarkLayer> {
     _down.remove(e.pointer);
     if (_down.isNotEmpty) return;
     _finishErasing();
+    if (_textFrom case final from?) {
+      final boxes = _textBoxes(from, _textTo ?? from);
+      setState(() => _textFrom = _textTo = null);
+      if (boxes.isNotEmpty) {
+        final width = (context.findRenderObject() as RenderBox).size.width;
+        widget.onChanged([
+          ...widget.strokes,
+          _boxStroke(widget.pen!.color, boxes, width),
+        ]);
+      }
+      return;
+    }
     final live = _live;
     _live = null;
     if (live == null) return;
@@ -235,6 +281,22 @@ class _MarkLayerState extends State<MarkLayer> {
     // A tap with the pen leaves a dot.
     final points = live.length == 1 ? [live.first, live.first] : live;
     widget.onChanged([...widget.strokes, Stroke(pen.tool, pen.color, points)]);
+  }
+
+  Stroke _boxStroke(Color color, List<Rect> boxes, double width) =>
+      Stroke(MarkTool.textHighlighter, color, [
+        for (final r in boxes) ...[
+          _share(r.topLeft, width),
+          _share(r.bottomRight, width),
+        ],
+      ]);
+
+  /// The text between [a] and [b] (pixels in this layer), as boxes.
+  List<Rect> _textBoxes(Offset a, Offset b) {
+    final layer = context.findRenderObject();
+    final text = widget.textKey?.currentContext?.findRenderObject();
+    if (layer is! RenderBox || text == null) return const [];
+    return textBoxesBetween(layer, text, a, b);
   }
 
   void _erase(Offset at, double width) {
@@ -264,6 +326,8 @@ class _MarkLayerState extends State<MarkLayer> {
               ...(_erasing ?? widget.strokes),
               if (_live case final live? when pen != null)
                 Stroke(pen.tool, pen.color, live),
+              if (_textFrom case final from? when pen != null)
+                _boxStroke(pen.color, _textBoxes(from, _textTo ?? from), width),
             ],
             width: width,
           ),
@@ -307,13 +371,20 @@ class _MarksPainter extends CustomPainter {
   @override
   void paint(Canvas canvas, Size size) {
     for (final s in strokes) {
+      if (s.tool == MarkTool.textHighlighter) {
+        final fill = Paint()..color = s.color.withValues(alpha: 0.35);
+        for (final r in s.boxes(width)) {
+          canvas.drawRect(r, fill);
+        }
+        continue;
+      }
       final px = s.pixels(width);
       final paint = Paint()
         ..style = PaintingStyle.stroke
         ..strokeJoin = StrokeJoin.round
         ..strokeCap = StrokeCap.round;
       switch (s.tool) {
-        case MarkTool.highlighter:
+        case MarkTool.highlighter || MarkTool.textHighlighter:
           paint
             ..color = s.color.withValues(alpha: 0.35)
             ..strokeWidth = 20
@@ -430,7 +501,8 @@ class MarkToolbar extends StatelessWidget {
                 ),
               ],
             ),
-            if (pen.tool == MarkTool.pen || pen.tool == MarkTool.highlighter)
+            if (pen.tool == MarkTool.pen ||
+                pen.tool == MarkTool.textHighlighter)
               Padding(
                 padding: const EdgeInsets.fromLTRB(8, 2, 8, 6),
                 child: Row(
@@ -464,4 +536,102 @@ class MarkToolbar extends StatelessWidget {
       ),
     );
   }
+}
+
+/// The text in [text] between [a] and [b] (pixels in [layer]), as boxes in
+/// [layer]'s pixels. Like selecting text: every letter from the first point
+/// to the second in reading order, and nothing outside the text. A point
+/// between paragraphs counts from the next one (start) or up to the one
+/// before (end). A tap (the two points together) gives the word under it.
+List<Rect> textBoxesBetween(
+  RenderBox layer,
+  RenderObject text,
+  Offset a,
+  Offset b,
+) {
+  final origin = layer.localToGlobal(Offset.zero);
+  final paras = <(RenderParagraph, Rect)>[];
+  void visit(RenderObject o) {
+    if (o is RenderParagraph) {
+      if (o.hasSize && o.attached) {
+        paras.add((o, (o.localToGlobal(Offset.zero) - origin) & o.size));
+      }
+      return;
+    }
+    o.visitChildren(visit);
+  }
+
+  visit(text);
+  if (paras.isEmpty) return const [];
+  paras.sort(
+    (x, y) => x.$2.top != y.$2.top
+        ? x.$2.top.compareTo(y.$2.top)
+        : x.$2.left.compareTo(y.$2.left),
+  );
+  int length(RenderParagraph p) => p.text.toPlainText().length;
+
+  // The paragraph and letter at [p].
+  (int, int)? at(Offset p, {required bool start}) {
+    var best = -1;
+    var bestDx = double.infinity;
+    for (final (i, (_, r)) in paras.indexed) {
+      if (p.dy < r.top || p.dy > r.bottom) continue;
+      final dx = p.dx < r.left
+          ? r.left - p.dx
+          : p.dx > r.right
+          ? p.dx - r.right
+          : 0.0;
+      if (dx < bestDx) {
+        best = i;
+        bestDx = dx;
+      }
+    }
+    if (best >= 0) {
+      final (para, r) = paras[best];
+      final local = Offset((p.dx - r.left).clamp(0, r.width), p.dy - r.top);
+      return (best, para.getPositionForOffset(local).offset);
+    }
+    if (start) {
+      final i = paras.indexWhere((x) => x.$2.top > p.dy);
+      return i < 0 ? null : (i, 0);
+    }
+    final i = paras.lastIndexWhere((x) => x.$2.bottom < p.dy);
+    return i < 0 ? null : (i, length(paras[i].$1));
+  }
+
+  List<Rect> boxes(int i, int from, int to) {
+    if (from >= to) return const [];
+    final (para, r) = paras[i];
+    return [
+      for (final box in para.getBoxesForSelection(
+        TextSelection(baseOffset: from, extentOffset: to),
+      ))
+        box.toRect().shift(r.topLeft),
+    ];
+  }
+
+  // A tap: the word under the finger.
+  if ((a - b).distance < 6) {
+    final hit = at(a, start: true);
+    if (hit == null) return const [];
+    final (i, _) = hit;
+    if (!paras[i].$2.contains(a)) return const [];
+    final word = paras[i].$1.getWordBoundary(TextPosition(offset: hit.$2));
+    final text = paras[i].$1.text.toPlainText();
+    final picked = text.substring(word.start, word.end).trim();
+    return picked.isEmpty ? const [] : boxes(i, word.start, word.end);
+  }
+
+  // Reading order: the higher point first (same line: the left one).
+  if (b.dy < a.dy - 4 || ((b.dy - a.dy).abs() <= 4 && b.dx < a.dx)) {
+    (a, b) = (b, a);
+  }
+  final s = at(a, start: true);
+  final e = at(b, start: false);
+  if (s == null || e == null) return const [];
+  if (s.$1 > e.$1 || (s.$1 == e.$1 && s.$2 >= e.$2)) return const [];
+  return [
+    for (var i = s.$1; i <= e.$1; i++)
+      ...boxes(i, i == s.$1 ? s.$2 : 0, i == e.$1 ? e.$2 : length(paras[i].$1)),
+  ];
 }
