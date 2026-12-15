@@ -95,23 +95,44 @@ export const redact = (body: string) =>
   );
 
 /**
- * If a pending payment and an SMS share a transaction ID, decide it: right
- * amount approves it, a lower amount sends it to review.
+ * If a pending payment and an SMS share a transaction ID, decide it.
+ * Auto-approve only when the amount is exactly the price and the money came
+ * shortly before (or just after) the request: otherwise any old or
+ * unrelated transfer to the admin could unlock the app. Everything else goes
+ * to review for the admin, with the reason.
  */
 export async function tryMatch(txId: string) {
   const { data: pay } = await db.from("payments").select("*")
     .eq("tx_id", txId).eq("status", "pending").maybeSingle();
   if (!pay) return;
-  const { data: sms } = await db.from("sms").select("amount")
+  const { data: sms } = await db.from("sms").select("amount, paid_at, created_at")
     .eq("tx_id", txId).maybeSingle();
   if (!sms) return;
   const { data: settings } = await db.from("settings").select("price")
     .single();
   const price = settings?.price ?? 0;
-  if (price > 0 && (sms.amount ?? 0) < price) {
+
+  const problems: string[] = [];
+  if (price <= 0) problems.push("No price is set");
+  else if (sms.amount !== price) {
+    problems.push(`Paid ${sms.amount} birr, price is ${price}`);
+  }
+  const paid = new Date(sms.paid_at ?? sms.created_at).getTime();
+  const asked = new Date(pay.created_at).getTime();
+  const days = (asked - paid) / 86400000;
+  if (days > 3) {
+    const date = new Date(paid).toLocaleDateString("en-GB", {
+      day: "numeric", month: "short", year: "numeric",
+    });
+    problems.push(`Payment is from ${date}, ${Math.floor(days)} days before the request`);
+  } else if (days < -1) {
+    problems.push("Payment came more than a day after the request");
+  }
+
+  if (problems.length) {
     await db.from("payments").update({
       status: "review",
-      reason: `Paid ${sms.amount} birr, price is ${price}`,
+      reason: problems.join(". "),
     }).eq("id", pay.id);
     return;
   }
