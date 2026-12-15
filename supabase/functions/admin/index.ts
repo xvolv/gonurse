@@ -2,7 +2,7 @@
 // phone. Only signed-in admins. Deployed with --no-verify-jwt; the user's
 // token is checked here.
 import {
-  approve, cors, db, json, normalize, parseSms, tryMatch, unlockCode,
+  approve, cors, db, json, normalize, parseSms, redact, tryMatch, unlockCode,
 } from "../_shared/core.ts";
 
 Deno.serve(async (req) => {
@@ -22,7 +22,10 @@ Deno.serve(async (req) => {
       for (const m of body.messages ?? []) {
         const parsed = parseSms(m.body ?? "");
         const { error } = await db.from("sms").insert({
-          sender: m.sender, body: m.body, sms_at: m.sms_at, ...parsed,
+          sender: m.sender,
+          body: redact(m.body ?? ""),
+          sms_at: m.sms_at,
+          ...parsed,
         });
         // Already pushed before: not an error.
         const dup = error?.code === "23505";

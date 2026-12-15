@@ -49,21 +49,30 @@ export async function unlockCode(deviceCode: string): Promise<string> {
 }
 
 /**
- * Reads a Telebirr "received" SMS. Tolerant on purpose; refine with real
- * samples. Returns nulls for what it can't find.
+ * Reads a Telebirr "received" SMS from 127, e.g.
+ *   "You have received ETB 20,374.00 from Some Name on 10/12/2026 23:14:16.
+ *    Your transaction number is DLA2EG66GO Your current balance is ETB ..."
+ * Only "received" messages count; anything else gives nulls.
  */
 export function parseSms(body: string) {
-  const tx =
-    body.match(/transaction\s*(?:number|no\.?|id)\s*(?:is|:)?\s*([A-Z0-9]{8,14})/i)?.[1] ??
-      null;
-  const amount = body.match(/(?:ETB|Birr)\s*([\d,]+(?:\.\d+)?)/i)?.[1];
-  const payer = body.match(/from\s+([^(\n]+?)\s*\(/i)?.[1]?.trim() ?? null;
+  const m = body.match(
+    /received\s+ETB\s*([\d,]+(?:\.\d+)?)\s+from\s+(.+?)\s+on\s+(\d{1,2})\/(\d{1,2})\/(\d{4})\s+(\d{1,2}:\d{2}:\d{2})/i,
+  );
+  const tx = body.match(/transaction\s+number\s+is\s+([A-Z0-9]{8,14})/i)?.[1];
+  if (!m || !tx) return { tx_id: null, amount: null, payer: null, paid_at: null };
+  const [, amount, payer, dd, mm, yyyy, time] = m;
   return {
-    tx_id: tx ? normalize(tx) : null,
-    amount: amount ? Number(amount.replace(/,/g, "")) : null,
-    payer,
+    tx_id: normalize(tx),
+    amount: Number(amount.replace(/,/g, "")),
+    payer: payer.trim(),
+    // Telebirr times are Ethiopian time (UTC+3).
+    paid_at: `${yyyy}-${mm.padStart(2, "0")}-${dd.padStart(2, "0")}T${time.padStart(8, "0")}+03:00`,
   };
 }
+
+/** Removes the balance line: the admin's balance is nobody's business. */
+export const redact = (body: string) =>
+  body.replace(/Your current balance is ETB\s*[\d,]+(?:\.\d+)?\.?/gi, "");
 
 /**
  * If a pending payment and an SMS share a transaction ID, decide it: right
