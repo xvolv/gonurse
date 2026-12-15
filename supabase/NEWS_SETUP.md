@@ -1,5 +1,10 @@
 # Moving news from GitHub to Supabase
 
+Done on 15 Dec 2026 (by Claude, with the CLI). The cron key is in
+`%USERPROFILE%\.gonurse\news_cron_key`, in the `NEWS_CRON_KEY` function
+secret and in Vault as `news_cron_key`. The steps stay here to learn from
+or to set it up again.
+
 News used to be `news.json` in the public `gonurse-content` repo, refreshed
 by a GitHub Action every 6 hours. After this setup:
 
@@ -104,7 +109,9 @@ select cron.schedule(
       'x-cron-key', (select decrypted_secret from vault.decrypted_secrets
                      where name = 'news_cron_key')
     ),
-    body := '{}'::jsonb
+    body := '{}'::jsonb,
+    -- Reading Telegram takes several seconds; the default is 5.
+    timeout_milliseconds := 60000
   );
   $$
 );
