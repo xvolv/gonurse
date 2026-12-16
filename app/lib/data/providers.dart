@@ -4,6 +4,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive/hive.dart';
 
 import '../models/course.dart';
+import '../features/access/access.dart';
 import 'content_repository.dart';
 
 /// Overridden in `main()` once Hive is open.
@@ -29,10 +30,16 @@ final coursesProvider =
 class CoursesNotifier extends AsyncNotifier<List<CourseEntry>> {
   @override
   Future<List<CourseEntry>> build() async {
+    // Unlocked just now (paid, or free access given): get the paid notes.
+    ref.listen(unlockedProvider, (was, now) {
+      if (now && was != true) Future(checkForUpdates);
+    });
     final loaded = await _loadAll();
     Future(checkForUpdates);
     return loaded;
   }
+
+  Future<SyncResult>? _checking;
 
   Future<List<CourseEntry>> _loadAll() async {
     final repo = ref.read(contentRepositoryProvider);
@@ -43,7 +50,11 @@ class CoursesNotifier extends AsyncNotifier<List<CourseEntry>> {
   }
 
   /// Fails silently (returns [SyncResult.offline]) when there is no internet.
-  Future<SyncResult> checkForUpdates() async {
+  /// A call while one is running waits for it instead of starting another.
+  Future<SyncResult> checkForUpdates() =>
+      _checking ??= _check().whenComplete(() => _checking = null);
+
+  Future<SyncResult> _check() async {
     await future;
     try {
       final updated = await ref.read(contentRepositoryProvider).sync();

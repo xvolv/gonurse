@@ -1,4 +1,4 @@
-# Asset-only package: lets the Flutter app in app/ bundle content/ and files/
+# Asset-only package: lets the Flutter app in app/ bundle bundle/ and files/
 # without copying them. Assets are loaded as packages/gonurse_files/<path>.
 name: gonurse_files
 description: Bundled GoNurse notes and source PDFs.
@@ -10,8 +10,10 @@ environment:
 
 flutter:
   assets:
-    # version.json (its keys are the bundled courses) and <course>_notes.json
-    - content/
+    # Built by tools/make_bundle.py: version.json (its keys are the courses),
+    # the free course in full and the others as outlines. The full notes are
+    # on the server; content/ is their source.
+    - bundle/
     # Pictures for news.json items
-    - content/news/
-    - files/
+    - bundle/news/
+    # files/ (the class handout PDFs) is not bundled: it can't be sold.

@@ -60,24 +60,42 @@ void main() {
       ),
       _ => throw StateError('no asset $asset'),
     },
+    deviceCode: 'TESTTEST00',
     client: client,
   );
 
-  /// Serves `version.json` with [versions] and a notes file named 'Remote'.
-  MockClient server(Map<String, int> versions) => MockClient((req) async {
-    final file = req.url.pathSegments.last;
-    requested.add(file);
-    if (file == 'version.json') return http.Response(jsonEncode(versions), 200);
-    for (final MapEntry(key: id, value: v) in versions.entries) {
-      if (file == notesFile(id)) {
-        return http.Response.bytes(
-          utf8.encode(notesJson(id, version: v, name: 'Remote $id')),
-          200,
-        );
-      }
-    }
-    return http.Response('', 404);
-  });
+  /// The pay function's "content" answer: [versions], and links for the
+  /// courses in [open] (all by default) to notes files named 'Remote'.
+  MockClient server(Map<String, int> versions, {Set<String>? open}) =>
+      MockClient((req) async {
+        if (req.url.path.endsWith('/functions/v1/pay')) {
+          final body = jsonDecode(req.body) as Map;
+          expect(body, {'action': 'content', 'device_code': 'TESTTEST00'});
+          requested.add('content');
+          return http.Response(
+            jsonEncode({
+              'versions': versions,
+              'urls': {
+                for (final id in versions.keys)
+                  if (open == null || open.contains(id))
+                    id: 'https://files.test/${notesFile(id)}?token=x',
+              },
+            }),
+            200,
+          );
+        }
+        final file = req.url.pathSegments.last;
+        requested.add(file);
+        for (final MapEntry(key: id, value: v) in versions.entries) {
+          if (file == notesFile(id)) {
+            return http.Response.bytes(
+              utf8.encode(notesJson(id, version: v, name: 'Remote $id')),
+              200,
+            );
+          }
+        }
+        return http.Response('', 404);
+      });
 
   final offline = MockClient(
     (_) async => throw const SocketException('offline'),
@@ -109,14 +127,18 @@ void main() {
     final r = repo(client: server({'pharmacology': 1}));
     await r.load('pharmacology');
     expect(await r.sync(), isEmpty);
-    expect(requested, ['version.json']);
+    expect(requested, ['content']);
   });
 
   test('a broken download keeps the current notes', () async {
     final r = repo(
       client: MockClient(
-        (req) async => req.url.path.endsWith('version.json')
-            ? http.Response('{"pharmacology": 5}', 200)
+        (req) async => req.url.path.endsWith('/pay')
+            ? http.Response(
+                '{"versions": {"pharmacology": 5}, "urls": {"pharmacology": '
+                '"https://files.test/pharmacology_notes.json"}}',
+                200,
+              )
             : http.Response('{"course": "half a fi', 200),
       ),
     );
@@ -143,7 +165,7 @@ void main() {
     final r = repo(client: server({'pharmacology': 1, 'medsurg': 1}));
     expect(await r.load('medsurg'), isNull, reason: 'not on the device yet');
     expect(await r.sync(), ['medsurg']);
-    expect(requested, ['version.json', 'medsurg_notes.json']);
+    expect(requested, ['content', 'medsurg_notes.json']);
 
     // Later, offline: it is still listed and loads.
     final later = repo(client: offline);
@@ -153,17 +175,68 @@ void main() {
     expect(medsurg.noteCount, realNoteCount('medsurg'));
   });
 
-  test('the real bundled version.json: all courses, from the files', () async {
-    final r = ContentRepository(
-      box,
-      loadAsset: (asset) async => File(
-        '../content/${asset.substring(bundledContentDir.length)}',
-      ).readAsString(),
-      client: offline,
+  test('a locked course is not downloaded', () async {
+    final r = repo(
+      client: server({'pharmacology': 2, 'medsurg': 1}, open: {'pharmacology'}),
     );
+    await r.load('pharmacology');
+    expect(await r.sync(), ['pharmacology']);
+    expect(requested, ['content', 'pharmacology_notes.json']);
+    expect(await r.load('medsurg'), isNull);
+  });
+
+  ContentRepository realBundle(http.Client client) => ContentRepository(
+    box,
+    loadAsset: (asset) async => File(
+      '../bundle/${asset.substring(bundledContentDir.length)}',
+    ).readAsString(),
+    deviceCode: 'TESTTEST00',
+    client: client,
+  );
+
+  test('the real bundle: the free course in full, the others as outlines '
+      'with the same titles and counts but no text', () async {
+    final r = realBundle(offline);
     expect((await r.courseIds()).take(3), ['pharmacology', 'medsurg', 'obgyn']);
-    expect((await r.load('pharmacology'))!.noteCount, pharmacologyNotes);
-    expect((await r.load('medsurg'))!.course, 'Medical-Surgical Nursing');
-    expect((await r.load('obgyn'))!.course, 'Obstetrics & Gynecology Nursing');
+    final pharma = (await r.load('pharmacology'))!;
+    expect(pharma.outline, isFalse);
+    expect(pharma.noteCount, pharmacologyNotes);
+
+    for (final id in await r.courseIds()) {
+      if (id == 'pharmacology') continue;
+      final outline = (await r.load(id))!;
+      final full = jsonDecode(
+        File('../content/${notesFile(id)}').readAsStringSync(),
+      );
+      expect(outline.outline, isTrue, reason: id);
+      expect(outline.version, 0, reason: id);
+      expect(outline.course, full['course'], reason: id);
+      expect(outline.noteCount, realNoteCount(id), reason: id);
+      expect(
+        outline.questions.length,
+        (full['questions'] as List).length,
+        reason: id,
+      );
+      expect(
+        outline.allNotes.every((n) => n.blocks.isEmpty),
+        isTrue,
+        reason: '$id: no note text in the app',
+      );
+      expect(
+        outline.questions.every((q) => q.stem.isEmpty && q.options.isEmpty),
+        isTrue,
+        reason: '$id: no question text in the app',
+      );
+    }
+  });
+
+  test('once paid, an outline is replaced by the real notes', () async {
+    final r = realBundle(server({'pharmacology': 1, 'medsurg': 1}));
+    expect((await r.load('medsurg'))!.outline, isTrue);
+    expect(await r.sync(), ['medsurg']);
+    final medsurg = (await r.load('medsurg'))!;
+    expect(medsurg.outline, isFalse);
+    expect(medsurg.course, 'Remote medsurg');
+    expect(medsurg.allNotes.first.blocks, isNotEmpty);
   });
 }

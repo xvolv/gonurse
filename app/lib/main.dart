@@ -34,7 +34,11 @@ Future<void> main() async {
     ProviderScope(
       overrides: [
         contentRepositoryProvider.overrideWithValue(
-          ContentRepository(contentBox, loadAsset: rootBundle.loadString),
+          ContentRepository(
+            contentBox,
+            loadAsset: rootBundle.loadString,
+            deviceCode: deviceCode,
+          ),
         ),
         uiBoxProvider.overrideWithValue(uiBox),
         deviceCodeProvider.overrideWithValue(deviceCode),

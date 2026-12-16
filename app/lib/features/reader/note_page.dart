@@ -1,10 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../data/ref_parser.dart';
 import '../../data/settings.dart';
 import '../../models/course.dart';
-import '../pdf/open_source.dart';
 import 'marks.dart';
 
 /// One note to read: breadcrumb, title, then its blocks (headings,
@@ -209,8 +207,6 @@ class _NotePageState extends ConsumerState<NotePage> {
                           onDoubleTap: block.isHeading
                               ? null
                               : () => widget.onToggleLine(block.n),
-                          sourceKeys: course.sources.keys,
-                          onRefs: (refs) => openRefs(context, course, refs),
                         ),
                       ],
                       if (related.isNotEmpty) ...[
@@ -358,8 +354,6 @@ class _BlockView extends StatelessWidget {
     required this.block,
     required this.body,
     required this.onDoubleTap,
-    required this.sourceKeys,
-    required this.onRefs,
     this.selected = false,
     this.highlighted = false,
   });
@@ -367,10 +361,6 @@ class _BlockView extends StatelessWidget {
   final Block block;
   final double body;
   final VoidCallback? onDoubleTap;
-
-  /// The course's source keys, to read [Block.ref].
-  final Iterable<String> sourceKeys;
-  final ValueChanged<List<SourceRef>> onRefs;
 
   /// Chosen for Ask AI: tinted.
   final bool selected;
@@ -430,7 +420,6 @@ class _BlockView extends StatelessWidget {
         ),
       );
     }
-    final refs = parseRefs(block.ref, sourceKeys);
     final remember = block.type == BlockType.remember;
     return Padding(
       padding: EdgeInsets.only(
@@ -450,8 +439,6 @@ class _BlockView extends StatelessWidget {
         child: InkWell(
           // Single tap does nothing, so reading and scrolling stay calm.
           onDoubleTap: onDoubleTap,
-          // Only blocks from her files can be opened there.
-          onLongPress: refs.isEmpty ? null : () => onRefs(refs),
           child: Padding(
             padding: remember
                 ? const EdgeInsets.fromLTRB(16, 14, 16, 16)

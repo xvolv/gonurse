@@ -9,6 +9,7 @@ import '../../widgets/brand.dart';
 import 'question.dart';
 import 'quiz_screen.dart';
 import '../../widgets/floating_top_bar.dart';
+import '../courses/course_download.dart';
 
 /// Pick what the exam covers: the whole course or one unit.
 class ExamSetupScreen extends ConsumerWidget {
@@ -25,6 +26,7 @@ class ExamSetupScreen extends ConsumerWidget {
     if (course == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
+    if (course.outline) return CourseDownload(title: course.course);
 
     void start(String title, List<Question> questions) =>
         Navigator.of(context).push(

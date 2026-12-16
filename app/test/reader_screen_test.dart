@@ -248,32 +248,14 @@ void main() {
     expect(savedNote(), 'unit:u2');
   });
 
-  testWidgets('long-press a block: "Open in my notes" for each of its refs', (
-    tester,
-  ) async {
+  testWidgets('long-press offers nothing: the class handouts are not in '
+      'the app', (tester) async {
     await pumpReader(tester, 'digoxin');
+    // This block has refs to her handouts, which are no longer bundled.
     await tester.longPress(find.text('It blocks the sodium–potassium pump.'));
     await tester.pumpAndSettle();
-    expect(find.text('Open in my notes · CVS p.97'), findsOneWidget);
-    expect(find.text('Open in my notes · RCVS p.114'), findsOneWidget);
-    expect(find.text('CVS pharmacology (1).pdf · page 97'), findsOneWidget);
-  });
-
-  testWidgets('long-press a list item opens the list\'s page; a block without '
-      'a ref offers nothing', (tester) async {
-    await pumpReader(tester, 'digoxin');
-    await tester.longPress(find.text('Atrial fibrillation'));
-    await tester.pumpAndSettle();
-    expect(find.text('Open in my notes'), findsOneWidget);
-    expect(find.text('CVS pharmacology (1).pdf · page 98'), findsOneWidget);
-    await tester.tapAt(const Offset(10, 10));
-    await tester.pumpAndSettle();
-
-    await tester.longPress(
-      find.text('Low potassium makes a normal dose toxic.'),
-    );
-    await tester.pumpAndSettle();
     expect(find.textContaining('Open in my notes'), findsNothing);
+    expect(find.byType(BottomSheet), findsNothing);
   });
 
   testWidgets('older notes (sections of lines) read as headings and '

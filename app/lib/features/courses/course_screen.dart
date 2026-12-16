@@ -9,6 +9,7 @@ import '../../models/course.dart';
 import '../../widgets/brand.dart';
 import '../reader/reader_screen.dart';
 import '../../widgets/floating_top_bar.dart';
+import 'course_download.dart';
 
 /// A course: its units as cards, and a search over all its notes.
 class CourseScreen extends ConsumerStatefulWidget {
@@ -38,6 +39,7 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
     if (course == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
+    if (course.outline) return CourseDownload(title: course.course);
     final query = _search.text.trim();
     return Scaffold(
       appBar: PageTopBar(title: Text(course.course)),

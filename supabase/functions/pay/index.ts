@@ -10,6 +10,8 @@
 //              otherwise the admin checks the picture by hand
 //   tx_id      the bare number (older app versions)
 // Messages for the student are in Amharic.
+//
+// action "content" lists the notes this phone may download (see content()).
 import { cors, db, findTxId, json, normalize, tryMatch } from "../_shared/core.ts";
 import { notifyAdmins } from "../_shared/notify.ts";
 
@@ -37,6 +39,8 @@ Deno.serve(async (req) => {
   if (device.length !== 10) return json({ error: "bad device code" }, 400);
   // For the admin's Stats: this phone opened the app now.
   await db.rpc("touch_device", { code: device }).then(() => {}, () => {});
+
+  if (body.action === "content") return content(device);
 
   if (body.action === "submit") {
     const name = (body.name ?? "").trim().slice(0, 80);
@@ -184,6 +188,33 @@ async function submitScreenshot(
     { payment: p.id },
   );
   return null;
+}
+
+/**
+ * Every course's notes version, and links (valid for an hour) to the notes
+ * this phone may download: the free course always, every course once paid.
+ * The notes live in the private "content" bucket, so they can't be read
+ * without paying.
+ */
+async function content(device: string) {
+  const { data: file, error } = await db.storage.from("content")
+    .download("version.json");
+  if (error || !file) return json({ error: "server" }, 500);
+  const versions = JSON.parse(await file.text()) as Record<string, number>;
+  const { data: settings } = await db.from("settings").select("free_course")
+    .single();
+  const paid = (await status(device)).status === "approved";
+  const ids = Object.keys(versions)
+    .filter((id) => paid || id === settings?.free_course);
+  const urls: Record<string, string> = {};
+  if (ids.length) {
+    const { data } = await db.storage.from("content")
+      .createSignedUrls(ids.map((id) => `${id}_notes.json`), 3600);
+    data?.forEach((s, i) => {
+      if (s.signedUrl) urls[ids[i]] = s.signedUrl;
+    });
+  }
+  return json({ versions, urls });
 }
 
 async function status(device: string) {

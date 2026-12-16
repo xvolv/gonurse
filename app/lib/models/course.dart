@@ -16,6 +16,10 @@ class Course {
   final List<Unit> units;
   final List<Question> questions;
 
+  /// Built into the app without its text (a paid course before paying):
+  /// titles and counts only. The real notes replace it once downloaded.
+  final bool outline;
+
   /// Every note in reading order, and a lookup by note ID.
   final List<Note> allNotes;
   final Map<String, Note> notesById;
@@ -31,6 +35,7 @@ class Course {
     required this.sources,
     required this.units,
     this.questions = const [],
+    this.outline = false,
   }) : allNotes = [
          for (final u in units)
            for (final t in u.topics) ...t.notes,
@@ -59,6 +64,7 @@ class Course {
       for (final u in json['units'] as List)
         Unit.fromJson(u as Map<String, dynamic>),
     ],
+    outline: json['outline'] == true,
     questions: [
       for (final q in json['questions'] as List? ?? const [])
         Question.fromJson(q as Map<String, dynamic>),

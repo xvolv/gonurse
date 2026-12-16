@@ -9,7 +9,7 @@ import 'package:gonurse/features/courses/course_list_screen.dart';
 import 'package:gonurse/features/my_pdfs/incoming.dart';
 import 'package:gonurse/features/my_pdfs/my_pdfs.dart';
 import 'package:gonurse/main.dart';
-import 'package:gonurse/features/pdf/pdf_screen.dart';
+import 'package:gonurse/features/pdf/pdf_view.dart';
 import 'package:hive/hive.dart';
 
 import 'settings_screen_test.dart' show FakeRepository, loadCourse;

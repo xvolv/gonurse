@@ -1,14 +1,11 @@
 /// App-wide settings that may need changing without touching UI code.
 library;
 
-/// Public repo serving `version.json` and `<course>_notes.json` at its root.
-/// The keys of `version.json` are the courses.
-const contentBaseUrl =
-    'https://raw.githubusercontent.com/xvolv/gonurse-content/main/';
-
-/// Bundled copy of the same files, for the first launch offline
-/// (the repo's `content/` folder, see ../pubspec.yaml).
-const bundledContentDir = 'packages/gonurse_files/content/';
+/// Notes built into the app, for the first launch offline (the repo's
+/// `bundle/` folder, made by tools/make_bundle.py): the free course in full
+/// and the others as outlines. The full notes come from the server (the
+/// pay function's "content" action), only for courses this phone may open.
+const bundledContentDir = 'packages/gonurse_files/bundle/';
 
 /// Exit-exam courses without notes yet: shown as name-only cards after the
 /// real courses, in this order. A course drops off this list by itself once
@@ -29,9 +26,6 @@ const plannedCourses = {
 /// Chat sites for Ask AI (see `features/ask/ai_target.dart`).
 const chatGptUrl = 'https://chatgpt.com/';
 const deepSeekUrl = 'https://chat.deepseek.com/';
-
-/// Source PDFs are bundled from the repo's `files/` folder (see ../pubspec.yaml).
-const sourceFilesAssetDir = 'packages/gonurse_files/files/';
 
 /// The notes file of a course, both bundled and on the server.
 String notesFile(String courseId) => '${courseId}_notes.json';

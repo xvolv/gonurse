@@ -13,17 +13,25 @@ enum SyncResult { updated, upToDate, offline }
 /// Loads course notes from local storage and keeps them up to date.
 ///
 /// The courses are the keys of `version.json`: the bundled copy (an app
-/// asset) lists the courses that work offline from the first launch, and the
-/// one at [contentBaseUrl] can add new ones. Each course's notes are in
-/// `<course>_notes.json`. A newer version downloaded from the server is saved
-/// in Hive and used instead of the bundled one; whichever has the higher
-/// version wins, so an app update with newer bundled notes also takes effect.
+/// asset) lists the courses known from the first launch, and the server can
+/// add new ones. Each course's notes are in `<course>_notes.json`. Only the
+/// free course is bundled in full; the others are outlines (version 0), so a
+/// paid course's notes are never inside the APK.
+///
+/// The server (the pay function's "content" action) gives every course's
+/// version, and download links only for the courses this phone may open:
+/// the free course, or all of them once paid. A newer version downloaded
+/// from there is saved in Hive and used instead of the bundled one;
+/// whichever has the higher version wins, so an app update with newer
+/// bundled notes also takes effect.
 class ContentRepository {
   ContentRepository(
     this._box, {
     required Future<String> Function(String asset) loadAsset,
+    required String deviceCode,
     http.Client? client,
   }) : _loadAsset = loadAsset,
+       _deviceCode = deviceCode,
        _client = client ?? http.Client();
 
   static const boxName = 'content';
@@ -33,6 +41,7 @@ class ContentRepository {
 
   final Box _box;
   final Future<String> Function(String asset) _loadAsset;
+  final String _deviceCode;
   final http.Client _client;
   final _bundledVersions = <String, int>{};
   Future<List<String>>? _bundledIds;
@@ -83,19 +92,22 @@ class ContentRepository {
     return json == null ? null : compute(_parseCourse, json);
   }
 
-  /// Downloads every course whose version in the server's `version.json` is
-  /// newer than the local one, including courses the app has never seen.
+  /// Downloads every course this phone may open whose version on the server
+  /// is newer than the local one, including courses the app has never seen.
   /// Throws on network errors; the local copies are left as they are.
   Future<List<String>> sync() async {
-    final remote =
-        jsonDecode(await _get('version.json')) as Map<String, dynamic>;
+    final manifest = await _manifest();
+    final remote = manifest['versions'] as Map<String, dynamic>;
+    final urls = manifest['urls'] as Map<String, dynamic>? ?? const {};
     final known = await courseIds();
     final updated = <String>[];
     for (final MapEntry(key: id, value: remoteVersion) in remote.entries) {
       if (remoteVersion is! int) continue;
+      final url = urls[id];
+      if (url is! String) continue; // locked on this phone
       if (!_bundledVersions.containsKey(id)) await load(id);
       if (remoteVersion <= localVersion(id)) continue;
-      final json = await _get(notesFile(id));
+      final json = await _get(Uri.parse(url), notesFile(id));
       await compute(_parseCourse, json); // don't store a file we can't read
       await _box.put(_jsonKey(id), json);
       await _box.put(_versionKey(id), remoteVersion);
@@ -107,10 +119,26 @@ class ContentRepository {
     return updated;
   }
 
-  Future<String> _get(String file) async {
+  /// Every course's version, and links to the notes this phone may have.
+  Future<Map<String, dynamic>> _manifest() async {
     final res = await _client
-        .get(Uri.parse('$contentBaseUrl$file'))
+        .post(
+          Uri.parse('$supabaseUrl/functions/v1/pay'),
+          headers: const {
+            'apikey': supabaseKey,
+            'Content-Type': 'application/json',
+          },
+          body: jsonEncode({'action': 'content', 'device_code': _deviceCode}),
+        )
         .timeout(const Duration(seconds: 20));
+    if (res.statusCode != 200) {
+      throw http.ClientException('HTTP ${res.statusCode} for the notes list');
+    }
+    return jsonDecode(utf8.decode(res.bodyBytes)) as Map<String, dynamic>;
+  }
+
+  Future<String> _get(Uri url, String file) async {
+    final res = await _client.get(url).timeout(const Duration(seconds: 60));
     if (res.statusCode != 200) {
       throw http.ClientException('HTTP ${res.statusCode} for $file');
     }

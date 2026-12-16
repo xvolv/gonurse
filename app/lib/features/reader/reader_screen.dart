@@ -18,6 +18,7 @@ import 'marks.dart';
 import '../../widgets/keep_screen_on.dart';
 import 'note_page.dart';
 import '../../widgets/floating_top_bar.dart';
+import '../courses/course_download.dart';
 
 /// Where she was reading, saved so the app reopens there.
 class LastPosition {
@@ -233,6 +234,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     if (course == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
+    if (course.outline) return CourseDownload(title: course.course);
     final units = course.units;
     final unit = units[_index.clamp(0, units.length - 1)];
     final current = course.pageOf(unit).note;
