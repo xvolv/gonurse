@@ -26,12 +26,13 @@ const _filterNames = {
   _Filter.all: 'All',
 };
 
-class _StudentsScreenState extends State<StudentsScreen> {
+class _StudentsScreenState extends State<StudentsScreen> with LiveReload {
   late Future<Insights> _data = Insights.load();
   _Filter _filter = _Filter.active;
   String _search = '';
 
-  Future<void> _reload() async {
+  @override
+  Future<void> reload() async {
     final next = Insights.load();
     setState(() => _data = next);
     await next;
@@ -55,7 +56,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
           final done = await Navigator.of(context).push<bool>(
             MaterialPageRoute(builder: (_) => GrantScreen(insights: d)),
           );
-          if (done == true) _reload();
+          if (done == true) reload();
         },
       ),
       appBar: AppBar(
@@ -64,7 +65,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
           IconButton(
             tooltip: 'Refresh',
             icon: const Icon(Icons.refresh),
-            onPressed: _reload,
+            onPressed: reload,
           ),
         ],
       ),
@@ -107,7 +108,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
                 p,
           ];
           return RefreshIndicator(
-            onRefresh: _reload,
+            onRefresh: reload,
             child: ListView(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
               children: [
@@ -160,7 +161,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
                           builder: (_) => StudentScreen(p: p, insights: d),
                         ),
                       );
-                      _reload();
+                      reload();
                     },
                   ),
               ],

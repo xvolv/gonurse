@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
@@ -140,6 +142,40 @@ class Insights {
   }
 }
 
+/// Calls [reload] whenever a payment changes (free access given or locked,
+/// a payment approved, rejected or new), so Stats and Students never show
+/// old numbers.
+mixin LiveReload<T extends StatefulWidget> on State<T> {
+  StreamSubscription<List<Map<String, dynamic>>>? _live;
+  Timer? _soon;
+  var _first = true;
+
+  Future<void> reload();
+
+  @override
+  void initState() {
+    super.initState();
+    _live = db.from('payments').stream(primaryKey: ['id']).listen((_) {
+      // The first event is what is there now: already loaded.
+      if (_first) {
+        _first = false;
+        return;
+      }
+      _soon?.cancel();
+      _soon = Timer(const Duration(milliseconds: 400), () {
+        if (mounted) reload();
+      });
+    }, onError: (_) {});
+  }
+
+  @override
+  void dispose() {
+    _live?.cancel();
+    _soon?.cancel();
+    super.dispose();
+  }
+}
+
 String birrText(num n) => '${NumberFormat.decimalPattern().format(n)} birr';
 
 /// Money, students and phones at a glance. Charts are monochrome: a white
@@ -151,11 +187,12 @@ class StatsScreen extends StatefulWidget {
   State<StatsScreen> createState() => _StatsScreenState();
 }
 
-class _StatsScreenState extends State<StatsScreen> {
+class _StatsScreenState extends State<StatsScreen> with LiveReload {
   late Future<Insights> _data = Insights.load();
   int _days = 30;
 
-  Future<void> _reload() async {
+  @override
+  Future<void> reload() async {
     final next = Insights.load();
     setState(() => _data = next);
     await next;
@@ -171,7 +208,7 @@ class _StatsScreenState extends State<StatsScreen> {
           IconButton(
             tooltip: 'Refresh',
             icon: const Icon(Icons.refresh),
-            onPressed: _reload,
+            onPressed: reload,
           ),
         ],
       ),
@@ -198,7 +235,7 @@ class _StatsScreenState extends State<StatsScreen> {
               .length;
 
           return RefreshIndicator(
-            onRefresh: _reload,
+            onRefresh: reload,
             child: ListView(
               padding: const EdgeInsets.fromLTRB(16, 12, 16, 32),
               children: [
