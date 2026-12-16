@@ -96,7 +96,7 @@ class _SmsScreenState extends State<SmsScreen> {
                     children: [
                       Icon(
                         ok ? Icons.check_circle_outline : Icons.error_outline,
-                        color: ok ? const Color(0xFF2E7D32) : colors.error,
+                        color: ok ? colors.onSurface : colors.error,
                       ),
                       const SizedBox(width: 8),
                       Text(

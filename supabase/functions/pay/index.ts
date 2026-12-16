@@ -35,6 +35,8 @@ Deno.serve(async (req) => {
   }
   const device = normalize(body.device_code ?? "");
   if (device.length !== 10) return json({ error: "bad device code" }, 400);
+  // For the admin's Stats: this phone opened the app now.
+  await db.rpc("touch_device", { code: device }).then(() => {}, () => {});
 
   if (body.action === "submit") {
     const name = (body.name ?? "").trim().slice(0, 80);

@@ -172,11 +172,11 @@ String when(Object? iso) {
 
 Color statusColor(BuildContext context, String status) {
   final c = Theme.of(context).colorScheme;
+  // Monochrome: approved in full ink, waiting in grey, rejected faint.
   return switch (status) {
-    'approved' => const Color(0xFF2E7D32),
-    'rejected' => c.error,
-    'review' => c.secondary,
-    _ => c.primary,
+    'approved' => c.onSurface,
+    'rejected' => c.outline,
+    _ => c.onSurfaceVariant,
   };
 }
 

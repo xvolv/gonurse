@@ -80,13 +80,25 @@ Deno.serve(async (req) => {
       return json({ ok: true });
     }
     case "reject": {
+      // Taking access away from a student is a revoke (they stay listed
+      // under Students); refusing a new payment is a plain rejection.
+      const { data: was } = await db.from("payments").select("status")
+        .eq("id", body.id).single();
       await db.from("payments").update({
         status: "rejected",
         reason: body.reason ?? null,
-        decided_by: "admin",
+        decided_by: was?.status === "approved" ? "revoked" : "admin",
         decided_at: new Date().toISOString(),
         unlock_code: null,
       }).eq("id", body.id);
+      return json({ ok: true });
+    }
+    // The admin's private note on a student.
+    case "note": {
+      const note = (body.note ?? "").toString().trim().slice(0, 1000);
+      const { error } = await db.from("payments")
+        .update({ note: note || null }).eq("id", body.id);
+      if (error) return json({ error: error.message }, 500);
       return json({ ok: true });
     }
     // Student changed phones: the old phone locks when it next goes online.

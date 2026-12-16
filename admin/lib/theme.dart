@@ -1,18 +1,10 @@
 import 'package:flutter/material.dart';
 
-/// GoNurse brand colours, taken from the app icon.
-abstract final class Brand {
-  /// The red cross: the main brand colour.
-  static const red = Color(0xFFD12824);
-  static const redDark = Color(0xFF9E1B18);
-
-  /// The brown background: the second colour.
-  static const brown = Color(0xFFBA7749);
-  static const brownDark = Color(0xFF7A4A2A);
-
-  /// The book pages: warm cream.
-  static const cream = Color(0xFFF8D9B4);
-  static const paper = Color(0xFFFFFAF5);
+/// The admin app is monochrome: black, white and greys only. In charts,
+/// white means it grew and black means it fell (see stats_screen.dart).
+abstract final class Mono {
+  static const black = Color(0xFF000000);
+  static const white = Color(0xFFFFFFFF);
 }
 
 /// Design rule: no rounded corners anywhere.
@@ -20,31 +12,36 @@ const sharp = RoundedRectangleBorder();
 
 ThemeData buildTheme(Brightness brightness) {
   final dark = brightness == Brightness.dark;
-  final base = ColorScheme.fromSeed(
-    seedColor: Brand.red,
+  final ink = dark ? Mono.white : Mono.black;
+  final paper = dark ? const Color(0xFF0A0A0A) : Mono.white;
+  final colors = ColorScheme(
     brightness: brightness,
-  );
-  final colors = base.copyWith(
-    primary: dark ? const Color(0xFFFF8A80) : Brand.red,
-    onPrimary: dark ? const Color(0xFF5C0A08) : Colors.white,
-    primaryContainer: dark ? const Color(0xFF5C1412) : const Color(0xFFFDE3E1),
-    onPrimaryContainer: dark ? const Color(0xFFFFDAD6) : Brand.redDark,
-    secondary: dark ? const Color(0xFFE0AE88) : Brand.brown,
-    onSecondary: dark ? const Color(0xFF3A2212) : Colors.white,
+    primary: ink,
+    onPrimary: paper,
+    primaryContainer: dark ? const Color(0xFF2A2A2A) : const Color(0xFFEDEDED),
+    onPrimaryContainer: ink,
+    secondary: dark ? const Color(0xFFBDBDBD) : const Color(0xFF424242),
+    onSecondary: paper,
     secondaryContainer: dark
-        ? const Color(0xFF4A3020)
-        : const Color(0xFFFBEBDB),
-    onSecondaryContainer: dark ? Brand.cream : Brand.brownDark,
-    // Light theme: plain white pages and neutral text, easy to read.
-    surface: dark ? const Color(0xFF1C1614) : Colors.white,
-    onSurface: dark ? null : const Color(0xFF1A1A1A),
-    onSurfaceVariant: dark ? null : const Color(0xFF5F5F5F),
-    outline: dark ? null : const Color(0xFF8A8A8A),
-    outlineVariant: dark ? const Color(0xFF4A3A33) : const Color(0xFFE4E4E4),
-    surfaceContainerHighest: dark ? null : const Color(0xFFF4F4F4),
+        ? const Color(0xFF222222)
+        : const Color(0xFFF2F2F2),
+    onSecondaryContainer: ink,
+    // Problems are shown in plain ink (bold), not in colour.
+    error: ink,
+    onError: paper,
+    surface: paper,
+    onSurface: dark ? const Color(0xFFF2F2F2) : const Color(0xFF111111),
+    onSurfaceVariant: dark ? const Color(0xFF9E9E9E) : const Color(0xFF616161),
+    outline: dark ? const Color(0xFF757575) : const Color(0xFF8A8A8A),
+    outlineVariant: dark ? const Color(0xFF2E2E2E) : const Color(0xFFE0E0E0),
+    surfaceContainerHighest: dark
+        ? const Color(0xFF1E1E1E)
+        : const Color(0xFFF4F4F4),
+    inverseSurface: ink,
+    onInverseSurface: paper,
   );
-  final cardColor = dark ? const Color(0xFF261D1A) : Colors.white;
-  final onBar = dark ? colors.onSurface : Colors.white;
+  final cardColor = dark ? const Color(0xFF141414) : Mono.white;
+  final onBar = ink;
   final buttonText = const TextStyle(fontSize: 16, fontWeight: FontWeight.w600);
 
   return ThemeData(
@@ -52,12 +49,12 @@ ThemeData buildTheme(Brightness brightness) {
     colorScheme: colors,
     scaffoldBackgroundColor: colors.surface,
     appBarTheme: AppBarTheme(
-      backgroundColor: dark ? const Color(0xFF2A1E1A) : Brand.red,
+      backgroundColor: paper,
       foregroundColor: onBar,
       elevation: 0,
       scrolledUnderElevation: 0,
       centerTitle: false,
-      shape: const Border(),
+      shape: Border(bottom: BorderSide(color: colors.outlineVariant)),
       titleTextStyle: TextStyle(
         fontSize: 19,
         fontWeight: FontWeight.w700,
