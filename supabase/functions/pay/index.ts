@@ -16,13 +16,13 @@ import { cors, db, findTxId, json, normalize, tryMatch } from "../_shared/core.t
 import { notifyAdmins } from "../_shared/notify.ts";
 
 const say = {
-  contact: "ስምዎንና ስልክ ቁጥርዎን ያስገቡ።",
-  noTx: "በዚህ መልዕክት ውስጥ የግብይት ቁጥር አልተገኘም። ከ127 የመጣውን ሙሉ መልዕክት " +
-    "ይለጥፉ ወይም ስክሪንሾት ይላኩ።",
-  used: "ይህ የግብይት ቁጥር ቀድሞ ጥቅም ላይ ውሏል።",
-  image: "ፎቶው አልተከፈተም። ሌላ ስክሪንሾት ይምረጡ።",
-  tooMany: "ስክሪንሾት ልከዋል። እስክናረጋግጥ ድረስ ትንሽ ይጠብቁ።",
-  nothing: "መልዕክቱን ይለጥፉ ወይም ስክሪንሾት ይምረጡ።",
+  contact: "Enter your name and phone number.",
+  noTx: "No transaction number in this message. Paste the whole SMS " +
+    "from 127, or send a screenshot.",
+  used: "This transaction number was already used.",
+  image: "That picture could not be opened. Choose another screenshot.",
+  tooMany: "You already sent a screenshot. Wait a little while we check it.",
+  nothing: "Paste the SMS or choose a screenshot.",
 };
 
 const MAX_IMAGE = 5 * 1024 * 1024;

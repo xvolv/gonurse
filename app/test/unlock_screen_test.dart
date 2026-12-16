@@ -127,7 +127,7 @@ void main() {
       tester,
     ) async {
       await open(tester);
-      expect(find.text('GoNurseን ይክፈቱ'), findsOneWidget);
+      expect(find.text('Unlock GoNurse'), findsOneWidget);
       await paste(tester, studentSms);
       expect(find.text('DLF8MEEZVM'), findsOneWidget);
       expect(find.text('Paste again'), findsOneWidget);
@@ -138,13 +138,13 @@ void main() {
       expect(sent.single['sms_text'], studentSms);
       expect(sent.single.containsKey('screenshot'), isFalse);
       expect(find.byKey(const ValueKey('pay-waiting')), findsOneWidget);
-      expect(find.text('ክፍያዎ እየተረጋገጠ ነው'), findsOneWidget);
+      expect(find.text('Your payment is being confirmed'), findsOneWidget);
     });
 
     testWidgets('a message without a number is not sent', (tester) async {
       await open(tester);
       await paste(tester, 'I paid 100 birr');
-      expect(find.text('የግብይት ቁጥር አልተገኘም'), findsOneWidget);
+      expect(find.text('No transaction number found'), findsOneWidget);
       await fillContact(tester);
       await send(tester);
       expect(sent, isEmpty);
@@ -158,7 +158,7 @@ void main() {
       await fillContact(tester);
       await send(tester);
       expect(sent, isEmpty, reason: 'no picture chosen yet');
-      expect(find.text('መጀመሪያ ስክሪንሾት ይምረጡ።'), findsOneWidget);
+      expect(find.text('Choose a screenshot first.'), findsOneWidget);
 
       await tester.ensureVisible(find.byKey(const ValueKey('pay-pick')));
       await tester.runAsync(() async {
@@ -179,7 +179,7 @@ void main() {
       expect(pic.sublist(0, 4), [0x89, 0x50, 0x4e, 0x47], reason: 'a PNG');
       expect(sent.single.containsKey('sms_text'), isFalse);
       expect(sent.single.containsKey('screenshot_text'), isFalse);
-      expect(find.text('ክፍያዎን እያየን ነው'), findsOneWidget);
+      expect(find.text('We are checking your payment'), findsOneWidget);
     });
 
     testWidgets('a receipt screenshot: the number is read and sent with it', (
@@ -203,7 +203,7 @@ void main() {
           }
         }
       });
-      expect(find.text('የግብይት ቁጥር ተገኝቷል: DLF7MF75XP'), findsOneWidget);
+      expect(find.text('Transaction number found: DLF7MF75XP'), findsOneWidget);
       answer = {'status': 'pending', 'tx_id': 'DLF7MF75XP'};
       await send(tester);
       expect(sent.single['screenshot_text'], readText);
@@ -215,7 +215,7 @@ void main() {
       await paste(tester, studentSms);
       await send(tester);
       expect(sent, isEmpty);
-      expect(find.text('ስምዎንና ስልክ ቁጥርዎን ያስገቡ።'), findsOneWidget);
+      expect(find.text('Enter your name and phone number.'), findsOneWidget);
     });
   });
 }

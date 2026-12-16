@@ -148,7 +148,9 @@ class PayApi {
         .timeout(Duration(seconds: timeout));
     final json = jsonDecode(res.body) as Map;
     if (res.statusCode != 200) {
-      throw PayError(json['message'] as String? ?? 'ችግር ተፈጥሯል። እንደገና ይሞክሩ።');
+      throw PayError(
+        json['message'] as String? ?? 'Something went wrong. Try again.',
+      );
     }
     return PayState.fromJson(json);
   }

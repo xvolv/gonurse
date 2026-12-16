@@ -127,7 +127,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     final text = (await Clipboard.getData(Clipboard.kTextPlain))?.text;
     if (!mounted) return;
     if (text == null || text.trim().isEmpty) {
-      setState(() => _error = 'መጀመሪያ የ127 መልዕክቱን Copy ያድርጉ።');
+      setState(() => _error = 'Copy the SMS from 127 first.');
       return;
     }
     setState(() {
@@ -150,7 +150,9 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
       _busy = false;
       _shot = small;
       _shotText = text;
-      _error = small == null ? 'ፎቶው አልተከፈተም። ሌላ ስክሪንሾት ይምረጡ።' : null;
+      _error = small == null
+          ? 'That picture could not be opened. Choose another screenshot.'
+          : null;
     });
   }
 
@@ -159,22 +161,22 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     final phone = _phone.text.trim();
     final text = _sms.text.trim();
     if (name.isEmpty || phone.isEmpty) {
-      setState(() => _error = 'ስምዎንና ስልክ ቁጥርዎን ያስገቡ።');
+      setState(() => _error = 'Enter your name and phone number.');
       return;
     }
     if (_byScreenshot ? _shot == null : text.isEmpty) {
       setState(
         () => _error = _byScreenshot
-            ? 'መጀመሪያ ስክሪንሾት ይምረጡ።'
-            : 'መጀመሪያ ከ127 የመጣውን መልዕክት ይለጥፉ።',
+            ? 'Choose a screenshot first.'
+            : 'Paste the SMS from 127 first.',
       );
       return;
     }
     if (!_byScreenshot && findTxId(text) == null) {
       setState(
         () => _error =
-            'በዚህ መልዕክት ውስጥ የግብይት ቁጥር አልተገኘም። ከ127 የመጣውን ሙሉ '
-            'መልዕክት ይለጥፉ ወይም ስክሪንሾት ይላኩ።',
+            'No transaction number in this message. Paste the whole SMS '
+            'from 127, or send a screenshot.',
       );
       return;
     }
@@ -208,7 +210,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
       if (mounted) setState(() => _error = e.message);
     } catch (_) {
       if (mounted) {
-        setState(() => _error = 'ኢንተርኔት የለም። ኢንተርኔት ያብሩና እንደገና ይሞክሩ።');
+        setState(() => _error = 'No internet. Turn it on and try again.');
       }
     } finally {
       if (mounted) setState(() => _busy = false);
@@ -223,7 +225,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     final state = _state;
 
     return Scaffold(
-      appBar: const PageTopBar(title: Text('GoNurseን ይክፈቱ')),
+      appBar: const PageTopBar(title: Text('Unlock GoNurse')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
@@ -238,23 +240,23 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                       else if (_waiting)
                         _Waiting(state: state!, telegram: shop.telegram)
                       else ...[
-                        const SectionLabel('በቴሌብር ይክፈሉ'),
+                        const SectionLabel('Pay with Telebirr'),
                         _PayTo(shop: shop),
-                        const SectionLabel('መክፈልዎን ያሳዩን'),
+                        const SectionLabel('Show us you paid'),
                         if (state?.status == PayStatus.rejected &&
                             !state!.quiet)
                           _Notice(
                             icon: Icons.error_outline,
                             text:
-                                'ያለፈው ጥያቄዎ አልጸደቀም'
-                                '${state.reason == null ? '።' : ': ${state.reason}'}',
+                                'Your last request was not approved'
+                                '${state.reason == null ? '.' : ': ${state.reason}'}',
                           ),
                         if (state?.status == PayStatus.moved)
                           const _Notice(
                             icon: Icons.phonelink_erase,
                             text:
-                                'GoNurse ወደ ሌላ ስልክ ተዛውሯል። እንደገና ይክፈሉ '
-                                'ወይም ያግኙን።',
+                                'GoNurse moved to another phone. Pay again '
+                                'or contact us.',
                           ),
                         _ProofChoice(
                           byScreenshot: _byScreenshot,
@@ -335,12 +337,17 @@ class _PayTo extends StatelessWidget {
   Widget build(BuildContext context) {
     if (shop.telebirr.isEmpty) {
       return const ListGroup(
-        children: [_Line(Icons.wifi_off, 'ዋጋውንና የሚከፍሉበትን ቁጥር ለማየት ኢንተርኔት ያብሩ')],
+        children: [
+          _Line(
+            Icons.wifi_off,
+            'Turn on the internet to see the price and the number to pay',
+          ),
+        ],
       );
     }
     return ListGroup(
       children: [
-        if (shop.price > 0) _Line(Icons.sell_outlined, '${shop.price} ብር'),
+        if (shop.price > 0) _Line(Icons.sell_outlined, '${shop.price} birr'),
         ListTile(
           minTileHeight: 52,
           leading: Icon(
@@ -356,15 +363,15 @@ class _PayTo extends StatelessWidget {
               letterSpacing: 1,
             ),
           ),
-          subtitle: const Text('በዚህ የቴሌብር ቁጥር ይላኩ'),
+          subtitle: const Text('Send to this Telebirr number'),
           trailing: IconButton(
-            tooltip: 'ቅዳ',
+            tooltip: 'Copy',
             icon: const Icon(Icons.copy),
             onPressed: () {
               Clipboard.setData(ClipboardData(text: shop.telebirr));
               ScaffoldMessenger.of(
                 context,
-              ).showSnackBar(const SnackBar(content: Text('ቁጥሩ ተቀድቷል')));
+              ).showSnackBar(const SnackBar(content: Text('Number copied')));
             },
           ),
         ),
@@ -402,7 +409,9 @@ class _Waiting extends StatelessWidget {
               ),
               const SizedBox(height: 12),
               Text(
-                review ? 'ክፍያዎን እያየን ነው' : 'ክፍያዎ እየተረጋገጠ ነው',
+                review
+                    ? 'We are checking your payment'
+                    : 'Your payment is being confirmed',
                 textAlign: TextAlign.center,
                 style: const TextStyle(
                   fontSize: 18,
@@ -412,17 +421,17 @@ class _Waiting extends StatelessWidget {
               const SizedBox(height: 6),
               Text(
                 review
-                    ? 'በቅርቡ እናረጋግጣለን። ይህን ገጽ መዝጋት ይችላሉ፤ ሲጸድቅ '
-                          'GoNurse በራሱ ይከፈታል።'
-                    : 'ብዙ ጊዜ ጥቂት ደቂቃዎች ይወስዳል። ይህን ገጽ መዝጋት ይችላሉ፤ '
-                          'GoNurse በራሱ ይከፈታል።',
+                    ? 'We will confirm it soon. You can close this page; GoNurse '
+                          'unlocks by itself once approved.'
+                    : 'It usually takes a few minutes. You can close this page; '
+                          'GoNurse unlocks by itself.',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: colors.onSurfaceVariant),
               ),
               if (state.txId != null) ...[
                 const SizedBox(height: 12),
                 Text(
-                  'የግብይት ቁጥር  ${state.txId}',
+                  'Transaction number  ${state.txId}',
                   style: const TextStyle(
                     fontWeight: FontWeight.w700,
                     letterSpacing: 1,
@@ -433,7 +442,7 @@ class _Waiting extends StatelessWidget {
                 const SizedBox(height: 16),
                 OutlinedButton.icon(
                   icon: const Icon(Icons.send_outlined),
-                  label: Text('በቴሌግራም ይጠይቁን  @$telegram'),
+                  label: Text('Ask us on Telegram  @$telegram'),
                   onPressed: () => launchUrl(
                     Uri.parse('https://t.me/$telegram'),
                     mode: LaunchMode.externalApplication,
@@ -471,14 +480,14 @@ class _CheckIn extends StatelessWidget {
               Icon(Icons.wifi_off, size: 40, color: colors.primary),
               const SizedBox(height: 12),
               const Text(
-                'ኢንተርኔት ያብሩ',
+                'Turn on the internet',
                 textAlign: TextAlign.center,
                 style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
               ),
               const SizedBox(height: 6),
               Text(
-                'GoNurse ግዢዎን በየ${Access.checkInDays} ቀኑ ያረጋግጣል። '
-                'አንድ ጊዜ ዳታ ወይም Wi-Fi ያብሩ፤ ሁሉም እንደገና ይከፈታል።',
+                'GoNurse checks your purchase every ${Access.checkInDays} days. '
+                'Turn on data or Wi-Fi once and everything opens again.',
                 textAlign: TextAlign.center,
                 style: TextStyle(color: colors.onSurfaceVariant),
               ),
@@ -489,7 +498,7 @@ class _CheckIn extends StatelessWidget {
                   shape: const RoundedRectangleBorder(),
                 ),
                 icon: const Icon(Icons.refresh),
-                label: const Text('እንደገና ይሞክሩ'),
+                label: const Text('Try again'),
                 onPressed: onRetry,
               ),
             ],
@@ -568,13 +577,13 @@ class _Unlocked extends StatelessWidget {
         const Icon(Icons.verified, size: 64, color: verifiedBlue),
         const SizedBox(height: 16),
         const Text(
-          'GoNurse በዚህ ስልክ ተከፍቷል',
+          'GoNurse is unlocked on this phone',
           textAlign: TextAlign.center,
           style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
         ),
         const SizedBox(height: 6),
         Text(
-          'ሁሉም ማስታወሻዎችና ጥያቄዎች ክፍት ናቸው።',
+          'All notes and questions are open.',
           style: TextStyle(color: colors.onSurfaceVariant),
         ),
       ],
@@ -730,7 +739,7 @@ class _ProofChoice extends StatelessWidget {
 
     return Row(
       children: [
-        option(false, const _SmsPicture(), 'የ127 መልዕክት', 'proof-sms'),
+        option(false, const _SmsPicture(), 'SMS from 127', 'proof-sms'),
         const SizedBox(width: 10),
         option(
           true,
@@ -740,7 +749,7 @@ class _ProofChoice extends StatelessWidget {
             fit: BoxFit.cover,
             alignment: Alignment.topCenter,
           ),
-          'ስክሪንሾት',
+          'Screenshot',
           'proof-screenshot',
         ),
       ],
@@ -861,7 +870,7 @@ class _PasteSms extends StatelessWidget {
               const SizedBox(width: 10),
               Expanded(
                 child: Text(
-                  ok ? tx : 'የግብይት ቁጥር አልተገኘም',
+                  ok ? tx : 'No transaction number found',
                   key: const ValueKey('pay-found'),
                   style: TextStyle(
                     fontSize: ok ? 20 : 16,
@@ -947,8 +956,8 @@ class _Screenshot extends StatelessWidget {
                 Expanded(
                   child: Text(
                     txId == null
-                        ? 'ቁጥሩን ማንበብ አልቻልንም። ይላኩት፤ እኛ አይተን እናረጋግጣለን።'
-                        : 'የግብይት ቁጥር ተገኝቷል: $txId',
+                        ? 'We could not read the number. Send it anyway; we will check it.'
+                        : 'Transaction number found: $txId',
                     key: const ValueKey('pay-shot-found'),
                     style: const TextStyle(
                       fontSize: 15,
@@ -971,7 +980,7 @@ class _Screenshot extends StatelessWidget {
             ),
           ),
           icon: const Icon(Icons.image_outlined),
-          label: Text(shot == null ? 'ስክሪንሾት ይምረጡ' : 'ሌላ ይምረጡ'),
+          label: Text(shot == null ? 'Choose screenshot' : 'Choose another'),
           onPressed: busy ? null : onPick,
         ),
       ],
