@@ -63,12 +63,17 @@ class PayState {
   /// Sent as a screenshot (the admin checks it by hand).
   final bool screenshot;
 
+  /// Free access the admin took back: locked, without a "not approved"
+  /// note.
+  final bool quiet;
+
   const PayState(
     this.status, {
     this.reason,
     this.txId,
     this.unlockCode,
     this.screenshot = false,
+    this.quiet = false,
   });
 
   factory PayState.fromJson(Map json) => PayState(
@@ -77,6 +82,7 @@ class PayState {
     txId: json['tx_id'] as String?,
     unlockCode: json['unlock_code'] as String?,
     screenshot: json['screenshot'] == true,
+    quiet: json['quiet'] == true,
   );
 }
 

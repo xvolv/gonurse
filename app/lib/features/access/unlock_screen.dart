@@ -219,7 +219,6 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
   Widget build(BuildContext context) {
     final unlocked = ref.watch(unlockedProvider);
     final shop = ref.watch(shopSettingsProvider);
-    final device = ref.watch(deviceCodeProvider);
     final colors = Theme.of(context).colorScheme;
     final state = _state;
 
@@ -242,12 +241,13 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                         const SectionLabel('1  በቴሌብር ይክፈሉ'),
                         _PayTo(shop: shop),
                         const SectionLabel('2  መክፈልዎን ያሳዩን'),
-                        if (state?.status == PayStatus.rejected)
+                        if (state?.status == PayStatus.rejected &&
+                            !state!.quiet)
                           _Notice(
                             icon: Icons.error_outline,
                             text:
                                 'ያለፈው ጥያቄዎ አልጸደቀም'
-                                '${state?.reason == null ? '።' : ': ${state!.reason}'}',
+                                '${state.reason == null ? '።' : ': ${state.reason}'}',
                           ),
                         if (state?.status == PayStatus.moved)
                           const _Notice(
@@ -316,18 +316,6 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                           child: Text(_busy ? 'Sending...' : 'Send'),
                         ),
                       ],
-                      const SizedBox(height: 28),
-                      // For support: the admin can find or move this phone.
-                      Text(
-                        'የስልክ መለያ  $device',
-                        key: const ValueKey('device-code'),
-                        textAlign: TextAlign.center,
-                        style: TextStyle(
-                          fontSize: 12,
-                          letterSpacing: 1,
-                          color: colors.onSurfaceVariant,
-                        ),
-                      ),
                     ],
                   ),
           ),

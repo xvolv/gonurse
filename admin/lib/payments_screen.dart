@@ -565,7 +565,7 @@ class _PaymentSheetState extends State<PaymentSheet> {
                     : () async {
                         final code = await _ask(
                           'Move to a new phone',
-                          'Phone ID on the new phone (Unlock screen)',
+                          'Phone ID from Settings on the new phone',
                         );
                         if (code != null && code.isNotEmpty) {
                           await _run(

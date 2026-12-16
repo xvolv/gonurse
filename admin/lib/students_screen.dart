@@ -500,7 +500,7 @@ class _StudentScreenState extends State<StudentScreen> {
                   : () async {
                       final code = await _ask(
                         'Move to a new phone',
-                        'Phone ID on the new phone (Unlock screen)',
+                        'Phone ID from Settings on the new phone',
                       );
                       if (code != null && code.isNotEmpty) {
                         await _run(
@@ -512,30 +512,73 @@ class _StudentScreenState extends State<StudentScreen> {
                     },
             ),
             const SizedBox(height: 8),
-            OutlinedButton.icon(
-              style: outline,
-              icon: const Icon(Icons.block),
-              label: const Text('Revoke access'),
-              onPressed: _busy
-                  ? null
-                  : () async {
-                      final reason = await _ask(
-                        'Revoke access',
-                        'Reason the student sees',
-                      );
-                      if (reason != null) {
-                        await _run(
-                          'reject',
-                          {'reason': reason},
-                          'Revoked. Their app locks when it goes online.',
+            if (p['free'] == true) ...[
+              FilledButton.icon(
+                key: const ValueKey('lock-again'),
+                icon: const Icon(Icons.lock_outline),
+                label: const Text('Lock this phone again'),
+                onPressed: _busy
+                    ? null
+                    : () async {
+                        final sure = await showDialog<bool>(
+                          context: context,
+                          builder: (context) => AlertDialog(
+                            title: const Text('Lock this phone again?'),
+                            content: const Text(
+                              'The free access ends. The phone goes back to '
+                              'the locked preview the next time it opens '
+                              'GoNurse, with no message.',
+                            ),
+                            actions: [
+                              TextButton(
+                                onPressed: () => Navigator.pop(context),
+                                child: const Text('Cancel'),
+                              ),
+                              FilledButton(
+                                onPressed: () => Navigator.pop(context, true),
+                                child: const Text('Lock'),
+                              ),
+                            ],
+                          ),
                         );
-                      }
-                    },
-            ),
+                        if (sure == true) {
+                          await _run(
+                            'reject',
+                            {},
+                            'Locked. The phone locks when it next opens GoNurse.',
+                          );
+                        }
+                      },
+              ),
+              const SizedBox(height: 8),
+            ],
+            if (p['free'] != true)
+              OutlinedButton.icon(
+                style: outline,
+                icon: const Icon(Icons.block),
+                label: const Text('Revoke access'),
+                onPressed: _busy
+                    ? null
+                    : () async {
+                        final reason = await _ask(
+                          'Revoke access',
+                          'Reason the student sees',
+                        );
+                        if (reason != null) {
+                          await _run(
+                            'reject',
+                            {'reason': reason},
+                            'Revoked. Their app locks when it goes online.',
+                          );
+                        }
+                      },
+              ),
           ] else
             FilledButton.icon(
               icon: const Icon(Icons.lock_open),
-              label: const Text('Restore access'),
+              label: Text(
+                p['free'] == true ? 'Give free access again' : 'Restore access',
+              ),
               onPressed: _busy
                   ? null
                   : () => _run('approve', {}, 'Restored. Their app unlocks.'),
@@ -611,7 +654,7 @@ class _Info extends StatelessWidget {
 
 /// Gives a phone access without payment: it unlocks as if it had paid and
 /// counts as a payment at the price in Stats. Type the phone ID (on the
-/// student's Unlock screen) or pick a phone that opened the app lately.
+/// student's GoNurse Settings) or pick a phone that opened the app lately.
 class GrantScreen extends StatefulWidget {
   const GrantScreen({super.key, required this.insights});
 
@@ -699,7 +742,7 @@ class _GrantScreenState extends State<GrantScreen> {
             textCapitalization: TextCapitalization.characters,
             decoration: const InputDecoration(
               labelText: 'Phone ID',
-              helperText: 'At the bottom of their Unlock screen',
+              helperText: 'In GoNurse Settings on their phone (tap it to copy)',
             ),
           ),
           if (recent.isNotEmpty) ...[

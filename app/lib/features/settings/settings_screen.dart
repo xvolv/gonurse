@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../data/content_repository.dart';
@@ -88,6 +89,7 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                       trailing: const Icon(Icons.chevron_right),
                       onTap: () => openUnlock(context),
                     ),
+                    const _PhoneIdRow(),
                   ],
                 ),
 
@@ -246,6 +248,42 @@ class _ThemeRow extends ConsumerWidget {
         icon: Icon(dark ? Icons.dark_mode : Icons.light_mode),
         onPressed: toggle,
       ),
+    );
+  }
+}
+
+/// This phone's ID, the one place it is shown: the admin needs it to give
+/// free access or move a student to a new phone. One tap copies it.
+class _PhoneIdRow extends ConsumerWidget {
+  const _PhoneIdRow();
+
+  @override
+  Widget build(BuildContext context, WidgetRef ref) {
+    final id = ref.watch(deviceCodeProvider);
+    final colors = Theme.of(context).colorScheme;
+    return ListTile(
+      key: const ValueKey('settings-phone-id'),
+      contentPadding: const EdgeInsets.fromLTRB(16, 0, 12, 0),
+      minTileHeight: 60,
+      leading: const Icon(Icons.smartphone_outlined),
+      title: const Text('Phone ID'),
+      subtitle: Text(
+        id,
+        key: const ValueKey('device-code'),
+        style: TextStyle(
+          fontSize: 16,
+          fontWeight: FontWeight.w700,
+          letterSpacing: 1.5,
+          color: colors.onSurface,
+        ),
+      ),
+      trailing: Icon(Icons.copy, color: colors.primary),
+      onTap: () {
+        Clipboard.setData(ClipboardData(text: id));
+        ScaffoldMessenger.of(context)
+          ..removeCurrentSnackBar()
+          ..showSnackBar(const SnackBar(content: Text('Phone ID copied')));
+      },
     );
   }
 }

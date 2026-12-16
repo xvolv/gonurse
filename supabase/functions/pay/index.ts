@@ -191,7 +191,7 @@ async function status(device: string) {
     .contains("old_devices", [device]).eq("status", "approved").limit(1);
   if (moved?.length) return { status: "moved" };
   const { data } = await db.from("payments")
-    .select("status, reason, unlock_code, tx_id, screenshot, created_at")
+    .select("status, reason, unlock_code, tx_id, screenshot, free, created_at")
     .eq("device_code", device).order("created_at", { ascending: false });
   const best = data?.find((p) => p.status === "approved") ?? data?.[0];
   if (!best) return { status: "none" };
@@ -202,6 +202,9 @@ async function status(device: string) {
     reason: best.status === "rejected" ? best.reason : null,
     tx_id: best.tx_id,
     screenshot: best.screenshot != null,
+    // Free access taken back: the app locks, with no "not approved" note,
+    // as if it had never been unlocked.
+    quiet: best.status === "rejected" && best.free === true,
     unlock_code: best.status === "approved" ? best.unlock_code : null,
   };
 }
