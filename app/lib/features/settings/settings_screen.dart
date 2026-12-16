@@ -77,9 +77,9 @@ class _SettingsScreenState extends ConsumerState<SettingsScreen> {
                       key: const ValueKey('settings-unlock'),
                       contentPadding: const EdgeInsets.fromLTRB(16, 0, 12, 0),
                       minTileHeight: 60,
-                      leading: Icon(
-                        unlocked ? Icons.verified_outlined : Icons.lock_outline,
-                      ),
+                      leading: unlocked
+                          ? const Icon(Icons.verified, color: verifiedBlue)
+                          : const Icon(Icons.lock_outline),
                       title: Text(unlocked ? 'Unlocked' : 'Unlock GoNurse'),
                       subtitle: Text(
                         unlocked

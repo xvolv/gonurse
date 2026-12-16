@@ -17,7 +17,10 @@ class AccessButton extends ConsumerWidget {
     return IconButton(
       key: ValueKey(unlocked ? 'access-unlocked' : 'access-locked'),
       tooltip: unlocked ? 'Unlocked' : 'Free version. Tap to unlock',
-      icon: Icon(unlocked ? Icons.verified_outlined : Icons.lock_outline),
+      // Unlocked: a filled light blue verified badge, white check.
+      icon: unlocked
+          ? const Icon(Icons.verified, color: verifiedBlue)
+          : const Icon(Icons.lock_outline),
       onPressed: () => openUnlock(context),
     );
   }

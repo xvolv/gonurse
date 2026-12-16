@@ -125,6 +125,10 @@ class Access {
 }
 
 /// This phone's device code. Overridden in `main()`.
+/// The light blue of a verified badge (as on Telegram, Instagram and X),
+/// shown once GoNurse is unlocked.
+const verifiedBlue = Color(0xFF1D9BF0);
+
 final deviceCodeProvider = Provider<String>((ref) => '');
 
 /// Whether the app is unlocked. `main()` always overrides it with the result

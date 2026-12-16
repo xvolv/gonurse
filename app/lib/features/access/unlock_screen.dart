@@ -565,7 +565,7 @@ class _Unlocked extends StatelessWidget {
     padding: const EdgeInsets.only(top: 48),
     child: Column(
       children: [
-        Icon(Icons.verified_outlined, size: 56, color: colors.primary),
+        const Icon(Icons.verified, size: 64, color: verifiedBlue),
         const SizedBox(height: 16),
         const Text(
           'GoNurse በዚህ ስልክ ተከፍቷል',
