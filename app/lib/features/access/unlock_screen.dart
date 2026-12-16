@@ -802,16 +802,42 @@ class _SmsPicture extends StatelessWidget {
                   bottomRight: Radius.circular(14),
                 ),
               ),
-              child: Text(
-                'Dear Abebe You have transferred ETB 100.00 to Sara on '
-                '15/12/2026. Your transaction number is DLF7MF75XP. '
-                'Thank you for using telebirr',
-                overflow: TextOverflow.fade,
-                style: TextStyle(
-                  fontSize: 10.5,
-                  height: 1.35,
-                  color: colors.onSurface,
-                ),
+              child: Builder(
+                builder: (context) {
+                  final style = TextStyle(
+                    fontSize: 10.5,
+                    height: 1.35,
+                    color: colors.onSurface,
+                  );
+                  return Text.rich(
+                    TextSpan(
+                      style: style,
+                      children: [
+                        const TextSpan(
+                          text: 'Dear Abebe You have transferred ',
+                        ),
+                        // The amount is blurred: the price can change.
+                        WidgetSpan(
+                          alignment: PlaceholderAlignment.middle,
+                          child: ImageFiltered(
+                            imageFilter: ui.ImageFilter.blur(
+                              sigmaX: 3,
+                              sigmaY: 3,
+                            ),
+                            child: Text('ETB 100.00', style: style),
+                          ),
+                        ),
+                        const TextSpan(
+                          text:
+                              ' to Sara on 15/12/2026. Your transaction '
+                              'number is DLF7MF75XP. Thank you for using '
+                              'telebirr',
+                        ),
+                      ],
+                    ),
+                    overflow: TextOverflow.fade,
+                  );
+                },
               ),
             ),
           ),
