@@ -16,11 +16,12 @@ class StudentsScreen extends StatefulWidget {
   State<StudentsScreen> createState() => _StudentsScreenState();
 }
 
-enum _Filter { active, quiet, revoked, all }
+enum _Filter { active, quiet, free, revoked, all }
 
 const _filterNames = {
   _Filter.active: 'Active',
   _Filter.quiet: 'Not seen 14 days',
+  _Filter.free: 'Free access',
   _Filter.revoked: 'Revoked',
   _Filter.all: 'All',
 };
@@ -44,6 +45,19 @@ class _StudentsScreenState extends State<StudentsScreen> {
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
     return Scaffold(
+      floatingActionButton: FloatingActionButton.extended(
+        key: const ValueKey('give-free'),
+        icon: const Icon(Icons.card_giftcard),
+        label: const Text('Give free access'),
+        onPressed: () async {
+          final d = await _data;
+          if (!context.mounted) return;
+          final done = await Navigator.of(context).push<bool>(
+            MaterialPageRoute(builder: (_) => GrantScreen(insights: d)),
+          );
+          if (done == true) _reload();
+        },
+      ),
       appBar: AppBar(
         title: const Text('Students'),
         actions: [
@@ -79,6 +93,7 @@ class _StudentsScreenState extends State<StudentsScreen> {
                     _Filter.quiet =>
                       p['status'] == 'approved' &&
                           (seen(p)?.isBefore(quietSince) ?? true),
+                    _Filter.free => p['free'] == true,
                     _Filter.revoked => p['status'] != 'approved',
                     _Filter.all => true,
                   } &&
@@ -230,7 +245,11 @@ class _StudentRow extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
                   Text(
-                    revoked ? 'REVOKED' : 'SEEN',
+                    revoked
+                        ? 'REVOKED'
+                        : p['free'] == true
+                        ? 'FREE · SEEN'
+                        : 'SEEN',
                     style: TextStyle(
                       fontSize: 10.5,
                       fontWeight: FontWeight.w800,
@@ -355,7 +374,11 @@ class _StudentScreenState extends State<StudentScreen> {
         padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
         children: [
           Text(
-            approved ? 'ACTIVE STUDENT' : 'REVOKED',
+            !approved
+                ? 'REVOKED'
+                : p['free'] == true
+                ? 'ACTIVE · FREE ACCESS'
+                : 'ACTIVE STUDENT',
             style: TextStyle(
               fontWeight: FontWeight.w800,
               letterSpacing: 1.2,
@@ -388,7 +411,12 @@ class _StudentScreenState extends State<StudentScreen> {
           _Info('Phone', phone, copy: true),
           _Info('Phone ID', '${p['device_code']}', copy: true),
           const _Heading('PAID'),
-          _Info('Amount', birrText(d.amountOf(p))),
+          _Info(
+            'Amount',
+            p['free'] == true
+                ? '${birrText(d.amountOf(p))} (free, counted as paid)'
+                : birrText(d.amountOf(p)),
+          ),
           _Info(
             'Transaction',
             '${p['tx_id'] ?? 'Screenshot'}',
@@ -579,4 +607,163 @@ class _Info extends StatelessWidget {
       ),
     ),
   );
+}
+
+/// Gives a phone access without payment: it unlocks as if it had paid and
+/// counts as a payment at the price in Stats. Type the phone ID (on the
+/// student's Unlock screen) or pick a phone that opened the app lately.
+class GrantScreen extends StatefulWidget {
+  const GrantScreen({super.key, required this.insights});
+
+  final Insights insights;
+
+  @override
+  State<GrantScreen> createState() => _GrantScreenState();
+}
+
+class _GrantScreenState extends State<GrantScreen> {
+  final _device = TextEditingController();
+  final _name = TextEditingController();
+  final _phone = TextEditingController();
+  final _note = TextEditingController();
+  bool _busy = false;
+  String? _error;
+
+  @override
+  void dispose() {
+    for (final c in [_device, _name, _phone, _note]) {
+      c.dispose();
+    }
+    super.dispose();
+  }
+
+  Future<void> _give() async {
+    final code = _device.text.toUpperCase().replaceAll(RegExp('[^A-Z0-9]'), '');
+    if (code.length != 10) {
+      setState(() => _error = 'A phone ID has 10 letters and digits.');
+      return;
+    }
+    setState(() {
+      _busy = true;
+      _error = null;
+    });
+    try {
+      await adminAction('grant', {
+        'device_code': code,
+        'name': _name.text.trim(),
+        'phone': _phone.text.trim(),
+        'note': _note.text.trim(),
+      });
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Free access given. The phone unlocks when it opens.'),
+        ),
+      );
+      Navigator.pop(context, true);
+    } catch (e) {
+      if (mounted) setState(() => _error = '$e');
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    final d = widget.insights;
+    final hasAccess = {
+      for (final p in d.payments)
+        if (p['status'] == 'approved') p['device_code'],
+    };
+    // Phones without access, most recently opened first.
+    final recent = [
+      for (final dev in d.devices.values)
+        if (!hasAccess.contains(dev['device_code'])) dev,
+    ]..sort((a, b) => '${b['last_seen']}'.compareTo('${a['last_seen']}'));
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('Give free access')),
+      body: ListView(
+        padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
+        children: [
+          Text(
+            'It unlocks the phone as if it had paid, and counts as a payment '
+            'of ${d.price > 0 ? birrText(d.price) : 'the price'} in Stats.',
+            style: TextStyle(color: colors.onSurfaceVariant),
+          ),
+          const SizedBox(height: 16),
+          TextField(
+            key: const ValueKey('grant-device'),
+            controller: _device,
+            textCapitalization: TextCapitalization.characters,
+            decoration: const InputDecoration(
+              labelText: 'Phone ID',
+              helperText: 'At the bottom of their Unlock screen',
+            ),
+          ),
+          if (recent.isNotEmpty) ...[
+            const _Heading('OR PICK A PHONE THAT OPENED THE APP'),
+            RadioGroup<String>(
+              groupValue: _device.text.toUpperCase(),
+              onChanged: (v) => setState(() => _device.text = v ?? ''),
+              child: Column(
+                children: [
+                  for (final dev in recent.take(8))
+                    RadioListTile<String>(
+                      contentPadding: EdgeInsets.zero,
+                      value: '${dev['device_code']}',
+                      title: Text(
+                        '${dev['device_code']}',
+                        style: const TextStyle(
+                          fontWeight: FontWeight.w700,
+                          letterSpacing: 1,
+                        ),
+                      ),
+                      subtitle: Text(
+                        'Last opened ${ago(DateTime.tryParse('${dev['last_seen']}'))}'
+                        '  ·  opened ${dev['opens']} times',
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ],
+          const _Heading('WHO (OPTIONAL)'),
+          TextField(
+            controller: _name,
+            textCapitalization: TextCapitalization.words,
+            decoration: const InputDecoration(labelText: 'Name'),
+          ),
+          const SizedBox(height: 10),
+          TextField(
+            controller: _phone,
+            keyboardType: TextInputType.phone,
+            decoration: const InputDecoration(labelText: 'Phone number'),
+          ),
+          const SizedBox(height: 10),
+          TextField(
+            controller: _note,
+            minLines: 1,
+            maxLines: 3,
+            decoration: const InputDecoration(
+              labelText: 'Note',
+              hintText: 'e.g. My phone, for testing',
+            ),
+          ),
+          if (_error != null) ...[
+            const SizedBox(height: 12),
+            Text(_error!, style: const TextStyle(fontWeight: FontWeight.w700)),
+          ],
+          const SizedBox(height: 20),
+          FilledButton.icon(
+            key: const ValueKey('grant-give'),
+            icon: const Icon(Icons.lock_open),
+            label: Text(_busy ? 'Giving' : 'Give free access'),
+            onPressed: _busy ? null : _give,
+          ),
+        ],
+      ),
+    );
+  }
 }

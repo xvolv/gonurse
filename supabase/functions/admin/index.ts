@@ -93,6 +93,36 @@ Deno.serve(async (req) => {
       }).eq("id", body.id);
       return json({ ok: true });
     }
+    // Free access: unlocks a phone as if it had paid, without money.
+    case "grant": {
+      const device = normalize(body.device_code ?? "");
+      if (device.length !== 10) {
+        return json({ error: "A phone ID has 10 letters and digits" }, 400);
+      }
+      const { data: has } = await db.from("payments").select("id")
+        .eq("device_code", device).eq("status", "approved").limit(1);
+      if (has?.length) {
+        return json({ error: "This phone already has access" }, 409);
+      }
+      const name = (body.name ?? "").toString().trim().slice(0, 80) ||
+        "Free access";
+      const phone = (body.phone ?? "").toString().replace(/[^\d+]/g, "")
+        .slice(0, 16);
+      const note = (body.note ?? "").toString().trim().slice(0, 1000);
+      const { error } = await db.from("payments").insert({
+        device_code: device,
+        name,
+        phone,
+        free: true,
+        note: note || null,
+        status: "approved",
+        decided_by: "free",
+        decided_at: new Date().toISOString(),
+        unlock_code: await unlockCode(device),
+      });
+      if (error) return json({ error: error.message }, 500);
+      return json({ ok: true });
+    }
     // The admin's private note on a student.
     case "note": {
       const note = (body.note ?? "").toString().trim().slice(0, 1000);

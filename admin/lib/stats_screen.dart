@@ -59,7 +59,8 @@ class Insights {
       if (p['status'] == 'approved') p,
   ];
 
-  /// Birr from an approved payment: its Telebirr SMS, else the price.
+  /// Birr from an approved payment: its Telebirr SMS, else the price (a
+  /// screenshot, or free access, which counts as paid at the price).
   num amountOf(Map<String, dynamic> p) =>
       (smsByTx['${p['tx_id']}']?['amount'] as num?) ?? price;
 
@@ -259,6 +260,10 @@ class _StatsScreenState extends State<StatsScreen> {
                 const _Heading('ALL TIME'),
                 _Line('Money earned', birrText(allMoney)),
                 _Line('Students', '${d.approved.length}'),
+                _Line(
+                  'Of them, free access',
+                  '${d.approved.where((p) => p['free'] == true).length}',
+                ),
                 _Line('Phones with the app', '$phones'),
                 _Line(
                   'Phones that paid',

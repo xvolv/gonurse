@@ -214,7 +214,11 @@ class _PaymentRow extends StatelessWidget {
                     ),
                     const SizedBox(height: 2),
                     Text(
-                      '${p['tx_id'] ?? (p['screenshot'] != null ? 'SCREENSHOT' : '-')}'
+                      '${p['tx_id'] ?? (p['free'] == true
+                              ? 'FREE ACCESS'
+                              : p['screenshot'] != null
+                              ? 'SCREENSHOT'
+                              : '-')}'
                       '  ·  ${p['phone']}',
                     ),
                     Text(
