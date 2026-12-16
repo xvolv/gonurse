@@ -13,3 +13,6 @@ build/
 
 # Supabase CLI local state
 supabase/.temp/
+
+# Past-paper sources (question bank work files)
+/exam/

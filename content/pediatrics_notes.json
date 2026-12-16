@@ -1,7 +1,7 @@
 {
  "course": "Pediatrics & Child Health Nursing",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -3266,6 +3266,1717 @@
      "why": "chronic = stunting (height-for-age)."
     }
    ]
+  },
+  {
+   "id": "pe-q162",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A mother delivers a healthy term baby by spontaneous vaginal delivery. Which vaccine is given by mouth at birth?",
+   "options": [
+    {
+     "text": "BCG",
+     "correct": false,
+     "why": "BCG is given at birth but by intradermal injection, not by mouth."
+    },
+    {
+     "text": "OPV1",
+     "correct": false,
+     "why": "OPV1 is the 6-week dose, not the birth dose."
+    },
+    {
+     "text": "OPV0",
+     "correct": true,
+     "why": "the birth dose of oral polio vaccine is OPV0, given by mouth at or soon after birth."
+    },
+    {
+     "text": "PCV1",
+     "correct": false,
+     "why": "pneumococcal vaccine starts at 6 weeks and is an injection."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q163",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-year-old has cough with severe chest indrawing and stridor in a calm child, plus convulsion, vomiting everything and inability to drink for 5 days. How is this classified by IMNCI?",
+   "options": [
+    {
+     "text": "Severe pneumonia or very severe disease",
+     "correct": true,
+     "why": "any general danger sign (convulsion, vomiting everything, not able to drink) or stridor in a calm child means severe pneumonia/very severe disease: first dose of antibiotic and urgent referral."
+    },
+    {
+     "text": "Pneumonia",
+     "correct": false,
+     "why": "pneumonia is fast breathing or chest indrawing without danger signs or stridor."
+    },
+    {
+     "text": "No pneumonia: cough or cold",
+     "correct": false,
+     "why": "this child has danger signs, so this is far too mild."
+    },
+    {
+     "text": "Wheezing only",
+     "correct": false,
+     "why": "stridor is upper-airway; the danger signs make this severe."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q164",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-year-old has bilateral pitting edema +++, vomiting, convulsion and fast breathing. WFH < -3 Z, MUAC 9 cm, failed appetite test. How is this classified?",
+   "options": [
+    {
+     "text": "No acute malnutrition",
+     "correct": false,
+     "why": "edema and MUAC 9 cm are clearly malnutrition."
+    },
+    {
+     "text": "Complicated severe acute malnutrition",
+     "correct": true,
+     "why": "SAM (edema +++, MUAC < 11.5 cm, WFH < -3 Z) plus medical complications and failed appetite test = complicated SAM, treated inpatient."
+    },
+    {
+     "text": "Uncomplicated severe acute malnutrition",
+     "correct": false,
+     "why": "uncomplicated SAM needs a passed appetite test, no +++ edema and no medical complications."
+    },
+    {
+     "text": "Moderate acute malnutrition",
+     "correct": false,
+     "why": "MAM is WFH -3 to -2 or MUAC 11.5–12.5 cm without edema."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q165",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child with complicated severe acute malnutrition is admitted to the stabilization center. Which treatment is started routinely on admission?",
+   "options": [
+    {
+     "text": "First dose of ampicillin and gentamicin",
+     "correct": true,
+     "why": "complicated SAM gets routine systemic antibiotics: ampicillin plus gentamicin (first line)."
+    },
+    {
+     "text": "RUTF",
+     "correct": false,
+     "why": "RUTF is for uncomplicated SAM at home or for rehabilitation, not phase one of complicated SAM."
+    },
+    {
+     "text": "Supplementary food",
+     "correct": false,
+     "why": "supplementary feeding is for moderate malnutrition."
+    },
+    {
+     "text": "F-100",
+     "correct": false,
+     "why": "F-100 is the transition/rehabilitation milk; phase one uses F-75."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q166",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-year-old with HIV on ART has severe fast breathing and breathlessness for 4 days. Which serious opportunistic infection is most common in this picture?",
+   "options": [
+    {
+     "text": "Pneumocystis pneumonia (PCP)",
+     "correct": true,
+     "why": "PCP is the classic serious opportunistic lung infection in HIV-infected children; co-trimoxazole prevents it."
+    },
+    {
+     "text": "Ordinary bacterial pneumonia",
+     "correct": false,
+     "why": "bacterial pneumonia is common in all children; it is not counted as the typical opportunistic infection."
+    },
+    {
+     "text": "Cytomegalovirus",
+     "correct": false,
+     "why": "CMV causes retinitis and other disease, less often this picture."
+    },
+    {
+     "text": "Oral candidiasis",
+     "correct": false,
+     "why": "oral thrush does not cause severe breathing difficulty."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q167",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An HIV-positive mother delivers a healthy 3 kg baby with APGAR 9/10. The baby's own HIV status is not yet known. What is this baby called?",
+   "options": [
+    {
+     "text": "HIV-infected infant",
+     "correct": false,
+     "why": "infection is not confirmed yet."
+    },
+    {
+     "text": "HIV-exposed infant",
+     "correct": true,
+     "why": "a baby born to an HIV-positive mother is HIV-exposed until testing proves otherwise."
+    },
+    {
+     "text": "HIV-positive infant",
+     "correct": false,
+     "why": "no positive test yet."
+    },
+    {
+     "text": "HIV-negative infant",
+     "correct": false,
+     "why": "no negative test yet, and breastfeeding exposure continues."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q168",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 4-year-old opens his eyes only to pain, makes only sounds (no words) and shows abnormal flexion to pain. What level of brain injury does his GCS show?",
+   "options": [
+    {
+     "text": "Mild brain injury",
+     "correct": false,
+     "why": "mild is GCS 13–15."
+    },
+    {
+     "text": "Moderate brain injury",
+     "correct": false,
+     "why": "moderate is GCS 9–12."
+    },
+    {
+     "text": "Severe brain injury",
+     "correct": true,
+     "why": "E2 + V2 + M3 = 7; GCS 8 or less is severe."
+    },
+    {
+     "text": "No brain injury",
+     "correct": false,
+     "why": "normal is 15."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q169",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child needs basic life support (no breathing, no pulse). What is the current order?",
+   "options": [
+    {
+     "text": "Airway, Breathing, Circulation",
+     "correct": false,
+     "why": "this was the old order; it delayed chest compressions."
+    },
+    {
+     "text": "Airway, Circulation, Breathing",
+     "correct": false,
+     "why": "not a recommended sequence."
+    },
+    {
+     "text": "Circulation (compressions), Airway, Breathing",
+     "correct": true,
+     "why": "current BLS starts compressions first: C-A-B."
+    },
+    {
+     "text": "Breathing, Circulation",
+     "correct": false,
+     "why": "airway must be opened before breaths, and compressions come first."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q170",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 20-day-old is brought at midnight: not able to feed, poor sucking, convulsion, repeated vomiting, fast breathing, severe chest indrawing, gasping and central cyanosis. What are these?",
+   "options": [
+    {
+     "text": "Neonatal danger signs",
+     "correct": true,
+     "why": "a baby under 28 days with these signs has neonatal danger signs (possible serious bacterial infection): urgent treatment and referral."
+    },
+    {
+     "text": "Infant danger signs",
+     "correct": false,
+     "why": "the baby is a neonate (under 28 days), and IMNCI uses the young infant/neonate list."
+    },
+    {
+     "text": "Signs of normal newborn adaptation",
+     "correct": false,
+     "why": "these are life-threatening signs."
+    },
+    {
+     "text": "Pre-school danger signs",
+     "correct": false,
+     "why": "wrong age group."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q171",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Immediately after a normal vaginal delivery, which essential newborn care step comes first?",
+   "options": [
+    {
+     "text": "Assess for birth asphyxia",
+     "correct": false,
+     "why": "breathing is assessed while/after drying; drying comes first and also stimulates breathing."
+    },
+    {
+     "text": "Dry the baby",
+     "correct": true,
+     "why": "dry the baby immediately: prevents heat loss and stimulates breathing."
+    },
+    {
+     "text": "Put the baby on the mother's abdomen",
+     "correct": false,
+     "why": "skin-to-skin follows drying."
+    },
+    {
+     "text": "Clamp and cut the cord",
+     "correct": false,
+     "why": "cord clamping is delayed 1–3 minutes."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q172",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 1-week-old baby is brought with poor sucking, fever, cyanosis, breathing problems and poor weight gain. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Early-onset neonatal sepsis",
+     "correct": false,
+     "why": "early-onset starts in the first 72 hours (usually from maternal infection)."
+    },
+    {
+     "text": "Late-onset neonatal sepsis",
+     "correct": true,
+     "why": "sepsis starting after the first few days (from the environment/community) is late-onset."
+    },
+    {
+     "text": "Kernicterus",
+     "correct": false,
+     "why": "kernicterus is bilirubin brain damage: severe jaundice, arching, high-pitched cry."
+    },
+    {
+     "text": "Neonatal jaundice",
+     "correct": false,
+     "why": "no jaundice is described; fever and breathing problems point to infection."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q173",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A baby born to a 39-year-old mother has small ears, a flat nasal bridge, short broad hands and a short neck. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Down syndrome",
+     "correct": true,
+     "why": "these are classic features of trisomy 21; risk rises with maternal age over 35."
+    },
+    {
+     "text": "Erythroblastosis fetalis",
+     "correct": false,
+     "why": "Rh hemolytic disease: anemia, jaundice, hydrops."
+    },
+    {
+     "text": "Neonatal seizure",
+     "correct": false,
+     "why": "seizure is an event, not these physical features."
+    },
+    {
+     "text": "Necrotizing enterocolitis",
+     "correct": false,
+     "why": "bowel disease of preterms: distension, bloody stool."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q174",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 7-year-old has fever, rigors, sweating, headache and vomiting after travel. Blood film shows P. falciparum. He can drink and has no danger signs. What is the treatment?",
+   "options": [
+    {
+     "text": "Artemether-lumefantrine (Coartem)",
+     "correct": true,
+     "why": "first-line for uncomplicated falciparum malaria in Ethiopia."
+    },
+    {
+     "text": "Chloroquine",
+     "correct": false,
+     "why": "chloroquine is for P. vivax; falciparum is resistant."
+    },
+    {
+     "text": "IV artesunate",
+     "correct": false,
+     "why": "injectable artesunate is for severe malaria with danger signs."
+    },
+    {
+     "text": "Primaquine alone",
+     "correct": false,
+     "why": "primaquine is an add-on (gametocytes/vivax), never a cure for falciparum alone."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q175",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 1-year-old not fully immunized has fever, cough, runny nose and red eyes for 4 days, Koplik spots and a rash that started on the face. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Malaria",
+     "correct": false,
+     "why": "malaria has no Koplik spots or rash."
+    },
+    {
+     "text": "Meningitis",
+     "correct": false,
+     "why": "meningitis has neck stiffness and altered consciousness."
+    },
+    {
+     "text": "Measles",
+     "correct": true,
+     "why": "the 3 Cs (cough, coryza, conjunctivitis) + Koplik spots + rash from the face down = measles."
+    },
+    {
+     "text": "Allergic dermatitis",
+     "correct": false,
+     "why": "no fever, Koplik spots or cough pattern."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q176",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 6-year-old has fever, cough, fast breathing and chest indrawing. Crackles and dullness are found over the right lower lobe. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Lobar (typical bacterial) pneumonia",
+     "correct": true,
+     "why": "focal crackles plus dullness in one lobe = consolidation, typical lobar pneumonia."
+    },
+    {
+     "text": "Interstitial pneumonia",
+     "correct": false,
+     "why": "diffuse, not one dull lobe."
+    },
+    {
+     "text": "Atypical pneumonia",
+     "correct": false,
+     "why": "usually milder, diffuse, without lobar dullness."
+    },
+    {
+     "text": "Aspiration pneumonia",
+     "correct": false,
+     "why": "needs an aspiration history."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q177",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An 11-year-old tires when feeding/exercising, fails to thrive, has breathlessness, tachycardia, edema, an enlarged abdomen, raised JVP, a murmur and slow capillary refill. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Rheumatic heart disease",
+     "correct": false,
+     "why": "may be the cause, but the picture described is the failure itself."
+    },
+    {
+     "text": "Congenital heart disease",
+     "correct": false,
+     "why": "also a possible cause; the signs listed are of heart failure."
+    },
+    {
+     "text": "Congestive heart failure",
+     "correct": true,
+     "why": "fatigue with feeding, tachycardia, edema, raised JVP and hepatomegaly/ascites = CHF."
+    },
+    {
+     "text": "Valvular heart disease",
+     "correct": false,
+     "why": "a cause, not the syndrome described."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q178",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 7-year-old has puffy face then generalized edema, ascites, heavy proteinuria, low albumin and oliguria. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Glomerulonephritis",
+     "correct": false,
+     "why": "nephritic: hematuria, hypertension, mild proteinuria."
+    },
+    {
+     "text": "Nephrotic syndrome",
+     "correct": true,
+     "why": "massive proteinuria + hypoalbuminemia + edema = nephrotic syndrome."
+    },
+    {
+     "text": "Renal failure",
+     "correct": false,
+     "why": "failure is defined by rising creatinine, not this triad."
+    },
+    {
+     "text": "Nephroblastoma",
+     "correct": false,
+     "why": "Wilms tumor presents as an abdominal mass."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q179",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 5-year-old suddenly develops shock, purpuric rash, reduced consciousness, fever and a positive Kernig sign. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Meningitis (meningococcal)",
+     "correct": true,
+     "why": "fever + meningeal sign + purpura + shock = meningococcal meningitis/septicemia."
+    },
+    {
+     "text": "Epilepsy",
+     "correct": false,
+     "why": "no fever, purpura or meningeal signs."
+    },
+    {
+     "text": "Febrile seizure",
+     "correct": false,
+     "why": "simple febrile seizures have no meningeal signs, shock or purpura."
+    },
+    {
+     "text": "Cerebral palsy",
+     "correct": false,
+     "why": "a chronic non-progressive motor disorder."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q180",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An 8-year-old has polyuria, polydipsia, polyphagia, weight loss, vomiting, Kussmaul breathing and fruity breath, then becomes drowsy. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Type 1 diabetes with diabetic ketoacidosis",
+     "correct": true,
+     "why": "young child, rapid weight loss, ketotic breath and Kussmaul breathing = type 1 DM in DKA."
+    },
+    {
+     "text": "Type 2 diabetes",
+     "correct": false,
+     "why": "rare in children and rarely presents with ketoacidosis."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": false,
+     "why": "hypoglycemia causes sweating and confusion, not polyuria and ketosis."
+    },
+    {
+     "text": "Diabetes insipidus",
+     "correct": false,
+     "why": "polyuria without high glucose or ketones."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q181",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 9-year-old has vesicles that rupture and leave honey-colored crusts (impetigo), widespread. What is the best treatment among these?",
+   "options": [
+    {
+     "text": "Ketoconazole cream",
+     "correct": false,
+     "why": "antifungal; impetigo is bacterial."
+    },
+    {
+     "text": "Acyclovir ointment",
+     "correct": false,
+     "why": "antiviral; wrong organism."
+    },
+    {
+     "text": "Oral cloxacillin",
+     "correct": true,
+     "why": "impetigo is staph/strep; extensive impetigo needs an anti-staph antibiotic such as cloxacillin."
+    },
+    {
+     "text": "Hydrocortisone cream",
+     "correct": false,
+     "why": "a steroid can worsen infection."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q182",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-day-old term baby, well and feeding, has yellow color on the face only. Total bilirubin is 8 mg/dl. What is the right action?",
+   "options": [
+    {
+     "text": "Reassure the mother: this is physiological jaundice; continue breastfeeding",
+     "correct": true,
+     "why": "jaundice appearing after 24 hours, face only, low bilirubin in a well term baby is physiological."
+    },
+    {
+     "text": "Give ampicillin and gentamicin",
+     "correct": false,
+     "why": "no signs of infection."
+    },
+    {
+     "text": "Start phototherapy",
+     "correct": false,
+     "why": "8 mg/dl on day 3 in a term baby is well below the phototherapy line."
+    },
+    {
+     "text": "Exchange/blood transfusion",
+     "correct": false,
+     "why": "only for very high bilirubin."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q183",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child with diarrhea is restless/irritable, has sunken eyes, drinks eagerly, and the skin pinch goes back slowly. How is dehydration classified?",
+   "options": [
+    {
+     "text": "Some dehydration",
+     "correct": true,
+     "why": "two signs from: restless/irritable, sunken eyes, drinks eagerly, skin pinch slow = some dehydration: Plan B (ORS 75 ml/kg over 4 hours)."
+    },
+    {
+     "text": "Severe dehydration",
+     "correct": false,
+     "why": "needs lethargy/unconscious, not able to drink or drinks poorly, or skin pinch very slow."
+    },
+    {
+     "text": "No dehydration",
+     "correct": false,
+     "why": "signs are present."
+    },
+    {
+     "text": "Severe persistent diarrhea",
+     "correct": false,
+     "why": "that is about duration (14+ days)."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q184",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A newborn has red eyes with pus from both eyes. The mother had multiple sexual partners, hypertension, diabetes and malaria in pregnancy. What is the most likely cause?",
+   "options": [
+    {
+     "text": "Maternal malaria",
+     "correct": false,
+     "why": "does not cause eye discharge."
+    },
+    {
+     "text": "Maternal sexually transmitted infection",
+     "correct": true,
+     "why": "ophthalmia neonatorum comes from gonorrhea/chlamydia during birth."
+    },
+    {
+     "text": "Maternal hypertension",
+     "correct": false,
+     "why": "not linked."
+    },
+    {
+     "text": "Maternal diabetes",
+     "correct": false,
+     "why": "not linked."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q185",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A mother of a healthy 3-month-old asks when to start solid foods. What is the advice?",
+   "options": [
+    {
+     "text": "Start pureed foods now if bottle-fed",
+     "correct": false,
+     "why": "too early."
+    },
+    {
+     "text": "No solids until 12 months",
+     "correct": false,
+     "why": "too late; causes malnutrition."
+    },
+    {
+     "text": "Start complementary foods at 6 months",
+     "correct": true,
+     "why": "exclusive breastfeeding to 6 months, then complementary foods."
+    },
+    {
+     "text": "Delay until 9 months",
+     "correct": false,
+     "why": "too late."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q186",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 20-day-old has convulsions, vomiting, poor feeding and temperature 35 °C. The nurse gives a 10% dextrose bolus. Which sign guided this treatment?",
+   "options": [
+    {
+     "text": "Convulsion",
+     "correct": true,
+     "why": "convulsion in a neonate is treated first as possible hypoglycemia with dextrose."
+    },
+    {
+     "text": "Hypothermia",
+     "correct": false,
+     "why": "treated with warming."
+    },
+    {
+     "text": "Fast breathing",
+     "correct": false,
+     "why": "no fast breathing is described."
+    },
+    {
+     "text": "Tachycardia",
+     "correct": false,
+     "why": "no fast heart rate is described."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q187",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-year-old from a lowland malaria area has high fever; no blood film is available and no other cause is found. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Malaria",
+     "correct": true,
+     "why": "fever in a malaria-risk area with no other cause is treated as malaria."
+    },
+    {
+     "text": "Measles",
+     "correct": false,
+     "why": "needs rash, cough, red eyes."
+    },
+    {
+     "text": "Pneumonia",
+     "correct": false,
+     "why": "needs cough and fast breathing."
+    },
+    {
+     "text": "Fever without source",
+     "correct": false,
+     "why": "in a malaria area, classify as malaria."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q188",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 7-year-old with a past leg injury has a painful, red, warm, tender swelling with unclear borders, fever and malaise. What is it?",
+   "options": [
+    {
+     "text": "Eczema",
+     "correct": false,
+     "why": "itchy, not tender, no fever."
+    },
+    {
+     "text": "Cellulitis",
+     "correct": true,
+     "why": "spreading skin infection with unclear borders and fever."
+    },
+    {
+     "text": "Impetigo",
+     "correct": false,
+     "why": "honey-crusted lesions."
+    },
+    {
+     "text": "Boil",
+     "correct": false,
+     "why": "a localized abscess with a clear head."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q189",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-year-old has a runny nose, barking cough and hoarseness with no fever and a clear chest (croup). What is the most likely cause?",
+   "options": [
+    {
+     "text": "Parainfluenza virus",
+     "correct": true,
+     "why": "the most common cause of croup."
+    },
+    {
+     "text": "Coronavirus",
+     "correct": false,
+     "why": "a less common cause."
+    },
+    {
+     "text": "Rhinovirus",
+     "correct": false,
+     "why": "causes the common cold."
+    },
+    {
+     "text": "Respiratory syncytial virus",
+     "correct": false,
+     "why": "mainly causes bronchiolitis."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q190",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child with recurrent upper respiratory infections has a tender swelling behind the ear and fever 38 °C (mastoiditis). What is the right management?",
+   "options": [
+    {
+     "text": "Oral amoxicillin and home care",
+     "correct": false,
+     "why": "mastoiditis is severe; oral treatment at home is not enough."
+    },
+    {
+     "text": "First dose of an injectable antibiotic, paracetamol, and urgent referral",
+     "correct": true,
+     "why": "IMNCI: tender swelling behind the ear = mastoiditis → first dose of antibiotic and refer urgently."
+    },
+    {
+     "text": "Ear wicking only",
+     "correct": false,
+     "why": "for chronic ear discharge."
+    },
+    {
+     "text": "Antihistamine",
+     "correct": false,
+     "why": "no role."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q191",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-year-old on ART has unexplained moderate malnutrition (WFH between -2 and -3, MUAC 11.6 cm) not responding to treatment for over a month. Which WHO clinical stage?",
+   "options": [
+    {
+     "text": "Stage III",
+     "correct": true,
+     "why": "unexplained moderate malnutrition not responding to standard therapy is stage III."
+    },
+    {
+     "text": "Stage IV",
+     "correct": false,
+     "why": "severe wasting or SAM not responding to treatment is stage IV."
+    },
+    {
+     "text": "Stage II",
+     "correct": false,
+     "why": "milder conditions such as skin rashes, recurrent URTI."
+    },
+    {
+     "text": "Stage I",
+     "correct": false,
+     "why": "asymptomatic or lymph node swelling only."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q192",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An infant has MUAC < 11.5 cm, WFL < -3 Z, bilateral pitting edema and blood sugar < 40 mg/dl. What is the management at the health center?",
+   "options": [
+    {
+     "text": "Admit to OTP (outpatient therapeutic program)",
+     "correct": false,
+     "why": "complicated SAM can't be treated as an outpatient."
+    },
+    {
+     "text": "Oral amoxicillin for 7 days",
+     "correct": false,
+     "why": "for uncomplicated SAM in OTP."
+    },
+    {
+     "text": "Folic acid for anemia",
+     "correct": false,
+     "why": "doesn't address SAM."
+    },
+    {
+     "text": "Treat hypoglycemia, give the first dose of antibiotic and refer",
+     "correct": true,
+     "why": "complicated SAM: stabilize (sugar, warmth), first-dose antibiotic, refer to a stabilization center."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q193",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 7-year-old has recurrent night cough, chest tightness, wheeze, chest indrawing, cyanosis and SpO₂ 68%, no fever. What is the best management?",
+   "options": [
+    {
+     "text": "Give oxygen and inhaled salbutamol",
+     "correct": true,
+     "why": "severe asthma attack with hypoxia: oxygen plus rapid-acting bronchodilator."
+    },
+    {
+     "text": "Counsel and discharge",
+     "correct": false,
+     "why": "dangerous: SpO₂ 68%."
+    },
+    {
+     "text": "Oral prednisolone and discharge",
+     "correct": false,
+     "why": "steroids help, but the child needs oxygen and admission."
+    },
+    {
+     "text": "Salbutamol syrup and discharge",
+     "correct": false,
+     "why": "too slow and unsafe."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q194",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is a minor criterion for rheumatic fever?",
+   "options": [
+    {
+     "text": "Migratory polyarthritis",
+     "correct": false,
+     "why": "major criterion."
+    },
+    {
+     "text": "Arthralgia",
+     "correct": true,
+     "why": "minor criterion."
+    },
+    {
+     "text": "Subcutaneous nodules",
+     "correct": false,
+     "why": "major criterion."
+    },
+    {
+     "text": "Erythema marginatum",
+     "correct": false,
+     "why": "major criterion."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q195",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child with nephrotic syndrome is on diuretics for edema. What is the nurse's key responsibility?",
+   "options": [
+    {
+     "text": "Advise more salt",
+     "correct": false,
+     "why": "salt worsens edema."
+    },
+    {
+     "text": "Give antipyretics",
+     "correct": false,
+     "why": "no fever mentioned."
+    },
+    {
+     "text": "Encourage mobility",
+     "correct": false,
+     "why": "helpful, but monitoring fluid is key."
+    },
+    {
+     "text": "Measure intake and output (and daily weight)",
+     "correct": true,
+     "why": "shows response to diuretics and fluid balance."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q196",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which urine sample is most reliable for UTI tests in a toilet-trained child?",
+   "options": [
+    {
+     "text": "Morning urine",
+     "correct": false,
+     "why": "timing doesn't remove contamination."
+    },
+    {
+     "text": "Midnight urine",
+     "correct": false,
+     "why": "not practical."
+    },
+    {
+     "text": "Evening urine",
+     "correct": false,
+     "why": "not specific."
+    },
+    {
+     "text": "Clean-catch midstream urine",
+     "correct": true,
+     "why": "reduces contamination."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q197",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An unresponsive 2-year-old has bilateral pitting edema, wasting, sunken eyes, convulsion, MUAC 7 cm and very low blood sugar. What is the first intervention?",
+   "options": [
+    {
+     "text": "Admit and start phase 1 with F-100",
+     "correct": false,
+     "why": "phase 1 uses F-75, and hypoglycemia comes first."
+    },
+    {
+     "text": "Treat hypoglycemia with 40% glucose",
+     "correct": false,
+     "why": "too concentrated for a child."
+    },
+    {
+     "text": "Treat dehydration with ORS",
+     "correct": false,
+     "why": "standard ORS is not used in SAM; and hypoglycemia is the emergency."
+    },
+    {
+     "text": "Treat hypoglycemia with 10% glucose",
+     "correct": true,
+     "why": "unconscious with low sugar: give 10% glucose (5 ml/kg) IV now."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q198",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A baby born to a hepatitis B–positive mother comes for vaccination. What is recommended?",
+   "options": [
+    {
+     "text": "Hepatitis B vaccine only",
+     "correct": false,
+     "why": "less protection than vaccine + immunoglobulin."
+    },
+    {
+     "text": "Hepatitis B vaccine plus hepatitis B immunoglobulin (HBIG) at birth",
+     "correct": true,
+     "why": "both within 12–24 hours give the best protection."
+    },
+    {
+     "text": "BCG and OPV only",
+     "correct": false,
+     "why": "doesn't protect against hepatitis B."
+    },
+    {
+     "text": "Wait until 6 weeks",
+     "correct": false,
+     "why": "the birth dose is critical."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q199",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-year-old with edema, poor appetite, convulsions, lethargy, cold extremities and pallor has glucose 38 mg/dl and Hb 9. What is the first priority problem?",
+   "options": [
+    {
+     "text": "Imbalanced nutrition",
+     "correct": false,
+     "why": "important, but not the emergency."
+    },
+    {
+     "text": "Unstable blood glucose (hypoglycemia)",
+     "correct": true,
+     "why": "38 mg/dl with convulsions is life-threatening: fix it first."
+    },
+    {
+     "text": "Deficient fluid volume",
+     "correct": false,
+     "why": "no dehydration signs given."
+    },
+    {
+     "text": "Fatigue",
+     "correct": false,
+     "why": "not the priority."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q200",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "When is a vaccine still usable according to the VVM (vaccine vial monitor)?",
+   "options": [
+    {
+     "text": "Inner square lighter than the outer circle",
+     "correct": true,
+     "why": "still usable."
+    },
+    {
+     "text": "After the expiry date",
+     "correct": false,
+     "why": "never use expired vaccine."
+    },
+    {
+     "text": "Inner square the same color as the outer circle",
+     "correct": false,
+     "why": "discard: heat exposure."
+    },
+    {
+     "text": "Inner square darker than the outer circle",
+     "correct": false,
+     "why": "discard."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q201",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-day-old has yellow face and eyes, but palms and soles are not yellow. How is this classified by IMNCI?",
+   "options": [
+    {
+     "text": "Jaundice",
+     "correct": true,
+     "why": "yellow skin/eyes without yellow palms/soles, after the first day = jaundice."
+    },
+    {
+     "text": "No jaundice",
+     "correct": false,
+     "why": "the face and eyes are yellow."
+    },
+    {
+     "text": "Severe jaundice",
+     "correct": false,
+     "why": "needs yellow palms and soles, or jaundice in the first 24 hours."
+    },
+    {
+     "text": "Uncomplicated jaundice",
+     "correct": false,
+     "why": "not an IMNCI class."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q202",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 4-year-old with diarrhea for 5 days: skin pinch goes back slowly, drinks eagerly, WFH normal. What is the management by IMNCI?",
+   "options": [
+    {
+     "text": "ORS after each loose stool only",
+     "correct": false,
+     "why": "that is Plan A (no dehydration)."
+    },
+    {
+     "text": "IV Ringer's over 3 hours",
+     "correct": false,
+     "why": "Plan C for severe dehydration."
+    },
+    {
+     "text": "ReSoMal",
+     "correct": false,
+     "why": "only for severe malnutrition."
+    },
+    {
+     "text": "ORS 75 ml/kg over 4 hours at the clinic (Plan B)",
+     "correct": true,
+     "why": "eager drinking + slow skin pinch = some dehydration → Plan B."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q203",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A baby born at 34 weeks is immediately lethargic, doesn't cry and has a weak Moro reflex. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Birth asphyxia",
+     "correct": true,
+     "why": "not crying/breathing at birth with poor tone and reflexes."
+    },
+    {
+     "text": "Hypothermia",
+     "correct": false,
+     "why": "not immediately at birth."
+    },
+    {
+     "text": "Hypoxemia",
+     "correct": false,
+     "why": "a lab finding."
+    },
+    {
+     "text": "Hypoxia",
+     "correct": false,
+     "why": "a general term; the clinical diagnosis is asphyxia."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q204",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-year-old arrives unconscious, not breathing and with no pulse. What is the first intervention?",
+   "options": [
+    {
+     "text": "Chest compressions and gastric lavage",
+     "correct": false,
+     "why": "lavage has no role in arrest."
+    },
+    {
+     "text": "NG feeding and compressions",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Chest thrusts and lavage",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Chest compressions with ventilation (CPR)",
+     "correct": true,
+     "why": "cardiac arrest: start compressions and breaths."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q205",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-month-old has cough, RR 50/min, fever, but is alert and breastfeeding. IMNCI classification?",
+   "options": [
+    {
+     "text": "Severe pneumonia",
+     "correct": false,
+     "why": "needs danger signs or chest indrawing."
+    },
+    {
+     "text": "Cough or cold",
+     "correct": false,
+     "why": "RR 50 is fast for 2–12 months."
+    },
+    {
+     "text": "Very severe disease",
+     "correct": false,
+     "why": "needs danger signs."
+    },
+    {
+     "text": "Pneumonia",
+     "correct": true,
+     "why": "fast breathing (≥50/min at 2–12 months) without danger signs."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q206",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 5-year-old with measles (fever, cough, red eyes, rash) is admitted and put on oxygen. Which complication is likely?",
+   "options": [
+    {
+     "text": "Seizure/shock",
+     "correct": false,
+     "why": "not suggested by oxygen need."
+    },
+    {
+     "text": "Croup",
+     "correct": false,
+     "why": "possible, but oxygen points to the lungs."
+    },
+    {
+     "text": "Cerebral palsy",
+     "correct": false,
+     "why": "not a complication of measles."
+    },
+    {
+     "text": "Pneumonia",
+     "correct": true,
+     "why": "the most common serious complication of measles."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q207",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-year-old has septic arthritis. What is the priority intervention?",
+   "options": [
+    {
+     "text": "High-protein diet",
+     "correct": false,
+     "why": "supportive."
+    },
+    {
+     "text": "Systemic IV antibiotics",
+     "correct": true,
+     "why": "the key treatment for septic arthritis."
+    },
+    {
+     "text": "Antibiotics into the joint",
+     "correct": false,
+     "why": "not standard."
+    },
+    {
+     "text": "Wound debridement",
+     "correct": false,
+     "why": "there is no wound."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q208",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 2-year-old has cough, fever, vomiting and one jerky movement episode at home; temperature now 36.5 °C, able to drink. Which danger sign?",
+   "options": [
+    {
+     "text": "Fever",
+     "correct": false,
+     "why": "not a danger sign."
+    },
+    {
+     "text": "Cough",
+     "correct": false,
+     "why": "not a danger sign."
+    },
+    {
+     "text": "Convulsion",
+     "correct": true,
+     "why": "convulsion in this illness is a general danger sign."
+    },
+    {
+     "text": "Vomiting everything",
+     "correct": false,
+     "why": "he can drink; not everything is vomited."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q209",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 5-month-old with recurrent infections has white curd-like patches on the tongue and palate. What medication?",
+   "options": [
+    {
+     "text": "Acyclovir",
+     "correct": false,
+     "why": "antiviral."
+    },
+    {
+     "text": "Amoxicillin",
+     "correct": false,
+     "why": "antibiotic."
+    },
+    {
+     "text": "Prednisolone",
+     "correct": false,
+     "why": "worsens thrush."
+    },
+    {
+     "text": "Nystatin",
+     "correct": true,
+     "why": "antifungal for oral candidiasis."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q210",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 9-year-old has nausea and abdominal tenderness; appendicitis is suspected. Which sign supports it?",
+   "options": [
+    {
+     "text": "Barlow sign",
+     "correct": false,
+     "why": "hip dysplasia."
+    },
+    {
+     "text": "Kernig sign",
+     "correct": false,
+     "why": "meningitis."
+    },
+    {
+     "text": "Brudzinski sign",
+     "correct": false,
+     "why": "meningitis."
+    },
+    {
+     "text": "Rovsing sign",
+     "correct": true,
+     "why": "RLQ pain on pressing the LLQ."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q211",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Just after delivery a baby has severe chest indrawing, breathing difficulty, cyanosis and can't suck. What is the priority?",
+   "options": [
+    {
+     "text": "Radiant warmer",
+     "correct": false,
+     "why": "after the airway."
+    },
+    {
+     "text": "Clear the airway",
+     "correct": true,
+     "why": "airway first."
+    },
+    {
+     "text": "Breastfeeding",
+     "correct": false,
+     "why": "impossible now."
+    },
+    {
+     "text": "Oxygen",
+     "correct": false,
+     "why": "after clearing the airway."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q212",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Foreign body aspiration is suspected in a 4-year-old. Which feature supports it?",
+   "options": [
+    {
+     "text": "Signs of infection",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Hemoptysis",
+     "correct": false,
+     "why": "uncommon."
+    },
+    {
+     "text": "Gagging/choking episode",
+     "correct": true,
+     "why": "sudden choking or gagging is the key history."
+    },
+    {
+     "text": "Atelectasis",
+     "correct": false,
+     "why": "an X-ray finding."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q213",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 10-year-old falls head-first from a tree, loses consciousness, vomits and has unequal pupils. What is the first intervention?",
+   "options": [
+    {
+     "text": "Neurological assessments",
+     "correct": false,
+     "why": "important, after stabilizing."
+    },
+    {
+     "text": "Antiemetics",
+     "correct": false,
+     "why": "not first."
+    },
+    {
+     "text": "Elevate the head 30°",
+     "correct": false,
+     "why": "only after the spine is cleared."
+    },
+    {
+     "text": "Stabilize the neck and spine",
+     "correct": true,
+     "why": "assume spinal injury in a head-first fall."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q214",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the priority for an HIV-exposed neonate?",
+   "options": [
+    {
+     "text": "Co-trimoxazole from 4 weeks",
+     "correct": false,
+     "why": "CPT starts at 6 weeks."
+    },
+    {
+     "text": "Co-trimoxazole from 5 weeks",
+     "correct": false,
+     "why": "CPT starts at 6 weeks."
+    },
+    {
+     "text": "Start ART for the neonate",
+     "correct": false,
+     "why": "only if infected; exposed babies get prophylaxis."
+    },
+    {
+     "text": "Assess feeding and counsel the mother",
+     "correct": true,
+     "why": "safe feeding counseling is an early priority."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q215",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 4-month-old is not well attached, not suckling well, feeds more than 18 times a day and gets nothing else. IMNCI classification?",
+   "options": [
+    {
+     "text": "No developmental delay",
+     "correct": false,
+     "why": "not about development."
+    },
+    {
+     "text": "Severe developmental delay",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "No feeding problem",
+     "correct": false,
+     "why": "poor attachment is a problem."
+    },
+    {
+     "text": "Feeding problem or underweight",
+     "correct": true,
+     "why": "poor attachment/suckling = feeding problem."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q216",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child climbs on chairs, feeds with a spoon and names body parts but can't speak simple sentences. Age?",
+   "options": [
+    {
+     "text": "9 months",
+     "correct": false,
+     "why": "too young."
+    },
+    {
+     "text": "12 months",
+     "correct": false,
+     "why": "too young."
+    },
+    {
+     "text": "15 months",
+     "correct": false,
+     "why": "not yet naming body parts."
+    },
+    {
+     "text": "18 months",
+     "correct": true,
+     "why": "these milestones fit 18 months; sentences come at 2 years."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q217",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 10-day-old has fast breathing (≥60) only; temperature 36.5 °C, no other danger signs. IMNCI management?",
+   "options": [
+    {
+     "text": "Infection unlikely; home care",
+     "correct": false,
+     "why": "fast breathing is a sign."
+    },
+    {
+     "text": "Pneumonia: oral amoxicillin for 7 days and follow-up",
+     "correct": true,
+     "why": "fast breathing alone at 7–59 days is treated with oral amoxicillin."
+    },
+    {
+     "text": "Very severe disease: first dose and refer",
+     "correct": false,
+     "why": "needs other danger signs."
+    },
+    {
+     "text": "Critical illness",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q218",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 4-week-old breastfed baby of an HIV-positive mother: antibody positive, DNA PCR negative. Classification?",
+   "options": [
+    {
+     "text": "HIV infected",
+     "correct": false,
+     "why": "PCR is negative."
+    },
+    {
+     "text": "HIV infection unlikely",
+     "correct": false,
+     "why": "not while breastfeeding."
+    },
+    {
+     "text": "Status unknown",
+     "correct": false,
+     "why": "PCR is done."
+    },
+    {
+     "text": "HIV exposed",
+     "correct": true,
+     "why": "still breastfeeding: exposure continues."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q219",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A newborn has an abdominal wall defect with bowel outside and no covering. Diagnosis?",
+   "options": [
+    {
+     "text": "Gastroschisis",
+     "correct": true,
+     "why": "no covering membrane."
+    },
+    {
+     "text": "Pyloric stenosis",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Esophageal atresia",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Omphalocele",
+     "correct": false,
+     "why": "has a covering sac."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q220",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 5-year-old from a low malaria risk area has fever, convulsion and lethargy. IMNCI classification?",
+   "options": [
+    {
+     "text": "Fever: no malaria",
+     "correct": false,
+     "why": "danger signs present."
+    },
+    {
+     "text": "Very severe febrile disease",
+     "correct": true,
+     "why": "fever plus general danger signs."
+    },
+    {
+     "text": "Malaria",
+     "correct": false,
+     "why": "not without testing in low risk."
+    },
+    {
+     "text": "Severe complicated malaria",
+     "correct": false,
+     "why": "not confirmed."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }

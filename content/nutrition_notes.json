@@ -1,7 +1,7 @@
 {
  "course": "Nutrition",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -1724,6 +1724,412 @@
      "why": "not amino acids."
     }
    ]
+  },
+  {
+   "id": "pe-q292",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-year-old has severe stunting (chronic undernutrition), with z-score below -2. Which measure shows stunting?",
+   "options": [
+    {
+     "text": "Weight-for-height",
+     "correct": false,
+     "why": "shows wasting (acute)."
+    },
+    {
+     "text": "Height-for-age",
+     "correct": true,
+     "why": "low height-for-age = stunting (chronic)."
+    },
+    {
+     "text": "Body mass index",
+     "correct": false,
+     "why": "not used for this in young children."
+    },
+    {
+     "text": "Weight-for-age",
+     "correct": false,
+     "why": "shows underweight, a mixed measure."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q293",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A pregnant woman weighs 75 kg and is 150 cm tall. What is her BMI?",
+   "options": [
+    {
+     "text": "50 kg/m²",
+     "correct": false,
+     "why": "wrong calculation."
+    },
+    {
+     "text": "33.3 kg/m²",
+     "correct": true,
+     "why": "75 ÷ (1.5 × 1.5) = 75 ÷ 2.25 = 33.3."
+    },
+    {
+     "text": "22.2 kg/m²",
+     "correct": false,
+     "why": "wrong calculation."
+    },
+    {
+     "text": "14.8 kg/m²",
+     "correct": false,
+     "why": "wrong calculation."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q294",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A child with complicated severe acute malnutrition (edema +++, danger signs, failed appetite test) is admitted. Which phase starts?",
+   "options": [
+    {
+     "text": "Phase 1 (stabilization)",
+     "correct": true,
+     "why": "complicated SAM starts with inpatient stabilization: treat complications, F-75."
+    },
+    {
+     "text": "Phase 2 stabilization",
+     "correct": false,
+     "why": "there is no such phase."
+    },
+    {
+     "text": "Rehabilitation phase",
+     "correct": false,
+     "why": "comes after stabilization."
+    },
+    {
+     "text": "Transition with F-100",
+     "correct": false,
+     "why": "after the child is stable and appetite returns."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q295",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In phase 1 of SAM treatment, which feed is used?",
+   "options": [
+    {
+     "text": "F-100, 200 ml/kg/day for 4 weeks",
+     "correct": false,
+     "why": "F-100 is for rehabilitation."
+    },
+    {
+     "text": "F-100, 135 ml/kg/day for 4 weeks",
+     "correct": false,
+     "why": "wrong milk."
+    },
+    {
+     "text": "F-75, about 130 ml/kg/day for about 1 week",
+     "correct": true,
+     "why": "phase 1 uses F-75 at about 130 ml/kg/day (100 kcal/kg) for usually 2–7 days."
+    },
+    {
+     "text": "F-75, 135 ml/kg/day for 4 weeks",
+     "correct": false,
+     "why": "phase 1 is short, not 4 weeks."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q296",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Ultrasound shows a neural tube defect (anencephaly). Which vitamin deficiency causes this?",
+   "options": [
+    {
+     "text": "Vitamin B12",
+     "correct": false,
+     "why": "causes megaloblastic anemia and neurological signs, but folate is the cause of NTDs."
+    },
+    {
+     "text": "Vitamin B7 (biotin)",
+     "correct": false,
+     "why": "not linked to NTDs."
+    },
+    {
+     "text": "Vitamin B9 (folic acid)",
+     "correct": true,
+     "why": "folate deficiency causes neural tube defects; give folic acid before conception and early pregnancy."
+    },
+    {
+     "text": "Vitamin B3 (niacin)",
+     "correct": false,
+     "why": "deficiency causes pellagra."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q297",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Roadside fried potato chips made with liquid oils hardened into solid fats like margarine contain which harmful fat?",
+   "options": [
+    {
+     "text": "Trans fatty acids",
+     "correct": true,
+     "why": "hydrogenating oils into solid fats creates trans fats, raising heart disease risk."
+    },
+    {
+     "text": "Omega-3 fatty acids",
+     "correct": false,
+     "why": "healthy fats (fish)."
+    },
+    {
+     "text": "Cis fatty acids",
+     "correct": false,
+     "why": "the natural, healthier form."
+    },
+    {
+     "text": "Omega-6 fatty acids",
+     "correct": false,
+     "why": "essential fats in vegetable oils."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q298",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which lipoprotein carries the most triglyceride?",
+   "options": [
+    {
+     "text": "Chylomicrons",
+     "correct": true,
+     "why": "the most triglyceride-rich (about 85–90%), carrying dietary fat."
+    },
+    {
+     "text": "VLDL",
+     "correct": false,
+     "why": "rich in triglyceride but less than chylomicrons."
+    },
+    {
+     "text": "LDL",
+     "correct": false,
+     "why": "mostly cholesterol."
+    },
+    {
+     "text": "HDL",
+     "correct": false,
+     "why": "mostly protein; the 'good' cholesterol."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q299",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man has swollen bleeding gums, loose teeth, bleeding under the skin, nose bleeds, joint pain, tiredness and anemia. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Scurvy",
+     "correct": true,
+     "why": "vitamin C deficiency: bleeding gums and skin bleeding."
+    },
+    {
+     "text": "Keratomalacia",
+     "correct": false,
+     "why": "vitamin A deficiency of the eye."
+    },
+    {
+     "text": "Rickets",
+     "correct": false,
+     "why": "vitamin D deficiency in children."
+    },
+    {
+     "text": "Osteomalacia",
+     "correct": false,
+     "why": "vitamin D deficiency in adults: bone pain."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q300",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An adult has bone pain in ribs, spine, pelvis and legs, muscle weakness and fragile bones (osteomalacia). Which vitamin deficiency causes it?",
+   "options": [
+    {
+     "text": "Vitamin K",
+     "correct": false,
+     "why": "causes bleeding."
+    },
+    {
+     "text": "Vitamin E",
+     "correct": false,
+     "why": "causes neuropathy/hemolysis."
+    },
+    {
+     "text": "Vitamin C",
+     "correct": false,
+     "why": "causes scurvy."
+    },
+    {
+     "text": "Vitamin D",
+     "correct": true,
+     "why": "vitamin D deficiency causes osteomalacia in adults (rickets in children)."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q301",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man has weakness, low BP and irregular heartbeat. He is told to eat banana and pineapple daily. Which deficiency does he have?",
+   "options": [
+    {
+     "text": "Sodium",
+     "correct": false,
+     "why": "bananas are not a sodium source."
+    },
+    {
+     "text": "Potassium",
+     "correct": true,
+     "why": "hypokalemia causes weakness and arrhythmia; bananas are rich in potassium."
+    },
+    {
+     "text": "Chloride",
+     "correct": false,
+     "why": "not the main issue."
+    },
+    {
+     "text": "Selenium",
+     "correct": false,
+     "why": "not linked to this picture."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q302",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Fruits and vegetables kept at room temperature change in color, smell, taste and texture after 2 days. What is this called?",
+   "options": [
+    {
+     "text": "Food hygiene",
+     "correct": false,
+     "why": "the practices to keep food safe."
+    },
+    {
+     "text": "Food safety",
+     "correct": false,
+     "why": "the whole field of preventing foodborne illness."
+    },
+    {
+     "text": "Food spoilage",
+     "correct": true,
+     "why": "decomposition making food unfit to eat."
+    },
+    {
+     "text": "Food hazard",
+     "correct": false,
+     "why": "an agent that can cause harm."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q303",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A student measures a mother's weight (56 kg) and height (1.65 m) to calculate BMI. Which assessment method is this?",
+   "options": [
+    {
+     "text": "Biochemical method",
+     "correct": false,
+     "why": "lab tests."
+    },
+    {
+     "text": "Clinical method",
+     "correct": false,
+     "why": "signs on examination."
+    },
+    {
+     "text": "Anthropometric method",
+     "correct": true,
+     "why": "body measurements such as weight and height."
+    },
+    {
+     "text": "Dietary method",
+     "correct": false,
+     "why": "food intake history."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q304",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "With no measuring tools, which nutritional assessment is quickest and cheapest for each child?",
+   "options": [
+    {
+     "text": "Clinical assessment",
+     "correct": true,
+     "why": "looking for signs (edema, wasting, hair changes) needs no tools."
+    },
+    {
+     "text": "Biochemical assessment",
+     "correct": false,
+     "why": "needs a laboratory."
+    },
+    {
+     "text": "Anthropometry",
+     "correct": false,
+     "why": "needs scales and tapes."
+    },
+    {
+     "text": "Dietary assessment",
+     "correct": false,
+     "why": "takes time."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q305",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In a district, many children have goiter, speech problems and deafness. What is the cause?",
+   "options": [
+    {
+     "text": "Folic acid deficiency",
+     "correct": false,
+     "why": "causes neural tube defects and anemia."
+    },
+    {
+     "text": "Iron deficiency",
+     "correct": false,
+     "why": "causes anemia."
+    },
+    {
+     "text": "Iodine deficiency",
+     "correct": true,
+     "why": "goiter and cretinism (deafness, speech and mental problems)."
+    },
+    {
+     "text": "Vitamin A deficiency",
+     "correct": false,
+     "why": "causes night blindness."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "course": "Psychiatric & Mental Health Nursing",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -2853,6 +2853,818 @@
      "why": "no sign of self-harm."
     }
    ]
+  },
+  {
+   "id": "pe-q228",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 16-year-old Chinese-American girl with depression and suicidal thoughts is admitted with many family members present. What does the nurse do about the family?",
+   "options": [
+    {
+     "text": "Tell the patient to ask her family for privacy",
+     "correct": false,
+     "why": "ignores her culture's family-centered care."
+    },
+    {
+     "text": "Ask the family to leave",
+     "correct": false,
+     "why": "may harm trust and culture."
+    },
+    {
+     "text": "Privately ask the mother to clear the room",
+     "correct": false,
+     "why": "still removes support."
+    },
+    {
+     "text": "Provide care while the family is present",
+     "correct": true,
+     "why": "respecting the family's culture and involvement is appropriate."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q229",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After one week of an antidepressant, a patient has constipation and blurred vision and no mood improvement. What does the nurse say?",
+   "options": [
+    {
+     "text": "\"Mood usually improves in 2–4 weeks, and side effects usually lessen over time.\"",
+     "correct": true,
+     "why": "correct teaching; antidepressants take weeks."
+    },
+    {
+     "text": "\"Stop the drug immediately.\"",
+     "correct": false,
+     "why": "stopping suddenly is wrong."
+    },
+    {
+     "text": "\"Your doctor must change the drug.\"",
+     "correct": false,
+     "why": "too early to judge effect."
+    },
+    {
+     "text": "\"See an eye doctor.\"",
+     "correct": false,
+     "why": "blurred vision is an expected anticholinergic effect."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q230",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A depressed patient who had suicidal thoughts is being discharged. Which statement shows a key outcome is met?",
+   "options": [
+    {
+     "text": "\"I can't wait to forget this happened.\"",
+     "correct": false,
+     "why": "denial; no plan."
+    },
+    {
+     "text": "\"I feel better, so I'll stop my drugs soon.\"",
+     "correct": false,
+     "why": "risky; needs teaching."
+    },
+    {
+     "text": "\"I have a list of support groups and a crisis line if I feel suicidal.\"",
+     "correct": true,
+     "why": "shows a safety plan."
+    },
+    {
+     "text": "\"I need to get to the shelter before beds run out.\"",
+     "correct": false,
+     "why": "not about safety."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q231",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman on an antidepressant for depression now has poor sleep, poor judgment, rapid loose speech and believes she is a special messenger. What is suspected?",
+   "options": [
+    {
+     "text": "Schizophrenia",
+     "correct": false,
+     "why": "no mood history pattern."
+    },
+    {
+     "text": "Paranoid personality",
+     "correct": false,
+     "why": "long-standing suspicion, not acute mania."
+    },
+    {
+     "text": "Bipolar disorder",
+     "correct": true,
+     "why": "past depression + now mania (possibly triggered by the antidepressant) = bipolar."
+    },
+    {
+     "text": "Obsessive-compulsive disorder",
+     "correct": false,
+     "why": "obsessions and compulsions."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q232",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A client refuses to shower, believing poison crystals are hidden in the showerhead. What is the best action?",
+   "options": [
+    {
+     "text": "Take apart the showerhead to show nothing is there",
+     "correct": false,
+     "why": "arguing with a delusion doesn't work."
+    },
+    {
+     "text": "Tell the client others complain of body odor",
+     "correct": false,
+     "why": "shaming."
+    },
+    {
+     "text": "Get security to force a shower",
+     "correct": false,
+     "why": "forceful and harmful."
+    },
+    {
+     "text": "Accept the fear and offer a sponge bath",
+     "correct": true,
+     "why": "respects the client and meets hygiene needs."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q233",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A client with schizophrenia on an antipsychotic has uncontrolled movements of the lips and tongue. What is this?",
+   "options": [
+    {
+     "text": "Hypertensive crisis",
+     "correct": false,
+     "why": "with MAOIs, not this."
+    },
+    {
+     "text": "Parkinsonism",
+     "correct": false,
+     "why": "tremor, rigidity, shuffling gait."
+    },
+    {
+     "text": "Tardive dyskinesia",
+     "correct": true,
+     "why": "involuntary lip, tongue, face movements after long antipsychotic use."
+    },
+    {
+     "text": "Neuroleptic malignant syndrome",
+     "correct": false,
+     "why": "fever, rigidity, confusion."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q234",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After self-harm, a patient says staff are avoiding him. What is the best response?",
+   "options": [
+    {
+     "text": "Apologize for the staff",
+     "correct": false,
+     "why": "doesn't help."
+    },
+    {
+     "text": "Say rejection feelings are typical",
+     "correct": false,
+     "why": "dismissive."
+    },
+    {
+     "text": "Listen, redirect to his feelings, and explore it with the staff",
+     "correct": true,
+     "why": "therapeutic response and addresses the staff issue."
+    },
+    {
+     "text": "Report to the manager",
+     "correct": false,
+     "why": "premature."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q235",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient admitted yesterday with adjustment disorder and depressed mood has not left the room. What does the nurse say at mealtime?",
+   "options": [
+    {
+     "text": "\"I'll bring your tray to your room.\"",
+     "correct": false,
+     "why": "supports isolation."
+    },
+    {
+     "text": "\"I'll walk with you to the dining room and sit with you.\"",
+     "correct": true,
+     "why": "gently encourages contact with support."
+    },
+    {
+     "text": "\"Where do you want to eat?\"",
+     "correct": false,
+     "why": "too many choices for a depressed patient."
+    },
+    {
+     "text": "\"You'll feel better if you eat with others.\"",
+     "correct": false,
+     "why": "pressuring."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q236",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman has intense fear of driving that has taken over her life. Which treatment is used?",
+   "options": [
+    {
+     "text": "Assertiveness training",
+     "correct": false,
+     "why": "not for phobias."
+    },
+    {
+     "text": "Biofeedback",
+     "correct": false,
+     "why": "for stress/tension."
+    },
+    {
+     "text": "Stress management",
+     "correct": false,
+     "why": "too general."
+    },
+    {
+     "text": "Systematic desensitization",
+     "correct": true,
+     "why": "gradual exposure with relaxation treats phobia."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q237",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "When should fluoxetine (an SSRI) be taken?",
+   "options": [
+    {
+     "text": "In the morning",
+     "correct": true,
+     "why": "fluoxetine can cause insomnia, so morning is best."
+    },
+    {
+     "text": "At lunch",
+     "correct": false,
+     "why": "not the usual advice."
+    },
+    {
+     "text": "At snack time",
+     "correct": false,
+     "why": "not the usual advice."
+    },
+    {
+     "text": "At bedtime",
+     "correct": false,
+     "why": "can cause insomnia."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q238",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient chews khat daily to calm stress and stop cravings, and gets headaches when he doesn't. What is he most at risk of?",
+   "options": [
+    {
+     "text": "Neurological dependence",
+     "correct": false,
+     "why": "not a standard category."
+    },
+    {
+     "text": "Physical dependence",
+     "correct": false,
+     "why": "khat causes mild physical withdrawal; the main problem is psychological."
+    },
+    {
+     "text": "Psychological dependence",
+     "correct": true,
+     "why": "using it to cope with stress and craving = psychological dependence."
+    },
+    {
+     "text": "Substance abuse",
+     "correct": false,
+     "why": "a broader term; dependence is more specific here."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q239",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A laborer chews khat every afternoon for 2 years to relieve stress, despite family conflict and money problems. Diagnosis?",
+   "options": [
+    {
+     "text": "Stimulant withdrawal",
+     "correct": false,
+     "why": "needs stopping use."
+    },
+    {
+     "text": "Stimulant intoxication",
+     "correct": false,
+     "why": "an acute state, not a 2-year pattern."
+    },
+    {
+     "text": "Unspecified stimulant-related disorder",
+     "correct": false,
+     "why": "used when criteria aren't met; here they are."
+    },
+    {
+     "text": "Stimulant use disorder",
+     "correct": true,
+     "why": "continued use despite social and economic harm over 12+ months."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q240",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An 11-year-old is restless, doesn't follow instructions, loses things, leaves class, runs and climbs a lot. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Intellectual disability",
+     "correct": false,
+     "why": "the picture is inattention and hyperactivity."
+    },
+    {
+     "text": "Down syndrome",
+     "correct": false,
+     "why": "has typical physical features."
+    },
+    {
+     "text": "Attention deficit hyperactivity disorder (ADHD)",
+     "correct": true,
+     "why": "inattention + hyperactivity + impulsivity."
+    },
+    {
+     "text": "Childhood schizophrenia",
+     "correct": false,
+     "why": "needs psychotic symptoms."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q241",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A soldier who survived an ambush 10 years ago has panic, nightmares and thoughts of dying after seeing a terrorist attack on TV. Diagnosis?",
+   "options": [
+    {
+     "text": "Adjustment disorder",
+     "correct": false,
+     "why": "follows ordinary stress, not life-threatening trauma."
+    },
+    {
+     "text": "Post-traumatic stress disorder",
+     "correct": true,
+     "why": "old life-threatening trauma, re-triggered by reminders with intrusive nightmares."
+    },
+    {
+     "text": "Complicated grief",
+     "correct": false,
+     "why": "about bereavement only."
+    },
+    {
+     "text": "Acute stress disorder",
+     "correct": false,
+     "why": "within 1 month of a recent trauma."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q242",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A heavy drinker stopped 2 days ago and now has depressed mood and loss of interest. What best supports alcohol-induced depressive disorder?",
+   "options": [
+    {
+     "text": "Symptoms began during substance withdrawal",
+     "correct": true,
+     "why": "the mood disorder develops during or soon after intoxication or withdrawal."
+    },
+    {
+     "text": "Persistent depressed mood",
+     "correct": false,
+     "why": "also in major depression."
+    },
+    {
+     "text": "Significant distress",
+     "correct": false,
+     "why": "in all disorders."
+    },
+    {
+     "text": "Drinking for five years",
+     "correct": false,
+     "why": "history alone doesn't link the symptoms."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q243",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man with no mental illness history hears voices starting 2 hours after drinking five beers. Diagnosis?",
+   "options": [
+    {
+     "text": "Brief psychotic disorder",
+     "correct": false,
+     "why": "excluded when caused by a substance."
+    },
+    {
+     "text": "Schizophreniform disorder",
+     "correct": false,
+     "why": "lasts 1–6 months."
+    },
+    {
+     "text": "Alcohol withdrawal",
+     "correct": false,
+     "why": "happens after stopping, not while drinking."
+    },
+    {
+     "text": "Alcohol-induced psychotic disorder",
+     "correct": true,
+     "why": "psychosis starting during intoxication."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q244",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 3-year-old prefers to play alone, plays with the same toys repetitively and doesn't use words properly. Diagnosis?",
+   "options": [
+    {
+     "text": "Childhood depression",
+     "correct": false,
+     "why": "sad mood, not these features."
+    },
+    {
+     "text": "Autism spectrum disorder",
+     "correct": true,
+     "why": "poor social interaction, communication problems and repetitive behavior."
+    },
+    {
+     "text": "Down syndrome",
+     "correct": false,
+     "why": "physical features."
+    },
+    {
+     "text": "ADHD",
+     "correct": false,
+     "why": "hyperactivity and inattention."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q245",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A first-year student has adjustment disorder with depressed mood but functions well. What is the best intervention?",
+   "options": [
+    {
+     "text": "Reassure that it will pass",
+     "correct": false,
+     "why": "needs follow-up support too."
+    },
+    {
+     "text": "Come back if worse",
+     "correct": false,
+     "why": "passive."
+    },
+    {
+     "text": "Give sleeping pills",
+     "correct": false,
+     "why": "not indicated."
+    },
+    {
+     "text": "Reassure and link to the counseling unit",
+     "correct": true,
+     "why": "supportive counseling is the treatment."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q246",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A postnatal mother is restless, irritable, with pressured speech, bizarre behavior and delusions. Diagnosis?",
+   "options": [
+    {
+     "text": "Postpartum blues",
+     "correct": false,
+     "why": "mild tearfulness, first 2 weeks."
+    },
+    {
+     "text": "Postpartum schizophrenia",
+     "correct": false,
+     "why": "not a standard term."
+    },
+    {
+     "text": "Postpartum psychosis",
+     "correct": true,
+     "why": "delusions, agitation and bizarre behavior after birth."
+    },
+    {
+     "text": "Postpartum depression",
+     "correct": false,
+     "why": "low mood, no psychosis."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q247",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What best helps patients in rehab who deny their substance problem?",
+   "options": [
+    {
+     "text": "Focus on building their motivation to change",
+     "correct": true,
+     "why": "motivation is key to recovery."
+    },
+    {
+     "text": "Say substances relieve stress",
+     "correct": false,
+     "why": "wrong message."
+    },
+    {
+     "text": "Say substance use is not related to personal weakness",
+     "correct": false,
+     "why": "true, but motivation has the biggest impact."
+    },
+    {
+     "text": "Say they can recover without treatment",
+     "correct": false,
+     "why": "unhelpful."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q248",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman has distressing dreams of an attempted rape, insomnia, inability to feel love and irritability. Which PTSD criterion is missing?",
+   "options": [
+    {
+     "text": "Avoidance of reminders",
+     "correct": true,
+     "why": "no avoidance is described, and it is required."
+    },
+    {
+     "text": "Feeling detached from self",
+     "correct": false,
+     "why": "optional dissociative feature."
+    },
+    {
+     "text": "Exposure",
+     "correct": false,
+     "why": "the attempted rape is the trauma."
+    },
+    {
+     "text": "Derealization",
+     "correct": false,
+     "why": "optional."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q249",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman has persistent sadness, hopelessness, sleep problems, loss of interest and poor attention. What are the core symptoms of depression?",
+   "options": [
+    {
+     "text": "Distractibility and/or sleep problems",
+     "correct": false,
+     "why": "associated."
+    },
+    {
+     "text": "Depressed mood and/or loss of interest",
+     "correct": true,
+     "why": "the two core symptoms."
+    },
+    {
+     "text": "Hopelessness and/or distractibility",
+     "correct": false,
+     "why": "associated."
+    },
+    {
+     "text": "Loss of interest and/or hopelessness",
+     "correct": false,
+     "why": "one core only."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q250",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 68-year-old with progressive memory and language decline wanders and talks to herself. What outcome can treatment give?",
+   "options": [
+    {
+     "text": "Peaceful death soon",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Behavior control and slowing cognitive decline",
+     "correct": true,
+     "why": "dementia is progressive; treatment slows it."
+    },
+    {
+     "text": "Partial return to former functioning",
+     "correct": false,
+     "why": "unlikely."
+    },
+    {
+     "text": "Full recovery",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q251",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After 3 days of fluphenazine, a client's neck twists and eyes roll up. Which PRN drug?",
+   "options": [
+    {
+     "text": "Benztropine 2 mg orally",
+     "correct": false,
+     "why": "too slow for acute dystonia."
+    },
+    {
+     "text": "Haloperidol IM",
+     "correct": false,
+     "why": "worsens it."
+    },
+    {
+     "text": "Fluphenazine",
+     "correct": false,
+     "why": "the cause."
+    },
+    {
+     "text": "Diphenhydramine 25 mg IM",
+     "correct": true,
+     "why": "fast relief of acute dystonia."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q252",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman newly diagnosed with early breast cancer: what should the nurse focus on?",
+   "options": [
+    {
+     "text": "Her grandmother's cancer",
+     "correct": false,
+     "why": "not the focus."
+    },
+    {
+     "text": "Childcare plans",
+     "correct": false,
+     "why": "premature."
+    },
+    {
+     "text": "Will and advance directives",
+     "correct": false,
+     "why": "premature."
+    },
+    {
+     "text": "Maintaining hope",
+     "correct": true,
+     "why": "early cancer has good outcomes."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q253",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which intervention most benefits clients with schizotypal personality disorder?",
+   "options": [
+    {
+     "text": "Teaching social skills",
+     "correct": true,
+     "why": "they have social deficits."
+    },
+    {
+     "text": "Emotional support",
+     "correct": false,
+     "why": "less specific."
+    },
+    {
+     "text": "Cognitive restructuring",
+     "correct": false,
+     "why": "less specific."
+    },
+    {
+     "text": "Community functioning",
+     "correct": false,
+     "why": "vague."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q254",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A manic client dances without underwear in front of others; the nurse distracts her and takes her to dress. Why?",
+   "options": [
+    {
+     "text": "To avoid embarrassing others",
+     "correct": false,
+     "why": "not the main reason."
+    },
+    {
+     "text": "To minimize her own embarrassment",
+     "correct": true,
+     "why": "protects her dignity."
+    },
+    {
+     "text": "To teach proper attire",
+     "correct": false,
+     "why": "not effective in mania."
+    },
+    {
+     "text": "To stop her dancing",
+     "correct": false,
+     "why": "not the reason."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q255",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Before starting lorazepam for anxiety, what is most important to assess?",
+   "options": [
+    {
+     "text": "Coping mechanisms",
+     "correct": false,
+     "why": "less critical."
+    },
+    {
+     "text": "Family support",
+     "correct": false,
+     "why": "less critical."
+    },
+    {
+     "text": "Motivation",
+     "correct": false,
+     "why": "less critical."
+    },
+    {
+     "text": "Alcohol use",
+     "correct": true,
+     "why": "dangerous combination with benzodiazepines."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }

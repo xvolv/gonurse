@@ -89,7 +89,8 @@ void main() {
           final ids = course.questions.map((q) => q.id).toList();
           expect(ids.toSet().length, ids.length);
           for (final q in course.questions) {
-            expect(unitIds, contains(q.unitId), reason: q.id);
+            // Past exam questions are not tied to a unit.
+            expect({...unitIds, 'past-exam'}, contains(q.unitId), reason: q.id);
             if (q.noteId.isNotEmpty) {
               expect(course.notesById, contains(q.noteId), reason: q.id);
             }

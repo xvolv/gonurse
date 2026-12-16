@@ -1,7 +1,7 @@
 {
  "course": "Community Health Nursing",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -2109,6 +2109,267 @@
      "why": "the final stage: the message led to practice and better health."
     }
    ]
+  },
+  {
+   "id": "pe-q281",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "During COVID-19 school closures, girls in some communities faced harmful traditional practices. Which are they?",
+   "options": [
+    {
+     "text": "Early marriage",
+     "correct": false,
+     "why": "yes, a harmful traditional practice, but not alone."
+    },
+    {
+     "text": "Female genital mutilation",
+     "correct": false,
+     "why": "yes, but not alone."
+    },
+    {
+     "text": "Marriage by abduction",
+     "correct": false,
+     "why": "yes, but not alone."
+    },
+    {
+     "text": "All of the above",
+     "correct": true,
+     "why": "all three are harmful traditional practices against girls."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q282",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Removing a toxic chemical and replacing it with a non-toxic one at work is which type of control?",
+   "options": [
+    {
+     "text": "Work practice control",
+     "correct": false,
+     "why": "changes how workers do tasks."
+    },
+    {
+     "text": "Administrative control",
+     "correct": false,
+     "why": "rules, schedules, training."
+    },
+    {
+     "text": "Personal protective equipment",
+     "correct": false,
+     "why": "the last line of protection."
+    },
+    {
+     "text": "Substitution control",
+     "correct": true,
+     "why": "replacing the hazard at its source is substitution, more effective than engineering, administrative controls or PPE."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q283",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In communication between two people, which element is the medium that carries the message to the receiver?",
+   "options": [
+    {
+     "text": "Encoder",
+     "correct": false,
+     "why": "the sender who turns ideas into a message."
+    },
+    {
+     "text": "Receiver",
+     "correct": false,
+     "why": "the person who gets the message."
+    },
+    {
+     "text": "Channel",
+     "correct": true,
+     "why": "the medium that carries the message."
+    },
+    {
+     "text": "Message",
+     "correct": false,
+     "why": "the content itself."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q284",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "16-year-old Lidia's new friends with boyfriends persuade her that having a boyfriend is normal and important, and she agrees. In the PRECEDE model, what factor is this?",
+   "options": [
+    {
+     "text": "Reinforcing factor",
+     "correct": true,
+     "why": "peers' attitudes and approval reward and reinforce behavior."
+    },
+    {
+     "text": "Enabling factor",
+     "correct": false,
+     "why": "skills, resources, access."
+    },
+    {
+     "text": "Predisposing factor",
+     "correct": false,
+     "why": "her own knowledge, attitudes, beliefs."
+    },
+    {
+     "text": "No factor",
+     "correct": false,
+     "why": "peer influence is a factor."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q285",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A rural community asks how to keep drinking water safe. What is the most cost-effective, reliable household disinfection method?",
+   "options": [
+    {
+     "text": "Chlorination",
+     "correct": true,
+     "why": "cheap, reliable, and leaves residual protection against recontamination."
+    },
+    {
+     "text": "Home candle filters",
+     "correct": false,
+     "why": "filters reduce particles but are costly and don't reliably kill germs."
+    },
+    {
+     "text": "Boiling",
+     "correct": false,
+     "why": "reliable, but fuel makes it costly and there is no residual protection."
+    },
+    {
+     "text": "Cloth filtration",
+     "correct": false,
+     "why": "only removes particles; not disinfection."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q286",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In VCT, a client gives few details. Which question best opens discussion?",
+   "options": [
+    {
+     "text": "\"What do you want to talk about?\"",
+     "correct": false,
+     "why": "open, but broad."
+    },
+    {
+     "text": "\"Can we discuss your partners?\"",
+     "correct": false,
+     "why": "yes/no."
+    },
+    {
+     "text": "\"How many partners do you have?\"",
+     "correct": false,
+     "why": "closed."
+    },
+    {
+     "text": "\"How have things been going?\"",
+     "correct": true,
+     "why": "open-ended and non-threatening."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q287",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A nurse explains all family planning methods; the woman then chooses one herself. Which health education approach?",
+   "options": [
+    {
+     "text": "Directive",
+     "correct": false,
+     "why": "the nurse tells her what to do."
+    },
+    {
+     "text": "Informed decision-making",
+     "correct": true,
+     "why": "full information, then the client chooses."
+    },
+    {
+     "text": "Persuasion",
+     "correct": false,
+     "why": "pushing a choice."
+    },
+    {
+     "text": "Deliberate attempt",
+     "correct": false,
+     "why": "not standard."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q288",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Farmers ask for insurance covering them and their families. Which scheme?",
+   "options": [
+    {
+     "text": "Community-based health insurance",
+     "correct": true,
+     "why": "for the informal/rural sector."
+    },
+    {
+     "text": "Individual insurance",
+     "correct": false,
+     "why": "private."
+    },
+    {
+     "text": "Social health insurance",
+     "correct": false,
+     "why": "for formal-sector employees."
+    },
+    {
+     "text": "Mandatory insurance",
+     "correct": false,
+     "why": "not for farmers."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q289",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A health center head finds trachoma due to poor latrine use and works with kebele leaders on it. Which approach?",
+   "options": [
+    {
+     "text": "Disease control program",
+     "correct": false,
+     "why": "vertical program."
+    },
+    {
+     "text": "Care in referral hospitals",
+     "correct": false,
+     "why": "not the approach."
+    },
+    {
+     "text": "People-centered primary health care",
+     "correct": true,
+     "why": "community involvement at primary level."
+    },
+    {
+     "text": "Clinic-based care",
+     "correct": false,
+     "why": "conventional."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
   }
  ]
 }

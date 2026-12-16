@@ -1,7 +1,7 @@
 {
  "course": "Communicable Disease Control",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -2812,6 +2812,499 @@
      "why": "prevents reinfection but doesn't treat the current infection."
     }
    ]
+  },
+  {
+   "id": "pe-q260",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A businessman back from Dire Dawa suddenly develops periodic high fever. What is the likely diagnosis?",
+   "options": [
+    {
+     "text": "Syphilis",
+     "correct": false,
+     "why": "no periodic fever."
+    },
+    {
+     "text": "Malaria",
+     "correct": true,
+     "why": "periodic fever after time in a lowland malaria area."
+    },
+    {
+     "text": "Typhus",
+     "correct": false,
+     "why": "fever with rash, lice exposure."
+    },
+    {
+     "text": "Giardiasis",
+     "correct": false,
+     "why": "diarrhea, not periodic fever."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q261",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An alcoholic man with lobar pneumonia develops fever, coma, stiff neck; CSF is cloudy with many neutrophils, high protein and very low glucose. Gram stain shows gram-positive diplococci. Which organism?",
+   "options": [
+    {
+     "text": "Neisseria meningitidis",
+     "correct": false,
+     "why": "gram-negative diplococci."
+    },
+    {
+     "text": "Streptococcus pneumoniae",
+     "correct": true,
+     "why": "gram-positive diplococci; the most common cause of adult bacterial meningitis, often after pneumonia."
+    },
+    {
+     "text": "Listeria monocytogenes",
+     "correct": false,
+     "why": "gram-positive rods."
+    },
+    {
+     "text": "Hemolytic streptococcus (group A)",
+     "correct": false,
+     "why": "chains, rarely meningitis."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q262",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man with pneumococcal pneumonia develops pneumococcal meningitis. How did the bacteria reach the meninges?",
+   "options": [
+    {
+     "text": "Hematogenous (through the blood)",
+     "correct": true,
+     "why": "from the lung, bacteria entered the blood and seeded the meninges."
+    },
+    {
+     "text": "Direct inoculation",
+     "correct": false,
+     "why": "needs trauma or surgery."
+    },
+    {
+     "text": "Lymphatic spread",
+     "correct": false,
+     "why": "not the usual route."
+    },
+    {
+     "text": "Inhalation directly to the brain",
+     "correct": false,
+     "why": "inhalation infects the lung first."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q263",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 6-year-old has rice-water diarrhea and vomiting. What is the likely diagnosis?",
+   "options": [
+    {
+     "text": "Amebiasis",
+     "correct": false,
+     "why": "bloody stool with mucus."
+    },
+    {
+     "text": "Cholera",
+     "correct": true,
+     "why": "profuse rice-water stool with vomiting = cholera."
+    },
+    {
+     "text": "Hepatitis A",
+     "correct": false,
+     "why": "jaundice."
+    },
+    {
+     "text": "Giardiasis",
+     "correct": false,
+     "why": "bulky, foul, fatty stool."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q264",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man has fever with chills, headache, splenomegaly and a blood film positive for a blood parasite. What is the vector?",
+   "options": [
+    {
+     "text": "Biomphalaria snail",
+     "correct": false,
+     "why": "transmits schistosomiasis."
+    },
+    {
+     "text": "Female Anopheles mosquito",
+     "correct": true,
+     "why": "transmits malaria."
+    },
+    {
+     "text": "Borrelia recurrentis",
+     "correct": false,
+     "why": "the bacterium of relapsing fever (not a vector)."
+    },
+    {
+     "text": "Wuchereria bancrofti",
+     "correct": false,
+     "why": "the filarial worm (not a vector)."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q265",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which anti-TB drug is avoided in pregnancy and renal failure?",
+   "options": [
+    {
+     "text": "Pyrazinamide",
+     "correct": false,
+     "why": "used in pregnancy (WHO)."
+    },
+    {
+     "text": "Isoniazid",
+     "correct": false,
+     "why": "safe in pregnancy."
+    },
+    {
+     "text": "Streptomycin",
+     "correct": true,
+     "why": "ototoxic to the fetus and nephrotoxic."
+    },
+    {
+     "text": "Ethambutol",
+     "correct": false,
+     "why": "used in pregnancy; dose adjusted in renal failure."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q266",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is NOT part of rabies post-exposure prophylaxis?",
+   "options": [
+    {
+     "text": "Vigorous wound washing with soap and water",
+     "correct": false,
+     "why": "part of PEP."
+    },
+    {
+     "text": "Rabies vaccine",
+     "correct": false,
+     "why": "part of PEP."
+    },
+    {
+     "text": "Rabies immunoglobulin for severe exposure",
+     "correct": false,
+     "why": "part of PEP."
+    },
+    {
+     "text": "Tetanus antitoxin and antibiotics alone",
+     "correct": true,
+     "why": "these may be given for the wound but are not rabies PEP."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q267",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "How can a nurse prevent scabies in a community where it is common?",
+   "options": [
+    {
+     "text": "Avoid drinking contaminated water",
+     "correct": false,
+     "why": "prevents diarrheal diseases."
+    },
+    {
+     "text": "Drain stagnant water",
+     "correct": false,
+     "why": "prevents malaria."
+    },
+    {
+     "text": "Provide enough water for personal hygiene (washing bodies and clothes)",
+     "correct": true,
+     "why": "scabies is a water-washed disease."
+    },
+    {
+     "text": "Avoid swimming in infected water",
+     "correct": false,
+     "why": "prevents schistosomiasis."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q268",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A COVID-19 surveillance team detects cases daily and reports them immediately to the ministry. Which good feature is this?",
+   "options": [
+    {
+     "text": "Strong lab services",
+     "correct": false,
+     "why": "not described."
+    },
+    {
+     "text": "Comprehensive action",
+     "correct": false,
+     "why": "not described."
+    },
+    {
+     "text": "Timely reporting",
+     "correct": true,
+     "why": "immediate daily reporting."
+    },
+    {
+     "text": "Combined passive surveillance",
+     "correct": false,
+     "why": "not described."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q269",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A pregnant woman has convulsions, coma, fever 40 °C, hematocrit 15% and over 5% parasitemia. Which species?",
+   "options": [
+    {
+     "text": "Plasmodium falciparum",
+     "correct": true,
+     "why": "causes severe/cerebral malaria and high parasitemia."
+    },
+    {
+     "text": "P. vivax",
+     "correct": false,
+     "why": "rarely severe."
+    },
+    {
+     "text": "P. ovale",
+     "correct": false,
+     "why": "mild."
+    },
+    {
+     "text": "P. malariae",
+     "correct": false,
+     "why": "mild."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q270",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After seeing many malaria cases, a nurse designs community prevention. Which strategy?",
+   "options": [
+    {
+     "text": "Isolate patients",
+     "correct": false,
+     "why": "malaria isn't spread person to person."
+    },
+    {
+     "text": "Avoid contaminated water",
+     "correct": false,
+     "why": "for diarrheal diseases."
+    },
+    {
+     "text": "Drain stagnant water",
+     "correct": true,
+     "why": "removes mosquito breeding sites."
+    },
+    {
+     "text": "Treat patients only",
+     "correct": false,
+     "why": "not prevention."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q271",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which chain of infection is correct for hepatitis A?",
+   "options": [
+    {
+     "text": "Infected person → stool → fecal-oral (food/water/hands) → GI tract of a new host",
+     "correct": true,
+     "why": "hepatitis A spreads fecal-orally."
+    },
+    {
+     "text": "Contact → stool → GI tract → infected person",
+     "correct": false,
+     "why": "wrong order."
+    },
+    {
+     "text": "Infected person → GI tract → contact → stool",
+     "correct": false,
+     "why": "wrong order."
+    },
+    {
+     "text": "Infected person → vector → blood → broken skin",
+     "correct": false,
+     "why": "that's for blood-borne/vector disease."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q272",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man treated for gram-negative infection develops dizziness, hearing loss and raised BUN/creatinine. Which drug?",
+   "options": [
+    {
+     "text": "Erythromycin",
+     "correct": false,
+     "why": "rarely."
+    },
+    {
+     "text": "Doxycycline",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Gentamicin",
+     "correct": true,
+     "why": "ototoxic and nephrotoxic."
+    },
+    {
+     "text": "Chloramphenicol",
+     "correct": false,
+     "why": "bone marrow toxicity."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q273",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which statement about metabolic side effects of ART is false?",
+   "options": [
+    {
+     "text": "They are annoying but harmless",
+     "correct": true,
+     "why": "false: they raise heart disease and diabetes risk."
+    },
+    {
+     "text": "Body shape changes are hard to accept",
+     "correct": false,
+     "why": "true."
+    },
+    {
+     "text": "Triglycerides rise and HDL falls",
+     "correct": false,
+     "why": "true."
+    },
+    {
+     "text": "Insulin resistance and high lipids can be treated",
+     "correct": false,
+     "why": "true."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q274",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which Schistosoma causes blood in the urine?",
+   "options": [
+    {
+     "text": "S. intercalatum",
+     "correct": false,
+     "why": "intestinal."
+    },
+    {
+     "text": "S. haematobium",
+     "correct": true,
+     "why": "urinary schistosomiasis."
+    },
+    {
+     "text": "S. japonicum",
+     "correct": false,
+     "why": "intestinal."
+    },
+    {
+     "text": "S. mansoni",
+     "correct": false,
+     "why": "intestinal/liver."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q275",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which vaccine-preventable disease has a gray adherent throat membrane and bull neck?",
+   "options": [
+    {
+     "text": "Measles",
+     "correct": false,
+     "why": "rash and Koplik spots."
+    },
+    {
+     "text": "Shigellosis",
+     "correct": false,
+     "why": "bloody diarrhea."
+    },
+    {
+     "text": "Diphtheria",
+     "correct": true,
+     "why": "pseudomembrane and bull neck."
+    },
+    {
+     "text": "Pertussis",
+     "correct": false,
+     "why": "whooping cough."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q276",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "How is endemic typhus diagnosed?",
+   "options": [
+    {
+     "text": "Sputum smear",
+     "correct": false,
+     "why": "TB."
+    },
+    {
+     "text": "Weil-Felix test",
+     "correct": true,
+     "why": "serology for rickettsia."
+    },
+    {
+     "text": "Widal test",
+     "correct": false,
+     "why": "typhoid."
+    },
+    {
+     "text": "Blood film",
+     "correct": false,
+     "why": "malaria."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }

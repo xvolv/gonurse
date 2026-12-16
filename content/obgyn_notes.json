@@ -1,7 +1,7 @@
 {
  "course": "Obstetrics & Gynecology Nursing",
- "version": 3,
- "updated": "2026-11-25",
+ "version": 4,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {
   "OG slide": {
@@ -5205,6 +5205,1833 @@
      "why": "the picture suggests pelvic infection (PID) linked to the IUCD."
     }
    ]
+  },
+  {
+   "id": "pe-q081",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Heba has regular contractions; her cervix went from 4 cm to 6 cm and membranes are intact. Which stage of labor is she in?",
+   "options": [
+    {
+     "text": "Latent phase of the first stage",
+     "correct": false,
+     "why": "latent is before the active phase (under about 4–5 cm, slow change)."
+    },
+    {
+     "text": "Active phase of the first stage",
+     "correct": true,
+     "why": "regular contractions with dilatation progressing beyond 4–5 cm = active first stage."
+    },
+    {
+     "text": "Third stage",
+     "correct": false,
+     "why": "third stage is from birth of the baby to delivery of the placenta."
+    },
+    {
+     "text": "Second stage",
+     "correct": false,
+     "why": "second stage starts at full dilatation (10 cm)."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q082",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman in second stage (fully dilated, vertex at 0 station) has strong contractions, thick meconium and fetal heart rate about 70/min. What do you do first?",
+   "options": [
+    {
+     "text": "Tell her to walk around",
+     "correct": false,
+     "why": "dangerous with severe fetal bradycardia."
+    },
+    {
+     "text": "Turn her on her left side and give oxygen by face mask",
+     "correct": true,
+     "why": "intrauterine resuscitation first: left lateral position, oxygen, IV fluids, stop oxytocin, then expedite delivery."
+    },
+    {
+     "text": "Start amnioinfusion",
+     "correct": false,
+     "why": "not first-line or available as the initial step."
+    },
+    {
+     "text": "Wait for vaginal delivery",
+     "correct": false,
+     "why": "FHR 70 is fetal distress; waiting is wrong."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q083",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A primigravida at 31 weeks has severe headache, blurred vision, epigastric pain, BP 200/120, proteinuria +3, platelets very low, oliguria and pulmonary edema, but no convulsion. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Mild pre-eclampsia",
+     "correct": false,
+     "why": "these severe features rule out mild disease."
+    },
+    {
+     "text": "Eclampsia",
+     "correct": false,
+     "why": "eclampsia needs convulsions."
+    },
+    {
+     "text": "Pre-eclampsia with severe features",
+     "correct": true,
+     "why": "BP ≥160/110 with headache, visual change, epigastric pain, low platelets, oliguria and pulmonary edema = severe pre-eclampsia."
+    },
+    {
+     "text": "Gestational hypertension",
+     "correct": false,
+     "why": "proteinuria and organ damage make this pre-eclampsia."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q084",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman at 29 weeks has painful vaginal bleeding and fetal distress. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Placenta previa",
+     "correct": false,
+     "why": "previa bleeding is typically painless, fetus usually fine."
+    },
+    {
+     "text": "Placental abruption",
+     "correct": true,
+     "why": "painful bleeding, tender hard uterus and fetal distress = abruption."
+    },
+    {
+     "text": "Postpartum hemorrhage",
+     "correct": false,
+     "why": "she has not delivered."
+    },
+    {
+     "text": "Ectopic pregnancy",
+     "correct": false,
+     "why": "ectopic is in early pregnancy."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q085",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which strategy reduces maternal and newborn deaths?",
+   "options": [
+    {
+     "text": "Family planning services",
+     "correct": false,
+     "why": "reduces high-risk and unwanted pregnancies; correct, but not the only one."
+    },
+    {
+     "text": "Delivery attended by a skilled health professional",
+     "correct": false,
+     "why": "key strategy, but not the only one."
+    },
+    {
+     "text": "EmONC training for providers",
+     "correct": false,
+     "why": "key strategy, but not the only one."
+    },
+    {
+     "text": "All of the above",
+     "correct": true,
+     "why": "all three are core strategies to reduce maternal and newborn deaths."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q086",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "During vaginal examination, the fetal head is at station +1. Which bony landmark is station measured from?",
+   "options": [
+    {
+     "text": "Ischial spines",
+     "correct": true,
+     "why": "station 0 = head at the level of the ischial spines; +1 is 1 cm below."
+    },
+    {
+     "text": "Ilium",
+     "correct": false,
+     "why": "not used for station."
+    },
+    {
+     "text": "Ischial tuberosities",
+     "correct": false,
+     "why": "used for measuring the pelvic outlet, not station."
+    },
+    {
+     "text": "Pubic bone",
+     "correct": false,
+     "why": "not the reference for station."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q087",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman's pelvis is the classic female type with a round inlet. Which type is it?",
+   "options": [
+    {
+     "text": "Android",
+     "correct": false,
+     "why": "male-type, heart-shaped inlet."
+    },
+    {
+     "text": "Gynecoid",
+     "correct": true,
+     "why": "the normal female pelvis with a round inlet, best for delivery."
+    },
+    {
+     "text": "Anthropoid",
+     "correct": false,
+     "why": "long oval front-to-back inlet."
+    },
+    {
+     "text": "Platypelloid",
+     "correct": false,
+     "why": "flat, wide side-to-side inlet."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q088",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 34 weeks the uterus is small for dates because the fetus is not growing well. What outcome can be expected?",
+   "options": [
+    {
+     "text": "Low birth weight",
+     "correct": false,
+     "why": "yes, but not alone."
+    },
+    {
+     "text": "Stillbirth",
+     "correct": false,
+     "why": "yes, risk is increased, but not alone."
+    },
+    {
+     "text": "Intrauterine growth restriction",
+     "correct": false,
+     "why": "yes, this is the underlying problem, but not alone."
+    },
+    {
+     "text": "All of the above",
+     "correct": true,
+     "why": "poor fetal growth (IUGR) leads to low birth weight and higher stillbirth risk."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q090",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A routine ANC VDRL test is reactive. Which organism is responsible?",
+   "options": [
+    {
+     "text": "Haemophilus ducreyi (chancroid)",
+     "correct": false,
+     "why": "causes painful genital ulcers; not detected by VDRL."
+    },
+    {
+     "text": "Treponema pallidum (syphilis)",
+     "correct": true,
+     "why": "VDRL/RPR screens for syphilis."
+    },
+    {
+     "text": "Neisseria gonorrhoeae",
+     "correct": false,
+     "why": "not detected by VDRL."
+    },
+    {
+     "text": "Chlamydia trachomatis",
+     "correct": false,
+     "why": "not detected by VDRL."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q091",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman has prolonged second stage; the head is vertex but still at station 0. Mother and fetus are stable. What is the safest next step?",
+   "options": [
+    {
+     "text": "Induction",
+     "correct": false,
+     "why": "she is already in second stage."
+    },
+    {
+     "text": "Forceps delivery",
+     "correct": false,
+     "why": "forceps need the head at station +2 or lower; at 0 it is dangerous."
+    },
+    {
+     "text": "Vacuum delivery",
+     "correct": false,
+     "why": "same rule: not with the head at station 0."
+    },
+    {
+     "text": "Cesarean section",
+     "correct": true,
+     "why": "a head still at station 0 after prolonged second stage means cesarean."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q092",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman is in labor but contractions are weak and progress is slow. Which drug augments labor?",
+   "options": [
+    {
+     "text": "Oxytocin",
+     "correct": true,
+     "why": "oxytocin infusion is the drug for augmenting labor."
+    },
+    {
+     "text": "Dinoprostone",
+     "correct": false,
+     "why": "a prostaglandin used to ripen the cervix before induction."
+    },
+    {
+     "text": "Misoprostol",
+     "correct": false,
+     "why": "used for cervical ripening/induction, not augmentation of ongoing labor."
+    },
+    {
+     "text": "Transcervical catheter",
+     "correct": false,
+     "why": "a mechanical ripening method, not a drug."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q093",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Before 16 weeks, a woman had bleeding; the whole pregnancy and placenta have passed and the cervical os is now closed. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Incomplete abortion",
+     "correct": false,
+     "why": "some tissue remains and the os stays open."
+    },
+    {
+     "text": "Threatened abortion",
+     "correct": false,
+     "why": "pregnancy still intact, os closed."
+    },
+    {
+     "text": "Complete abortion",
+     "correct": true,
+     "why": "all products expelled, bleeding settling, os closed."
+    },
+    {
+     "text": "Inevitable abortion",
+     "correct": false,
+     "why": "os open, nothing passed yet."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q094",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At ANC, a nurse checks fetal growth and well-being and screens for risk factors. What is this called?",
+   "options": [
+    {
+     "text": "Prescribing medication",
+     "correct": false,
+     "why": "not about fetal monitoring."
+    },
+    {
+     "text": "Fetal surveillance",
+     "correct": true,
+     "why": "monitoring fetal growth and well-being."
+    },
+    {
+     "text": "Vacuum delivery",
+     "correct": false,
+     "why": "an operative delivery."
+    },
+    {
+     "text": "Cesarean section",
+     "correct": false,
+     "why": "an operative delivery."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q095",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "When should anti-D immunoglobulin be given after delivery?",
+   "options": [
+    {
+     "text": "Mother Rh+ and father Rh+",
+     "correct": false,
+     "why": "no risk of sensitization."
+    },
+    {
+     "text": "Mother Rh– and father Rh–",
+     "correct": false,
+     "why": "the baby will be Rh–; no risk."
+    },
+    {
+     "text": "Mother Rh– and father Rh+ (baby Rh+)",
+     "correct": true,
+     "why": "an Rh-negative mother carrying an Rh-positive baby needs anti-D within 72 hours."
+    },
+    {
+     "text": "Mother Rh+ and father Rh–",
+     "correct": false,
+     "why": "an Rh-positive mother cannot be sensitized to D."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q096",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A breech baby has hips flexed and knees extended so the feet lie near the head. What type of breech is this?",
+   "options": [
+    {
+     "text": "Complete breech",
+     "correct": false,
+     "why": "hips and knees both flexed."
+    },
+    {
+     "text": "Incomplete breech",
+     "correct": false,
+     "why": "one or both hips extended."
+    },
+    {
+     "text": "Footling breech",
+     "correct": false,
+     "why": "one or both feet come first."
+    },
+    {
+     "text": "Frank breech",
+     "correct": true,
+     "why": "hips flexed, knees extended, feet by the face."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q097",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Three weeks after a vaginal delivery, a woman has vaginal bleeding. Ultrasound shows retained products. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Primary PPH",
+     "correct": false,
+     "why": "primary PPH is within 24 hours."
+    },
+    {
+     "text": "Antepartum hemorrhage",
+     "correct": false,
+     "why": "bleeding before delivery."
+    },
+    {
+     "text": "Secondary PPH",
+     "correct": true,
+     "why": "bleeding from 24 hours to 12 weeks after delivery, often from retained products or infection."
+    },
+    {
+     "text": "Abortion",
+     "correct": false,
+     "why": "she delivered at term."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q098",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which family planning method is easiest to distribute in community-based distribution?",
+   "options": [
+    {
+     "text": "IUCD",
+     "correct": false,
+     "why": "needs a trained provider and a clinic."
+    },
+    {
+     "text": "Implant",
+     "correct": false,
+     "why": "needs a trained provider for insertion."
+    },
+    {
+     "text": "Oral contraceptive pills",
+     "correct": true,
+     "why": "pills (and condoms) are easy to give out by community distributors."
+    },
+    {
+     "text": "Depo injection",
+     "correct": false,
+     "why": "needs injection skills, usually by health extension workers."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q099",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A couple with four children want no more children for a long time and need counseling. What should be offered?",
+   "options": [
+    {
+     "text": "Short-term methods only",
+     "correct": false,
+     "why": "not ideal for long spacing or limiting."
+    },
+    {
+     "text": "Long-acting or permanent methods (implant, IUCD, sterilization)",
+     "correct": true,
+     "why": "for long spacing or limiting births, long-acting methods are best."
+    },
+    {
+     "text": "Emergency contraception",
+     "correct": false,
+     "why": "only for after unprotected sex."
+    },
+    {
+     "text": "No counseling needed",
+     "correct": false,
+     "why": "they asked for counseling."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q100",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A primigravida in labor: first exam 3 contractions/10 min lasting 30 s, descent 3/5, cervix 4 cm, membranes intact. Four hours later: 4 contractions lasting 60 s, descent 2/5, cervix 6 cm, membranes ruptured. Which signs show unsatisfactory progress?",
+   "options": [
+    {
+     "text": "Cervical dilatation and descent",
+     "correct": true,
+     "why": "only 2 cm in 4 hours (should be about 1 cm/hour) and only 1/5 descent: progress is too slow."
+    },
+    {
+     "text": "Contractions and dilatation",
+     "correct": false,
+     "why": "contractions actually improved."
+    },
+    {
+     "text": "Dilatation and rupture of membranes",
+     "correct": false,
+     "why": "rupture of membranes is not a sign of poor progress."
+    },
+    {
+     "text": "Contractions and descent",
+     "correct": false,
+     "why": "contractions improved."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q101",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 32 weeks, the fetus is longitudinal and a soft irregular mass is in the fundus. To confirm what is presenting at the pelvis, which Leopold maneuver is used?",
+   "options": [
+    {
+     "text": "Deep pelvic palpation (4th maneuver)",
+     "correct": false,
+     "why": "checks engagement/descent and head flexion."
+    },
+    {
+     "text": "Lateral palpation (2nd)",
+     "correct": false,
+     "why": "finds the fetal back and limbs."
+    },
+    {
+     "text": "Pawlik's grip (3rd)",
+     "correct": true,
+     "why": "grasps the lower pole to identify the presenting part."
+    },
+    {
+     "text": "Fundal palpation (1st)",
+     "correct": false,
+     "why": "identifies what is in the fundus (already found)."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q102",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 20-year-old first-time family planning client is afraid to share her concerns. Which counseling principle is most important?",
+   "options": [
+    {
+     "text": "Promote the clinic's preferred method",
+     "correct": false,
+     "why": "client choice comes first."
+    },
+    {
+     "text": "Explore satisfaction with the method",
+     "correct": false,
+     "why": "she hasn't chosen one yet."
+    },
+    {
+     "text": "Bring in another nurse",
+     "correct": false,
+     "why": "may increase fear."
+    },
+    {
+     "text": "Use two-way communication",
+     "correct": true,
+     "why": "encourages her to talk and builds trust."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q103",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 19-year-old had unprotected sex 40 hours ago. Her cycles are irregular and she usually uses condoms. What is the first step?",
+   "options": [
+    {
+     "text": "Refer to a psychiatrist",
+     "correct": false,
+     "why": "not indicated."
+    },
+    {
+     "text": "Give emergency contraception",
+     "correct": true,
+     "why": "within 120 hours EC works; sooner is better, and no test is needed first."
+    },
+    {
+     "text": "Do a pregnancy test first",
+     "correct": false,
+     "why": "a test can't detect a pregnancy from 40 hours ago and delays EC."
+    },
+    {
+     "text": "Order an ultrasound",
+     "correct": false,
+     "why": "not needed."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q104",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman at term has a gush of fluid; on exam a pulsating cord is felt in front of the head. Cervix 2–3 cm. What is the best action?",
+   "options": [
+    {
+     "text": "Push the cord back and send her to the labor ward",
+     "correct": false,
+     "why": "replacing the cord is not recommended; delay is deadly."
+    },
+    {
+     "text": "Fill the bladder and transfer for delivery",
+     "correct": false,
+     "why": "an option only when transfer will be long; not first choice here."
+    },
+    {
+     "text": "Knee-chest position (relieve pressure on the cord) and rush for emergency cesarean",
+     "correct": true,
+     "why": "cord prolapse with an undilated cervix: relieve pressure and deliver by emergency C/S."
+    },
+    {
+     "text": "Tell her to walk to the labor ward",
+     "correct": false,
+     "why": "dangerous."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q105",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A primigravida at 2 months has vaginal bleeding and lower abdominal pain. No fetal heart activity; cervix admits a fingertip; she is stable. What is the most likely diagnosis?",
+   "options": [
+    {
+     "text": "Septic abortion",
+     "correct": false,
+     "why": "no fever or foul discharge."
+    },
+    {
+     "text": "Threatened abortion",
+     "correct": false,
+     "why": "the cervix is closed in threatened abortion."
+    },
+    {
+     "text": "Inevitable abortion",
+     "correct": true,
+     "why": "bleeding and pain with an open cervix and no tissue passed."
+    },
+    {
+     "text": "Incomplete abortion",
+     "correct": false,
+     "why": "needs passed tissue with retained parts."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q106",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Where does the embryo most commonly implant?",
+   "options": [
+    {
+     "text": "Fallopian tube",
+     "correct": false,
+     "why": "that is ectopic."
+    },
+    {
+     "text": "Upper anterior uterine wall",
+     "correct": false,
+     "why": "less common."
+    },
+    {
+     "text": "Lower uterine segment",
+     "correct": false,
+     "why": "low implantation leads to placenta previa."
+    },
+    {
+     "text": "Upper posterior uterine wall",
+     "correct": true,
+     "why": "the commonest normal site."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q107",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is correct about care in normal labor?",
+   "options": [
+    {
+     "text": "Encourage her to empty her bladder regularly",
+     "correct": true,
+     "why": "a full bladder slows descent and contractions."
+    },
+    {
+     "text": "Left lateral is the only preferred position",
+     "correct": false,
+     "why": "she can choose a comfortable position, including walking."
+    },
+    {
+     "text": "Routine IV fluids for all",
+     "correct": false,
+     "why": "not routine; oral fluids are encouraged."
+    },
+    {
+     "text": "Restrict activity",
+     "correct": false,
+     "why": "walking is encouraged."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q108",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "With vertex presentation, cephalopelvic disproportion most often shows as which labor disorder?",
+   "options": [
+    {
+     "text": "Prolonged latent phase",
+     "correct": false,
+     "why": "usually not CPD."
+    },
+    {
+     "text": "Protraction disorder",
+     "correct": false,
+     "why": "can occur, but arrest is more typical."
+    },
+    {
+     "text": "Normal labor",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Arrest disorders",
+     "correct": true,
+     "why": "CPD typically causes arrest of dilatation or descent."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q109",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A multigravida has been in the latent phase for 10 hours; cervix still under 4 cm, FHR 140. The nurse refers her. Why?",
+   "options": [
+    {
+     "text": "Premature rupture of membranes",
+     "correct": false,
+     "why": "not described."
+    },
+    {
+     "text": "Prolonged (latent phase of) labor",
+     "correct": true,
+     "why": "latent phase over 8 hours is prolonged and needs a hospital."
+    },
+    {
+     "text": "Fetal distress",
+     "correct": false,
+     "why": "FHR 140 is normal."
+    },
+    {
+     "text": "Uterine rupture",
+     "correct": false,
+     "why": "no signs of rupture."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q110",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A breastfeeding mother has swollen, tender, lumpy breasts and her baby can't latch and feed. What is the priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Risk for imbalanced body temperature",
+     "correct": false,
+     "why": "possible later, but not the current problem."
+    },
+    {
+     "text": "Risk for impaired skin integrity",
+     "correct": false,
+     "why": "not the main problem."
+    },
+    {
+     "text": "Ineffective breastfeeding related to breast engorgement",
+     "correct": true,
+     "why": "engorged breasts stop the baby latching: the actual problem now is ineffective breastfeeding."
+    },
+    {
+     "text": "Risk for injury",
+     "correct": false,
+     "why": "not the issue."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q111",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman with hyperemesis (ketones 3+) is treated with Ringer's lactate and dextrose. What best shows improvement?",
+   "options": [
+    {
+     "text": "Ketone-free urine",
+     "correct": true,
+     "why": "ketones show starvation/dehydration; clearing means treatment is working."
+    },
+    {
+     "text": "Protein-free urine",
+     "correct": false,
+     "why": "not the main marker."
+    },
+    {
+     "text": "Higher blood glucose",
+     "correct": false,
+     "why": "glucose rises with dextrose even if she isn't better."
+    },
+    {
+     "text": "Higher hematocrit",
+     "correct": false,
+     "why": "rehydration lowers hematocrit."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q112",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman on magnesium sulfate has absent knee reflexes, urine 20 ml/hour, pulse 62, RR 15. What is the management?",
+   "options": [
+    {
+     "text": "Change to diazepam",
+     "correct": false,
+     "why": "not the immediate step."
+    },
+    {
+     "text": "Stop MgSO₄ and give calcium gluconate",
+     "correct": true,
+     "why": "absent reflexes and low urine output = magnesium toxicity; calcium gluconate is the antidote."
+    },
+    {
+     "text": "Resuscitate",
+     "correct": false,
+     "why": "she is breathing (RR 15)."
+    },
+    {
+     "text": "Continue MgSO₄",
+     "correct": false,
+     "why": "dangerous with toxicity signs."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q113",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Three hours after home delivery, a woman has bleeding, pallor, cold clammy skin and a soft, boggy uterus. What is the priority?",
+   "options": [
+    {
+     "text": "Uterine tamponade",
+     "correct": false,
+     "why": "used when massage and drugs fail."
+    },
+    {
+     "text": "Massage the uterus",
+     "correct": true,
+     "why": "the uterus is atonic; massage makes it contract and is done first."
+    },
+    {
+     "text": "Give oxytocin IM",
+     "correct": false,
+     "why": "given too, right after starting massage."
+    },
+    {
+     "text": "Start IV fluids",
+     "correct": false,
+     "why": "needed, but stopping the bleeding by massage comes first."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q114",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman has been at 4 cm for 14 hours with ruptured membranes. Which finding shows prolonged labor?",
+   "options": [
+    {
+     "text": "Station",
+     "correct": false,
+     "why": "not the defining sign here."
+    },
+    {
+     "text": "Membrane status",
+     "correct": false,
+     "why": "not a sign of prolonged labor."
+    },
+    {
+     "text": "Cervical dilatation",
+     "correct": true,
+     "why": "no change in dilatation for 14 hours."
+    },
+    {
+     "text": "Contractions",
+     "correct": false,
+     "why": "weak contractions may be the cause, not the sign."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q115",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman at 36 weeks has anemia (Hb 10 g/dl). Which outcome criterion should be set?",
+   "options": [
+    {
+     "text": "Free from anxiety",
+     "correct": false,
+     "why": "not the main problem."
+    },
+    {
+     "text": "Hemoglobin rises to the normal range (≥11 g/dl)",
+     "correct": true,
+     "why": "a measurable outcome for anemia."
+    },
+    {
+     "text": "Paleness subsides",
+     "correct": false,
+     "why": "not measurable."
+    },
+    {
+     "text": "Free from headache",
+     "correct": false,
+     "why": "a symptom only."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q116",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 14 weeks, a woman with severe vomiting has dry mucosa, ketones 4+ and urine 300 ml/24 hours. What is the plan?",
+   "options": [
+    {
+     "text": "Antiemetics immediately",
+     "correct": false,
+     "why": "helpful, but dehydration is the urgent issue."
+    },
+    {
+     "text": "Total parenteral nutrition",
+     "correct": false,
+     "why": "only for prolonged severe cases."
+    },
+    {
+     "text": "IV fluids",
+     "correct": true,
+     "why": "she is clearly dehydrated; rehydrate first."
+    },
+    {
+     "text": "Advise oral food",
+     "correct": false,
+     "why": "she can't keep it down."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q117",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 20 weeks, a woman has Hb 10 g/dl and very low serum iron, with headache and dizziness. What is the management?",
+   "options": [
+    {
+     "text": "Diet only",
+     "correct": false,
+     "why": "not enough for proven iron deficiency."
+    },
+    {
+     "text": "Blood transfusion",
+     "correct": false,
+     "why": "for severe anemia."
+    },
+    {
+     "text": "Oral ferrous sulphate",
+     "correct": true,
+     "why": "treats iron deficiency anemia."
+    },
+    {
+     "text": "IV fluids",
+     "correct": false,
+     "why": "no role."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q118",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 20 weeks, a woman with inevitable abortion has Hb 9, BP 90/50 and pulse 110. What is the priority?",
+   "options": [
+    {
+     "text": "Resuscitate with normal saline",
+     "correct": true,
+     "why": "she is in shock: restore circulation first."
+    },
+    {
+     "text": "Reassure her",
+     "correct": false,
+     "why": "not the priority."
+    },
+    {
+     "text": "Give analgesia",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Prepare for transfusion",
+     "correct": false,
+     "why": "may follow; fluids come first."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q119",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman at 28 weeks with severe malaria has temperature 38.8 °C. Which is the priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Impaired nutrition",
+     "correct": false,
+     "why": "less urgent."
+    },
+    {
+     "text": "Hyperthermia",
+     "correct": true,
+     "why": "high fever is the immediate problem."
+    },
+    {
+     "text": "Fatigue",
+     "correct": false,
+     "why": "less urgent."
+    },
+    {
+     "text": "Fluid volume deficit",
+     "correct": false,
+     "why": "no clear dehydration signs."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q120",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 30 weeks, a woman with poor diet and weight gain has a small fetus. What is the likely outcome?",
+   "options": [
+    {
+     "text": "Normal weight for gestational age",
+     "correct": false,
+     "why": "the fetus is already small."
+    },
+    {
+     "text": "Small (low weight) for gestational age",
+     "correct": true,
+     "why": "poor maternal nutrition causes growth restriction."
+    },
+    {
+     "text": "Large for gestational age",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Successful breastfeeding",
+     "correct": false,
+     "why": "not related."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q121",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 34 weeks, a woman complains of breathlessness at night. Polyhydramnios is suspected. Which examination finding supports it?",
+   "options": [
+    {
+     "text": "Fundal height smaller than dates",
+     "correct": false,
+     "why": "that points to growth restriction or oligohydramnios."
+    },
+    {
+     "text": "Fetal parts easily felt",
+     "correct": false,
+     "why": "excess fluid makes fetal parts hard to feel."
+    },
+    {
+     "text": "Fundal height larger than dates with a tense uterus",
+     "correct": true,
+     "why": "excess amniotic fluid makes the uterus large for dates, tense, with fetal parts hard to feel."
+    },
+    {
+     "text": "Strong, regular contractions",
+     "correct": false,
+     "why": "not a sign of polyhydramnios."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q122",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman chooses Implanon. Where is it inserted?",
+   "options": [
+    {
+     "text": "Deltoid",
+     "correct": false,
+     "why": "IM site."
+    },
+    {
+     "text": "Gluteal",
+     "correct": false,
+     "why": "IM site."
+    },
+    {
+     "text": "Outer thigh",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Inner side of the upper arm (subdermal)",
+     "correct": true,
+     "why": "the standard site."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q123",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "When suturing an episiotomy, what should the nurse do?",
+   "options": [
+    {
+     "text": "Pull sutures very tight",
+     "correct": false,
+     "why": "causes pain and tissue damage."
+    },
+    {
+     "text": "Apply a tight pressure dressing",
+     "correct": false,
+     "why": "not standard."
+    },
+    {
+     "text": "Cut suture ends right at the knot",
+     "correct": false,
+     "why": "the knot can slip."
+    },
+    {
+     "text": "Use sterile gloves",
+     "correct": true,
+     "why": "sterile technique prevents infection."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q124",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A pregnant woman has fever 38.2 °C, chills, flank pain and costovertebral angle tenderness. Diagnosis?",
+   "options": [
+    {
+     "text": "Ectopic pregnancy",
+     "correct": false,
+     "why": "no fever/flank pain pattern."
+    },
+    {
+     "text": "Pyelonephritis",
+     "correct": true,
+     "why": "fever, chills and CVA tenderness."
+    },
+    {
+     "text": "Appendicitis",
+     "correct": false,
+     "why": "RLQ pain."
+    },
+    {
+     "text": "Cystitis",
+     "correct": false,
+     "why": "no fever or flank pain."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q125",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Death of a woman during pregnancy or within 42 days after, from causes related to pregnancy but not accidents, is:",
+   "options": [
+    {
+     "text": "Direct maternal death",
+     "correct": false,
+     "why": "only from obstetric complications."
+    },
+    {
+     "text": "Maternal mortality rate",
+     "correct": false,
+     "why": "a rate."
+    },
+    {
+     "text": "Maternal death",
+     "correct": true,
+     "why": "the WHO definition."
+    },
+    {
+     "text": "Indirect maternal death",
+     "correct": false,
+     "why": "from pre-existing disease worsened by pregnancy."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q126",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 36 weeks, a woman with BP 120/90, proteinuria and a small fetus has a seizure. Diagnosis?",
+   "options": [
+    {
+     "text": "Epilepsy",
+     "correct": false,
+     "why": "no history."
+    },
+    {
+     "text": "Pre-eclampsia",
+     "correct": false,
+     "why": "becomes eclampsia once she seizes."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": false,
+     "why": "no evidence."
+    },
+    {
+     "text": "Eclampsia",
+     "correct": true,
+     "why": "seizure with pre-eclampsia."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q127",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At 12 weeks, a woman has heavy bleeding, open cervix with tissue, BP 85/60 and pulse 120. Priority outcome?",
+   "options": [
+    {
+     "text": "Stable BP within an hour",
+     "correct": true,
+     "why": "she is in shock."
+    },
+    {
+     "text": "Stable temperature",
+     "correct": false,
+     "why": "not the issue."
+    },
+    {
+     "text": "Daily activity in 2 days",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Bleeding stops in an hour",
+     "correct": false,
+     "why": "important, but circulation comes first."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q128",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is proper breastfeeding technique?",
+   "options": [
+    {
+     "text": "Deep latch covering nipple and areola",
+     "correct": true,
+     "why": "prevents sore nipples and improves milk transfer."
+    },
+    {
+     "text": "Apply heat before feeding",
+     "correct": false,
+     "why": "not routine."
+    },
+    {
+     "text": "Remove baby abruptly",
+     "correct": false,
+     "why": "break suction first."
+    },
+    {
+     "text": "Offer only one breast",
+     "correct": false,
+     "why": "offer both."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q132",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Bleeding from the uterus that differs from the usual cycle in frequency, amount, duration or timing is called:",
+   "options": [
+    {
+     "text": "Menses",
+     "correct": false,
+     "why": "normal menstruation."
+    },
+    {
+     "text": "Menopause",
+     "correct": false,
+     "why": "permanent stop of periods."
+    },
+    {
+     "text": "Abnormal uterine bleeding",
+     "correct": true,
+     "why": "the definition of AUB."
+    },
+    {
+     "text": "Puberty",
+     "correct": false,
+     "why": "the start of sexual maturity."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q133",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An 18-year-old has menstruation every month but no blood comes out (it is trapped, e.g. by an imperforate hymen). What is this called?",
+   "options": [
+    {
+     "text": "Hypomenorrhea",
+     "correct": false,
+     "why": "scanty flow that does come out."
+    },
+    {
+     "text": "Metrostaxis",
+     "correct": false,
+     "why": "continuous slight bleeding."
+    },
+    {
+     "text": "Oligomenorrhea",
+     "correct": false,
+     "why": "infrequent periods."
+    },
+    {
+     "text": "Cryptomenorrhea",
+     "correct": true,
+     "why": "hidden menstruation: blood is made but trapped."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q134",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A stable 24-year-old has irregular, heavy dysfunctional uterine bleeding for 3 months. What is the appropriate treatment?",
+   "options": [
+    {
+     "text": "IV fluid",
+     "correct": false,
+     "why": "she is hemodynamically stable."
+    },
+    {
+     "text": "Blood transfusion",
+     "correct": false,
+     "why": "not needed in a stable patient."
+    },
+    {
+     "text": "High-dose combined oral contraceptive pills",
+     "correct": true,
+     "why": "hormonal treatment is first line to stop and regulate dysfunctional bleeding."
+    },
+    {
+     "text": "Dilatation and curettage",
+     "correct": false,
+     "why": "surgery is not first line in a young stable woman."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q135",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 20-year-old with short stature, sexual infantilism, webbed neck, coarctation of the aorta, widely spaced nipples, streak gonads, high FSH/LH and karyotype 45,X0. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Turner syndrome",
+     "correct": true,
+     "why": "45,X0 with these features is Turner syndrome."
+    },
+    {
+     "text": "Polycystic ovary syndrome",
+     "correct": false,
+     "why": "PCOS: obesity, hirsutism, irregular cycles; normal karyotype."
+    },
+    {
+     "text": "Testicular feminization",
+     "correct": false,
+     "why": "46,XY with female appearance and normal height."
+    },
+    {
+     "text": "Amenorrhea",
+     "correct": false,
+     "why": "a symptom, not the diagnosis."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q136",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A pregnant woman has a small uterine fibroid causing mild pain and discomfort. What is the management?",
+   "options": [
+    {
+     "text": "Reassure and manage conservatively (rest, analgesia)",
+     "correct": true,
+     "why": "fibroids in pregnancy are managed conservatively."
+    },
+    {
+     "text": "Surgery",
+     "correct": false,
+     "why": "avoided in pregnancy because of bleeding and miscarriage risk."
+    },
+    {
+     "text": "Myomectomy",
+     "correct": false,
+     "why": "not done in pregnancy."
+    },
+    {
+     "text": "Hysterectomy",
+     "correct": false,
+     "why": "far too radical."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q137",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 34-year-old with likely endometrial adenocarcinoma has heavy bleeding, discharge, pain, an enlarged uterus and very low hemoglobin. Which problem is managed first to save her life?",
+   "options": [
+    {
+     "text": "Vaginal discharge",
+     "correct": false,
+     "why": "not life-threatening."
+    },
+    {
+     "text": "Severe anemia",
+     "correct": true,
+     "why": "severe anemia from bleeding is the immediate threat: stabilize and transfuse first."
+    },
+    {
+     "text": "Enlarged uterus",
+     "correct": false,
+     "why": "treated later with definitive management."
+    },
+    {
+     "text": "None of them",
+     "correct": false,
+     "why": "the anemia is urgent."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q138",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A couple cannot conceive; the wife's tests are normal. Semen analysis shows azoospermia. What does this mean?",
+   "options": [
+    {
+     "text": "Abnormal sperm motility",
+     "correct": false,
+     "why": "that is asthenozoospermia."
+    },
+    {
+     "text": "Abnormal sperm shape",
+     "correct": false,
+     "why": "that is teratozoospermia."
+    },
+    {
+     "text": "No sperm in the semen",
+     "correct": true,
+     "why": "azoospermia = no spermatozoa."
+    },
+    {
+     "text": "Too many sperm",
+     "correct": false,
+     "why": "that is polyzoospermia."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q139",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 15-year-old with burning urination is taught perineal hygiene. What is correct?",
+   "options": [
+    {
+     "text": "Wipe from back to front",
+     "correct": false,
+     "why": "pushes stool bacteria toward the urethra."
+    },
+    {
+     "text": "Warm sitz bath twice a day",
+     "correct": false,
+     "why": "not the key hygiene teaching."
+    },
+    {
+     "text": "Wipe from front to back",
+     "correct": true,
+     "why": "prevents moving bacteria from the anus to the urethra."
+    },
+    {
+     "text": "Soap bath twice a day for 20 minutes",
+     "correct": false,
+     "why": "harsh soap irritates; not the key point."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q140",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 28-year-old has fever, offensive discharge, lower abdominal tenderness, cervical motion tenderness, adnexal tenderness, a pelvic mass and WBC 11,500. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Ovarian cyst torsion",
+     "correct": false,
+     "why": "sudden severe pain, no discharge or fever pattern."
+    },
+    {
+     "text": "Vulvovestibulitis",
+     "correct": false,
+     "why": "vulvar pain only."
+    },
+    {
+     "text": "Ectopic pregnancy",
+     "correct": false,
+     "why": "amenorrhea and bleeding; no purulent discharge."
+    },
+    {
+     "text": "Pelvic inflammatory disease (with tubo-ovarian abscess)",
+     "correct": true,
+     "why": "fever, discharge, cervical motion and adnexal tenderness and a mass = PID."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q141",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woman at 6 weeks requests abortion after conflict with her boyfriend. She has anemia, hopelessness and suicidal thoughts. What is the best support?",
+   "options": [
+    {
+     "text": "Refer for abortion where transfusion is available",
+     "correct": false,
+     "why": "doesn't address the urgent suicidal risk."
+    },
+    {
+     "text": "Call her family to discuss her case",
+     "correct": false,
+     "why": "breaks confidentiality."
+    },
+    {
+     "text": "Take consent and perform the abortion",
+     "correct": false,
+     "why": "her mental state must be addressed first."
+    },
+    {
+     "text": "Provide counseling and treat the anemia (iron)",
+     "correct": true,
+     "why": "counseling for her hopelessness and suicide risk, plus iron."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q142",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 17-year-old was raped 4 hours ago. Which antibiotics prevent STIs?",
+   "options": [
+    {
+     "text": "Ceftriaxone, metronidazole and doxycycline (or azithromycin)",
+     "correct": true,
+     "why": "covers gonorrhea, trichomonas/BV, and chlamydia/syphilis."
+    },
+    {
+     "text": "Ceftriaxone, ciprofloxacin and doxycycline",
+     "correct": false,
+     "why": "duplicates gonorrhea cover and misses trichomonas."
+    },
+    {
+     "text": "Ampicillin 1 g IV once",
+     "correct": false,
+     "why": "doesn't cover the main STIs."
+    },
+    {
+     "text": "Ceftriaxone, metronidazole and gentamicin",
+     "correct": false,
+     "why": "misses chlamydia."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q143",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An infertile woman with past PID needs hysterosalpingography. When in the cycle is it done?",
+   "options": [
+    {
+     "text": "Around ovulation",
+     "correct": false,
+     "why": "risk of irradiating an early pregnancy."
+    },
+    {
+     "text": "After menses ends and before ovulation (about day 7–10)",
+     "correct": true,
+     "why": "no menstrual blood and no chance of pregnancy yet."
+    },
+    {
+     "text": "During menses",
+     "correct": false,
+     "why": "risk of pushing blood/endometrium into the tubes."
+    },
+    {
+     "text": "Any time",
+     "correct": false,
+     "why": "timing matters."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q144",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "The classic risk trio for endometrial cancer is:",
+   "options": [
+    {
+     "text": "Obesity, nulliparity, hypertension",
+     "correct": false,
+     "why": "diabetes belongs to the classic trio."
+    },
+    {
+     "text": "Diabetes, nulliparity, hypertension",
+     "correct": false,
+     "why": "obesity belongs to the trio."
+    },
+    {
+     "text": "Menopause, hypertension, diabetes",
+     "correct": false,
+     "why": "menopause is not part of the trio."
+    },
+    {
+     "text": "Obesity, diabetes, hypertension",
+     "correct": true,
+     "why": "the classic triad (excess estrogen and metabolic risk)."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q145",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A postpartum woman with vesico-vaginal fistula has 'disturbed body image related to foul-smelling odor'. What is the priority intervention?",
+   "options": [
+    {
+     "text": "Improve her economic status",
+     "correct": false,
+     "why": "not a nursing priority for this diagnosis."
+    },
+    {
+     "text": "Encourage a balanced diet",
+     "correct": false,
+     "why": "doesn't address the odor."
+    },
+    {
+     "text": "Teach self-care (perineal hygiene, frequent pad change, fluids)",
+     "correct": true,
+     "why": "reducing the odor through self-care tackles the cause of her body-image problem."
+    },
+    {
+     "text": "Teach positive self-talk",
+     "correct": false,
+     "why": "supportive, but the odor remains."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q146",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A couple with unexplained infertility is very worried. What is the priority?",
+   "options": [
+    {
+     "text": "Suggest other options for having children",
+     "correct": false,
+     "why": "premature."
+    },
+    {
+     "text": "Reassure and support them psychologically",
+     "correct": true,
+     "why": "address their anxiety."
+    },
+    {
+     "text": "Give fertility drugs",
+     "correct": false,
+     "why": "not a nursing action."
+    },
+    {
+     "text": "Reduce alcohol",
+     "correct": false,
+     "why": "not described."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q147",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 45-year-old with second-degree uterine prolapse is scheduled for surgery. What is the nursing care now?",
+   "options": [
+    {
+     "text": "Physical and psychological preparation for surgery",
+     "correct": true,
+     "why": "pre-op care."
+    },
+    {
+     "text": "Exercise advice",
+     "correct": false,
+     "why": "not now."
+    },
+    {
+     "text": "Self-care teaching",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Prescribe sedatives",
+     "correct": false,
+     "why": "nurses don't prescribe."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
   }
  ]
 }

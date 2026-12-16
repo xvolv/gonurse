@@ -1,7 +1,7 @@
 {
  "course": "Leadership, Management, Ethics & Nursing Education",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -3250,6 +3250,673 @@
      "why": "talking through a topic."
     }
    ]
+  },
+  {
+   "id": "pe-q352",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Two programs give the same outcome; one needs an overnight stay and one is day surgery. Economic evaluation searches for the cheapest. What is this called?",
+   "options": [
+    {
+     "text": "Cost-minimization analysis",
+     "correct": true,
+     "why": "outcomes are equal, so you just compare costs."
+    },
+    {
+     "text": "Cost-utility analysis",
+     "correct": false,
+     "why": "uses QALYs."
+    },
+    {
+     "text": "Cost-effectiveness analysis",
+     "correct": false,
+     "why": "compares cost per unit of outcome when outcomes differ."
+    },
+    {
+     "text": "Discounting",
+     "correct": false,
+     "why": "adjusting future values; not an evaluation type."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q353",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A medical director gives few directives, involves staff in decisions and trusts them to work without constant supervision. Which style is this?",
+   "options": [
+    {
+     "text": "Democratic (participative)",
+     "correct": true,
+     "why": "involving staff in decision-making is democratic leadership."
+    },
+    {
+     "text": "Autocratic",
+     "correct": false,
+     "why": "the leader decides alone with close control."
+    },
+    {
+     "text": "Bureaucratic",
+     "correct": false,
+     "why": "follows rules and procedures strictly."
+    },
+    {
+     "text": "Strategic management",
+     "correct": false,
+     "why": "is long-term planning, not a leadership style."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q354",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "At year end, the head nurse praises, recognizes and gives incentives to high performers. Which power is used?",
+   "options": [
+    {
+     "text": "Reward power",
+     "correct": true,
+     "why": "influence by giving rewards."
+    },
+    {
+     "text": "Expert power",
+     "correct": false,
+     "why": "from knowledge and skill."
+    },
+    {
+     "text": "Legitimate power",
+     "correct": false,
+     "why": "from position."
+    },
+    {
+     "text": "Referent power",
+     "correct": false,
+     "why": "from being admired."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q355",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A leader changes style based on how ready (able and willing) followers are for a task. Which theory is this?",
+   "options": [
+    {
+     "text": "Transformational leadership",
+     "correct": false,
+     "why": "inspires and changes followers' values."
+    },
+    {
+     "text": "Transactional leadership",
+     "correct": false,
+     "why": "rewards for performance."
+    },
+    {
+     "text": "Situational leadership (Hersey–Blanchard)",
+     "correct": true,
+     "why": "style matches followers' readiness/maturity."
+    },
+    {
+     "text": "Great man theory",
+     "correct": false,
+     "why": "leaders are born."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q356",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Before planning, you assess the current condition to understand the situation and choose priority areas. Which step is this?",
+   "options": [
+    {
+     "text": "Situational analysis",
+     "correct": true,
+     "why": "assessing the current situation is the first step."
+    },
+    {
+     "text": "Selecting priority problems",
+     "correct": false,
+     "why": "comes after situational analysis."
+    },
+    {
+     "text": "Identifying obstacles",
+     "correct": false,
+     "why": "later step."
+    },
+    {
+     "text": "Designing strategies",
+     "correct": false,
+     "why": "later step."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q357",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A medical director groups similar jobs and tasks together to restructure the facility. What is this?",
+   "options": [
+    {
+     "text": "Division of labor",
+     "correct": false,
+     "why": "splitting work into tasks."
+    },
+    {
+     "text": "Departmentalization",
+     "correct": true,
+     "why": "grouping similar jobs into departments/units."
+    },
+    {
+     "text": "Span of control",
+     "correct": false,
+     "why": "how many staff one manager supervises."
+    },
+    {
+     "text": "Hierarchy",
+     "correct": false,
+     "why": "levels of authority."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q358",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A manager planned to reduce communicable diseases: health education, skilled staff and a budget. Which feature of good planning is missing?",
+   "options": [
+    {
+     "text": "Mobilizing resources",
+     "correct": false,
+     "why": "already done (staff and budget)."
+    },
+    {
+     "text": "A clear picture of the task",
+     "correct": false,
+     "why": "already defined."
+    },
+    {
+     "text": "Community participation",
+     "correct": true,
+     "why": "the community was not involved."
+    },
+    {
+     "text": "Setting clear objectives",
+     "correct": false,
+     "why": "already stated (reduce disease burden)."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q359",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A team leader checks if care meets standards with a checklist, measures performance against indicators and gives feedback. Which management function?",
+   "options": [
+    {
+     "text": "Controlling",
+     "correct": true,
+     "why": "comparing performance with standards and correcting."
+    },
+    {
+     "text": "Directing",
+     "correct": false,
+     "why": "guiding and motivating staff."
+    },
+    {
+     "text": "Organizing",
+     "correct": false,
+     "why": "arranging staff and resources."
+    },
+    {
+     "text": "Planning",
+     "correct": false,
+     "why": "setting goals and activities."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q360",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Resolving a conflict with a solution partly acceptable to both sides but fully satisfying neither is:",
+   "options": [
+    {
+     "text": "Compromising",
+     "correct": true,
+     "why": "each side gives up something."
+    },
+    {
+     "text": "Accommodating",
+     "correct": false,
+     "why": "one side gives in fully."
+    },
+    {
+     "text": "Avoiding",
+     "correct": false,
+     "why": "ignoring the conflict."
+    },
+    {
+     "text": "Collaborating",
+     "correct": false,
+     "why": "win-win, fully satisfying both."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q361",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A young unit manager's senior, aggressive staff make her feel like the scapegoat. What should she do?",
+   "options": [
+    {
+     "text": "Quit",
+     "correct": false,
+     "why": "avoids the problem."
+    },
+    {
+     "text": "Ignore her feelings",
+     "correct": false,
+     "why": "the conflict continues."
+    },
+    {
+     "text": "Find the source of the conflict and understand the friction",
+     "correct": true,
+     "why": "the first step in conflict management."
+    },
+    {
+     "text": "Go straight to the director",
+     "correct": false,
+     "why": "premature."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q362",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A hospital CEO gives a speech at a city gender workshop, representing the hospital. Which managerial role?",
+   "options": [
+    {
+     "text": "Liaison",
+     "correct": false,
+     "why": "building outside networks."
+    },
+    {
+     "text": "Influencer",
+     "correct": false,
+     "why": "not one of Mintzberg's roles."
+    },
+    {
+     "text": "Figurehead",
+     "correct": true,
+     "why": "ceremonial/symbolic duties representing the organization."
+    },
+    {
+     "text": "Monitor",
+     "correct": false,
+     "why": "gathering information."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q363",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A nurse says she serves with the technical skills and knowledge expected for her specific position. Which managerial level?",
+   "options": [
+    {
+     "text": "Top level",
+     "correct": false,
+     "why": "conceptual skills."
+    },
+    {
+     "text": "Second level",
+     "correct": false,
+     "why": "not a standard level."
+    },
+    {
+     "text": "First-line level",
+     "correct": true,
+     "why": "technical skills dominate at first-line level."
+    },
+    {
+     "text": "Middle level",
+     "correct": false,
+     "why": "human/people skills."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q364",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A woreda leader involves staff in decisions, shares responsibility and gives chances to innovate. Which style?",
+   "options": [
+    {
+     "text": "Transformational",
+     "correct": false,
+     "why": "inspires a vision and change."
+    },
+    {
+     "text": "Authoritarian",
+     "correct": false,
+     "why": "decides alone."
+    },
+    {
+     "text": "Laissez-faire",
+     "correct": false,
+     "why": "leaves staff alone."
+    },
+    {
+     "text": "Democratic",
+     "correct": true,
+     "why": "participation in decision-making."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q365",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A health center head resolves a conflict using both assertiveness and cooperation. Which strategy?",
+   "options": [
+    {
+     "text": "Accommodation",
+     "correct": false,
+     "why": "low assertiveness, high cooperation."
+    },
+    {
+     "text": "Collaboration",
+     "correct": true,
+     "why": "high assertiveness and high cooperation."
+    },
+    {
+     "text": "Competition",
+     "correct": false,
+     "why": "high assertiveness, low cooperation."
+    },
+    {
+     "text": "Avoidance",
+     "correct": false,
+     "why": "low on both."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q366",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "During a measles outbreak, the woreda health head informs the media and the public. Which managerial role?",
+   "options": [
+    {
+     "text": "Spokesperson",
+     "correct": true,
+     "why": "giving information to outsiders."
+    },
+    {
+     "text": "Liaison",
+     "correct": false,
+     "why": "building networks."
+    },
+    {
+     "text": "Disseminator",
+     "correct": false,
+     "why": "sharing information inside the organization."
+    },
+    {
+     "text": "Monitor",
+     "correct": false,
+     "why": "collecting information."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q367",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Managers and striking staff agree to work regular hours plus part time in private clinics. Which strategy?",
+   "options": [
+    {
+     "text": "Lose-lose",
+     "correct": false,
+     "why": "both lose."
+    },
+    {
+     "text": "Win-lose",
+     "correct": false,
+     "why": "one side wins."
+    },
+    {
+     "text": "Resolution aftermath",
+     "correct": false,
+     "why": "not a strategy."
+    },
+    {
+     "text": "Win-win",
+     "correct": true,
+     "why": "both sides' needs met."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q368",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A project provided latrine materials but reached less than half its target. Why did it fail?",
+   "options": [
+    {
+     "text": "Resources",
+     "correct": false,
+     "why": "were provided."
+    },
+    {
+     "text": "Complexity",
+     "correct": false,
+     "why": "latrines aren't complex."
+    },
+    {
+     "text": "Authority support",
+     "correct": false,
+     "why": "present."
+    },
+    {
+     "text": "Low community acceptance",
+     "correct": true,
+     "why": "without community acceptance, uptake fails."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q369",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which shows a nurse leader acting ethically?",
+   "options": [
+    {
+     "text": "Putting own interests first",
+     "correct": false,
+     "why": "unethical."
+    },
+    {
+     "text": "Ignoring ethical guidelines",
+     "correct": false,
+     "why": "unethical."
+    },
+    {
+     "text": "Advocating for patients' rights and autonomy",
+     "correct": true,
+     "why": "ethical leadership."
+    },
+    {
+     "text": "Dishonesty for personal gain",
+     "correct": false,
+     "why": "unethical."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q370",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A team develops the organization's plan for the coming year. Which type of planning?",
+   "options": [
+    {
+     "text": "Long-range",
+     "correct": false,
+     "why": "years."
+    },
+    {
+     "text": "Tactical",
+     "correct": false,
+     "why": "mid-level."
+    },
+    {
+     "text": "Strategic",
+     "correct": false,
+     "why": "long-term, top-level."
+    },
+    {
+     "text": "Operational",
+     "correct": true,
+     "why": "short-term, usually annual."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q371",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is a strategic leadership role?",
+   "options": [
+    {
+     "text": "Developing and implementing organizational goals",
+     "correct": true,
+     "why": "strategic."
+    },
+    {
+     "text": "Conducting research",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Direct patient care",
+     "correct": false,
+     "why": "operational."
+    },
+    {
+     "text": "Training staff",
+     "correct": false,
+     "why": "operational."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q372",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A head nurse focuses on building relationships among staff. Which role?",
+   "options": [
+    {
+     "text": "Social-emotional role",
+     "correct": true,
+     "why": "maintaining relationships."
+    },
+    {
+     "text": "Procedural",
+     "correct": false,
+     "why": "tasks."
+    },
+    {
+     "text": "Task",
+     "correct": false,
+     "why": "tasks."
+    },
+    {
+     "text": "Individual",
+     "correct": false,
+     "why": "self-focus."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q397",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "While developing a curriculum, an instructor checks the availability of equipment, reference books and procedure manuals. Which curriculum component is this?",
+   "options": [
+    {
+     "text": "Quality assurance mechanism",
+     "correct": false,
+     "why": "about monitoring standards."
+    },
+    {
+     "text": "Learning resources",
+     "correct": true,
+     "why": "equipment, books and manuals are learning resources."
+    },
+    {
+     "text": "Student evaluation",
+     "correct": false,
+     "why": "about assessing students."
+    },
+    {
+     "text": "Teaching strategies",
+     "correct": false,
+     "why": "about teaching methods."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q398",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Students act the parts of different people to experience their feelings. Which teaching method?",
+   "options": [
+    {
+     "text": "Demonstration",
+     "correct": false,
+     "why": "showing a skill."
+    },
+    {
+     "text": "Role play",
+     "correct": true,
+     "why": "acting roles to experience feelings."
+    },
+    {
+     "text": "Case study",
+     "correct": false,
+     "why": "analyzing a case."
+    },
+    {
+     "text": "Group discussion",
+     "correct": false,
+     "why": "talking it through."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "course": "Fundamentals of Nursing",
- "version": 5,
- "updated": "2026-12-14",
+ "version": 6,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {
   "IP slide": {
@@ -4448,6 +4448,1079 @@
      "why": "family presence is encouraged."
     }
    ]
+  },
+  {
+   "id": "pe-q054",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient has IV fluids running in the right arm. Where does the nurse take the BP?",
+   "options": [
+    {
+     "text": "Left arm",
+     "correct": true,
+     "why": "never use the arm with an IV line."
+    },
+    {
+     "text": "Smallest cuff possible",
+     "correct": false,
+     "why": "a wrong cuff size gives wrong readings."
+    },
+    {
+     "text": "Right arm",
+     "correct": false,
+     "why": "the cuff can stop the infusion and damage the line."
+    },
+    {
+     "text": "Report inability to take BP",
+     "correct": false,
+     "why": "the other arm can be used."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q055",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient fasting for 10 hours before surgery has oral temperature 37.7 °C at 8 a.m. What is the probable cause?",
+   "options": [
+    {
+     "text": "Dehydration",
+     "correct": true,
+     "why": "fluid deprivation can raise temperature slightly."
+    },
+    {
+     "text": "Anxiety",
+     "correct": false,
+     "why": "less likely than fasting."
+    },
+    {
+     "text": "Infection",
+     "correct": false,
+     "why": "no other signs of infection."
+    },
+    {
+     "text": "Hypothermia",
+     "correct": false,
+     "why": "the temperature is raised, not low."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q056",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A febrile patient loses heat through sweating. Which mechanism is this?",
+   "options": [
+    {
+     "text": "Evaporation",
+     "correct": true,
+     "why": "sweat turning to vapor removes heat."
+    },
+    {
+     "text": "Convection",
+     "correct": false,
+     "why": "heat carried away by moving air."
+    },
+    {
+     "text": "Conduction",
+     "correct": false,
+     "why": "direct contact with a cooler surface."
+    },
+    {
+     "text": "Radiation",
+     "correct": false,
+     "why": "heat given off to the surroundings."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q057",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is true about a wellness nursing diagnosis?",
+   "options": [
+    {
+     "text": "It shows a current health problem",
+     "correct": false,
+     "why": "that is an actual diagnosis."
+    },
+    {
+     "text": "It shows a future risk",
+     "correct": false,
+     "why": "that is a risk diagnosis."
+    },
+    {
+     "text": "It shows the client's strength and readiness to improve",
+     "correct": true,
+     "why": "wellness ('readiness for enhanced …') diagnoses build on strengths."
+    },
+    {
+     "text": "None of the above",
+     "correct": false,
+     "why": "C is a true statement about wellness diagnoses."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q058",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which statement about first aid is false?",
+   "options": [
+    {
+     "text": "It can be given whenever injury or sudden illness occurs",
+     "correct": false,
+     "why": "true."
+    },
+    {
+     "text": "It uses materials at hand",
+     "correct": false,
+     "why": "true."
+    },
+    {
+     "text": "It is given only after the victim reaches a health facility",
+     "correct": true,
+     "why": "false: first aid is given at the scene, before the facility."
+    },
+    {
+     "text": "Anyone trained in first aid can give it",
+     "correct": false,
+     "why": "true."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q059",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which problem gets first priority when planning care?",
+   "options": [
+    {
+     "text": "Self-care deficit",
+     "correct": false,
+     "why": "lower priority."
+    },
+    {
+     "text": "Sleep deprivation",
+     "correct": false,
+     "why": "lower priority."
+    },
+    {
+     "text": "Imbalanced nutrition",
+     "correct": false,
+     "why": "lower priority."
+    },
+    {
+     "text": "Ineffective breathing pattern",
+     "correct": true,
+     "why": "airway and breathing come first (ABC)."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q060",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Checking NG tube placement, the aspirate pH is 7.35. What should the nurse do?",
+   "options": [
+    {
+     "text": "Document that the tube is in place",
+     "correct": false,
+     "why": "gastric pH is usually 5 or less; 7.35 suggests lung or intestine."
+    },
+    {
+     "text": "Check by injecting air and listening",
+     "correct": false,
+     "why": "unreliable."
+    },
+    {
+     "text": "Retest with another strip",
+     "correct": false,
+     "why": "doesn't solve the doubt."
+    },
+    {
+     "text": "Ask for a chest X-ray to confirm placement",
+     "correct": true,
+     "why": "X-ray is the gold standard when pH is not acidic."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q061",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "When giving bolus NG feeding to a comatose patient, which is wrong practice?",
+   "options": [
+    {
+     "text": "Warm the feed to room temperature",
+     "correct": false,
+     "why": "correct practice."
+    },
+    {
+     "text": "Check placement by aspirate and pH",
+     "correct": false,
+     "why": "correct practice."
+    },
+    {
+     "text": "Hold the feed if bowel sounds are absent and inform",
+     "correct": false,
+     "why": "correct practice."
+    },
+    {
+     "text": "Raise the head only 25 degrees",
+     "correct": true,
+     "why": "wrong: elevate at least 30–45 degrees during and for 30–60 minutes after feeding to prevent aspiration."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q062",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient breathes more easily in high Fowler's position. What is this?",
+   "options": [
+    {
+     "text": "Eupnea",
+     "correct": false,
+     "why": "normal breathing."
+    },
+    {
+     "text": "Tachypnea",
+     "correct": false,
+     "why": "fast breathing."
+    },
+    {
+     "text": "Orthopnea",
+     "correct": true,
+     "why": "breathlessness lying flat, relieved by sitting up."
+    },
+    {
+     "text": "Hyperventilation",
+     "correct": false,
+     "why": "deep, fast breathing."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q063",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Procedures that reduce the number of microorganisms on hands (clean technique) are called:",
+   "options": [
+    {
+     "text": "Surgical asepsis",
+     "correct": false,
+     "why": "sterile technique: removes all organisms."
+    },
+    {
+     "text": "Medical asepsis",
+     "correct": true,
+     "why": "clean technique that reduces organisms."
+    },
+    {
+     "text": "Hand washing",
+     "correct": false,
+     "why": "one practice within medical asepsis."
+    },
+    {
+     "text": "Aseptic technique",
+     "correct": false,
+     "why": "general term, often meaning sterile."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q064",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient with an injured wrist cradles it with the other hand. Which pain response is this?",
+   "options": [
+    {
+     "text": "Behavioral",
+     "correct": true,
+     "why": "a visible action in response to pain."
+    },
+    {
+     "text": "Involuntary",
+     "correct": false,
+     "why": "reflex responses."
+    },
+    {
+     "text": "Physiologic",
+     "correct": false,
+     "why": "pulse, BP, sweating."
+    },
+    {
+     "text": "Affective",
+     "correct": false,
+     "why": "emotional."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q065",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is true when inserting a urinary catheter in a male patient?",
+   "options": [
+    {
+     "text": "Insert only 2–3 cm",
+     "correct": false,
+     "why": "male urethra is long (insert 17–22 cm)."
+    },
+    {
+     "text": "Closed systems have no infection risk",
+     "correct": false,
+     "why": "risk still exists."
+    },
+    {
+     "text": "The male urethra is more easily injured",
+     "correct": true,
+     "why": "longer and curved."
+    },
+    {
+     "text": "Clean technique in hospital",
+     "correct": false,
+     "why": "sterile technique is required."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q066",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Giving an oil-retention enema correctly means:",
+   "options": [
+    {
+     "text": "Milk and molasses",
+     "correct": false,
+     "why": "a different enema."
+    },
+    {
+     "text": "Giving it on the toilet",
+     "correct": false,
+     "why": "the patient should lie on the left side."
+    },
+    {
+     "text": "Ask the patient to retain it for at least 30 minutes",
+     "correct": true,
+     "why": "oil needs time to soften stool."
+    },
+    {
+     "text": "Large volume (500–1000 ml)",
+     "correct": false,
+     "why": "oil retention uses small volume."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q067",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Giving opioids to a dying patient in moderate to severe pain:",
+   "options": [
+    {
+     "text": "May cause addiction",
+     "correct": false,
+     "why": "not a concern at end of life."
+    },
+    {
+     "text": "Is an appropriate nursing action",
+     "correct": true,
+     "why": "pain relief is a priority."
+    },
+    {
+     "text": "Will hasten death",
+     "correct": false,
+     "why": "correct doses don't."
+    },
+    {
+     "text": "Is ineffective",
+     "correct": false,
+     "why": "they are effective."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q068",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "During removal of a fecal impaction, vagal stimulation can cause:",
+   "options": [
+    {
+     "text": "Bradycardia",
+     "correct": true,
+     "why": "vagal stimulation slows the heart."
+    },
+    {
+     "text": "Tachycardia",
+     "correct": false,
+     "why": "opposite."
+    },
+    {
+     "text": "Atelectasis",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Cardiac tamponade",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q069",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "How does a hypertonic enema work?",
+   "options": [
+    {
+     "text": "Softens stool",
+     "correct": false,
+     "why": "that is oil."
+    },
+    {
+     "text": "Irritates the bowel",
+     "correct": false,
+     "why": "that is soap."
+    },
+    {
+     "text": "Water diffuses out of the colon",
+     "correct": false,
+     "why": "opposite."
+    },
+    {
+     "text": "Draws water into the colon by osmosis",
+     "correct": true,
+     "why": "distends the bowel and causes evacuation."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q070",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Most accurate way to confirm NG tube placement?",
+   "options": [
+    {
+     "text": "Auscultation",
+     "correct": false,
+     "why": "unreliable."
+    },
+    {
+     "text": "X-ray",
+     "correct": true,
+     "why": "gold standard."
+    },
+    {
+     "text": "pH of aspirate",
+     "correct": false,
+     "why": "good, but X-ray is most accurate."
+    },
+    {
+     "text": "Residual volume",
+     "correct": false,
+     "why": "not for placement."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q071",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Teaching a patient with moderate hearing loss, the nurse should:",
+   "options": [
+    {
+     "text": "Raise the pitch",
+     "correct": false,
+     "why": "high pitch is harder to hear."
+    },
+    {
+     "text": "Over-articulate",
+     "correct": false,
+     "why": "distorts lip-reading."
+    },
+    {
+     "text": "Write everything",
+     "correct": false,
+     "why": "not needed for moderate loss."
+    },
+    {
+     "text": "Use simple sentences, face the patient",
+     "correct": true,
+     "why": "clear, simple speech."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q072",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which helps a post-op patient void?",
+   "options": [
+    {
+     "text": "A warm bedpan",
+     "correct": true,
+     "why": "comfort and relaxation help voiding."
+    },
+    {
+     "text": "Ignoring the urge",
+     "correct": false,
+     "why": "harmful."
+    },
+    {
+     "text": "Stroking the leg",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Warm water over fingers",
+     "correct": false,
+     "why": "less effective."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q073",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Care of a patient with an indwelling catheter includes:",
+   "options": [
+    {
+     "text": "Telling them burning is normal",
+     "correct": false,
+     "why": "not true."
+    },
+    {
+     "text": "Encouraging generous fluid intake",
+     "correct": true,
+     "why": "flushes the bladder."
+    },
+    {
+     "text": "Irrigating every 4 hours",
+     "correct": false,
+     "why": "not routine."
+    },
+    {
+     "text": "Disconnecting to collect urine",
+     "correct": false,
+     "why": "breaks the closed system."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q074",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "When language barriers exist, the nurse should first:",
+   "options": [
+    {
+     "text": "Use a family member to translate",
+     "correct": false,
+     "why": "not first choice."
+    },
+    {
+     "text": "Act in the client's best interest",
+     "correct": false,
+     "why": "vague."
+    },
+    {
+     "text": "Get cultural cues",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Find out whether an interpreter is needed",
+     "correct": true,
+     "why": "first step."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q075",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Combining universal precautions and body substance isolation gives:",
+   "options": [
+    {
+     "text": "Universal precautions",
+     "correct": false,
+     "why": "the older concept."
+    },
+    {
+     "text": "Medical asepsis",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Standard precautions",
+     "correct": true,
+     "why": "the combined concept."
+    },
+    {
+     "text": "Protective isolation",
+     "correct": false,
+     "why": "for immunocompromised."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q379",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A worker regularly insults and undermines co-workers. What type of violence is this?",
+   "options": [
+    {
+     "text": "Emotional (psychological) abuse",
+     "correct": true,
+     "why": "verbal insults and humiliation."
+    },
+    {
+     "text": "Sexual abuse",
+     "correct": false,
+     "why": "no sexual element."
+    },
+    {
+     "text": "Economic abuse",
+     "correct": false,
+     "why": "about control of money."
+    },
+    {
+     "text": "Physical abuse",
+     "correct": false,
+     "why": "no physical force."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q380",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A dying patient is not expected to survive, so a nurse stops basic care. The head nurse orders care to continue until death. Why?",
+   "options": [
+    {
+     "text": "To avoid a family complaint",
+     "correct": false,
+     "why": "not the ethical reason."
+    },
+    {
+     "text": "Every patient deserves dignified care whatever their condition",
+     "correct": true,
+     "why": "basic and comfort care continue until death."
+    },
+    {
+     "text": "Humans can't predict death",
+     "correct": false,
+     "why": "not the reason."
+    },
+    {
+     "text": "The nurse doubted the doctors",
+     "correct": false,
+     "why": "not the reason."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q381",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Before cystostomy, the nurse explains the procedure and alternatives, and the patient's face shows acceptance. What is next?",
+   "options": [
+    {
+     "text": "Give pre-operative care",
+     "correct": false,
+     "why": "consent is not complete yet."
+    },
+    {
+     "text": "Get the patient's signature on the consent form",
+     "correct": true,
+     "why": "facial expression is not written consent."
+    },
+    {
+     "text": "Tell the physician he agreed",
+     "correct": false,
+     "why": "consent must be documented first."
+    },
+    {
+     "text": "Let him talk about his needs",
+     "correct": false,
+     "why": "fine, but the step is documented consent."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q382",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A nurse pushes for pain medicine for a patient in severe pain even though it may cause drowsiness. Which principle is this?",
+   "options": [
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fairness."
+    },
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "patient's own choice."
+    },
+    {
+     "text": "Fidelity",
+     "correct": false,
+     "why": "keeping promises."
+    },
+    {
+     "text": "Beneficence",
+     "correct": true,
+     "why": "doing good: relieving pain outweighs the side effects."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q383",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A nurse keeps promises and commitments to patients. Which principle?",
+   "options": [
+    {
+     "text": "Beneficence",
+     "correct": false,
+     "why": "doing good."
+    },
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fairness."
+    },
+    {
+     "text": "Fidelity",
+     "correct": true,
+     "why": "faithfulness to promises."
+    },
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "self-determination."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q384",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which principle requires the nurse to do good for patients?",
+   "options": [
+    {
+     "text": "Beneficence",
+     "correct": true,
+     "why": "doing good."
+    },
+    {
+     "text": "Nonmaleficence",
+     "correct": false,
+     "why": "avoiding harm."
+    },
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fairness."
+    },
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "self-determination."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q385",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which principle means avoiding harm?",
+   "options": [
+    {
+     "text": "Nonmaleficence",
+     "correct": true,
+     "why": "do no harm."
+    },
+    {
+     "text": "Beneficence",
+     "correct": false,
+     "why": "do good."
+    },
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fairness."
+    },
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "self-determination."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q386",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which principle means treating patients fairly and equally?",
+   "options": [
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "self-determination."
+    },
+    {
+     "text": "Fidelity",
+     "correct": false,
+     "why": "keeping promises."
+    },
+    {
+     "text": "Justice",
+     "correct": true,
+     "why": "fairness and equal treatment."
+    },
+    {
+     "text": "Nonmaleficence",
+     "correct": false,
+     "why": "avoiding harm."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q387",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An HIV-positive man in counseling shouts that he wants to infect his neighbor and others. What should the nurse do first?",
+   "options": [
+    {
+     "text": "Accuse him of endangering the public",
+     "correct": false,
+     "why": "confrontation ends the relationship."
+    },
+    {
+     "text": "Continue communicating and counseling him",
+     "correct": true,
+     "why": "first step: keep counseling to change his intent and encourage disclosure and safe sex."
+    },
+    {
+     "text": "Tell the emergency nurse his status",
+     "correct": false,
+     "why": "breaks confidentiality without process."
+    },
+    {
+     "text": "Tell the management team his status",
+     "correct": false,
+     "why": "not the first step."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q388",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An ICU nurse finds a doubtful medication order and checks with the prescribing doctor before giving it. Why?",
+   "options": [
+    {
+     "text": "To prevent malpractice and keep the patient safe",
+     "correct": true,
+     "why": "checking unclear orders is the nurse's duty to protect patients."
+    },
+    {
+     "text": "To avoid being blamed",
+     "correct": false,
+     "why": "not the professional reason."
+    },
+    {
+     "text": "Because she is new",
+     "correct": false,
+     "why": "not the reason."
+    },
+    {
+     "text": "She lacks confidence",
+     "correct": false,
+     "why": "not the reason."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q389",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A man will die without amputation, but culturally he will lose his property to his brother. The nurse convinces him to have it. Which principle?",
+   "options": [
+    {
+     "text": "Veracity",
+     "correct": false,
+     "why": "telling the truth."
+    },
+    {
+     "text": "Proportionality",
+     "correct": true,
+     "why": "the benefit (saving life) outweighs the harm (property loss)."
+    },
+    {
+     "text": "Compassion",
+     "correct": false,
+     "why": "a value, not this principle."
+    },
+    {
+     "text": "Paternalism",
+     "correct": false,
+     "why": "overriding his choice; here he was convinced, not overruled."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q390",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A new graduate needs government proof of permission to practice as a BSc nurse. What is it?",
+   "options": [
+    {
+     "text": "License",
+     "correct": true,
+     "why": "legal permission from the government to practice."
+    },
+    {
+     "text": "Certification",
+     "correct": false,
+     "why": "recognizes specialty competence."
+    },
+    {
+     "text": "Accreditation",
+     "correct": false,
+     "why": "for institutions."
+    },
+    {
+     "text": "Registration",
+     "correct": false,
+     "why": "listing on a register."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q391",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the right attitude to a patient who doesn't follow treatment?",
+   "options": [
+    {
+     "text": "Give up on them",
+     "correct": false,
+     "why": "unprofessional."
+    },
+    {
+     "text": "Understand the reasons and find alternatives",
+     "correct": true,
+     "why": "patient-centered."
+    },
+    {
+     "text": "Be annoyed and judgmental",
+     "correct": false,
+     "why": "unprofessional."
+    },
+    {
+     "text": "Dismiss them as uncooperative",
+     "correct": false,
+     "why": "unprofessional."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q392",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A nurse delays a cancer patient's radiotherapy by a week so her own relative can use the only bed. Which principle is violated?",
+   "options": [
+    {
+     "text": "Beneficence",
+     "correct": false,
+     "why": "not the main one."
+    },
+    {
+     "text": "Justice",
+     "correct": true,
+     "why": "unfair distribution of resources."
+    },
+    {
+     "text": "Nonmaleficence",
+     "correct": false,
+     "why": "not the main one."
+    },
+    {
+     "text": "Autonomy",
+     "correct": false,
+     "why": "not the main one."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q393",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A researcher-therapist should not become close friends with a client because dual relationships harm therapy. Which principle?",
+   "options": [
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fairness."
+    },
+    {
+     "text": "Respect for rights and dignity",
+     "correct": false,
+     "why": "privacy and consent."
+    },
+    {
+     "text": "Fidelity and responsibility",
+     "correct": true,
+     "why": "maintaining professional boundaries."
+    },
+    {
+     "text": "Beneficence and nonmaleficence",
+     "correct": false,
+     "why": "less specific."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "course": "Research Methods, Biostatistics & Epidemiology",
- "version": 4,
- "updated": "2026-12-13",
+ "version": 5,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {},
  "units": [
@@ -1939,6 +1939,963 @@
      "why": "screened volunteers are healthier to begin with."
     }
    ]
+  },
+  {
+   "id": "pe-q310",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which order shows study designs from weakest to strongest evidence?",
+   "options": [
+    {
+     "text": "Cohort, case-control, cross-sectional, ecological, experimental",
+     "correct": false,
+     "why": "wrong order."
+    },
+    {
+     "text": "Case-control, cohort, ecological, cross-sectional, experimental",
+     "correct": false,
+     "why": "wrong order."
+    },
+    {
+     "text": "Experimental, cohort, case-control, cross-sectional, ecological",
+     "correct": false,
+     "why": "this is strongest to weakest."
+    },
+    {
+     "text": "Ecological, cross-sectional, case-control, cohort, experimental",
+     "correct": true,
+     "why": "correct: evidence gets stronger from ecological up to experimental (RCT)."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q311",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A study in Eastern Amhara measured patients' knowledge, attitude and practice about TB and reported mean scores and misconceptions. What type of study is this?",
+   "options": [
+    {
+     "text": "Analytical study",
+     "correct": false,
+     "why": "tests associations or hypotheses."
+    },
+    {
+     "text": "Descriptive study",
+     "correct": true,
+     "why": "a KAP survey that describes the situation is descriptive."
+    },
+    {
+     "text": "Experimental study",
+     "correct": false,
+     "why": "needs an intervention."
+    },
+    {
+     "text": "Ecological study",
+     "correct": false,
+     "why": "uses group-level data."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q312",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An epidemiologist wants to compare drug X with drug Y for preventing stroke in high-risk patients. Which design is best?",
+   "options": [
+    {
+     "text": "Cross-sectional study",
+     "correct": false,
+     "why": "one point in time; cannot compare treatments."
+    },
+    {
+     "text": "Prospective cohort study",
+     "correct": false,
+     "why": "observational; weaker than randomizing."
+    },
+    {
+     "text": "Randomized controlled trial",
+     "correct": true,
+     "why": "to compare two treatments, randomize patients to each drug."
+    },
+    {
+     "text": "Case-control study",
+     "correct": false,
+     "why": "starts from outcome; weak for comparing drugs."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q313",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A researcher wants the prevalence of TB among OPD patients. What does prevalence mean?",
+   "options": [
+    {
+     "text": "All existing cases in a population at a given time",
+     "correct": true,
+     "why": "prevalence counts existing (old + new) cases."
+    },
+    {
+     "text": "New cases in a period",
+     "correct": false,
+     "why": "that is incidence."
+    },
+    {
+     "text": "Summary rate from the actual number of events",
+     "correct": false,
+     "why": "that is a crude rate."
+    },
+    {
+     "text": "Deaths in a population",
+     "correct": false,
+     "why": "that is mortality."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q314",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Adolescent smokers and non-smokers are followed to see who develops lung cancer. Which design is this?",
+   "options": [
+    {
+     "text": "Case-control",
+     "correct": false,
+     "why": "would start from people with and without lung cancer."
+    },
+    {
+     "text": "Cohort",
+     "correct": true,
+     "why": "starts from exposure (smoking) and follows to outcome."
+    },
+    {
+     "text": "Cross-sectional",
+     "correct": false,
+     "why": "one point in time."
+    },
+    {
+     "text": "Experimental",
+     "correct": false,
+     "why": "researchers don't assign smoking."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q315",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Cancers are recorded as stage 0, I, II, III, IV. What scale is this?",
+   "options": [
+    {
+     "text": "Ratio",
+     "correct": false,
+     "why": "has true zero and equal intervals."
+    },
+    {
+     "text": "Interval",
+     "correct": false,
+     "why": "equal intervals, no true zero."
+    },
+    {
+     "text": "Ordinal",
+     "correct": true,
+     "why": "ordered categories without equal intervals."
+    },
+    {
+     "text": "Nominal",
+     "correct": false,
+     "why": "categories with no order."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q316",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "You want to display a continuous variable (for example patients' ages). Which graph is best?",
+   "options": [
+    {
+     "text": "Pie chart",
+     "correct": false,
+     "why": "for parts of a whole (categories)."
+    },
+    {
+     "text": "Bar chart",
+     "correct": false,
+     "why": "for categorical data."
+    },
+    {
+     "text": "Histogram",
+     "correct": true,
+     "why": "for continuous data; bars touch."
+    },
+    {
+     "text": "Pictogram",
+     "correct": false,
+     "why": "for simple public displays."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q317",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A risk factor has relative risk = 12.74. What does this mean?",
+   "options": [
+    {
+     "text": "The exposed have a much higher risk of the disease",
+     "correct": true,
+     "why": "RR above 1 means higher risk; 12.74 means about 13 times."
+    },
+    {
+     "text": "The exposed have very small risk",
+     "correct": false,
+     "why": "RR above 1 means higher risk."
+    },
+    {
+     "text": "Risk is the same in exposed and unexposed",
+     "correct": false,
+     "why": "that is RR = 1."
+    },
+    {
+     "text": "Risk is lower in the exposed",
+     "correct": false,
+     "why": "that is RR below 1."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q318",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Because studying the whole population is impossible, a researcher selects a representative part of it. What is this process?",
+   "options": [
+    {
+     "text": "Study design",
+     "correct": false,
+     "why": "the overall plan of the study."
+    },
+    {
+     "text": "Sampling",
+     "correct": true,
+     "why": "selecting a representative subset of the population."
+    },
+    {
+     "text": "Eligibility criteria",
+     "correct": false,
+     "why": "who can be included."
+    },
+    {
+     "text": "Data analysis",
+     "correct": false,
+     "why": "after data collection."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q319",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Researchers tell participants: data won't be shared without your consent, stored on a password-protected computer, and no names are collected. Which ethical principle is this?",
+   "options": [
+    {
+     "text": "Beneficence",
+     "correct": false,
+     "why": "about maximizing benefit and minimizing harm."
+    },
+    {
+     "text": "Respect for communities",
+     "correct": false,
+     "why": "about community-level consent."
+    },
+    {
+     "text": "Respect for persons (autonomy)",
+     "correct": true,
+     "why": "voluntariness, consent and confidentiality respect the person's autonomy."
+    },
+    {
+     "text": "Justice",
+     "correct": false,
+     "why": "fair selection and distribution of burdens."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q320",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "The population to which a researcher wants to generalize the findings is the:",
+   "options": [
+    {
+     "text": "Study unit",
+     "correct": false,
+     "why": "one element (person) of the study."
+    },
+    {
+     "text": "Sample population",
+     "correct": false,
+     "why": "the people actually selected."
+    },
+    {
+     "text": "Study population",
+     "correct": false,
+     "why": "the accessible group the sample is drawn from."
+    },
+    {
+     "text": "Target population",
+     "correct": true,
+     "why": "the whole group the results are meant to apply to."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q321",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A researcher joins students' activities secretly while observing their nursing skills. What type of observation is this?",
+   "options": [
+    {
+     "text": "Non-participant observation",
+     "correct": false,
+     "why": "the observer stays outside the group."
+    },
+    {
+     "text": "Interview",
+     "correct": false,
+     "why": "not observation."
+    },
+    {
+     "text": "Both types",
+     "correct": false,
+     "why": "he is clearly participating."
+    },
+    {
+     "text": "Participant observation",
+     "correct": true,
+     "why": "the researcher takes part in the group's activities."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q322",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A researcher randomly selects 500 people, asks their BCG status and tests their sputum at the same time. What is the design?",
+   "options": [
+    {
+     "text": "Cohort",
+     "correct": false,
+     "why": "follows exposed people over time."
+    },
+    {
+     "text": "Cross-sectional",
+     "correct": true,
+     "why": "exposure and outcome measured at one time."
+    },
+    {
+     "text": "Experimental",
+     "correct": false,
+     "why": "needs an intervention."
+    },
+    {
+     "text": "Case-control",
+     "correct": false,
+     "why": "starts from cases and controls."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q323",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Most surveillance systems use which design?",
+   "options": [
+    {
+     "text": "Syndromic",
+     "correct": false,
+     "why": "a type of surveillance, not a study design."
+    },
+    {
+     "text": "Mortality",
+     "correct": false,
+     "why": "a type of data."
+    },
+    {
+     "text": "Cohort",
+     "correct": false,
+     "why": "follows the same people."
+    },
+    {
+     "text": "Repeated (serial) cross-sectional",
+     "correct": true,
+     "why": "surveillance takes repeated snapshots of the population."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q324",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the purpose of a literature review?",
+   "options": [
+    {
+     "text": "Give historical context",
+     "correct": false,
+     "why": "one purpose."
+    },
+    {
+     "text": "Summarize existing findings",
+     "correct": false,
+     "why": "one purpose."
+    },
+    {
+     "text": "Identify research gaps",
+     "correct": false,
+     "why": "one purpose."
+    },
+    {
+     "text": "All of the above",
+     "correct": true,
+     "why": "a literature review does all of these."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q325",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the main purpose of stratified random sampling?",
+   "options": [
+    {
+     "text": "Control confounders",
+     "correct": false,
+     "why": "done in analysis or design matching."
+    },
+    {
+     "text": "Reduce sample size",
+     "correct": false,
+     "why": "not the main purpose."
+    },
+    {
+     "text": "Simplify analysis",
+     "correct": false,
+     "why": "not the main purpose."
+    },
+    {
+     "text": "Make sure each subgroup is represented",
+     "correct": true,
+     "why": "sampling within each stratum."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q326",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A cross-sectional study is used to:",
+   "options": [
+    {
+     "text": "Follow people for a long time",
+     "correct": false,
+     "why": "that's a cohort."
+    },
+    {
+     "text": "Measure prevalence at one point in time",
+     "correct": true,
+     "why": "a snapshot."
+    },
+    {
+     "text": "Prove cause and effect",
+     "correct": false,
+     "why": "not possible: exposure and outcome measured together."
+    },
+    {
+     "text": "Study trends over time",
+     "correct": false,
+     "why": "needs repeated studies."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q327",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Sampling in which everyone has an equal chance of selection is:",
+   "options": [
+    {
+     "text": "Stratified random sampling",
+     "correct": false,
+     "why": "equal chance within strata."
+    },
+    {
+     "text": "Convenience sampling",
+     "correct": false,
+     "why": "non-random."
+    },
+    {
+     "text": "Simple random sampling",
+     "correct": true,
+     "why": "every individual has an equal chance."
+    },
+    {
+     "text": "Snowball sampling",
+     "correct": false,
+     "why": "non-random, by referral."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q328",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "The extent to which an instrument measures what it is supposed to measure is:",
+   "options": [
+    {
+     "text": "Generalizability",
+     "correct": false,
+     "why": "applying results to others."
+    },
+    {
+     "text": "Reliability",
+     "correct": false,
+     "why": "consistency of results."
+    },
+    {
+     "text": "Precision",
+     "correct": false,
+     "why": "closeness of repeated measures."
+    },
+    {
+     "text": "Validity",
+     "correct": true,
+     "why": "measuring the right thing."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q329",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A nurse tests whether the mean age of 196 clients differs from 25 years; the population SD (6 years) is known. Which test?",
+   "options": [
+    {
+     "text": "Z-test",
+     "correct": true,
+     "why": "large sample and known population SD → one-sample Z-test."
+    },
+    {
+     "text": "Chi-square test",
+     "correct": false,
+     "why": "for categorical data."
+    },
+    {
+     "text": "Student t-test",
+     "correct": false,
+     "why": "when the population SD is unknown and the sample small."
+    },
+    {
+     "text": "Paired t-test",
+     "correct": false,
+     "why": "for before-after pairs."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q330",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "CD4 counts of 13 patients: 230, 205, 313, 207, 227, 245, 173, 58, 103, 181, 105, 301, 169. What is the mean?",
+   "options": [
+    {
+     "text": "193.0",
+     "correct": false,
+     "why": "rounding error."
+    },
+    {
+     "text": "193.6",
+     "correct": true,
+     "why": "sum 2517 ÷ 13 = 193.6."
+    },
+    {
+     "text": "205.0",
+     "correct": false,
+     "why": "that is the median."
+    },
+    {
+     "text": "206.1",
+     "correct": false,
+     "why": "wrong."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q331",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A researcher shows malaria cases for 2014–2018 to present the trend. Which graph?",
+   "options": [
+    {
+     "text": "Frequency polygon",
+     "correct": false,
+     "why": "for distributions."
+    },
+    {
+     "text": "Scatter plot",
+     "correct": false,
+     "why": "for relationships between two variables."
+    },
+    {
+     "text": "Line graph",
+     "correct": true,
+     "why": "shows trends over time."
+    },
+    {
+     "text": "Histogram",
+     "correct": false,
+     "why": "for continuous distributions."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q332",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A researcher studies anemia among ANC mothers using cards in an electronic database. Which sampling?",
+   "options": [
+    {
+     "text": "Cluster",
+     "correct": false,
+     "why": "for groups."
+    },
+    {
+     "text": "Multistage",
+     "correct": false,
+     "why": "complex."
+    },
+    {
+     "text": "Stratified",
+     "correct": false,
+     "why": "for subgroups."
+    },
+    {
+     "text": "Simple random",
+     "correct": true,
+     "why": "the full list (sampling frame) is available."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q333",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Hepatitis A incubation periods: 29, 31, 24, 29, 30, 25 days. What is the mode?",
+   "options": [
+    {
+     "text": "24",
+     "correct": false,
+     "why": "appears once."
+    },
+    {
+     "text": "28",
+     "correct": false,
+     "why": "the mean."
+    },
+    {
+     "text": "29",
+     "correct": true,
+     "why": "appears twice: most frequent."
+    },
+    {
+     "text": "30",
+     "correct": false,
+     "why": "appears once."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q334",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which is an example of quantitative research?",
+   "options": [
+    {
+     "text": "A structured questionnaire given to a large sample",
+     "correct": true,
+     "why": "numbers from structured tools = quantitative."
+    },
+    {
+     "text": "Analyzing text from open-ended answers",
+     "correct": false,
+     "why": "qualitative."
+    },
+    {
+     "text": "In-depth interviews",
+     "correct": false,
+     "why": "qualitative."
+    },
+    {
+     "text": "Observing behavior in a natural setting",
+     "correct": false,
+     "why": "usually qualitative."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q335",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the difference between Type I and Type II errors?",
+   "options": [
+    {
+     "text": "Type I misses a true effect; Type II finds a false one",
+     "correct": false,
+     "why": "reversed."
+    },
+    {
+     "text": "They are the same",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Hypothesis tests have no errors",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Type I finds an effect that isn't there; Type II misses a true effect",
+     "correct": true,
+     "why": "correct definitions."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q336",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which measure shows the strength of association in a case-control study?",
+   "options": [
+    {
+     "text": "Hazard ratio",
+     "correct": false,
+     "why": "survival analysis."
+    },
+    {
+     "text": "Odds ratio",
+     "correct": true,
+     "why": "the measure for case-control studies."
+    },
+    {
+     "text": "Attributable risk",
+     "correct": false,
+     "why": "cohort studies."
+    },
+    {
+     "text": "Relative risk",
+     "correct": false,
+     "why": "needs incidence, from cohort studies."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q337",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What does an odds ratio of 1 mean?",
+   "options": [
+    {
+     "text": "Exposure lowers risk",
+     "correct": false,
+     "why": "that is OR < 1."
+    },
+    {
+     "text": "No association between exposure and outcome",
+     "correct": true,
+     "why": "OR = 1."
+    },
+    {
+     "text": "Exposure raises risk",
+     "correct": false,
+     "why": "that is OR > 1."
+    },
+    {
+     "text": "The study is invalid",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q338",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Members of a hidden population name other members to recruit them. This is:",
+   "options": [
+    {
+     "text": "Probability sampling",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Self-selected",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Chain-referral (snowball) sampling",
+     "correct": true,
+     "why": "yes."
+    },
+    {
+     "text": "Sampling frame",
+     "correct": false,
+     "why": "the list itself."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q339",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which design suits rare diseases?",
+   "options": [
+    {
+     "text": "Prospective cohort",
+     "correct": false,
+     "why": "needs huge numbers."
+    },
+    {
+     "text": "Cross-sectional",
+     "correct": false,
+     "why": "few cases."
+    },
+    {
+     "text": "Case-control",
+     "correct": true,
+     "why": "starts from existing cases."
+    },
+    {
+     "text": "Retrospective",
+     "correct": false,
+     "why": "vague."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q340",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In research, IRB means:",
+   "options": [
+    {
+     "text": "Institute of Research and Biomedicine",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Institutional Review Board",
+     "correct": true,
+     "why": "the ethics committee."
+    },
+    {
+     "text": "International Review Board",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Investigative Research Bureau",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q341",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In a trial, group A gets a new drug and group B a placebo. Which is the control group?",
+   "options": [
+    {
+     "text": "Group B",
+     "correct": true,
+     "why": "receives the placebo."
+    },
+    {
+     "text": "The new drug",
+     "correct": false,
+     "why": "not a group."
+    },
+    {
+     "text": "Group A",
+     "correct": false,
+     "why": "intervention group."
+    },
+    {
+     "text": "The placebo",
+     "correct": false,
+     "why": "the substance, not the group."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q342",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "The extent to which findings apply to other settings is:",
+   "options": [
+    {
+     "text": "Reliability",
+     "correct": false,
+     "why": "consistency."
+    },
+    {
+     "text": "Transferability",
+     "correct": false,
+     "why": "qualitative equivalent."
+    },
+    {
+     "text": "Generalizability",
+     "correct": true,
+     "why": "external validity."
+    },
+    {
+     "text": "Validity",
+     "correct": false,
+     "why": "accuracy."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }

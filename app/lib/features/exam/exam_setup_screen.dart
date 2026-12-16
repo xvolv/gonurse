@@ -27,6 +27,7 @@ class ExamSetupScreen extends ConsumerWidget {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
     if (course.outline) return CourseDownload(title: course.course);
+    final unitIds = {for (final u in course.units) u.id};
 
     void start(String title, List<Question> questions) =>
         Navigator.of(context).push(
@@ -59,6 +60,20 @@ class ExamSetupScreen extends ConsumerWidget {
                       ? () {}
                       : () => start(course.course, [...all]..shuffle()),
                 ),
+                // Questions from past exit exams, not tied to a unit.
+                if (all.where((q) => !unitIds.contains(q.unitId)).toList()
+                    case final past when past.isNotEmpty) ...[
+                  const SectionLabel('Past exit exams'),
+                  ListCard(
+                    key: const ValueKey('exam-past'),
+                    icon: Icons.history_edu_rounded,
+                    accent: colors.primary,
+                    title: 'Past exam questions',
+                    subtitle: '${count(past.length, 'question')}, mixed',
+                    onTap: () =>
+                        start('Past exam questions', [...past]..shuffle()),
+                  ),
+                ],
                 const SectionLabel('By unit'),
                 for (final unit in course.units)
                   if (all.where((q) => q.unitId == unit.id).toList()

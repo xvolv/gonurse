@@ -1,7 +1,7 @@
 {
  "course": "Medical-Surgical Nursing",
- "version": 7,
- "updated": "2026-10-13",
+ "version": 8,
+ "updated": "2026-12-16",
  "language": "en",
  "sources": {
   "CVS slide": {
@@ -9884,6 +9884,1253 @@
      "why": "first decide whether he can consent himself."
     }
    ]
+  },
+  {
+   "id": "pe-q011",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 10-year-old has periumbilical colicky pain that moves to the right lower quadrant, then vomiting and fever. Pressing the left lower quadrant causes RLQ pain. What is the diagnosis?",
+   "options": [
+    {
+     "text": "Appendicitis",
+     "correct": true,
+     "why": "pain migrating to the RLQ before vomiting, fever, positive Rovsing sign = appendicitis."
+    },
+    {
+     "text": "Intussusception",
+     "correct": false,
+     "why": "usually under 2 years: currant-jelly stool, sausage mass."
+    },
+    {
+     "text": "Intestinal obstruction",
+     "correct": false,
+     "why": "distension, vomiting, no stool; no migrating RLQ pain."
+    },
+    {
+     "text": "Hernia",
+     "correct": false,
+     "why": "a groin swelling would be found."
+    }
+   ],
+   "source": "2015 model exam"
+  },
+  {
+   "id": "pe-q012",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 67-year-old 50 kg woman with 35% burns received 4200 ml in the first 8 hours and 4200 ml in the next 16 hours. BP 120/80, pulse 90, urine output 56 ml/hour. What is the next nursing action?",
+   "options": [
+    {
+     "text": "Assess breath sounds and respiratory rate",
+     "correct": false,
+     "why": "useful, but the key finding is the high urine output."
+    },
+    {
+     "text": "Elevate the head and burned limbs",
+     "correct": false,
+     "why": "useful, but not the main action."
+    },
+    {
+     "text": "Decrease the IV fluid rate",
+     "correct": true,
+     "why": "Parkland = 4 × 50 × 35 = 7000 ml; she got 8400 ml and urine is above target (0.5–1 ml/kg/h = 25–50 ml/h), so slow the fluids to avoid overload."
+    },
+    {
+     "text": "Monitor ABG and pulse oximetry",
+     "correct": false,
+     "why": "not indicated by these findings."
+    }
+   ],
+   "source": "2016 exit exam (recalled)"
+  },
+  {
+   "id": "pe-q013",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 64-year-old hypertensive suddenly has right-sided weakness, facial droop and slurred speech. What is the highest priority?",
+   "options": [
+    {
+     "text": "Discuss what caused the symptoms",
+     "correct": false,
+     "why": "not urgent."
+    },
+    {
+     "text": "Get an urgent (STAT) CT scan of the head",
+     "correct": true,
+     "why": "CT must rule out bleeding before any clot-busting treatment."
+    },
+    {
+     "text": "Call a speech therapist",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Give rt-PA now",
+     "correct": false,
+     "why": "only after CT excludes hemorrhage."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q014",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient with subarachnoid hemorrhage has severe headache, neck stiffness and projectile vomiting. When is lumbar puncture contraindicated?",
+   "options": [
+    {
+     "text": "When intracranial pressure is raised",
+     "correct": true,
+     "why": "LP with high ICP can cause brain herniation."
+    },
+    {
+     "text": "When vomiting continues",
+     "correct": false,
+     "why": "not a contraindication."
+    },
+    {
+     "text": "When blood is expected in the CSF",
+     "correct": false,
+     "why": "that is what LP looks for in SAH."
+    },
+    {
+     "text": "When the patient needs a ventilator",
+     "correct": false,
+     "why": "not a contraindication."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q015",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient with ischemic stroke is to receive t-PA. What is the priority assessment?",
+   "options": [
+    {
+     "text": "Time the symptoms started",
+     "correct": true,
+     "why": "t-PA is only given within a time window (about 4.5 hours) from onset."
+    },
+    {
+     "text": "Full history and physical",
+     "correct": false,
+     "why": "takes time; onset time is decisive."
+    },
+    {
+     "text": "Upcoming surgery",
+     "correct": false,
+     "why": "relevant but secondary."
+    },
+    {
+     "text": "Current medications",
+     "correct": false,
+     "why": "relevant but secondary."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q016",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A COPD patient lost 4.5 kg in a month because he gets breathless while eating. Which nursing diagnosis fits best?",
+   "options": [
+    {
+     "text": "Activity intolerance related to dyspnea",
+     "correct": false,
+     "why": "doesn't address the weight loss."
+    },
+    {
+     "text": "Imbalanced nutrition: less than body requirements, related to dyspnea and fatigue when eating",
+     "correct": true,
+     "why": "the problem is low intake causing weight loss."
+    },
+    {
+     "text": "Ineffective breathing pattern",
+     "correct": false,
+     "why": "true for COPD but not what the question describes."
+    },
+    {
+     "text": "Weight loss related to COPD",
+     "correct": false,
+     "why": "not a proper nursing diagnosis format."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q017",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A ventilated patient with raised intracranial pressure needs suctioning. Which drug is given into the tube before suctioning to prevent an ICP rise?",
+   "options": [
+    {
+     "text": "Lidocaine",
+     "correct": true,
+     "why": "blunts the cough reflex and ICP rise during suctioning."
+    },
+    {
+     "text": "Furosemide",
+     "correct": false,
+     "why": "a diuretic, not given endotracheally."
+    },
+    {
+     "text": "Phenytoin",
+     "correct": false,
+     "why": "an anticonvulsant."
+    },
+    {
+     "text": "Mannitol",
+     "correct": false,
+     "why": "IV osmotic diuretic, not endotracheal."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q018",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which nursing diagnosis is the priority in Guillain-Barré syndrome?",
+   "options": [
+    {
+     "text": "Ineffective breathing pattern",
+     "correct": true,
+     "why": "ascending paralysis can reach the breathing muscles: airway/breathing first."
+    },
+    {
+     "text": "Disturbed sensory perception",
+     "correct": false,
+     "why": "less urgent."
+    },
+    {
+     "text": "Impaired physical mobility",
+     "correct": false,
+     "why": "true but less urgent."
+    },
+    {
+     "text": "Self-care deficit",
+     "correct": false,
+     "why": "less urgent."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q019",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which sign is expected in hyperthyroidism?",
+   "options": [
+    {
+     "text": "Hyperpyrexia",
+     "correct": false,
+     "why": "only in thyroid storm."
+    },
+    {
+     "text": "Bradycardia",
+     "correct": false,
+     "why": "seen in hypothyroidism."
+    },
+    {
+     "text": "Tachycardia",
+     "correct": true,
+     "why": "high thyroid hormone speeds the heart."
+    },
+    {
+     "text": "Tachypnea",
+     "correct": false,
+     "why": "not a typical sign."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q020",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "How is GCS 11 = E3 V3 M5 interpreted?",
+   "options": [
+    {
+     "text": "Eyes open to voice, inappropriate words, localizes pain",
+     "correct": true,
+     "why": "E3 = to sound, V3 = inappropriate words, M5 = localizes."
+    },
+    {
+     "text": "Eyes open to pain, incomprehensible sounds, withdraws",
+     "correct": false,
+     "why": "that is E2 V2 M4."
+    },
+    {
+     "text": "Eyes open to voice, incomprehensible sounds, withdraws",
+     "correct": false,
+     "why": "that is E3 V2 M4."
+    },
+    {
+     "text": "Spontaneous eyes, sounds, no movement",
+     "correct": false,
+     "why": "that is E4 V2 M1."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q021",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An 18-year-old with a recent throat infection is suspected to have rheumatic fever. Which findings support it?",
+   "options": [
+    {
+     "text": "Erythema marginatum, subcutaneous nodules and fever",
+     "correct": true,
+     "why": "major criteria (rash, nodules) plus a minor one (fever)."
+    },
+    {
+     "text": "Tachycardia, clubbing and a loud S3",
+     "correct": false,
+     "why": "clubbing is not a criterion."
+    },
+    {
+     "text": "Breathlessness, cough and palpitations",
+     "correct": false,
+     "why": "non-specific."
+    },
+    {
+     "text": "Breathlessness, fatigue and fainting",
+     "correct": false,
+     "why": "non-specific."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q022",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An elderly woman with flu develops a cough with yellow sputum after 3 days and diffuse crackles. What is the best interpretation?",
+   "options": [
+    {
+     "text": "A secondary bacterial pneumonia is developing",
+     "correct": true,
+     "why": "purulent sputum and crackles after flu suggest bacterial pneumonia."
+    },
+    {
+     "text": "She hasn't taken her decongestants",
+     "correct": false,
+     "why": "not the cause."
+    },
+    {
+     "text": "She is dehydrated",
+     "correct": false,
+     "why": "doesn't explain the purulent sputum."
+    },
+    {
+     "text": "This is expected in flu",
+     "correct": false,
+     "why": "not normal for flu."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q023",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Stress urinary incontinence is mainly caused by:",
+   "options": [
+    {
+     "text": "Bladder distension",
+     "correct": false,
+     "why": "overflow incontinence."
+    },
+    {
+     "text": "Nerve problems",
+     "correct": false,
+     "why": "neurogenic bladder."
+    },
+    {
+     "text": "Urethral dysfunction",
+     "correct": false,
+     "why": "part of it, but the trigger is pressure."
+    },
+    {
+     "text": "Increased abdominal pressure (cough, sneeze, lifting) with weak pelvic floor",
+     "correct": true,
+     "why": "leakage happens when abdominal pressure rises."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q024",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the correct order of the phases of a tonic-clonic (grand mal) seizure?",
+   "options": [
+    {
+     "text": "Aura, tonic, clonic, post-ictal",
+     "correct": true,
+     "why": "stiffening, then jerking, then recovery."
+    },
+    {
+     "text": "Aura, clonic, tonic, post-ictal",
+     "correct": false,
+     "why": "tonic comes before clonic."
+    },
+    {
+     "text": "Aura, tonic, clonic, ictal, post-ictal",
+     "correct": false,
+     "why": "the tonic and clonic phases are the ictal phase."
+    },
+    {
+     "text": "Aura, clonic, tonic, ictal, post-ictal",
+     "correct": false,
+     "why": "wrong order."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q025",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Above which total cholesterol level does coronary artery disease risk rise significantly?",
+   "options": [
+    {
+     "text": "200 mg/dl",
+     "correct": true,
+     "why": "total cholesterol ≥200 mg/dl is borderline-high and raises risk."
+    },
+    {
+     "text": "150 mg/dl",
+     "correct": false,
+     "why": "desirable range."
+    },
+    {
+     "text": "175 mg/dl",
+     "correct": false,
+     "why": "still desirable."
+    },
+    {
+     "text": "100 mg/dl",
+     "correct": false,
+     "why": "low."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q026",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "In hypocalcemia, inflating a BP cuff on the arm causes the thumb to adduct and the wrist and MCP joints to flex. What is this sign?",
+   "options": [
+    {
+     "text": "Trousseau sign",
+     "correct": true,
+     "why": "carpal spasm with a BP cuff = hypocalcemia."
+    },
+    {
+     "text": "Chvostek sign",
+     "correct": false,
+     "why": "facial twitching on tapping the facial nerve (also hypocalcemia)."
+    },
+    {
+     "text": "Psoas sign",
+     "correct": false,
+     "why": "appendicitis."
+    },
+    {
+     "text": "Kernig sign",
+     "correct": false,
+     "why": "meningitis."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q027",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient has increased work of breathing, a barrel chest (increased AP diameter) and reduced tactile fremitus. What is the likely diagnosis?",
+   "options": [
+    {
+     "text": "Pneumonia",
+     "correct": false,
+     "why": "increases fremitus (consolidation)."
+    },
+    {
+     "text": "Emphysema",
+     "correct": true,
+     "why": "hyperinflated lungs: barrel chest, reduced fremitus."
+    },
+    {
+     "text": "Chronic bronchitis",
+     "correct": false,
+     "why": "cough with sputum; less hyperinflation."
+    },
+    {
+     "text": "Pulmonary fibrosis",
+     "correct": false,
+     "why": "small stiff lungs."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q028",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient with atrial fibrillation had a TIA. Which drug is expected at discharge?",
+   "options": [
+    {
+     "text": "Beta-blocker",
+     "correct": false,
+     "why": "controls rate but doesn't prevent clots."
+    },
+    {
+     "text": "Oral anticoagulant",
+     "correct": true,
+     "why": "AF causes clots in the heart; anticoagulation prevents stroke."
+    },
+    {
+     "text": "Thrombolytic",
+     "correct": false,
+     "why": "used acutely for stroke/MI, not long-term."
+    },
+    {
+     "text": "Anti-gout drug",
+     "correct": false,
+     "why": "not relevant."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q029",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the expected outcome of thrombolytic therapy?",
+   "options": [
+    {
+     "text": "Dissolved clots (emboli)",
+     "correct": true,
+     "why": "thrombolytics break down clots."
+    },
+    {
+     "text": "Vasoconstriction",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Prevention of bleeding",
+     "correct": false,
+     "why": "bleeding is the main risk."
+    },
+    {
+     "text": "Increased vascular permeability",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q030",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the classic triad of asthma symptoms?",
+   "options": [
+    {
+     "text": "Sweating, tachycardia, central cyanosis",
+     "correct": false,
+     "why": "signs of a severe attack, not the triad."
+    },
+    {
+     "text": "Confusion, agitation, fatigue",
+     "correct": false,
+     "why": "signs of hypoxia."
+    },
+    {
+     "text": "Nasal flaring, tachycardia, high BP",
+     "correct": false,
+     "why": "not the triad."
+    },
+    {
+     "text": "Cough, chest tightness and wheezing",
+     "correct": true,
+     "why": "the classic triad."
+    }
+   ],
+   "source": "2016 model exam"
+  },
+  {
+   "id": "pe-q031",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A few hours after elective surgery, a man with 10 years of heavy drinking has a sharp rise in pulse and a grand mal seizure. What is the priority?",
+   "options": [
+    {
+     "text": "Inform the physician immediately",
+     "correct": true,
+     "why": "alcohol withdrawal seizure is an emergency needing urgent medical treatment."
+    },
+    {
+     "text": "Record the findings",
+     "correct": false,
+     "why": "must be done, but after acting."
+    },
+    {
+     "text": "Just observe him closely",
+     "correct": false,
+     "why": "not enough."
+    },
+    {
+     "text": "Hand over to the next shift",
+     "correct": false,
+     "why": "delays care."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q032",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A previously healthy 45-year-old is suddenly confused, disoriented and pulling out his IV line (delirium). What is the priority?",
+   "options": [
+    {
+     "text": "Restrain him",
+     "correct": false,
+     "why": "last resort."
+    },
+    {
+     "text": "Reorient him (time, place, person)",
+     "correct": true,
+     "why": "reorientation is first-line care in acute confusion."
+    },
+    {
+     "text": "Assist his memory",
+     "correct": false,
+     "why": "less specific."
+    },
+    {
+     "text": "Control his behavior",
+     "correct": false,
+     "why": "vague."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q033",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 70-year-old with memory loss forgets meals and is losing weight. What is the best intervention?",
+   "options": [
+    {
+     "text": "Exercise programs",
+     "correct": false,
+     "why": "not the main need."
+    },
+    {
+     "text": "Recreational/educational programs",
+     "correct": false,
+     "why": "not the main need."
+    },
+    {
+     "text": "Psychological support and food services (meals provided/supervised)",
+     "correct": true,
+     "why": "his memory problem causes missed meals."
+    },
+    {
+     "text": "Hearing aid",
+     "correct": false,
+     "why": "not the problem."
+    }
+   ],
+   "source": "Jan 2016 exit exam (real screenshots)"
+  },
+  {
+   "id": "pe-q034",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the body's compensatory response to decreased cardiac output?",
+   "options": [
+    {
+     "text": "Increased vascular resistance and fluid retention",
+     "correct": true,
+     "why": "sympathetic and RAAS activation constrict vessels and retain fluid."
+    },
+    {
+     "text": "Change in level of consciousness",
+     "correct": false,
+     "why": "a result of poor perfusion, not compensation."
+    },
+    {
+     "text": "Low BP and diuresis",
+     "correct": false,
+     "why": "the opposite of compensation."
+    },
+    {
+     "text": "Decreased vascular resistance",
+     "correct": false,
+     "why": "opposite."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q035",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A 72-year-old takes several drugs. Which class most increases surgical risk?",
+   "options": [
+    {
+     "text": "Laxatives",
+     "correct": false,
+     "why": "minor risk."
+    },
+    {
+     "text": "Anticoagulants",
+     "correct": true,
+     "why": "raise bleeding risk."
+    },
+    {
+     "text": "Antacids",
+     "correct": false,
+     "why": "minor risk."
+    },
+    {
+     "text": "Sedatives",
+     "correct": false,
+     "why": "some risk, but bleeding is the major one."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q036",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "How can the nurse increase comfort for a patient with appendicitis?",
+   "options": [
+    {
+     "text": "Flex the right knee/hip",
+     "correct": true,
+     "why": "reduces tension on the inflamed area."
+    },
+    {
+     "text": "Lie prone",
+     "correct": false,
+     "why": "presses the abdomen."
+    },
+    {
+     "text": "Sit upright in a chair",
+     "correct": false,
+     "why": "no specific relief."
+    },
+    {
+     "text": "Turn onto the left side",
+     "correct": false,
+     "why": "not the classic comfort position."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q037",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What do you teach a patient with thrombocytopenia?",
+   "options": [
+    {
+     "text": "Avoid aspirin because it masks fever",
+     "correct": false,
+     "why": "avoid aspirin because it worsens bleeding, not fever."
+    },
+    {
+     "text": "Keep up vigorous activity",
+     "correct": false,
+     "why": "risk of injury and bleeding."
+    },
+    {
+     "text": "Be careful shaving with a safety razor",
+     "correct": false,
+     "why": "they should use an electric razor instead."
+    },
+    {
+     "text": "Dab the nose instead of blowing it",
+     "correct": true,
+     "why": "forceful blowing can cause nosebleeds."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q038",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which helps bladder control in urinary incontinence?",
+   "options": [
+    {
+     "text": "Kegel (pelvic floor) exercises",
+     "correct": true,
+     "why": "strengthen the pelvic floor."
+    },
+    {
+     "text": "Biofeedback to suppress the urge",
+     "correct": false,
+     "why": "not first line here."
+    },
+    {
+     "text": "Clamping a catheter",
+     "correct": false,
+     "why": "not recommended."
+    },
+    {
+     "text": "Choosing a containment device",
+     "correct": false,
+     "why": "doesn't improve control."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q039",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Which are appropriate parts of assessing a heart failure patient on admission?",
+   "options": [
+    {
+     "text": "Applying oxygen",
+     "correct": false,
+     "why": "an intervention, not assessment."
+    },
+    {
+     "text": "Setting self-care goals",
+     "correct": false,
+     "why": "planning."
+    },
+    {
+     "text": "Reviewing the home treatment and finding activities that worsen symptoms",
+     "correct": true,
+     "why": "both are assessment."
+    },
+    {
+     "text": "Discharge planning",
+     "correct": false,
+     "why": "later."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q040",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What most determines the extent of brain damage in a stroke?",
+   "options": [
+    {
+     "text": "CO₂ level",
+     "correct": false,
+     "why": "minor."
+    },
+    {
+     "text": "Cardiac output",
+     "correct": false,
+     "why": "minor."
+    },
+    {
+     "text": "Collateral circulation",
+     "correct": true,
+     "why": "good collaterals limit damage."
+    },
+    {
+     "text": "Oxygen content",
+     "correct": false,
+     "why": "minor."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q041",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After a head injury, a man has irregular breathing, tachycardia, pupil changes and neuro deficits. Priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Ineffective tissue perfusion",
+     "correct": false,
+     "why": "important, but breathing comes first."
+    },
+    {
+     "text": "Ineffective breathing pattern",
+     "correct": true,
+     "why": "irregular breathing threatens life: ABC."
+    },
+    {
+     "text": "Disturbed thought process",
+     "correct": false,
+     "why": "less urgent."
+    },
+    {
+     "text": "Compromised family coping",
+     "correct": false,
+     "why": "less urgent."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q042",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "What is the most common reaction of stroke patients to body image change?",
+   "options": [
+    {
+     "text": "Dissociation",
+     "correct": false,
+     "why": "uncommon."
+    },
+    {
+     "text": "Depression",
+     "correct": true,
+     "why": "very common after stroke."
+    },
+    {
+     "text": "Denial",
+     "correct": false,
+     "why": "less common."
+    },
+    {
+     "text": "Intellectualization",
+     "correct": false,
+     "why": "less common."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q043",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "An epoprostenol pump alarms for a downstream obstruction. What does the nurse do?",
+   "options": [
+    {
+     "text": "Listen to lungs",
+     "correct": false,
+     "why": "not first."
+    },
+    {
+     "text": "Check vitals",
+     "correct": false,
+     "why": "not first."
+    },
+    {
+     "text": "Check the line immediately for kinks or clamps",
+     "correct": true,
+     "why": "the drug has a very short half-life; interruption is dangerous."
+    },
+    {
+     "text": "Watch for flushing",
+     "correct": false,
+     "why": "not the issue."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q044",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "To limit side effects of corticosteroids, the nurse teaches the patient to:",
+   "options": [
+    {
+     "text": "Get immunizations",
+     "correct": false,
+     "why": "live vaccines are avoided."
+    },
+    {
+     "text": "Avoid sudden position changes",
+     "correct": false,
+     "why": "not the main effect."
+    },
+    {
+     "text": "Increase calcium intake (about 1500 mg/day)",
+     "correct": true,
+     "why": "prevents steroid osteoporosis."
+    },
+    {
+     "text": "Watch for hypoglycemia",
+     "correct": false,
+     "why": "steroids cause hyperglycemia."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q045",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A diabetic with HHNS has severe dehydration, BP 90/40, pulse 120. Priority nursing diagnosis?",
+   "options": [
+    {
+     "text": "Knowledge deficit",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Non-adherence",
+     "correct": false,
+     "why": "later."
+    },
+    {
+     "text": "Fluid volume deficit",
+     "correct": true,
+     "why": "severe dehydration and shock."
+    },
+    {
+     "text": "Anxiety",
+     "correct": false,
+     "why": "less urgent."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q046",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Captopril is used in heart failure because it is a:",
+   "options": [
+    {
+     "text": "Volume expander",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Vasodilator (ACE inhibitor)",
+     "correct": true,
+     "why": "reduces afterload and preload."
+    },
+    {
+     "text": "Potassium-sparing diuretic",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Vasopressor",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q047",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Hypertensive emergency differs from urgency because:",
+   "options": [
+    {
+     "text": "Urgency is treated with rest and tranquilizers",
+     "correct": false,
+     "why": "not the difference."
+    },
+    {
+     "text": "Emergencies always need arterial lines",
+     "correct": false,
+     "why": "not always."
+    },
+    {
+     "text": "BP is always higher in emergencies",
+     "correct": false,
+     "why": "not always."
+    },
+    {
+     "text": "Emergency has target organ damage",
+     "correct": true,
+     "why": "the key difference."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q048",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A splinted humerus fracture: which sign suggests compartment syndrome?",
+   "options": [
+    {
+     "text": "Muscle spasm",
+     "correct": false,
+     "why": "not specific."
+    },
+    {
+     "text": "Pain on passive finger extension",
+     "correct": true,
+     "why": "classic early sign."
+    },
+    {
+     "text": "Increasing edema",
+     "correct": false,
+     "why": "non-specific."
+    },
+    {
+     "text": "Pain at the fracture",
+     "correct": false,
+     "why": "expected."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q049",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After total hip replacement, the patient must avoid:",
+   "options": [
+    {
+     "text": "Abduction exercises",
+     "correct": false,
+     "why": "these are encouraged."
+    },
+    {
+     "text": "Crossing the legs",
+     "correct": true,
+     "why": "adduction can dislocate the hip."
+    },
+    {
+     "text": "Sleeping on the abdomen",
+     "correct": false,
+     "why": "not the main restriction."
+    },
+    {
+     "text": "Weight bearing after 4–6 weeks",
+     "correct": false,
+     "why": "usually allowed."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q050",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "After above-knee amputation, why is the residual limb not routinely elevated?",
+   "options": [
+    {
+     "text": "Causes hip flexion contracture",
+     "correct": true,
+     "why": "flexed position leads to contracture."
+    },
+    {
+     "text": "Promotes clots",
+     "correct": false,
+     "why": "not the reason."
+    },
+    {
+     "text": "Reduces phantom pain",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Causes dehiscence",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q051",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "ORIF is indicated when:",
+   "options": [
+    {
+     "text": "Long immobilization is tolerated",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "A cast would be too large",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Alignment can't be achieved without surgery",
+     "correct": true,
+     "why": "the indication."
+    },
+    {
+     "text": "Closed reduction is uncomfortable",
+     "correct": false,
+     "why": "no."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q052",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "Bladder training for a male stroke patient with incontinence includes:",
+   "options": [
+    {
+     "text": "A urinal in place always",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Catheterizing every 4 hours",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Limiting fluids",
+     "correct": false,
+     "why": "no."
+    },
+    {
+     "text": "Helping him stand to void",
+     "correct": true,
+     "why": "natural position helps."
+    }
+   ],
+   "source": "2017 exit exam review set"
+  },
+  {
+   "id": "pe-q053",
+   "unit": "past-exam",
+   "note": "",
+   "stem": "A patient with psoriasis quit her job because she feels her appearance is disgusting. Diagnosis?",
+   "options": [
+    {
+     "text": "Social isolation related to fear of rejection",
+     "correct": true,
+     "why": "withdrawal due to appearance."
+    },
+    {
+     "text": "Ineffective coping",
+     "correct": false,
+     "why": "less specific."
+    },
+    {
+     "text": "Anxiety",
+     "correct": false,
+     "why": "not described."
+    },
+    {
+     "text": "Impaired skin integrity",
+     "correct": false,
+     "why": "physical, not her response."
+    }
+   ],
+   "source": "2017 exit exam review set"
   }
  ]
 }
