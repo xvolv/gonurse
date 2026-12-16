@@ -33,6 +33,23 @@ final urlOpenerProvider = Provider<Future<bool> Function(Uri)>(
   },
 );
 
+/// Hands text to an app by Android share (its message box gets it). False
+/// when the app isn't installed or can't take it. A provider so tests can
+/// replace it.
+final textSharerProvider = Provider<Future<bool> Function(String, String)>(
+  (ref) => (app, text) async {
+    try {
+      return await _device.invokeMethod<bool>('shareText', {
+            'package': app,
+            'text': text,
+          }) ??
+          false;
+    } catch (_) {
+      return false;
+    }
+  },
+);
+
 /// The lines she asked about, highlighted when she comes back to the app.
 class AskPending {
   static const _key = 'ask_pending';
@@ -117,29 +134,39 @@ Future<void> askWithPrompt({
   final prefilled = ai.prefills(prompt);
   final copy = Clipboard.setData(ClipboardData(text: prompt));
 
+  var copied = true;
   try {
     await copy;
   } catch (_) {
-    // Only matters when she has to paste the prompt herself.
-    if (!prefilled) {
-      if (!context.mounted) return;
-      final copied = await _showCopyDialog(context, prompt);
-      if (!copied) return;
-    }
+    copied = false;
+  }
+
+  // The AI's app takes the prompt by share: it opens with it typed in.
+  final app = ai.shareApp;
+  if (app != null && await ref.read(textSharerProvider)(app, prompt)) {
+    if (context.mounted) _toast(context, ai.openedToast!);
+    return;
+  }
+
+  // Only matters when she has to paste the prompt herself.
+  if (!copied && !prefilled) {
+    if (!context.mounted) return;
+    if (!await _showCopyDialog(context, prompt)) return;
   }
   if (!context.mounted) return;
+  _toast(context, prefilled ? ai.openedToast! : ai.copiedToast);
+  await ref.read(urlOpenerProvider)(uri);
+}
+
+void _toast(BuildContext context, String text) {
   ScaffoldMessenger.of(context)
     ..hideCurrentSnackBar()
     ..showSnackBar(
       SnackBar(
-        content: Text(
-          prefilled ? ai.openedToast! : ai.copiedToast,
-          style: const TextStyle(fontSize: 16),
-        ),
+        content: Text(text, style: const TextStyle(fontSize: 16)),
         duration: const Duration(seconds: 6),
       ),
     );
-  await ref.read(urlOpenerProvider)(uri);
 }
 
 /// Shown when the clipboard fails: she can select the prompt herself, or try

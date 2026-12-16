@@ -14,9 +14,12 @@ enum AiTarget {
     copiedToast: 'Copied. Paste it in ChatGPT and send.',
   ),
 
+  /// Its app takes the prompt by Android share; the site can't be pre-filled.
   deepSeek(
     'DeepSeek',
     deepSeekUrl,
+    shareApp: 'com.deepseek.chat',
+    openedToast: 'Opened in DeepSeek.',
     copiedToast: 'Copied. Paste it in DeepSeek and send.',
   );
 
@@ -24,6 +27,7 @@ enum AiTarget {
     this.label,
     this.url, {
     this.prefillParam,
+    this.shareApp,
     this.openedToast,
     required this.copiedToast,
   });
@@ -34,7 +38,10 @@ enum AiTarget {
   /// Query parameter that pre-fills the prompt, if the site supports one.
   final String? prefillParam;
 
-  /// Toast when the site opens with the prompt filled in.
+  /// Android app that takes the prompt as shared text, if it has one.
+  final String? shareApp;
+
+  /// Toast when the AI opens with the prompt filled in.
   final String? openedToast;
 
   /// Toast when she has to paste the prompt herself.

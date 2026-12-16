@@ -47,6 +47,22 @@ class MainActivity : FlutterActivity() {
                             }
                         }
                     }
+                    // Hands text to an app's share screen (DeepSeek puts it
+                    // in its message box); false when the app can't take it.
+                    "shareText" -> {
+                        val send = Intent(Intent.ACTION_SEND).apply {
+                            type = "text/plain"
+                            putExtra(Intent.EXTRA_TEXT, call.argument<String>("text"))
+                            setPackage(call.argument<String>("package"))
+                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        }
+                        try {
+                            startActivity(send)
+                            result.success(true)
+                        } catch (e: Exception) {
+                            result.success(false)
+                        }
+                    }
                     else -> result.notImplemented()
                 }
             }

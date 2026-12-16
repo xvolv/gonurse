@@ -160,14 +160,20 @@ void main() {
   group('selecting lines', () {
     late Box uiBox;
     late List<Uri> opened;
+    late List<(String, String)> shared;
     String? clipboard;
     var clipboardFails = false;
+
+    /// Whether the AI's app takes shared text (false: not installed).
+    var shareWorks = false;
 
     setUp(() async {
       uiBox = await Hive.openBox('ui', bytes: Uint8List(0));
       opened = [];
+      shared = [];
       clipboard = null;
       clipboardFails = false;
+      shareWorks = false;
     });
     tearDown(() => uiBox.close());
 
@@ -194,6 +200,11 @@ void main() {
             uiBoxProvider.overrideWithValue(uiBox),
             urlOpenerProvider.overrideWithValue((uri) async {
               opened.add(uri);
+              return true;
+            }),
+            textSharerProvider.overrideWithValue((app, text) async {
+              if (!shareWorks) return false;
+              shared.add((app, text));
               return true;
             }),
           ],
@@ -338,9 +349,27 @@ void main() {
       expect(find.text(AiTarget.chatGpt.copiedToast), findsOneWidget);
     });
 
-    testWidgets('the DeepSeek logo: same selection, copy and open', (
+    testWidgets('the DeepSeek app gets the prompt typed in by share', (
       tester,
     ) async {
+      shareWorks = true;
+      await pumpReader(tester, ai: AiTarget.deepSeek);
+      await doubleTap(tester, 1);
+      await tester.tap(deepSeek);
+      await tester.pump();
+      final prompt = buildPrompt(
+        AskMode.explain.defaultTemplate,
+        course,
+        digoxin,
+        [line(1)],
+      );
+      expect(shared, [('com.deepseek.chat', prompt)]);
+      expect(clipboard, prompt, reason: 'backup copy');
+      expect(opened, isEmpty, reason: 'the website is not opened as well');
+      expect(find.text(AiTarget.deepSeek.openedToast!), findsOneWidget);
+    });
+
+    testWidgets('no DeepSeek app: copy and open the website', (tester) async {
       await pumpReader(tester, ai: AiTarget.deepSeek);
       await doubleTap(tester, 2);
       await doubleTap(tester, 1);
