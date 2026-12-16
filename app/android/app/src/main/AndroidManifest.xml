@@ -1,6 +1,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Downloads updated notes from GitHub. -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Installs a downloaded GoNurse update (Android asks the user). -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
     <application
         android:label="GoNurse"
         android:name="${applicationName}"

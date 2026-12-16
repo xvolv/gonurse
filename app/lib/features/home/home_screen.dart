@@ -1,3 +1,4 @@
+import '../update/app_update.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
@@ -49,6 +50,7 @@ class HomeScreen extends ConsumerWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
+                    const UpdateCard(),
                     const FreeVersionCard(),
                     const SectionLabel('Study'),
                     ListGroup(

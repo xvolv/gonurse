@@ -38,3 +38,10 @@ const supabaseKey = 'sb_publishable_8KbV4IjY25AqVTUczef00Q_dVxHKLbz';
 /// The course open before unlocking until the server's setting arrives
 /// (the admin can change it); every other course is locked.
 const freeCourse = 'pharmacology';
+
+/// The latest GoNurse release on GitHub (the app offers it as an update).
+const latestReleaseApi =
+    'https://api.github.com/repos/xvolv/gonurse-apk/releases/latest';
+
+/// The APK's file name on each release.
+const releaseApkName = 'GoNurse.apk';

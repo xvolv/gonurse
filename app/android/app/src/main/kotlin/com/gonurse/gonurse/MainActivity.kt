@@ -63,6 +63,34 @@ class MainActivity : FlutterActivity() {
                             result.success(false)
                         }
                     }
+                    // The installed version, e.g. "1.1.0" (app updates).
+                    "appVersion" -> result.success(
+                        packageManager.getPackageInfo(packageName, 0).versionName
+                    )
+                    // Opens Android's installer for a downloaded update (an
+                    // APK in cache/update, shared through the FileProvider).
+                    "installApk" -> {
+                        try {
+                            val file = File(call.arguments as String)
+                            val uri = FileProvider.getUriForFile(this, "$packageName.files", file)
+                            // INSTALL_PACKAGE goes straight to Android's own
+                            // installer; a plain VIEW would offer every app
+                            // that claims APK files (file managers, WPS ...).
+                            @Suppress("DEPRECATION")
+                            startActivity(
+                                Intent(Intent.ACTION_INSTALL_PACKAGE).apply {
+                                    setDataAndType(uri, "application/vnd.android.package-archive")
+                                    addFlags(
+                                        Intent.FLAG_GRANT_READ_URI_PERMISSION or
+                                            Intent.FLAG_ACTIVITY_NEW_TASK
+                                    )
+                                }
+                            )
+                            result.success(true)
+                        } catch (e: Exception) {
+                            result.error("install", e.message, null)
+                        }
+                    }
                     else -> result.notImplemented()
                 }
             }
