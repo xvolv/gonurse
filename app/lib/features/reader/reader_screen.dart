@@ -43,8 +43,11 @@ class LastPosition {
       box.put(key, {'course': courseId, 'note': noteId, 'offset': offset});
 }
 
-/// Notes one per page. Swiping moves through the whole course in order, so
-/// the end of a topic continues into the next topic.
+/// One unit per page: all its notes in one scroll (see [UnitPage]), so
+/// tapping a unit is enough to read it. Swiping moves to the next unit.
+///
+/// [noteId] is a unit (`unit:<id>`) or one note: then its unit opens at
+/// that note's title (from search, Resume, related notes, the exam).
 class ReaderScreen extends ConsumerStatefulWidget {
   const ReaderScreen({
     super.key,
@@ -90,14 +93,33 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
   /// Marks per note ID, read from the box the first time a note shows.
   final _marks = <String, List<Stroke>>{};
 
+  /// Where to scroll on each unit page (a note's title), by unit page ID.
+  final _jumps = <String, JumpTo>{};
+
+  /// The unit page and line for a unit or note ID; null if unknown.
+  (int, int?)? _find(Course course, String id) {
+    for (final (i, u) in course.units.indexed) {
+      if (UnitPage.idOf(u) == id) return (i, null);
+    }
+    final unit = course.unitByNoteId[id];
+    if (unit == null) return null;
+    return (course.units.indexOf(unit), course.pageOf(unit).starts[id]);
+  }
+
   @override
   void initState() {
     super.initState();
     final course = ref.read(courseProvider(widget.courseId));
-    final i = course?.allNotes.indexWhere((n) => n.id == widget.noteId) ?? -1;
-    _index = i < 0 ? 0 : i;
+    final found = course == null ? null : _find(course, widget.noteId);
+    _index = found?.$1 ?? 0;
     _pages = PageController(initialPage: _index);
-    _save(widget.noteId, widget.initialOffset);
+    if (course != null && course.units.isNotEmpty) {
+      final page = course.pageOf(course.units[_index]).note.id;
+      final line = found?.$2;
+      // A note asked for: its title; a unit: where she was.
+      if (line != null && line > 1) _jumps[page] = JumpTo(line);
+      _save(page, line == null ? widget.initialOffset : 0);
+    }
     _lifecycle = AppLifecycleListener(onResume: _showPendingHighlight);
     readingStarted();
     // Also covers the app being closed while she was in the AI app.
@@ -157,13 +179,16 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     );
   }
 
-  /// Sends the selected lines (in note order) to the AI with [mode].
-  void _send(Note note, AiTarget target, AskMode mode) {
+  /// Sends the selected lines (in order) to the AI with [mode]; the prompt
+  /// names the note the first line comes from.
+  void _send(UnitPage page, AiTarget target, AskMode mode) {
+    final note = page.note;
     final lines = [
       for (final b in note.readable)
         if (_selected.contains(b.n)) b,
     ];
     if (lines.isEmpty) return;
+    final from = page.sourceOf[lines.first.n];
     setState(_selected.clear);
     _justAsked?.cancel();
     _justAsked = Timer(const Duration(seconds: 2), () {});
@@ -171,11 +196,32 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
       context: context,
       ref: ref,
       course: ref.read(courseProvider(widget.courseId))!,
-      note: note,
+      note: from == null ? note : _askNote(note, from),
       lines: lines,
       mode: mode,
       target: target,
     );
+  }
+
+  /// The note named in the prompt, with the unit page's ID so the lines
+  /// light up on this page when she comes back.
+  Note _askNote(Note page, Note from) => Note(
+    id: page.id,
+    title: from.title,
+    path: from.path,
+    blocks: page.blocks,
+  );
+
+  /// Opens a unit or note: its unit page, at that note's title.
+  void _open(Course course, String id) {
+    final found = _find(course, id);
+    if (found == null) return;
+    final (i, line) = found;
+    final page = course.pageOf(course.units[i]).note.id;
+    setState(() {
+      if (line != null) _jumps[page] = JumpTo(line);
+    });
+    if (i != _index) _pages.jumpToPage(i);
   }
 
   @override
@@ -187,15 +233,14 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     if (course == null) {
       return const Scaffold(body: Center(child: CircularProgressIndicator()));
     }
-    final notes = course.allNotes;
-    final current = notes[_index.clamp(0, notes.length - 1)];
-    final topic = course.topicByNoteId[current.id]!;
-    final position =
-        '[ ${topic.notes.indexOf(current) + 1} | ${topic.notes.length} ]';
+    final units = course.units;
+    final unit = units[_index.clamp(0, units.length - 1)];
+    final current = course.pageOf(unit).note;
+    final position = '[ ${_index + 1} | ${units.length} ]';
 
     return Scaffold(
       appBar: PageTopBar(
-        title: Text(topic.title, overflow: TextOverflow.ellipsis),
+        title: Text(unit.title, overflow: TextOverflow.ellipsis),
         actions: [
           if (_selected.isNotEmpty)
             IconButton(
@@ -239,7 +284,7 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
             ),
       body: Stack(
         children: [
-          Positioned.fill(child: _notes(course, notes)),
+          Positioned.fill(child: _units(course)),
           if (_pen == null)
             Positioned.fill(
               child: DraggablePen(
@@ -256,43 +301,56 @@ class _ReaderScreenState extends ConsumerState<ReaderScreen> {
     );
   }
 
-  Widget _notes(Course course, List<Note> notes) => PageView.builder(
-    controller: _pages,
-    // While marking, one finger draws instead of turning the page.
-    physics: _marking ? const NeverScrollableScrollPhysics() : null,
-    itemCount: notes.length,
-    onPageChanged: (i) {
-      // The selection belongs to one note.
-      setState(() {
-        _index = i;
-        _selected.clear();
-      });
-      _save(notes[i].id, 0);
-    },
-    itemBuilder: (context, i) => NotePage(
-      key: ValueKey(notes[i].id),
-      course: course,
-      note: notes[i],
-      nextNote: i + 1 < notes.length ? notes[i + 1] : null,
-      initialOffset: notes[i].id == widget.noteId ? widget.initialOffset : 0,
-      onScrolled: (offset) => _save(notes[i].id, offset),
-      onOpenNote: (id) {
-        final target = notes.indexWhere((n) => n.id == id);
-        if (target >= 0) _pages.jumpToPage(target);
+  Widget _units(Course course) {
+    final units = course.units;
+    return PageView.builder(
+      controller: _pages,
+      // While marking, one finger draws instead of turning the page.
+      physics: _marking ? const NeverScrollableScrollPhysics() : null,
+      itemCount: units.length,
+      onPageChanged: (i) {
+        // The selection belongs to one page.
+        setState(() {
+          _index = i;
+          _selected.clear();
+          // A jump is used once: coming back to a unit keeps her place.
+          final here = course.pageOf(units[i]).note.id;
+          _jumps.removeWhere((id, _) => id != here);
+        });
+        _save(course.pageOf(units[i]).note.id, 0);
       },
-      selectedLines: i == _index ? _selected : const {},
-      selectionActions: i == _index && _selected.isNotEmpty && !_marking
-          ? AskAiChoices(
-              onSend: (target, mode) => _send(notes[i], target, mode),
-            )
-          : null,
-      onToggleLine: _toggle,
-      highlightedLines: _highlight?.noteId == notes[i].id
-          ? _highlight!.lines
-          : const {},
-      marks: _marksOf(notes[i].id),
-      onMarks: (m) => _setMarks(notes[i].id, m),
-      pen: i == _index && _marking ? _pen : null,
-    ),
-  );
+      itemBuilder: (context, i) {
+        final page = course.pageOf(units[i]);
+        final note = page.note;
+        final next = i + 1 < units.length
+            ? course.pageOf(units[i + 1]).note
+            : null;
+        return NotePage(
+          key: ValueKey(note.id),
+          course: course,
+          note: note,
+          nextNote: next,
+          jump: _jumps[note.id],
+          initialOffset: i == _index && widget.noteId == note.id
+              ? widget.initialOffset
+              : 0,
+          onScrolled: (offset) => _save(note.id, offset),
+          onOpenNote: (id) => _open(course, id),
+          selectedLines: i == _index ? _selected : const {},
+          selectionActions: i == _index && _selected.isNotEmpty && !_marking
+              ? AskAiChoices(
+                  onSend: (target, mode) => _send(page, target, mode),
+                )
+              : null,
+          onToggleLine: _toggle,
+          highlightedLines: _highlight?.noteId == note.id
+              ? _highlight!.lines
+              : const {},
+          marks: _marksOf(note.id),
+          onMarks: (m) => _setMarks(note.id, m),
+          pen: i == _index && _marking ? _pen : null,
+        );
+      },
+    );
+  }
 }

@@ -28,6 +28,7 @@ class NotePage extends ConsumerStatefulWidget {
     this.onMarks,
     this.pen,
     this.selectionActions,
+    this.jump,
   });
 
   final Course course;
@@ -55,6 +56,9 @@ class NotePage extends ConsumerStatefulWidget {
   /// logos).
   final Widget? selectionActions;
 
+  /// Scrolls to this block (a note's title in a unit) when it changes.
+  final JumpTo? jump;
+
   @override
   ConsumerState<NotePage> createState() => _NotePageState();
 }
@@ -66,6 +70,39 @@ class _NotePageState extends ConsumerState<NotePage> {
   late final _scroll = ScrollController(
     initialScrollOffset: widget.initialOffset,
   );
+
+  /// Keys of the topic and note titles, to scroll to them.
+  final _titleKeys = <int, GlobalKey>{};
+
+  @override
+  void initState() {
+    super.initState();
+    _jump(widget.jump);
+  }
+
+  @override
+  void didUpdateWidget(NotePage old) {
+    super.didUpdateWidget(old);
+    if (!identical(widget.jump, old.jump)) _jump(widget.jump);
+  }
+
+  void _jump(JumpTo? to) {
+    if (to == null) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final target = _titleKeys[to.line]?.currentContext;
+      if (target == null || !mounted || !_scroll.hasClients) return;
+      final box = target.findRenderObject() as RenderBox?;
+      final list =
+          _scroll.position.context.storageContext.findRenderObject()
+              as RenderBox?;
+      if (box == null || list == null) return;
+      final y = box.localToGlobal(Offset.zero, ancestor: list).dy;
+      _scroll.jumpTo(
+        (_scroll.offset + y - 12).clamp(0, _scroll.position.maxScrollExtent),
+      );
+      widget.onScrolled(_scroll.offset);
+    });
+  }
 
   @override
   void dispose() {
@@ -138,6 +175,11 @@ class _NotePageState extends ConsumerState<NotePage> {
                             ),
                           ),
                         _BlockView(
+                          key:
+                              block.type == BlockType.section ||
+                                  block.type == BlockType.topic
+                              ? _titleKeys.putIfAbsent(block.n, GlobalKey.new)
+                              : null,
                           block: block,
                           body: body,
                           selected: widget.selectedLines.contains(block.n),
@@ -261,8 +303,16 @@ class _NoteLink extends StatelessWidget {
   }
 }
 
+/// A request to scroll to block [line]; a new object each time, so the
+/// same line can be asked for twice.
+class JumpTo {
+  final int line;
+  JumpTo(this.line);
+}
+
 class _BlockView extends StatelessWidget {
   const _BlockView({
+    super.key,
     required this.block,
     required this.body,
     required this.onDoubleTap,
@@ -289,6 +339,41 @@ class _BlockView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final colors = Theme.of(context).colorScheme;
+    if (block.type == BlockType.topic) {
+      // A topic over several notes: a small label with a rule.
+      return Padding(
+        padding: const EdgeInsets.only(top: 40, bottom: 0),
+        child: Container(
+          padding: const EdgeInsets.only(top: 10),
+          decoration: BoxDecoration(
+            border: Border(top: BorderSide(color: colors.primary, width: 2)),
+          ),
+          child: Text(
+            block.text.toUpperCase(),
+            style: TextStyle(
+              fontSize: 12.5,
+              fontWeight: FontWeight.w800,
+              letterSpacing: 1,
+              color: colors.secondary,
+            ),
+          ),
+        ),
+      );
+    }
+    if (block.type == BlockType.section) {
+      // A note's title inside the unit.
+      return Padding(
+        padding: const EdgeInsets.only(top: 34, bottom: 2),
+        child: Text(
+          block.text,
+          style: TextStyle(
+            fontSize: body * 1.32,
+            fontWeight: FontWeight.w800,
+            height: 1.25,
+          ),
+        ),
+      );
+    }
     if (block.isHeading) {
       return Padding(
         padding: const EdgeInsets.only(top: 26, bottom: 4),

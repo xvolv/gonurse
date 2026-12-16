@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 
 import '../../data/providers.dart';
+import '../../models/course.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
 import '../access/access.dart';
@@ -178,8 +179,16 @@ class _ResumeButton extends ConsumerWidget {
   Widget _button(BuildContext context, WidgetRef ref, LastPosition? last) {
     if (last == null) return const SizedBox.shrink();
     final entry = courses.where((c) => c.id == last.courseId).firstOrNull;
-    final note = entry?.course.notesById[last.noteId];
-    if (note == null) return const SizedBox.shrink();
+    final course = entry?.course;
+    // A unit (read as one page) or, from before, one note.
+    final title = course == null
+        ? null
+        : course.notesById[last.noteId]?.title ??
+              course.units
+                  .where((u) => UnitPage.idOf(u) == last.noteId)
+                  .firstOrNull
+                  ?.title;
+    if (title == null) return const SizedBox.shrink();
     // Read before it was locked: nothing to resume.
     if (!ref.watch(courseOpenProvider(last.courseId))) {
       return const SizedBox.shrink();
@@ -196,7 +205,7 @@ class _ResumeButton extends ConsumerWidget {
     return _ResumeChip(
       key: const ValueKey('continue-reading'),
       onPressed: open,
-      semantics: 'Resume ${note.title}',
+      semantics: 'Resume $title',
     );
   }
 }

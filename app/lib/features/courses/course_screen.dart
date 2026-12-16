@@ -8,7 +8,6 @@ import '../../data/providers.dart';
 import '../../models/course.dart';
 import '../../widgets/brand.dart';
 import '../reader/reader_screen.dart';
-import 'unit_screen.dart';
 import '../../widgets/floating_top_bar.dart';
 
 /// A course: its units as cards, and a search over all its notes.
@@ -82,14 +81,23 @@ class _CourseScreenState extends ConsumerState<CourseScreen> {
         itemBuilder: (context, i) => _UnitCard(
           number: i + 1,
           unit: course.units[i],
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (_) => UnitScreen(
-                courseId: widget.courseId,
-                unitId: course.units[i].id,
+          // Straight into the whole unit, where she left it if she was
+          // reading it last.
+          onTap: () {
+            final id = UnitPage.idOf(course.units[i]);
+            final last = LastPosition.read(ref.read(uiBoxProvider));
+            final here =
+                last?.courseId == widget.courseId && last?.noteId == id;
+            Navigator.of(context).push(
+              MaterialPageRoute(
+                builder: (_) => ReaderScreen(
+                  courseId: widget.courseId,
+                  noteId: id,
+                  initialOffset: here ? last!.offset : 0,
+                ),
               ),
-            ),
-          ),
+            );
+          },
         ),
       ),
     );

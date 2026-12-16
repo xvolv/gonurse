@@ -66,6 +66,90 @@ class Course {
   );
 
   int get noteCount => allNotes.length;
+
+  /// The unit each note belongs to, by note ID.
+  late final Map<String, Unit> unitByNoteId = {
+    for (final u in units)
+      for (final t in u.topics)
+        for (final n in t.notes) n.id: u,
+  };
+
+  late final Map<String, UnitPage> _pages = {};
+
+  /// [unit] read as one page (built once).
+  UnitPage pageOf(Unit unit) => _pages[unit.id] ??= UnitPage.of(this, unit);
+}
+
+/// A whole unit as one note, so tapping a unit opens all of it: each topic
+/// with several notes gets its name, each note its title, then the note's
+/// blocks. Blocks are numbered again from 1 through the unit.
+class UnitPage {
+  /// The joined note; its ID is `unit:<unit id>`.
+  final Note note;
+
+  /// Where each note starts (its title block's number), by note ID.
+  final Map<String, int> starts;
+
+  /// The note each block came from, by block number.
+  final Map<int, Note> sourceOf;
+
+  const UnitPage(this.note, this.starts, this.sourceOf);
+
+  static String idOf(Unit unit) => 'unit:${unit.id}';
+
+  factory UnitPage.of(Course course, Unit unit) {
+    final blocks = <Block>[];
+    final starts = <String, int>{};
+    final sourceOf = <int, Note>{};
+    final inUnit = <String>{};
+    final links = <String>[];
+    Block again(Block b, BlockType type, {String? text}) => Block(
+      n: blocks.length + 1,
+      type: type,
+      text: text ?? b.text,
+      items: b.items,
+      ref: b.ref,
+    );
+    for (final t in unit.topics) {
+      if (t.notes.length > 1) {
+        blocks.add(
+          Block(n: blocks.length + 1, type: BlockType.topic, text: t.title),
+        );
+      }
+      for (final note in t.notes) {
+        inUnit.add(note.id);
+        final title = Block(
+          n: blocks.length + 1,
+          type: BlockType.section,
+          text: note.title,
+        );
+        starts[note.id] = title.n;
+        sourceOf[title.n] = note;
+        blocks.add(title);
+        for (final b in note.blocks) {
+          final copy = again(b, b.type);
+          sourceOf[copy.n] = note;
+          blocks.add(copy);
+        }
+        links.addAll(note.links);
+      }
+    }
+    return UnitPage(
+      Note(
+        id: idOf(unit),
+        title: unit.title,
+        path: [course.course],
+        blocks: blocks,
+        // Related notes outside this unit, once each.
+        links: [
+          for (final id in {...links})
+            if (!inUnit.contains(id)) id,
+        ],
+      ),
+      starts,
+      sourceOf,
+    );
+  }
 }
 
 class Source {
@@ -215,6 +299,11 @@ const _legacyTitles = {
 };
 
 enum BlockType {
+  /// A topic's name, over its notes, when a unit is read as one page.
+  topic('topic'),
+
+  /// A note's title, when a unit is read as one page.
+  section('section'),
   heading('h'),
   paragraph('p'),
   bullets('list'),
@@ -261,7 +350,10 @@ class Block {
     ref: json['ref'] as String? ?? '',
   );
 
-  bool get isHeading => type == BlockType.heading;
+  bool get isHeading =>
+      type == BlockType.heading ||
+      type == BlockType.section ||
+      type == BlockType.topic;
 
   /// The block as plain text, e.g. for the AI prompt.
   String get plainText => switch (type) {

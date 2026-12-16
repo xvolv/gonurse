@@ -279,13 +279,13 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                         _Field(
                           key: const ValueKey('pay-name'),
                           controller: _name,
-                          label: 'ሙሉ ስምዎ',
+                          label: 'Name',
                           icon: Icons.person_outline,
                         ),
                         _Field(
                           key: const ValueKey('pay-phone'),
                           controller: _phone,
-                          label: 'ስልክ ቁጥርዎ',
+                          label: 'Phone Number',
                           icon: Icons.phone_outlined,
                           keyboard: TextInputType.phone,
                         ),

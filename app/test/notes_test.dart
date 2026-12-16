@@ -27,12 +27,16 @@ void main() {
       setUp(() async => uiBox = await Hive.openBox('ui', bytes: Uint8List(0)));
       tearDown(() => uiBox.close());
 
-      for (final note in course.allNotes) {
-        testWidgets('${note.id}: all text shown, no refs', (tester) async {
-          // Tall enough that the whole note is built.
+      // A unit is read as one page: every note in it shows all its text.
+      for (final unit in course.units) {
+        testWidgets('${unit.id}: all notes, all text shown, no refs', (
+          tester,
+        ) async {
+          // Tall enough that much of the unit is on screen.
           tester.view.physicalSize = const Size(800, 12000);
           tester.view.devicePixelRatio = 1;
           addTearDown(tester.view.reset);
+          final unitPage = course.pageOf(unit);
           await tester.pumpWidget(
             ProviderScope(
               overrides: [
@@ -40,24 +44,31 @@ void main() {
                 uiBoxProvider.overrideWithValue(uiBox),
               ],
               child: MaterialApp(
-                home: ReaderScreen(courseId: id, noteId: note.id),
+                home: ReaderScreen(courseId: id, noteId: unitPage.note.id),
               ),
             ),
           );
           await tester.pumpAndSettle();
 
-          final page = find.byKey(ValueKey(note.id));
-          for (final b in note.blocks) {
-            for (final text in b.items.isEmpty ? [b.text] : b.items) {
-              expect(
-                find.descendant(of: page, matching: find.text(text)),
-                findsWidgets,
-                reason: '#${b.n}',
-              );
+          final page = find.byKey(ValueKey(unitPage.note.id));
+          for (final note in [for (final t in unit.topics) ...t.notes]) {
+            expect(
+              find.descendant(of: page, matching: find.text(note.title)),
+              findsWidgets,
+              reason: '${note.id} title',
+            );
+            for (final b in note.blocks) {
+              for (final text in b.items.isEmpty ? [b.text] : b.items) {
+                expect(
+                  find.descendant(of: page, matching: find.text(text)),
+                  findsWidgets,
+                  reason: '${note.id} #${b.n}',
+                );
+              }
             }
-          }
-          for (final b in note.blocks.where((b) => b.ref.isNotEmpty)) {
-            expect(find.text(b.ref), findsNothing);
+            for (final b in note.blocks.where((b) => b.ref.isNotEmpty)) {
+              expect(find.text(b.ref), findsNothing);
+            }
           }
         });
       }
