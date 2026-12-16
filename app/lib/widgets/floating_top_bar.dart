@@ -6,7 +6,6 @@ import '../features/access/access_button.dart';
 
 import '../features/settings/settings_button.dart';
 import '../features/shell/app_shell.dart';
-import 'ecg_line.dart';
 
 /// A white top bar that floats like the bottom dock: a rounded pill with
 /// room on every side and a soft shadow. Use as `Scaffold.appBar`.
@@ -93,8 +92,8 @@ class FloatingTopBar extends StatelessWidget implements PreferredSizeWidget {
   }
 }
 
-/// The floating top bar of the main pages: round logo, the page name (if
-/// any), a red heartbeat line, and Settings on the right.
+/// The floating top bar of the main pages: round logo, the page name (or
+/// on Home the slogan), and Unlock and Settings on the right.
 class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
   const BrandTopBar({super.key, this.label});
 
@@ -131,30 +130,24 @@ class BrandTopBar extends StatelessWidget implements PreferredSizeWidget {
           const SizedBox(width: 12),
           Text(label),
         ],
-        // A red heartbeat line up to Settings.
+        // Home: the slogan in small digital letters. Other pages: nothing
+        // more, so the bar stays calm.
         Expanded(
-          child: Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 14),
-            child: label == null
-                // Home: the slogan in small digital letters under the line.
-                ? Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      EcgLine(
-                        color: Theme.of(context).colorScheme.primary,
-                        height: 22,
-                      ),
-                      const SizedBox(height: 3),
-                      SegmentText(
-                        'ace your exit exam',
-                        key: const ValueKey('slogan'),
-                        height: 8,
-                        color: Theme.of(context).colorScheme.primary,
-                      ),
-                    ],
-                  )
-                : EcgLine(color: Theme.of(context).colorScheme.primary),
-          ),
+          child: label == null
+              ? Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 14),
+                  // Shrinks on a narrow phone instead of overflowing.
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: SegmentText(
+                      'ace your exit exam',
+                      key: const ValueKey('slogan'),
+                      height: 11,
+                      color: Theme.of(context).colorScheme.primary,
+                    ),
+                  ),
+                )
+              : const SizedBox.shrink(),
         ),
       ],
     ),
