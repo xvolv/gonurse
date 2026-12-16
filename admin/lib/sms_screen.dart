@@ -20,13 +20,15 @@ class _SmsScreenState extends State<SmsScreen> {
   bool _scanning = false;
   Timer? _timer;
 
-  final _stream = db
-      .from('sms')
-      .stream(primaryKey: ['id'])
-      .order('created_at', ascending: false)
-      .limit(100);
+  final _stream = live(
+    () => db
+        .from('sms')
+        .stream(primaryKey: ['id'])
+        .order('created_at', ascending: false)
+        .limit(100),
+  );
 
-  final _payments = db.from('payments').stream(primaryKey: ['id']);
+  final _payments = live(() => db.from('payments').stream(primaryKey: ['id']));
 
   @override
   void initState() {

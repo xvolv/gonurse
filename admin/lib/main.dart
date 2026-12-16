@@ -2,6 +2,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
+import 'api.dart';
 import 'config.dart';
 import 'home.dart';
 import 'login_screen.dart';
@@ -12,6 +13,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp();
   await Supabase.initialize(url: supabaseUrl, publishableKey: supabaseKey);
+  watchResume();
   runApp(const AdminApp());
 }
 

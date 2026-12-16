@@ -22,10 +22,12 @@ class _PaymentsScreenState extends State<PaymentsScreen> {
   String _filter = 'waiting';
   String _search = '';
 
-  final _stream = db
-      .from('payments')
-      .stream(primaryKey: ['id'])
-      .order('created_at', ascending: false);
+  final _stream = live(
+    () => db
+        .from('payments')
+        .stream(primaryKey: ['id'])
+        .order('created_at', ascending: false),
+  );
 
   bool _shows(Map p) {
     final status = p['status'] as String;

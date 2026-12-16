@@ -155,7 +155,9 @@ mixin LiveReload<T extends StatefulWidget> on State<T> {
   @override
   void initState() {
     super.initState();
-    _live = db.from('payments').stream(primaryKey: ['id']).listen((_) {
+    _live = live(() => db.from('payments').stream(primaryKey: ['id'])).listen((
+      _,
+    ) {
       // The first event is what is there now: already loaded.
       if (_first) {
         _first = false;

@@ -15,10 +15,12 @@ class NewsScreen extends StatefulWidget {
 }
 
 class _NewsScreenState extends State<NewsScreen> {
-  final _stream = db
-      .from('news')
-      .stream(primaryKey: ['id'])
-      .order('date', ascending: false);
+  final _stream = live(
+    () => db
+        .from('news')
+        .stream(primaryKey: ['id'])
+        .order('date', ascending: false),
+  );
   bool _deleted = false;
   bool _fetching = false;
 
