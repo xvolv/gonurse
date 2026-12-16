@@ -238,9 +238,9 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                       else if (_waiting)
                         _Waiting(state: state!, telegram: shop.telegram)
                       else ...[
-                        const SectionLabel('1  በቴሌብር ይክፈሉ'),
+                        const SectionLabel('በቴሌብር ይክፈሉ'),
                         _PayTo(shop: shop),
-                        const SectionLabel('2  መክፈልዎን ያሳዩን'),
+                        const SectionLabel('መክፈልዎን ያሳዩን'),
                         if (state?.status == PayStatus.rejected &&
                             !state!.quiet)
                           _Notice(
