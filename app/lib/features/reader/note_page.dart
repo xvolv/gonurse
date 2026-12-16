@@ -69,7 +69,27 @@ class _NotePageState extends ConsumerState<NotePage> {
 
   late final _scroll = ScrollController(
     initialScrollOffset: widget.initialOffset,
-  );
+  )..addListener(_onScroll);
+
+  /// Whether the "back to the top" arrow shows: once she is a screen down.
+  bool _farDown = false;
+
+  void _onScroll() {
+    final far =
+        _scroll.hasClients &&
+        _scroll.offset > _scroll.position.viewportDimension * 0.8;
+    if (far != _farDown) setState(() => _farDown = far);
+  }
+
+  /// Back to the start of the unit at once, however far down she is.
+  void _toTop() {
+    if (!_scroll.hasClients) return;
+    _scroll.animateTo(
+      0,
+      duration: const Duration(milliseconds: 350),
+      curve: Curves.easeOutCubic,
+    );
+  }
 
   /// Keys of the topic and note titles, to scroll to them.
   final _titleKeys = <int, GlobalKey>{};
@@ -122,7 +142,7 @@ class _NotePageState extends ConsumerState<NotePage> {
         .where((b) => widget.selectedLines.contains(b.n))
         .lastOrNull;
 
-    return NotificationListener<ScrollEndNotification>(
+    final page = NotificationListener<ScrollEndNotification>(
       onNotification: (_) {
         widget.onScrolled(_scroll.offset);
         return false;
@@ -227,6 +247,28 @@ class _NotePageState extends ConsumerState<NotePage> {
           ),
         ),
       ),
+    );
+    return Stack(
+      children: [
+        Positioned.fill(child: page),
+        // Bottom left: back to the top. A bare arrow, like the pen.
+        if (_farDown)
+          Positioned(
+            left: 4,
+            bottom: 4,
+            child: SafeArea(
+              top: false,
+              child: IconButton(
+                key: const ValueKey('to-top'),
+                tooltip: 'Back to the top',
+                iconSize: 36,
+                color: colors.primary,
+                icon: const Icon(Icons.arrow_upward),
+                onPressed: _toTop,
+              ),
+            ),
+          ),
+      ],
     );
   }
 }

@@ -164,6 +164,58 @@ void main() {
     expect(savedNote(), 'unit:u1');
   });
 
+  testWidgets('far down a unit, the arrow at the bottom left goes back to '
+      'the top', (tester) async {
+    // A long unit: one note of 80 paragraphs.
+    final long = Course.fromJson({
+      'course': 'Long',
+      'version': 1,
+      'sources': <String, dynamic>{},
+      'units': [
+        {
+          'id': 'long',
+          'title': 'Long unit',
+          'topics': [
+            {
+              'title': 'All',
+              'notes': [
+                {
+                  'id': 'n',
+                  'title': 'Everything',
+                  'blocks': [
+                    for (var i = 1; i <= 80; i++)
+                      {'type': 'p', 'text': 'Paragraph $i of the long note.'},
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    });
+    await pumpReader(tester, 'unit:long', course: long);
+    tester.view.physicalSize = const Size(420, 900);
+    await tester.pumpAndSettle();
+    final toTop = find.byKey(const ValueKey('to-top'));
+    expect(toTop, findsNothing, reason: 'at the top already');
+
+    final scroll = tester.state<ScrollableState>(
+      find.byWidgetPredicate(
+        (w) => w is Scrollable && w.axisDirection == AxisDirection.down,
+      ),
+    );
+    scroll.position.jumpTo(scroll.position.maxScrollExtent);
+    await tester.pumpAndSettle();
+    expect(toTop, findsOneWidget);
+    expect(tester.getCenter(toTop).dx, lessThan(100), reason: 'bottom left');
+
+    await tester.tap(toTop);
+    await tester.pumpAndSettle();
+    expect(scroll.position.pixels, 0);
+    expect(find.text('Paragraph 1 of the long note.'), findsOneWidget);
+    expect(toTop, findsNothing);
+  });
+
   testWidgets('a note opens its unit at that note', (tester) async {
     await pumpReader(tester, 'nitrates');
     expect(find.text('Digoxin'), findsOneWidget, reason: 'the whole unit');
