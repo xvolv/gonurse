@@ -31,7 +31,7 @@ final sample = Course.fromJson({
               'id': 'digoxin',
               'title': 'Digoxin',
               'path': ['Heart', 'Heart failure'],
-              'links': ['nitrates'],
+              'links': ['salbutamol'],
               'blocks': [
                 {
                   'type': 'p',
@@ -85,6 +85,25 @@ final sample = Course.fromJson({
         },
       ],
     },
+    {
+      'id': 'u2',
+      'title': 'Lungs',
+      'topics': [
+        {
+          'title': 'Asthma',
+          'notes': [
+            {
+              'id': 'salbutamol',
+              'title': 'Salbutamol',
+              'path': ['Lungs', 'Asthma'],
+              'blocks': [
+                {'type': 'p', 'text': 'Salbutamol opens the airways.'},
+              ],
+            },
+          ],
+        },
+      ],
+    },
   ],
 });
 
@@ -119,53 +138,62 @@ void main() {
 
   String? savedNote() => (uiBox.get('last_note') as Map?)?['note'] as String?;
 
-  testWidgets('a note reads as text: headings, paragraphs, bullets, steps, '
-      'Remember; no refs shown', (tester) async {
-    await pumpReader(tester, 'digoxin');
-    expect(find.text('HEART  ·  HEART FAILURE'), findsOneWidget);
-    expect(find.text('Digoxin'), findsOneWidget);
-    expect(find.text('1 / 2'), findsOneWidget, reason: 'position in topic');
+  testWidgets('a unit reads as one page: topic names, note titles, '
+      'headings, paragraphs, bullets, steps, Remember; no refs shown', (
+    tester,
+  ) async {
+    await pumpReader(tester, 'unit:u1');
+    expect(find.text('SAMPLE COURSE'), findsOneWidget);
+    expect(find.text('Heart'), findsWidgets, reason: 'unit title');
+    expect(find.text('[ 1 | 2 ]'), findsOneWidget, reason: 'unit of units');
+    // A topic with several notes gets its name; a one-note topic doesn't.
+    expect(find.text('HEART FAILURE'), findsOneWidget);
+    expect(find.text('ANGINA'), findsNothing);
+    for (final title in ['Digoxin', 'Dobutamine', 'Nitrates']) {
+      expect(find.text(title), findsOneWidget, reason: 'note title');
+    }
+    expect(find.text('Dobutamine is given by IV infusion.'), findsOneWidget);
+    expect(find.text('Nitrates relieve chest pain.'), findsOneWidget);
     expect(find.text('How it works'), findsOneWidget);
     expect(find.text('It blocks the sodium–potassium pump.'), findsOneWidget);
     expect(find.text('Congestive heart failure'), findsOneWidget);
-    expect(find.text('Atrial fibrillation'), findsOneWidget);
     expect(find.text('Stop digoxin.'), findsOneWidget);
     expect(find.text('1'), findsOneWidget, reason: 'step number');
-    expect(find.text('2'), findsOneWidget);
     expect(find.text('REMEMBER'), findsOneWidget);
-    expect(
-      find.text('Low potassium makes a normal dose toxic.'),
-      findsOneWidget,
-    );
     expect(find.textContaining('p.9'), findsNothing);
-    expect(savedNote(), 'digoxin');
+    expect(savedNote(), 'unit:u1');
   });
 
-  testWidgets('swiping past the end of a topic continues into the next topic', (
-    tester,
-  ) async {
-    await pumpReader(tester, 'dobutamine');
+  testWidgets('a note opens its unit at that note', (tester) async {
+    await pumpReader(tester, 'nitrates');
+    expect(find.text('Digoxin'), findsOneWidget, reason: 'the whole unit');
+    expect(find.text('Nitrates relieve chest pain.'), findsOneWidget);
+    expect(savedNote(), 'unit:u1');
+  });
+
+  testWidgets('swiping moves to the next unit', (tester) async {
+    await pumpReader(tester, 'unit:u1');
     await tester.fling(find.byType(PageView), const Offset(-400, 0), 2000);
     await tester.pumpAndSettle();
-    expect(find.text('Nitrates relieve chest pain.'), findsOneWidget);
-    expect(find.text('Angina'), findsOneWidget, reason: 'app bar: topic');
-    expect(savedNote(), 'nitrates');
+    expect(find.text('Salbutamol opens the airways.'), findsOneWidget);
+    expect(find.text('[ 2 | 2 ]'), findsOneWidget);
+    expect(savedNote(), 'unit:u2');
   });
 
-  testWidgets('"Next" opens the next note; related notes open too', (
+  testWidgets('"Next" opens the next unit; a related note opens its unit', (
     tester,
   ) async {
-    await pumpReader(tester, 'digoxin');
+    await pumpReader(tester, 'unit:u1');
     expect(find.text('RELATED NOTES'), findsOneWidget);
     await tester.tap(find.byKey(const ValueKey('next-note')));
     await tester.pumpAndSettle();
-    expect(find.text('Dobutamine is given by IV infusion.'), findsOneWidget);
+    expect(find.text('Salbutamol opens the airways.'), findsOneWidget);
 
-    await pumpReader(tester, 'digoxin');
-    await tester.tap(find.text('Nitrates'));
+    await pumpReader(tester, 'unit:u1');
+    await tester.tap(find.text('Salbutamol').last);
     await tester.pumpAndSettle();
-    expect(find.text('Nitrates relieve chest pain.'), findsOneWidget);
-    expect(savedNote(), 'nitrates');
+    expect(find.text('Salbutamol opens the airways.'), findsOneWidget);
+    expect(savedNote(), 'unit:u2');
   });
 
   testWidgets('long-press a block: "Open in my notes" for each of its refs', (

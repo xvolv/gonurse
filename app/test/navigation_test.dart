@@ -126,7 +126,8 @@ void main() {
       final note = courses['pharmacology']!.notesById['cvs-digoxin']!;
       expect(find.text(note.title), findsOneWidget);
       await tap(tester, find.text(note.title));
-      expect((uiBox.get('last_note') as Map)['note'], 'cvs-digoxin');
+      // The note opens inside its unit's page.
+      expect((uiBox.get('last_note') as Map)['note'], 'unit:cvs');
     });
 
     testWidgets('home offers to continue the last note', (tester) async {

@@ -125,7 +125,8 @@ void main() {
       await tester.pageBack();
       await tester.pumpAndSettle();
       expect(find.text(block.text), findsOneWidget);
-      expect((uiBox.get('last_note') as Map)['note'], note.id);
+      // Back in the note's unit page.
+      expect((uiBox.get('last_note') as Map)['note'], startsWith('unit:'));
     });
 
     // Each course's refs open that course's files.

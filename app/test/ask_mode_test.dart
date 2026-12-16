@@ -21,8 +21,14 @@ void main() {
         as Map<String, dynamic>,
   );
   final digoxin = course.notesById['cvs-digoxin']!;
-  // The n-th block she can select (headings are skipped).
-  Block line(int n) => digoxin.readable[n - 1];
+  // Digoxin is read inside its unit's page, numbered through the unit.
+  final unitPage = course.pageOf(course.unitByNoteId[digoxin.id]!);
+  final digoxinLines = [
+    for (final b in unitPage.note.readable)
+      if (unitPage.sourceOf[b.n]?.id == digoxin.id) b,
+  ];
+  // The n-th block of digoxin she can select (headings are skipped).
+  Block line(int n) => digoxinLines[n - 1];
 
   group('templates', () {
     test('fills topic and text', () {
@@ -290,7 +296,7 @@ void main() {
       expect(opened.single.queryParameters['q'], prompt);
       expect(find.text(AiTarget.chatGpt.openedToast!), findsOneWidget);
       expect(uiBox.get('ask_pending'), {
-        'note': 'cvs-digoxin',
+        'note': unitPage.note.id,
         'lines': [line(1).n, line(3).n],
       });
       await tester.pumpAndSettle();
@@ -372,6 +378,8 @@ void main() {
       await pumpReader(tester);
       await doubleTap(tester, 2);
       await doubleTap(tester, 3);
+      await tester.ensureVisible(chatGpt);
+      await tester.pumpAndSettle();
       await tester.tap(chatGpt);
       await tester.pumpAndSettle();
 

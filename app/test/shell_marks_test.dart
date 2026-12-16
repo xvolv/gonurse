@@ -6,6 +6,7 @@ import 'package:gonurse/data/providers.dart';
 import 'package:gonurse/features/reader/marks.dart';
 import 'package:gonurse/features/reader/reader_screen.dart';
 import 'package:gonurse/main.dart';
+import 'package:gonurse/models/course.dart';
 import 'package:hive/hive.dart';
 
 import 'settings_screen_test.dart' show FakeRepository, loadCourse;
@@ -121,6 +122,41 @@ void main() {
 
   group('floating pen', () {
     final note = pharm.notesById['cvs-digoxin']!;
+    // A unit with digoxin alone, so its page starts with digoxin.
+    final unit = pharm.unitByNoteId[note.id]!;
+    final course = Course(
+      course: pharm.course,
+      version: pharm.version,
+      updated: pharm.updated,
+      language: pharm.language,
+      sources: pharm.sources,
+      units: [
+        Unit(
+          id: unit.id,
+          title: unit.title,
+          topics: [
+            Topic(title: note.title, notes: [note]),
+          ],
+        ),
+      ],
+    );
+    // Marks belong to the unit's page.
+    final unitPageId = UnitPage.idOf(unit);
+    final page = find.byKey(ValueKey(unitPageId));
+
+    final layer = find.byKey(const ValueKey('mark-layer'));
+
+    // Where the text starts: below the unit title and digoxin's title.
+    Offset textTop(WidgetTester tester) => Offset(
+      tester.getTopLeft(layer).dx,
+      tester.getTopLeft(layer).dy +
+          tester.getRect(find.text(note.title).first).top -
+          tester
+              .getRect(
+                find.descendant(of: page, matching: find.text(unit.title)),
+              )
+              .top,
+    );
 
     Future<void> openReader(WidgetTester tester) async {
       tester.view.physicalSize = const Size(420, 1200);
@@ -129,7 +165,7 @@ void main() {
       await tester.pumpWidget(
         ProviderScope(
           overrides: [
-            courseProvider.overrideWith((ref, id) => pharm),
+            courseProvider.overrideWith((ref, id) => course),
             uiBoxProvider.overrideWithValue(uiBox),
           ],
           child: const MaterialApp(
@@ -140,8 +176,7 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    List<Stroke> saved() =>
-        MarksStore.read(uiBox, 'pharmacology', 'cvs-digoxin');
+    List<Stroke> saved() => MarksStore.read(uiBox, 'pharmacology', unitPageId);
 
     Future<void> draw(WidgetTester tester, Offset from, Offset by) async {
       final g = await tester.startGesture(from);
@@ -152,8 +187,6 @@ void main() {
       await g.up();
       await tester.pumpAndSettle();
     }
-
-    final layer = find.byKey(const ValueKey('mark-layer'));
 
     testWidgets('the pen opens on Scroll: nothing is drawn, the note still '
         'scrolls; the pen on the bar closes it', (tester) async {
@@ -183,7 +216,7 @@ void main() {
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
       await tap(tester, find.byKey(const ValueKey('mark-pen'))); // the tool
 
-      final start = tester.getTopLeft(layer) + const Offset(40, 200);
+      final start = textTop(tester) + const Offset(40, 200);
       await draw(tester, start, const Offset(150, 30));
       expect(saved(), hasLength(1));
       expect(saved().single.tool, MarkTool.pen);
@@ -215,10 +248,12 @@ void main() {
       expect(title.inflate(1).contains(word.center), isTrue);
       expect(word.width, lessThan(title.width));
 
-      // In the blank gap between the course label and the title: nothing.
+      // In the blank gap between the unit title and the note title: nothing.
       final gap =
           (tester
-                  .getRect(find.text(note.path.join('  ·  ').toUpperCase()))
+                  .getRect(
+                    find.descendant(of: page, matching: find.text(unit.title)),
+                  )
                   .bottom +
               title.top) /
           2;
@@ -231,7 +266,7 @@ void main() {
       await openReader(tester);
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
       await tap(tester, find.byKey(const ValueKey('mark-textHighlighter')));
-      final origin = tester.getTopLeft(layer);
+      final origin = textTop(tester);
 
       final blue = markColors[1];
       await tap(tester, find.byKey(ValueKey('mark-color-${blue.toARGB32()}')));
@@ -266,7 +301,7 @@ void main() {
       await openReader(tester);
       await tap(tester, find.byKey(const ValueKey('mark-pen')));
       await tap(tester, find.byKey(const ValueKey('mark-pen'))); // the tool
-      final origin = tester.getTopLeft(layer);
+      final origin = textTop(tester);
 
       // A sideways swipe draws instead of moving to the next note.
       await draw(
