@@ -69,7 +69,30 @@ class _GoNurseAppState extends ConsumerState<GoNurseApp> {
     listenForIncomingPdfs(_takeIncoming);
     // Unlocks a phone whose payment was approved while the app was closed
     // (or after a reinstall), and locks one the student moved away from.
+    // Each check also counts as the app being opened (admin Stats).
+    _checkIn();
+    // Coming back to the app (Android often keeps it in memory, so this is
+    // most "opens"): again, at most every 30 minutes.
+    _lifecycle = AppLifecycleListener(onResume: _checkIn);
+  }
+
+  late final AppLifecycleListener _lifecycle;
+  DateTime? _lastCheckIn;
+
+  void _checkIn() {
+    final now = DateTime.now();
+    final last = _lastCheckIn;
+    if (last != null && now.difference(last) < const Duration(minutes: 30)) {
+      return;
+    }
+    _lastCheckIn = now;
     Future(() => ref.read(accessSyncProvider).sync());
+  }
+
+  @override
+  void dispose() {
+    _lifecycle.dispose();
+    super.dispose();
   }
 
   /// Adds PDFs from other apps to My files. One PDF opens at once (the one
