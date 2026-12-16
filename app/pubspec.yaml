@@ -73,6 +73,7 @@ flutter:
   assets:
     - assets/logo.png
     - assets/ai/
+    - assets/pay/
 
 
 

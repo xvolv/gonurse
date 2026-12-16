@@ -678,38 +678,47 @@ class _ProofChoice extends StatelessWidget {
   final bool byScreenshot;
   final ValueChanged<bool> onChanged;
 
+  /// Height of the picture in each box.
+  static const _picture = 150.0;
+
   @override
   Widget build(BuildContext context) {
-    Widget option(bool value, IconData icon, String label, String key) {
-      final colors = Theme.of(context).colorScheme;
+    final colors = Theme.of(context).colorScheme;
+    Widget option(bool value, Widget picture, String label, String key) {
       final chosen = byScreenshot == value;
       return Expanded(
         child: InkWell(
           key: ValueKey(key),
           onTap: () => onChanged(value),
           child: Container(
-            padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 8),
             decoration: BoxDecoration(
               border: Border.all(
                 color: chosen ? colors.primary : colors.outlineVariant,
-                width: chosen ? 2 : 1,
+                width: chosen ? 2.5 : 1,
               ),
             ),
             child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Icon(
-                  icon,
-                  size: 28,
-                  color: chosen ? colors.primary : colors.onSurfaceVariant,
+                SizedBox(
+                  height: _picture,
+                  child: ClipRect(child: picture),
                 ),
-                const SizedBox(height: 6),
-                Text(
-                  label,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontSize: 15,
-                    fontWeight: chosen ? FontWeight.w700 : FontWeight.w500,
-                    color: chosen ? colors.primary : null,
+                Container(
+                  padding: const EdgeInsets.symmetric(vertical: 10),
+                  decoration: BoxDecoration(
+                    border: Border(
+                      top: BorderSide(color: colors.outlineVariant),
+                    ),
+                  ),
+                  child: Text(
+                    label,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 15,
+                      fontWeight: chosen ? FontWeight.w800 : FontWeight.w500,
+                      color: chosen ? colors.primary : null,
+                    ),
                   ),
                 ),
               ],
@@ -721,10 +730,84 @@ class _ProofChoice extends StatelessWidget {
 
     return Row(
       children: [
-        option(false, Icons.sms_outlined, 'የ127 መልዕክት', 'proof-sms'),
+        option(false, const _SmsPicture(), 'የ127 መልዕክት', 'proof-sms'),
         const SizedBox(width: 10),
-        option(true, Icons.image_outlined, 'ስክሪንሾት', 'proof-screenshot'),
+        option(
+          true,
+          Image.asset(
+            'assets/pay/telebirr_receipt.png',
+            key: const ValueKey('proof-screenshot-sample'),
+            fit: BoxFit.cover,
+            alignment: Alignment.topCenter,
+          ),
+          'ስክሪንሾት',
+          'proof-screenshot',
+        ),
       ],
+    );
+  }
+}
+
+/// What the SMS from 127 looks like in the Messages app: the sender and
+/// the start of the message in a bubble.
+class _SmsPicture extends StatelessWidget {
+  const _SmsPicture();
+
+  @override
+  Widget build(BuildContext context) {
+    final colors = Theme.of(context).colorScheme;
+    return Padding(
+      key: const ValueKey('proof-sms-sample'),
+      padding: const EdgeInsets.fromLTRB(10, 10, 10, 0),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                width: 26,
+                height: 26,
+                alignment: Alignment.center,
+                decoration: const BoxDecoration(
+                  color: Color(0xFF0B57D0),
+                  shape: BoxShape.circle,
+                ),
+                child: const Icon(Icons.person, size: 18, color: Colors.white),
+              ),
+              const SizedBox(width: 8),
+              const Text(
+                '127',
+                style: TextStyle(fontSize: 16, fontWeight: FontWeight.w800),
+              ),
+            ],
+          ),
+          const SizedBox(height: 8),
+          Expanded(
+            child: Container(
+              padding: const EdgeInsets.all(8),
+              decoration: BoxDecoration(
+                color: colors.surfaceContainerHighest,
+                borderRadius: const BorderRadius.only(
+                  topRight: Radius.circular(14),
+                  bottomLeft: Radius.circular(14),
+                  bottomRight: Radius.circular(14),
+                ),
+              ),
+              child: Text(
+                'Dear Abebe You have transferred ETB 100.00 to Sara on '
+                '15/12/2026. Your transaction number is DLF7MF75XP. '
+                'Thank you for using telebirr',
+                overflow: TextOverflow.fade,
+                style: TextStyle(
+                  fontSize: 10.5,
+                  height: 1.35,
+                  color: colors.onSurface,
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
