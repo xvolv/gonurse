@@ -16,3 +16,5 @@ supabase/.temp/
 
 # Past-paper sources (question bank work files)
 /exam/
+/promo/video/raw/
+/promo/video/build/
