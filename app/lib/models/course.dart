@@ -381,12 +381,21 @@ class Question {
   final String stem;
   final List<Option> options;
 
+  /// The past exam paper it came from (e.g. "2015 Model Exam"), or ''.
+  final String source;
+
+  /// The exam domain when it differs from the course's (e.g.
+  /// "professionalism" for an ethics question in Fundamentals), or ''.
+  final String domain;
+
   const Question({
     required this.id,
     required this.unitId,
     required this.stem,
     required this.options,
     this.noteId = '',
+    this.source = '',
+    this.domain = '',
   });
 
   factory Question.fromJson(Map<String, dynamic> json) {
@@ -395,6 +404,8 @@ class Question {
       id: json['id'] as String,
       unitId: json['unit'] as String,
       noteId: json['note'] as String? ?? '',
+      source: json['source'] as String? ?? '',
+      domain: json['domain'] as String? ?? '',
       stem: json['stem'] as String,
       options: [
         for (final (i, o) in options.indexed)

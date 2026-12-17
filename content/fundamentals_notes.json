@@ -1,7 +1,7 @@
 {
  "course": "Fundamentals of Nursing",
- "version": 6,
- "updated": "2026-12-16",
+ "version": 7,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {
   "IP slide": {
@@ -4476,7 +4476,7 @@
      "why": "the other arm can be used."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q055",
@@ -4505,7 +4505,7 @@
      "why": "the temperature is raised, not low."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q056",
@@ -4534,7 +4534,7 @@
      "why": "heat given off to the surroundings."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q057",
@@ -4563,7 +4563,7 @@
      "why": "C is a true statement about wellness diagnoses."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q058",
@@ -4592,7 +4592,7 @@
      "why": "true."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q059",
@@ -4621,7 +4621,7 @@
      "why": "airway and breathing come first (ABC)."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q060",
@@ -4650,7 +4650,7 @@
      "why": "X-ray is the gold standard when pH is not acidic."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q061",
@@ -4679,7 +4679,7 @@
      "why": "wrong: elevate at least 30–45 degrees during and for 30–60 minutes after feeding to prevent aspiration."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q062",
@@ -4708,7 +4708,7 @@
      "why": "deep, fast breathing."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q063",
@@ -4737,7 +4737,7 @@
      "why": "general term, often meaning sterile."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q064",
@@ -4766,7 +4766,7 @@
      "why": "emotional."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q065",
@@ -4795,7 +4795,7 @@
      "why": "sterile technique is required."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q066",
@@ -4824,7 +4824,7 @@
      "why": "oil retention uses small volume."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q067",
@@ -4853,7 +4853,7 @@
      "why": "they are effective."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q068",
@@ -4882,7 +4882,7 @@
      "why": "no."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q069",
@@ -4911,7 +4911,7 @@
      "why": "distends the bowel and causes evacuation."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q070",
@@ -4940,7 +4940,7 @@
      "why": "not for placement."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q071",
@@ -4969,7 +4969,7 @@
      "why": "clear, simple speech."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q072",
@@ -4998,7 +4998,7 @@
      "why": "less effective."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q073",
@@ -5027,7 +5027,7 @@
      "why": "breaks the closed system."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q074",
@@ -5056,7 +5056,7 @@
      "why": "first step."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q075",
@@ -5085,7 +5085,7 @@
      "why": "for immunocompromised."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q379",
@@ -5114,7 +5114,8 @@
      "why": "no physical force."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q380",
@@ -5143,7 +5144,8 @@
      "why": "not the reason."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q381",
@@ -5172,7 +5174,8 @@
      "why": "fine, but the step is documented consent."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q382",
@@ -5201,7 +5204,8 @@
      "why": "doing good: relieving pain outweighs the side effects."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q383",
@@ -5230,7 +5234,8 @@
      "why": "self-determination."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q384",
@@ -5259,7 +5264,8 @@
      "why": "self-determination."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q385",
@@ -5288,7 +5294,8 @@
      "why": "self-determination."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q386",
@@ -5317,7 +5324,8 @@
      "why": "avoiding harm."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q387",
@@ -5346,7 +5354,8 @@
      "why": "not the first step."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q388",
@@ -5375,7 +5384,8 @@
      "why": "not the reason."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q389",
@@ -5404,7 +5414,8 @@
      "why": "overriding his choice; here he was convinced, not overruled."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q390",
@@ -5433,7 +5444,8 @@
      "why": "listing on a register."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q391",
@@ -5462,7 +5474,8 @@
      "why": "unprofessional."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q392",
@@ -5491,7 +5504,8 @@
      "why": "not the main one."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review",
+   "domain": "professionalism"
   },
   {
    "id": "pe-q393",
@@ -5520,7 +5534,8 @@
      "why": "less specific."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review",
+   "domain": "professionalism"
   }
  ]
 }

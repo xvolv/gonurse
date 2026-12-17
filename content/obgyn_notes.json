@@ -1,7 +1,7 @@
 {
  "course": "Obstetrics & Gynecology Nursing",
- "version": 4,
- "updated": "2026-12-16",
+ "version": 5,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {
   "OG slide": {
@@ -5008,7 +5008,8 @@
      "correct": false,
      "why": "contains estrogen."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q014",
@@ -5036,7 +5037,8 @@
      "correct": false,
      "why": "estrogen: contraindicated."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q015",
@@ -5064,7 +5066,8 @@
      "correct": false,
      "why": "incorrect count."
     }
-   ]
+   ],
+   "source": "2015 Model Exam"
   },
   {
    "id": "bank-q016",
@@ -5092,7 +5095,8 @@
      "correct": false,
      "why": "unrelated to amniotic fluid."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q017",
@@ -5120,7 +5124,8 @@
      "correct": true,
      "why": "below 11 g/dl in pregnancy confirms anemia."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q018",
@@ -5148,7 +5153,8 @@
      "correct": false,
      "why": "same as eversion; benign."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q019",
@@ -5176,7 +5182,8 @@
      "correct": false,
      "why": "medical treatment."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q020",
@@ -5204,7 +5211,8 @@
      "correct": true,
      "why": "the picture suggests pelvic infection (PID) linked to the IUCD."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q081",
@@ -5233,7 +5241,7 @@
      "why": "second stage starts at full dilatation (10 cm)."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q082",
@@ -5262,7 +5270,7 @@
      "why": "FHR 70 is fetal distress; waiting is wrong."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q083",
@@ -5291,7 +5299,7 @@
      "why": "proteinuria and organ damage make this pre-eclampsia."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q084",
@@ -5320,7 +5328,7 @@
      "why": "ectopic is in early pregnancy."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q085",
@@ -5349,7 +5357,7 @@
      "why": "all three are core strategies to reduce maternal and newborn deaths."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q086",
@@ -5378,7 +5386,7 @@
      "why": "not the reference for station."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q087",
@@ -5407,7 +5415,7 @@
      "why": "flat, wide side-to-side inlet."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q088",
@@ -5436,7 +5444,7 @@
      "why": "poor fetal growth (IUGR) leads to low birth weight and higher stillbirth risk."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q090",
@@ -5465,7 +5473,7 @@
      "why": "not detected by VDRL."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q091",
@@ -5494,7 +5502,7 @@
      "why": "a head still at station 0 after prolonged second stage means cesarean."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q092",
@@ -5523,7 +5531,7 @@
      "why": "a mechanical ripening method, not a drug."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q093",
@@ -5552,7 +5560,7 @@
      "why": "os open, nothing passed yet."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q094",
@@ -5581,7 +5589,7 @@
      "why": "an operative delivery."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q095",
@@ -5610,7 +5618,7 @@
      "why": "an Rh-positive mother cannot be sensitized to D."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q096",
@@ -5639,7 +5647,7 @@
      "why": "hips flexed, knees extended, feet by the face."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q097",
@@ -5668,7 +5676,7 @@
      "why": "she delivered at term."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q098",
@@ -5697,7 +5705,7 @@
      "why": "needs injection skills, usually by health extension workers."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q099",
@@ -5726,7 +5734,7 @@
      "why": "they asked for counseling."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q100",
@@ -5755,7 +5763,7 @@
      "why": "contractions improved."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q101",
@@ -5784,7 +5792,7 @@
      "why": "identifies what is in the fundus (already found)."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q102",
@@ -5813,7 +5821,7 @@
      "why": "encourages her to talk and builds trust."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q103",
@@ -5842,7 +5850,7 @@
      "why": "not needed."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q104",
@@ -5871,7 +5879,7 @@
      "why": "dangerous."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q105",
@@ -5900,7 +5908,7 @@
      "why": "needs passed tissue with retained parts."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q106",
@@ -5929,7 +5937,7 @@
      "why": "the commonest normal site."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q107",
@@ -5958,7 +5966,7 @@
      "why": "walking is encouraged."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q108",
@@ -5987,7 +5995,7 @@
      "why": "CPD typically causes arrest of dilatation or descent."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q109",
@@ -6016,7 +6024,7 @@
      "why": "no signs of rupture."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q110",
@@ -6045,7 +6053,7 @@
      "why": "not the issue."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q111",
@@ -6074,7 +6082,7 @@
      "why": "rehydration lowers hematocrit."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q112",
@@ -6103,7 +6111,7 @@
      "why": "dangerous with toxicity signs."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q113",
@@ -6132,7 +6140,7 @@
      "why": "needed, but stopping the bleeding by massage comes first."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q114",
@@ -6161,7 +6169,7 @@
      "why": "weak contractions may be the cause, not the sign."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q115",
@@ -6190,7 +6198,7 @@
      "why": "a symptom only."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q116",
@@ -6219,7 +6227,7 @@
      "why": "she can't keep it down."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q117",
@@ -6248,7 +6256,7 @@
      "why": "no role."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q118",
@@ -6277,7 +6285,7 @@
      "why": "may follow; fluids come first."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q119",
@@ -6306,7 +6314,7 @@
      "why": "no clear dehydration signs."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q120",
@@ -6335,7 +6343,7 @@
      "why": "not related."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q121",
@@ -6364,7 +6372,7 @@
      "why": "not a sign of polyhydramnios."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q122",
@@ -6393,7 +6401,7 @@
      "why": "the standard site."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q123",
@@ -6422,7 +6430,7 @@
      "why": "sterile technique prevents infection."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q124",
@@ -6451,7 +6459,7 @@
      "why": "no fever or flank pain."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q125",
@@ -6480,7 +6488,7 @@
      "why": "from pre-existing disease worsened by pregnancy."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q126",
@@ -6509,7 +6517,7 @@
      "why": "seizure with pre-eclampsia."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q127",
@@ -6538,7 +6546,7 @@
      "why": "important, but circulation comes first."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q128",
@@ -6567,7 +6575,7 @@
      "why": "offer both."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q132",
@@ -6596,7 +6604,7 @@
      "why": "the start of sexual maturity."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q133",
@@ -6625,7 +6633,7 @@
      "why": "hidden menstruation: blood is made but trapped."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q134",
@@ -6654,7 +6662,7 @@
      "why": "surgery is not first line in a young stable woman."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q135",
@@ -6683,7 +6691,7 @@
      "why": "a symptom, not the diagnosis."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q136",
@@ -6712,7 +6720,7 @@
      "why": "far too radical."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q137",
@@ -6741,7 +6749,7 @@
      "why": "the anemia is urgent."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q138",
@@ -6770,7 +6778,7 @@
      "why": "that is polyzoospermia."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q139",
@@ -6799,7 +6807,7 @@
      "why": "harsh soap irritates; not the key point."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q140",
@@ -6828,7 +6836,7 @@
      "why": "fever, discharge, cervical motion and adnexal tenderness and a mass = PID."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q141",
@@ -6857,7 +6865,7 @@
      "why": "counseling for her hopelessness and suicide risk, plus iron."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q142",
@@ -6886,7 +6894,7 @@
      "why": "misses chlamydia."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q143",
@@ -6915,7 +6923,7 @@
      "why": "timing matters."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q144",
@@ -6944,7 +6952,7 @@
      "why": "the classic triad (excess estrogen and metabolic risk)."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q145",
@@ -6973,7 +6981,7 @@
      "why": "supportive, but the odor remains."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q146",
@@ -7002,7 +7010,7 @@
      "why": "not described."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q147",
@@ -7031,7 +7039,7 @@
      "why": "nurses don't prescribe."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   }
  ]
 }

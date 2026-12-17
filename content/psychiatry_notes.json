@@ -1,7 +1,7 @@
 {
  "course": "Psychiatric & Mental Health Nursing",
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {},
  "units": [
@@ -2684,7 +2684,8 @@
      "correct": false,
      "why": "withdrawal is mild; no seizures."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q048",
@@ -2712,7 +2713,8 @@
      "correct": false,
      "why": "family and community support are good."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q049",
@@ -2740,7 +2742,8 @@
      "correct": false,
      "why": "arrhythmia can't wait."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q050",
@@ -2768,7 +2771,8 @@
      "correct": false,
      "why": "helpful but less effective than CBT."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q051",
@@ -2796,7 +2800,8 @@
      "correct": false,
      "why": "not the main issue."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q052",
@@ -2824,7 +2829,8 @@
      "correct": false,
      "why": "doesn't treat the current spasm."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q053",
@@ -2852,7 +2858,8 @@
      "correct": false,
      "why": "no sign of self-harm."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q228",
@@ -2881,7 +2888,7 @@
      "why": "respecting the family's culture and involvement is appropriate."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q229",
@@ -2910,7 +2917,7 @@
      "why": "blurred vision is an expected anticholinergic effect."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q230",
@@ -2939,7 +2946,7 @@
      "why": "not about safety."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q231",
@@ -2968,7 +2975,7 @@
      "why": "obsessions and compulsions."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q232",
@@ -2997,7 +3004,7 @@
      "why": "respects the client and meets hygiene needs."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q233",
@@ -3026,7 +3033,7 @@
      "why": "fever, rigidity, confusion."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q234",
@@ -3055,7 +3062,7 @@
      "why": "premature."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q235",
@@ -3084,7 +3091,7 @@
      "why": "pressuring."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q236",
@@ -3113,7 +3120,7 @@
      "why": "gradual exposure with relaxation treats phobia."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q237",
@@ -3142,7 +3149,7 @@
      "why": "can cause insomnia."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q238",
@@ -3171,7 +3178,7 @@
      "why": "a broader term; dependence is more specific here."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q239",
@@ -3200,7 +3207,7 @@
      "why": "continued use despite social and economic harm over 12+ months."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q240",
@@ -3229,7 +3236,7 @@
      "why": "needs psychotic symptoms."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q241",
@@ -3258,7 +3265,7 @@
      "why": "within 1 month of a recent trauma."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q242",
@@ -3287,7 +3294,7 @@
      "why": "history alone doesn't link the symptoms."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q243",
@@ -3316,7 +3323,7 @@
      "why": "psychosis starting during intoxication."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q244",
@@ -3345,7 +3352,7 @@
      "why": "hyperactivity and inattention."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q245",
@@ -3374,7 +3381,7 @@
      "why": "supportive counseling is the treatment."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q246",
@@ -3403,7 +3410,7 @@
      "why": "low mood, no psychosis."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q247",
@@ -3432,7 +3439,7 @@
      "why": "unhelpful."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q248",
@@ -3461,7 +3468,7 @@
      "why": "optional."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q249",
@@ -3490,7 +3497,7 @@
      "why": "one core only."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q250",
@@ -3519,7 +3526,7 @@
      "why": "no."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q251",
@@ -3548,7 +3555,7 @@
      "why": "fast relief of acute dystonia."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q252",
@@ -3577,7 +3584,7 @@
      "why": "early cancer has good outcomes."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q253",
@@ -3606,7 +3613,7 @@
      "why": "vague."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q254",
@@ -3635,7 +3642,7 @@
      "why": "not the reason."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q255",
@@ -3664,7 +3671,7 @@
      "why": "dangerous combination with benzodiazepines."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   }
  ]
 }

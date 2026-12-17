@@ -1,7 +1,7 @@
 {
  "course": "Community Health Nursing",
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {},
  "units": [
@@ -2024,7 +2024,8 @@
      "correct": false,
      "why": "exposure continues over a long period."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q006",
@@ -2052,7 +2053,8 @@
      "correct": true,
      "why": "stopping the disease before it starts in healthy people, e.g. avoiding exposure."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q007",
@@ -2080,7 +2082,8 @@
      "correct": true,
      "why": "the standard cold-chain range for vaccines in a refrigerator."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q008",
@@ -2108,7 +2111,8 @@
      "correct": true,
      "why": "the final stage: the message led to practice and better health."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q281",
@@ -2137,7 +2141,7 @@
      "why": "all three are harmful traditional practices against girls."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q282",
@@ -2166,7 +2170,7 @@
      "why": "replacing the hazard at its source is substitution, more effective than engineering, administrative controls or PPE."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q283",
@@ -2195,7 +2199,7 @@
      "why": "the content itself."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q284",
@@ -2224,7 +2228,7 @@
      "why": "peer influence is a factor."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q285",
@@ -2253,7 +2257,7 @@
      "why": "only removes particles; not disinfection."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q286",
@@ -2282,7 +2286,7 @@
      "why": "open-ended and non-threatening."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q287",
@@ -2311,7 +2315,7 @@
      "why": "not standard."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q288",
@@ -2340,7 +2344,7 @@
      "why": "not for farmers."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q289",
@@ -2369,7 +2373,7 @@
      "why": "conventional."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   }
  ]
 }

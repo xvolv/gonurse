@@ -1,7 +1,7 @@
 {
  "course": "Medical-Surgical Nursing",
- "version": 8,
- "updated": "2026-12-16",
+ "version": 9,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {
   "CVS slide": {
@@ -9631,7 +9631,8 @@
      "correct": false,
      "why": "essential, but given after fluid resuscitation has started."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q038",
@@ -9659,7 +9660,8 @@
      "correct": false,
      "why": "the initial insult, before oliguria."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q039",
@@ -9687,7 +9689,8 @@
      "correct": false,
      "why": "caused by K⁺-sparing drugs, not furosemide."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q040",
@@ -9715,7 +9718,8 @@
      "correct": false,
      "why": "a whoosh over the stomach is expected if placed correctly."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q041",
@@ -9743,7 +9747,8 @@
      "correct": false,
      "why": "higher GCS."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q042",
@@ -9771,7 +9776,8 @@
      "correct": false,
      "why": "severe, advanced hypothyroidism (or coma); the picture here is ordinary hypothyroidism."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q043",
@@ -9799,7 +9805,8 @@
      "correct": false,
      "why": "present, but airway is the priority."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q044",
@@ -9827,7 +9834,8 @@
      "correct": false,
      "why": "not the urgent danger."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q045",
@@ -9855,7 +9863,8 @@
      "correct": false,
      "why": "no cast yet."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q046",
@@ -9883,7 +9892,8 @@
      "correct": true,
      "why": "first decide whether he can consent himself."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q011",
@@ -9912,7 +9922,7 @@
      "why": "a groin swelling would be found."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q012",
@@ -9941,7 +9951,7 @@
      "why": "not indicated by these findings."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q013",
@@ -9970,7 +9980,7 @@
      "why": "only after CT excludes hemorrhage."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q014",
@@ -9999,7 +10009,7 @@
      "why": "not a contraindication."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q015",
@@ -10028,7 +10038,7 @@
      "why": "relevant but secondary."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q016",
@@ -10057,7 +10067,7 @@
      "why": "not a proper nursing diagnosis format."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q017",
@@ -10086,7 +10096,7 @@
      "why": "IV osmotic diuretic, not endotracheal."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q018",
@@ -10115,7 +10125,7 @@
      "why": "less urgent."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q019",
@@ -10144,7 +10154,7 @@
      "why": "not a typical sign."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q020",
@@ -10173,7 +10183,7 @@
      "why": "that is E4 V2 M1."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q021",
@@ -10202,7 +10212,7 @@
      "why": "non-specific."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q022",
@@ -10231,7 +10241,7 @@
      "why": "not normal for flu."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q023",
@@ -10260,7 +10270,7 @@
      "why": "leakage happens when abdominal pressure rises."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q024",
@@ -10289,7 +10299,7 @@
      "why": "wrong order."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q025",
@@ -10318,7 +10328,7 @@
      "why": "low."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q026",
@@ -10347,7 +10357,7 @@
      "why": "meningitis."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q027",
@@ -10376,7 +10386,7 @@
      "why": "small stiff lungs."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q028",
@@ -10405,7 +10415,7 @@
      "why": "not relevant."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q029",
@@ -10434,7 +10444,7 @@
      "why": "no."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q030",
@@ -10463,7 +10473,7 @@
      "why": "the classic triad."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q031",
@@ -10492,7 +10502,7 @@
      "why": "delays care."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q032",
@@ -10521,7 +10531,7 @@
      "why": "vague."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q033",
@@ -10550,7 +10560,7 @@
      "why": "not the problem."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q034",
@@ -10579,7 +10589,7 @@
      "why": "opposite."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q035",
@@ -10608,7 +10618,7 @@
      "why": "some risk, but bleeding is the major one."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q036",
@@ -10637,7 +10647,7 @@
      "why": "not the classic comfort position."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q037",
@@ -10666,7 +10676,7 @@
      "why": "forceful blowing can cause nosebleeds."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q038",
@@ -10695,7 +10705,7 @@
      "why": "doesn't improve control."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q039",
@@ -10724,7 +10734,7 @@
      "why": "later."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q040",
@@ -10753,7 +10763,7 @@
      "why": "minor."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q041",
@@ -10782,7 +10792,7 @@
      "why": "less urgent."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q042",
@@ -10811,7 +10821,7 @@
      "why": "less common."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q043",
@@ -10840,7 +10850,7 @@
      "why": "not the issue."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q044",
@@ -10869,7 +10879,7 @@
      "why": "steroids cause hyperglycemia."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q045",
@@ -10898,7 +10908,7 @@
      "why": "less urgent."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q046",
@@ -10927,7 +10937,7 @@
      "why": "no."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q047",
@@ -10956,7 +10966,7 @@
      "why": "the key difference."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q048",
@@ -10985,7 +10995,7 @@
      "why": "expected."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q049",
@@ -11014,7 +11024,7 @@
      "why": "usually allowed."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q050",
@@ -11043,7 +11053,7 @@
      "why": "no."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q051",
@@ -11072,7 +11082,7 @@
      "why": "no."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q052",
@@ -11101,7 +11111,7 @@
      "why": "natural position helps."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q053",
@@ -11130,7 +11140,7 @@
      "why": "physical, not her response."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   }
  ]
 }

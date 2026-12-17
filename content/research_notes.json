@@ -1,7 +1,7 @@
 {
  "course": "Research Methods, Biostatistics & Epidemiology",
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {},
  "units": [
@@ -1854,7 +1854,8 @@
      "correct": false,
      "why": "“appreciate” can't be measured."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q010",
@@ -1882,7 +1883,8 @@
      "correct": false,
      "why": "not the result of the formula."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q011",
@@ -1910,7 +1912,8 @@
      "correct": false,
      "why": "starts from exposure and follows people forward to see who gets the disease."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q012",
@@ -1938,7 +1941,8 @@
      "correct": false,
      "why": "screened volunteers are healthier to begin with."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q310",
@@ -1967,7 +1971,7 @@
      "why": "correct: evidence gets stronger from ecological up to experimental (RCT)."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q311",
@@ -1996,7 +2000,7 @@
      "why": "uses group-level data."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q312",
@@ -2025,7 +2029,7 @@
      "why": "starts from outcome; weak for comparing drugs."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q313",
@@ -2054,7 +2058,7 @@
      "why": "that is mortality."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q314",
@@ -2083,7 +2087,7 @@
      "why": "researchers don't assign smoking."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q315",
@@ -2112,7 +2116,7 @@
      "why": "categories with no order."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q316",
@@ -2141,7 +2145,7 @@
      "why": "for simple public displays."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q317",
@@ -2170,7 +2174,7 @@
      "why": "that is RR below 1."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q318",
@@ -2199,7 +2203,7 @@
      "why": "after data collection."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q319",
@@ -2228,7 +2232,7 @@
      "why": "fair selection and distribution of burdens."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q320",
@@ -2257,7 +2261,7 @@
      "why": "the whole group the results are meant to apply to."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q321",
@@ -2286,7 +2290,7 @@
      "why": "the researcher takes part in the group's activities."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q322",
@@ -2315,7 +2319,7 @@
      "why": "starts from cases and controls."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q323",
@@ -2344,7 +2348,7 @@
      "why": "surveillance takes repeated snapshots of the population."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q324",
@@ -2373,7 +2377,7 @@
      "why": "a literature review does all of these."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q325",
@@ -2402,7 +2406,7 @@
      "why": "sampling within each stratum."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q326",
@@ -2431,7 +2435,7 @@
      "why": "needs repeated studies."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q327",
@@ -2460,7 +2464,7 @@
      "why": "non-random, by referral."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q328",
@@ -2489,7 +2493,7 @@
      "why": "measuring the right thing."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q329",
@@ -2518,7 +2522,7 @@
      "why": "for before-after pairs."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q330",
@@ -2547,7 +2551,7 @@
      "why": "wrong."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q331",
@@ -2576,7 +2580,7 @@
      "why": "for continuous distributions."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q332",
@@ -2605,7 +2609,7 @@
      "why": "the full list (sampling frame) is available."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q333",
@@ -2634,7 +2638,7 @@
      "why": "appears once."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q334",
@@ -2663,7 +2667,7 @@
      "why": "usually qualitative."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q335",
@@ -2692,7 +2696,7 @@
      "why": "correct definitions."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q336",
@@ -2721,7 +2725,7 @@
      "why": "needs incidence, from cohort studies."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q337",
@@ -2750,7 +2754,7 @@
      "why": "no."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q338",
@@ -2779,7 +2783,7 @@
      "why": "the list itself."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q339",
@@ -2808,7 +2812,7 @@
      "why": "vague."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q340",
@@ -2837,7 +2841,7 @@
      "why": "no."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q341",
@@ -2866,7 +2870,7 @@
      "why": "the substance, not the group."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q342",
@@ -2895,7 +2899,7 @@
      "why": "accuracy."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   }
  ]
 }

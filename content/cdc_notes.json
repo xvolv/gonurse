@@ -1,7 +1,7 @@
 {
  "course": "Communicable Disease Control",
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {},
  "units": [
@@ -2727,7 +2727,8 @@
      "correct": true,
      "why": "current WHO and Ethiopian guidance: three-drug PEP for every significant exposure, started as soon as possible."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q002",
@@ -2755,7 +2756,8 @@
      "correct": true,
      "why": "a parasite spread by contaminated food and water; bulky, fatty, foul stools, gas, cramps and weight loss."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q003",
@@ -2783,7 +2785,8 @@
      "correct": false,
      "why": "anemia; worms are not usually passed."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q004",
@@ -2811,7 +2814,8 @@
      "correct": false,
      "why": "prevents reinfection but doesn't treat the current infection."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q260",
@@ -2840,7 +2844,7 @@
      "why": "diarrhea, not periodic fever."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q261",
@@ -2869,7 +2873,7 @@
      "why": "chains, rarely meningitis."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q262",
@@ -2898,7 +2902,7 @@
      "why": "inhalation infects the lung first."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q263",
@@ -2927,7 +2931,7 @@
      "why": "bulky, foul, fatty stool."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q264",
@@ -2956,7 +2960,7 @@
      "why": "the filarial worm (not a vector)."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q265",
@@ -2985,7 +2989,7 @@
      "why": "used in pregnancy; dose adjusted in renal failure."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q266",
@@ -3014,7 +3018,7 @@
      "why": "these may be given for the wound but are not rabies PEP."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q267",
@@ -3043,7 +3047,7 @@
      "why": "prevents schistosomiasis."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q268",
@@ -3072,7 +3076,7 @@
      "why": "not described."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q269",
@@ -3101,7 +3105,7 @@
      "why": "mild."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q270",
@@ -3130,7 +3134,7 @@
      "why": "not prevention."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q271",
@@ -3159,7 +3163,7 @@
      "why": "that's for blood-borne/vector disease."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q272",
@@ -3188,7 +3192,7 @@
      "why": "bone marrow toxicity."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q273",
@@ -3217,7 +3221,7 @@
      "why": "true."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q274",
@@ -3246,7 +3250,7 @@
      "why": "intestinal/liver."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q275",
@@ -3275,7 +3279,7 @@
      "why": "whooping cough."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q276",
@@ -3304,7 +3308,7 @@
      "why": "malaria."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   }
  ]
 }

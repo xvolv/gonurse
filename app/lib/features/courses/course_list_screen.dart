@@ -1,3 +1,4 @@
+import '../mock/exam_hub.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -33,6 +34,7 @@ class CourseListScreen extends ConsumerWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              if (!read) const ExamHubSection(),
               const SectionLabel('Courses'),
               for (final c in courses)
                 if (!read && ref.watch(questionsProvider(c.id)).isEmpty)

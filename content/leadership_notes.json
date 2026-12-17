@@ -1,7 +1,7 @@
 {
  "course": "Leadership, Management, Ethics & Nursing Education",
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {},
  "units": [
@@ -2773,7 +2773,8 @@
      "correct": false,
      "why": "comes after objectives."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q055",
@@ -2801,7 +2802,8 @@
      "correct": false,
      "why": "attracting applicants; happens before selection."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q056",
@@ -2829,7 +2831,8 @@
      "correct": false,
      "why": "activities were listed."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q057",
@@ -2857,7 +2860,8 @@
      "correct": false,
      "why": "requesting purchase."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q058",
@@ -2885,7 +2889,8 @@
      "correct": false,
      "why": "starting change and new projects."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q059",
@@ -2913,7 +2918,8 @@
      "correct": false,
      "why": "accomplishing goals."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q060",
@@ -2941,7 +2947,8 @@
      "correct": false,
      "why": "watching without acting."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q061",
@@ -2969,7 +2976,8 @@
      "correct": false,
      "why": "whether it can be solved."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q062",
@@ -2997,7 +3005,8 @@
      "correct": false,
      "why": "leading and motivating staff."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q063",
@@ -3025,7 +3034,9 @@
      "correct": false,
      "why": "unrelated."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "bank-q064",
@@ -3053,7 +3064,9 @@
      "correct": false,
      "why": "less specific."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "bank-q065",
@@ -3081,7 +3094,9 @@
      "correct": false,
      "why": "avoiding harm."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "bank-q066",
@@ -3109,7 +3124,9 @@
      "correct": false,
      "why": "not the first step."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "bank-q067",
@@ -3137,7 +3154,9 @@
      "correct": true,
      "why": "a perineal burn needs privacy."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "bank-q068",
@@ -3165,7 +3184,9 @@
      "correct": true,
      "why": "slapping and kicking."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)",
+   "domain": "professionalism"
   },
   {
    "id": "bank-q069",
@@ -3193,7 +3214,8 @@
      "correct": false,
      "why": "to find learning problems."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q070",
@@ -3221,7 +3243,8 @@
      "correct": true,
      "why": "how students are evaluated."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q071",
@@ -3249,7 +3272,8 @@
      "correct": false,
      "why": "talking through a topic."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q352",
@@ -3278,7 +3302,7 @@
      "why": "adjusting future values; not an evaluation type."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q353",
@@ -3307,7 +3331,7 @@
      "why": "is long-term planning, not a leadership style."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q354",
@@ -3336,7 +3360,7 @@
      "why": "from being admired."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q355",
@@ -3365,7 +3389,7 @@
      "why": "leaders are born."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q356",
@@ -3394,7 +3418,7 @@
      "why": "later step."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q357",
@@ -3423,7 +3447,7 @@
      "why": "levels of authority."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q358",
@@ -3452,7 +3476,7 @@
      "why": "already stated (reduce disease burden)."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q359",
@@ -3481,7 +3505,7 @@
      "why": "setting goals and activities."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q360",
@@ -3510,7 +3534,7 @@
      "why": "win-win, fully satisfying both."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q361",
@@ -3539,7 +3563,7 @@
      "why": "premature."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q362",
@@ -3568,7 +3592,7 @@
      "why": "gathering information."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q363",
@@ -3597,7 +3621,7 @@
      "why": "human/people skills."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q364",
@@ -3626,7 +3650,7 @@
      "why": "participation in decision-making."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q365",
@@ -3655,7 +3679,7 @@
      "why": "low on both."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q366",
@@ -3684,7 +3708,7 @@
      "why": "collecting information."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q367",
@@ -3713,7 +3737,7 @@
      "why": "both sides' needs met."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q368",
@@ -3742,7 +3766,7 @@
      "why": "without community acceptance, uptake fails."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   },
   {
    "id": "pe-q369",
@@ -3771,7 +3795,7 @@
      "why": "unethical."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q370",
@@ -3800,7 +3824,7 @@
      "why": "short-term, usually annual."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q371",
@@ -3829,7 +3853,7 @@
      "why": "operational."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q372",
@@ -3858,7 +3882,7 @@
      "why": "self-focus."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   },
   {
    "id": "pe-q397",
@@ -3887,7 +3911,7 @@
      "why": "about teaching methods."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q398",
@@ -3916,7 +3940,7 @@
      "why": "talking it through."
     }
    ],
-   "source": "2017 exit exam review set"
+   "source": "2017 Exit Exam Review"
   }
  ]
 }

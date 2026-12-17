@@ -1,7 +1,7 @@
 {
  "course": "Nutrition",
- "version": 5,
- "updated": "2026-12-16",
+ "version": 6,
+ "updated": "2026-12-17",
  "language": "en",
  "sources": {},
  "units": [
@@ -1695,7 +1695,8 @@
      "correct": true,
      "why": "correct concentration and safe preparation."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "bank-q036",
@@ -1723,7 +1724,8 @@
      "correct": false,
      "why": "not amino acids."
     }
-   ]
+   ],
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q292",
@@ -1752,7 +1754,7 @@
      "why": "shows underweight, a mixed measure."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q293",
@@ -1781,7 +1783,7 @@
      "why": "wrong calculation."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q294",
@@ -1810,7 +1812,7 @@
      "why": "after the child is stable and appetite returns."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q295",
@@ -1839,7 +1841,7 @@
      "why": "phase 1 is short, not 4 weeks."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q296",
@@ -1868,7 +1870,7 @@
      "why": "deficiency causes pellagra."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q297",
@@ -1897,7 +1899,7 @@
      "why": "essential fats in vegetable oils."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q298",
@@ -1926,7 +1928,7 @@
      "why": "mostly protein; the 'good' cholesterol."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q299",
@@ -1955,7 +1957,7 @@
      "why": "vitamin D deficiency in adults: bone pain."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q300",
@@ -1984,7 +1986,7 @@
      "why": "vitamin D deficiency causes osteomalacia in adults (rickets in children)."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q301",
@@ -2013,7 +2015,7 @@
      "why": "not linked to this picture."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q302",
@@ -2042,7 +2044,7 @@
      "why": "an agent that can cause harm."
     }
    ],
-   "source": "2015 model exam"
+   "source": "2015 Model Exam"
   },
   {
    "id": "pe-q303",
@@ -2071,7 +2073,7 @@
      "why": "food intake history."
     }
    ],
-   "source": "2016 exit exam (recalled)"
+   "source": "2016 Exit Exam (recalled)"
   },
   {
    "id": "pe-q304",
@@ -2100,7 +2102,7 @@
      "why": "takes time."
     }
    ],
-   "source": "2016 model exam"
+   "source": "2016 Model Exam"
   },
   {
    "id": "pe-q305",
@@ -2129,7 +2131,7 @@
      "why": "causes night blindness."
     }
    ],
-   "source": "Jan 2016 exit exam (real screenshots)"
+   "source": "January 2016 Exit Exam"
   }
  ]
 }
