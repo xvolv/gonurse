@@ -1,7 +1,7 @@
 {
  "course": "Psychiatric & Mental Health Nursing",
- "version": 6,
- "updated": "2026-12-17",
+ "version": 7,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {},
  "units": [
@@ -1928,7 +1928,8 @@
      "correct": true,
      "why": "reflects the feeling and asks directly about suicide."
     }
-   ]
+   ],
+   "explain": "Saying the family would be better off without her is a warning sign of suicide. The best response reflects her feeling, which shows you heard her, and then asks directly about suicide. Asking directly does not put the idea in her head. It shows you take her seriously and lets you assess the risk. False reassurance, 'why' questions and changing the subject block communication and may miss a suicidal patient."
   },
   {
    "id": "ps-comm-blocks-q1",
@@ -1956,7 +1957,8 @@
      "correct": false,
      "why": "explores the feeling; acceptable."
     }
-   ]
+   ],
+   "explain": "Defending a doctor, the hospital or yourself tells the patient his complaint is wrong, so he stops sharing concerns. Other blocks include false reassurance, giving advice, judging, 'why' questions and changing the subject. Therapeutic responses (reflecting, open-ended questions and exploring) accept his feelings and help you find out what really happened."
   },
   {
    "id": "ps-relationship-milieu-q1",
@@ -1984,7 +1986,8 @@
      "correct": false,
      "why": "abandons the patient; termination should be planned."
     }
-   ]
+   ],
+   "explain": "The nurse–patient relationship has pre-orientation, orientation, working and termination phases. In termination, patients often feel sadness, anger or loss. The nurse helps by talking about these feelings and reviewing progress, while keeping the professional boundary: no personal contact after discharge. Giving a phone number crosses that boundary, and avoiding the patient abandons him."
   },
   {
    "id": "ps-defense-q1",
@@ -2012,7 +2015,8 @@
      "correct": false,
      "why": "would mean acting opposite to true feelings."
     }
-   ]
+   ],
+   "explain": "Rationalization is giving a logical-sounding excuse to hide the real reason for a failure or behaviour, protecting self-esteem. Blaming the teacher's dislike for a failed exam is a classic example. Displacement is moving feelings onto a safer target. Sublimation is channelling drives into useful activities. Reaction formation is acting the opposite of what one feels."
   },
   {
    "id": "ps-legal-q1",
@@ -2040,7 +2044,8 @@
      "correct": true,
      "why": "honest about the limits of confidentiality."
     }
-   ]
+   ],
+   "explain": "Confidentiality has limits. Information about danger to the patient or others (suicide, harm to others, abuse) must be shared with the treatment team. The nurse should never promise secrecy she may not keep, because breaking a promise destroys trust. Be honest from the start about what will and will not be shared, and still invite the patient to talk."
   },
   {
    "id": "ps-crisis-q1",
@@ -2068,7 +2073,8 @@
      "correct": false,
      "why": "useful later; safety comes first."
     }
-   ]
+   ],
+   "explain": "Crisis intervention is short-term and focused on the present. Safety always comes first: assess whether the person is at risk of harming himself or others. Then help him with immediate needs (shelter, support people), explore coping and plan the next steps. Long-term therapy, past history and relaxation teaching come later."
   },
   {
    "id": "ps-mse-terms-q1",
@@ -2096,7 +2102,8 @@
      "correct": false,
      "why": "rhyming words."
     }
-   ]
+   ],
+   "explain": "Echolalia is repeating another person's words or phrases, as an echo. It is seen in schizophrenia (especially catatonia), autism and some brain disorders. Neologisms are newly invented words. Perseveration is repeating one's own word or idea even when the topic changes. Clang association is linking words by sound or rhyme, not meaning."
   },
   {
    "id": "ps-schizophrenia-q1",
@@ -2124,7 +2131,8 @@
      "correct": false,
      "why": "has delusions only, without disorganized speech."
     }
-   ]
+   ],
+   "explain": "These disorders are told apart by how long the psychosis lasts. Under 1 month is brief psychotic disorder. From 1 to 6 months is schizophreniform disorder. Six months or more (including warning and leftover phases) is schizophrenia. Delusional disorder has non-bizarre delusions without prominent hallucinations or disorganised speech. Three months of hallucinations and disorganised speech is schizophreniform."
   },
   {
    "id": "ps-eps-q1",
@@ -2152,7 +2160,8 @@
      "correct": false,
      "why": "fever, rigidity and confusion; an emergency."
     }
-   ]
+   ],
+   "explain": "Tardive dyskinesia appears after months or years of antipsychotic use, especially typical drugs such as chlorpromazine and haloperidol. It causes involuntary repetitive movements of the mouth, tongue and face (lip smacking, tongue thrusting, chewing) and sometimes the limbs. It may be permanent, so watch for early signs and review the drug. Acute dystonia occurs within days, akathisia is inner restlessness, and NMS is an emergency with fever and rigidity."
   },
   {
    "id": "ps-antipsychotics-q1",
@@ -2180,7 +2189,8 @@
      "correct": false,
      "why": "false reassurance; potentially fatal."
     }
-   ]
+   ],
+   "explain": "Clozapine can cause agranulocytosis, a dangerous fall in white blood cells. The first signs are sore throat, fever, mouth ulcers or flu-like illness. Hold the dose and report at once for a full blood count. If neutrophils are low, clozapine is stopped. Regular blood count monitoring is required throughout treatment. Treating it as a cold can be fatal."
   },
   {
    "id": "ps-depression-q1",
@@ -2208,7 +2218,8 @@
      "correct": false,
      "why": "belittles her feelings."
     }
-   ]
+   ],
+   "explain": "A severely depressed patient has little energy and finds talking hard. Short, frequent visits, even sitting in silence, show acceptance and that she is worth your time, without pressure. This builds trust and reduces isolation. Leaving her alone increases withdrawal, big tasks set her up to fail, and 'cheer up' belittles her pain."
   },
   {
    "id": "ps-suicide-q1",
@@ -2236,7 +2247,8 @@
      "correct": true,
      "why": "the patient now has the energy to carry out a plan."
     }
-   ]
+   ],
+   "explain": "In severe depression, a patient may want to die but have no energy to act. Antidepressants often improve energy and activity before mood lifts, in about 1–3 weeks. During this time, the patient may now have the energy to carry out a plan. A sudden calm or cheerfulness can also mean a decision to die has been made. Watch closely in this period and at discharge."
   },
   {
    "id": "ps-mania-q1",
@@ -2264,7 +2276,8 @@
      "correct": false,
      "why": "too stimulating."
     }
-   ]
+   ],
+   "explain": "A manic patient is hyperactive and too distracted to sit for a meal, yet burns a lot of energy and risks exhaustion and dehydration. Offer high-calorie, high-protein finger foods and drinks (sandwiches, fruit, juice) that can be eaten on the move. Give frequent small amounts and monitor weight and fluids. Insisting he sit leads to power struggles, and a crowded dining room overstimulates him."
   },
   {
    "id": "ps-lithium-q1",
@@ -2292,7 +2305,8 @@
      "correct": false,
      "why": "low sodium increases lithium retention."
     }
-   ]
+   ],
+   "explain": "Lithium has a narrow therapeutic range (about 0.6–1.2 mmol/L). Toxicity starts with vomiting, diarrhoea and fine tremor. Coarse tremor, ataxia, slurred speech and confusion mean more serious toxicity, and seizures and coma can follow. Hold the dose and get a lithium level urgently. Dehydration and low salt raise lithium levels, so patients need normal salt and 2–3 L of fluid daily."
   },
   {
    "id": "ps-antidepressants-q1",
@@ -2320,7 +2334,8 @@
      "correct": false,
      "why": "allowed."
     }
-   ]
+   ],
+   "explain": "MAOIs such as phenelzine block the enzyme that breaks down tyramine. Eating tyramine-rich foods can then cause a dangerous rise in blood pressure (hypertensive crisis), with a severe headache in the back of the head, sweating and palpitations. Avoid aged cheese, cured or fermented meats, soy sauce, red wine, beer and overripe fruit. Fresh meat, fruit and rice are allowed."
   },
   {
    "id": "ps-ect-q1",
@@ -2348,7 +2363,8 @@
      "correct": true,
      "why": "post-ECT confusion is managed by reorientation."
     }
-   ]
+   ],
+   "explain": "Short-term confusion and memory loss right after ECT are expected effects of the treatment and anaesthesia. They usually clear within hours. Reorient the patient calmly to time, place and what happened, keep her safe, and monitor vital signs. Give food only when she is fully awake and the gag reflex has returned. This is not a reason to stop treatment."
   },
   {
    "id": "ps-anxiety-gad-panic-q1",
@@ -2376,7 +2392,8 @@
      "correct": false,
      "why": "'why' questions add pressure."
     }
-   ]
+   ],
+   "explain": "During a panic attack the person feels terrified and cannot think clearly or learn. Stay with her, speak calmly in short simple sentences, and guide slow, deep breathing to reduce hyperventilation. Move her to a quiet place if possible. Teaching about causes and coping strategies comes later, when the anxiety is low. Leaving her alone or asking 'why' increases fear."
   },
   {
    "id": "ps-anxiety-ocd-ptsd-q1",
@@ -2404,7 +2421,8 @@
      "correct": true,
      "why": "allows the ritual early on while meeting needs."
     }
-   ]
+   ],
+   "explain": "Compulsions such as checking reduce overwhelming anxiety. Stopping them suddenly makes anxiety much worse. At first, allow time for the ritual and plan around it (wake him earlier), so his needs are met without punishment. Later, as trust builds, ritual time is gradually limited and exposure therapy and medication (SSRIs) are used. Arguing about logic does not help: he already knows the fear is excessive."
   },
   {
    "id": "ps-somatic-q1",
@@ -2432,7 +2450,8 @@
      "correct": false,
      "why": "the physical cause has already been ruled out."
     }
-   ]
+   ],
+   "explain": "In conversion disorder, psychological stress shows up as a neurological symptom (blindness, paralysis, seizures) with no physical cause. The patient is not faking. Focusing on the symptom or doing everything for him rewards the sick role (secondary gain). Instead, accept that the symptom is real to him, ensure safety, and focus on his feelings, stressors and coping."
   },
   {
    "id": "ps-personality-q1",
@@ -2460,7 +2479,8 @@
      "correct": false,
      "why": "invites splitting of staff."
     }
-   ]
+   ],
+   "explain": "People with antisocial personality often use flattery and manipulation to get rules bent. The nurse sets clear, firm, consistent limits, states the rule and its consequences calmly, and does not argue or take it personally. All staff must apply rules the same way. Bending a rule rewards manipulation, and asking other nurses invites staff splitting."
   },
   {
    "id": "ps-eating-q1",
@@ -2488,7 +2508,8 @@
      "correct": false,
      "why": "removes supervision."
     }
-   ]
+   ],
+   "explain": "In bulimia, patients often purge (self-induced vomiting) after meals to undo eating. Supervise the patient during and for about 1–2 hours after meals, and keep bathrooms monitored or locked in this period, to prevent purging. Laxatives are a purging method and are not given. Also build trust, address feelings around food and body image, and monitor potassium."
   },
   {
    "id": "ps-alcohol-q1",
@@ -2516,7 +2537,8 @@
      "correct": false,
      "why": "reverses opioids, not alcohol."
     }
-   ]
+   ],
+   "explain": "Confusion, ataxia and nystagmus in a malnourished drinker is Wernicke encephalopathy, caused by thiamine (B1) deficiency. Glucose metabolism uses up thiamine, so giving glucose first can worsen brain damage. Give thiamine IV (for example 100 mg or more) before or with glucose. If untreated, Wernicke can progress to Korsakoff syndrome (permanent memory loss)."
   },
   {
    "id": "ps-khat-opioids-q1",
@@ -2544,7 +2566,8 @@
      "correct": true,
      "why": "reverses opioid respiratory depression."
     }
-   ]
+   ],
+   "explain": "Pinpoint pupils, very slow breathing (under 10/min) and unconsciousness are the classic triad of opioid overdose. Naloxone, an opioid antagonist given IV, IM or intranasally, rapidly reverses the respiratory depression. It may need to be repeated because it wears off before many opioids. Support breathing with a bag-valve mask meanwhile. Flumazenil reverses benzodiazepines."
   },
   {
    "id": "ps-delirium-dementia-q1",
@@ -2572,7 +2595,8 @@
      "correct": false,
      "why": "progressive language loss is seen in dementia."
     }
-   ]
+   ],
+   "explain": "Delirium starts suddenly (hours to days), fluctuates during the day (often worse at night), and impairs attention and consciousness. It is usually caused by a medical problem such as infection, drugs, hypoxia or low glucose, and is often reversible. Dementia starts slowly, progresses over months to years, and keeps consciousness clear until late. Delirium is a medical emergency: find the cause."
   },
   {
    "id": "ps-child-q1",
@@ -2600,7 +2624,8 @@
      "correct": true,
      "why": "sameness reduces anxiety in autism."
     }
-   ]
+   ],
+   "explain": "Children with autism need sameness and predictability; unexpected change causes intense anxiety and outbursts. Keep a consistent daily routine, the same caregivers and a calm environment. Prepare the child ahead of any change with simple words or pictures. Busy, noisy settings overstimulate. Protect the child from self-injury during outbursts."
   },
   {
    "id": "ps-epilepsy-q1",
@@ -2628,7 +2653,8 @@
      "correct": false,
      "why": "risk of aspiration; a harmful traditional practice."
     }
-   ]
+   ],
+   "explain": "During a tonic-clonic seizure, protect the person from injury: cushion the head, move hard objects away, loosen tight clothing and note the time. When the jerking stops, turn him on his side to keep the airway clear. Never put anything in the mouth, restrain the limbs or pour water on the face. Give diazepam or call for help if it lasts more than 5 minutes."
   },
   {
    "id": "ps-aggression-restraint-q1",
@@ -2656,7 +2682,8 @@
      "correct": false,
      "why": "risk of escalation to violence."
     }
-   ]
+   ],
+   "explain": "Use the least restrictive intervention first. For an agitated patient who has not yet been violent, verbal de-escalation comes first: speak calmly and softly, keep a safe distance and an open exit, listen, acknowledge feelings, and offer choices to give back control. Medication (PRN) comes next. Seclusion or restraint is a last resort when there is imminent danger. Threats and ignoring escalate aggression."
   },
   {
    "id": "bank-q047",
@@ -2685,7 +2712,8 @@
      "why": "withdrawal is mild; no seizures."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Seizures during withdrawal point to alcohol (or benzodiazepine) dependence. Alcohol withdrawal begins 6–24 hours after the last drink with tremor, sweating, anxiety, headache and irritability. Seizures can occur at 12–48 hours, and delirium tremens at 48–96 hours. Withdrawal is treated with benzodiazepines (diazepam) and thiamine. Caffeine, amphetamine and cannabis withdrawal do not cause seizures."
   },
   {
    "id": "bank-q048",
@@ -2714,7 +2742,8 @@
      "why": "family and community support are good."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "His delusions of poisoning and voices worsen when he chews khat and drinks alcohol, and his family and social support are good. That points to substance use as the main cause or trigger of his psychosis. Khat (cathinone) is a stimulant that can cause paranoid psychosis, and alcohol worsens it. Management includes stopping the substances, antipsychotics and relapse prevention."
   },
   {
    "id": "bank-q049",
@@ -2743,7 +2772,8 @@
      "why": "arrhythmia can't wait."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Amitriptyline is a tricyclic antidepressant. Its side effects (sedation, weight gain, orthostatic hypotension, anticholinergic effects and dangerous cardiac arrhythmias) rise with the dose. When side effects disable the patient, and especially with arrhythmia, reduce the dose or switch to a safer class such as an SSRI. Another tricyclic has the same problems, and waiting is unsafe."
   },
   {
    "id": "bank-q050",
@@ -2772,7 +2802,8 @@
      "why": "helpful but less effective than CBT."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Cognitive behavioural therapy (CBT) is the first-line psychotherapy for generalized anxiety disorder. It helps the person spot and challenge unrealistic worrying thoughts, learn relaxation and problem-solving, and gradually face avoided situations. It has the strongest evidence and lasting effects. SSRIs are the first-line drugs. Supportive, group and insight-oriented therapies are less effective for GAD."
   },
   {
    "id": "bank-q051",
@@ -2801,7 +2832,8 @@
      "why": "not the main issue."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Patients with anorexia nervosa deny being thin and may hide food, exercise secretly or vomit to avoid weight gain. The key nursing action is supervising meals and the time after meals to make sure food is eaten and kept down. Weigh regularly (for example daily or a few times a week, at the same time, in the same clothes), monitor electrolytes, and build trust with a structured eating plan."
   },
   {
    "id": "bank-q052",
@@ -2830,7 +2862,8 @@
      "why": "doesn't treat the current spasm."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Sudden muscle spasms with tongue protrusion within days of starting haloperidol is acute dystonia. When it affects swallowing or breathing (laryngeal dystonia) it is an emergency. It responds within minutes to a parenteral anticholinergic (biperiden, benztropine), diphenhydramine, or, where these are not available as in many Ethiopian settings, IV diazepam. Afterwards, review the antipsychotic and dose."
   },
   {
    "id": "bank-q053",
@@ -2859,7 +2892,8 @@
      "why": "no sign of self-harm."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Adjustment disorder is distress or impaired functioning after a stressor (here chronic kidney disease) that is more than expected. His self-care and coping are good, but his social life is badly affected. So the most helpful intervention is building a social support system: family, peers, support groups and social services. Breathing exercises and touch do not address this, and he has no self-harm signs."
   },
   {
    "id": "pe-q228",
@@ -2888,7 +2922,8 @@
      "why": "respecting the family's culture and involvement is appropriate."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Culturally competent care respects the patient's values about family. In many cultures, family members are expected to be present and involved in care decisions, and their presence is a source of support. Unless the patient asks for privacy or the family adds risk, care for her with the family present. Remember to also give her a private chance to talk about suicidal thoughts safely."
   },
   {
    "id": "pe-q229",
@@ -2917,7 +2952,8 @@
      "why": "blurred vision is an expected anticholinergic effect."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Antidepressants take about 2–4 weeks (sometimes up to 6–8) to lift mood, while side effects start at once. Anticholinergic effects such as dry mouth, constipation and blurred vision often lessen with time. Teach the patient this and encourage him to keep taking the drug. Stopping suddenly can cause withdrawal and relapse, and changing the drug after one week is too early."
   },
   {
    "id": "pe-q230",
@@ -2946,7 +2982,8 @@
      "why": "not about safety."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Before discharge, a patient who has been suicidal should have a safety plan. It includes knowing the warning signs, coping strategies, people to call, support groups and a crisis line. Naming these shows she knows what to do if suicidal thoughts return. Planning to stop medication when feeling better, or wanting to forget what happened, shows risk and a need for more teaching."
   },
   {
    "id": "pe-q231",
@@ -2975,7 +3012,8 @@
      "why": "obsessions and compulsions."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Decreased sleep, poor judgement, rapid pressured speech and grandiose delusions (being a special messenger) are signs of mania. A history of depression plus mania means bipolar disorder. Antidepressants given alone can 'switch' a person with undiagnosed bipolar disorder into mania. Stop the antidepressant and treat with a mood stabiliser or an antipsychotic."
   },
   {
    "id": "pe-q232",
@@ -3004,7 +3042,8 @@
      "why": "respects the client and meets hygiene needs."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Delusions are fixed false beliefs that do not change with logic or proof, so arguing or 'proving' them wrong does not work and damages trust. Accept that the fear is real to the client without agreeing with the belief, and find a way to meet the need: a sponge bath meets hygiene needs without the feared shower. Shaming or forcing is harmful."
   },
   {
    "id": "pe-q233",
@@ -3033,7 +3072,8 @@
      "why": "fever, rigidity, confusion."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Tardive dyskinesia is a late side effect of long-term antipsychotic use: involuntary movements of the lips, tongue and face (smacking, chewing, tongue thrusting), sometimes the limbs. Screen regularly (for example with the AIMS scale), because early detection and drug review may stop it from becoming permanent. Parkinsonism is tremor and rigidity, and NMS is fever, rigidity and confusion."
   },
   {
    "id": "pe-q234",
@@ -3062,7 +3102,8 @@
      "why": "premature."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Listen to the patient's feeling of rejection, help him explore it, and then raise the concern with the staff. Staff may avoid self-harming patients out of discomfort, which increases the patient's sense of rejection and risk. Apologising or calling it 'typical' dismisses him, and going straight to the manager skips talking with him and the team."
   },
   {
    "id": "pe-q235",
@@ -3091,7 +3132,8 @@
      "why": "pressuring."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Depressed patients withdraw and find it hard to start activities. Offering to walk with the patient and sit with her gently encourages social contact and eating, with support and without pressure. Bringing a tray to the room supports isolation. Open choices are hard for depressed patients to make, and 'you'll feel better' pressures her."
   },
   {
    "id": "pe-q236",
@@ -3120,7 +3162,8 @@
      "why": "gradual exposure with relaxation treats phobia."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Systematic desensitization treats phobias. The patient first learns relaxation, then is exposed step by step to the feared situation, from least to most frightening (thinking about driving, sitting in a car, a short drive). Pairing relaxation with exposure gradually removes the fear response. Assertiveness training, biofeedback and general stress management do not treat phobias."
   },
   {
    "id": "pe-q237",
@@ -3149,7 +3192,8 @@
      "why": "can cause insomnia."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Fluoxetine is an activating SSRI that often causes insomnia and nervousness, so it is taken in the morning. It can be taken with food to reduce nausea. Mood improves after 2–4 weeks. Sedating antidepressants such as amitriptyline and mirtazapine are given at bedtime instead."
   },
   {
    "id": "pe-q238",
@@ -3178,7 +3222,8 @@
      "why": "a broader term; dependence is more specific here."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Using khat to cope with stress and to stop cravings shows psychological dependence: a compulsion to use the drug to feel normal or manage emotions. Khat's physical withdrawal is mild (headache, tiredness, low mood, poor sleep), so the main problem is psychological. Treatment focuses on motivation, coping skills and support."
   },
   {
    "id": "pe-q239",
@@ -3207,7 +3252,8 @@
      "why": "continued use despite social and economic harm over 12+ months."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Stimulant use disorder is a pattern of use causing significant harm for 12 months or more. Signs include continued use despite social, family or financial problems, craving, failed attempts to cut down, and much time spent using. Chewing khat daily for 2 years despite family conflict and money problems meets this. Intoxication and withdrawal are short-term states."
   },
   {
    "id": "pe-q240",
@@ -3236,7 +3282,8 @@
      "why": "needs psychotic symptoms."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "ADHD has three features starting before age 12, present in more than one setting (home and school): inattention (does not follow instructions, loses things, is easily distracted), hyperactivity (restless, runs and climbs too much) and impulsivity. Management combines behavioural therapy, parent and teacher training, and stimulant medication such as methylphenidate."
   },
   {
    "id": "pe-q241",
@@ -3265,7 +3312,8 @@
      "why": "within 1 month of a recent trauma."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "PTSD follows exposure to life-threatening trauma, and symptoms can appear or return years later when triggered by reminders. It has four symptom groups lasting over 1 month: intrusion (nightmares, flashbacks), avoidance, negative thoughts and mood, and hyperarousal (panic, startle). Acute stress disorder is the same picture within the first month. Adjustment disorder follows ordinary stressors."
   },
   {
    "id": "pe-q242",
@@ -3294,7 +3342,8 @@
      "why": "history alone doesn't link the symptoms."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A substance-induced mood disorder develops during or soon after intoxication or withdrawal (within about 1 month), and the substance can cause such symptoms. Here the depression began 2 days into alcohol withdrawal, which links it to alcohol. If it lasts well beyond a month of abstinence, or began before the drinking, a primary depressive disorder is more likely."
   },
   {
    "id": "pe-q243",
@@ -3323,7 +3372,8 @@
      "why": "psychosis starting during intoxication."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Hallucinations starting while drinking (intoxication), in someone with no psychiatric history, point to alcohol-induced psychotic disorder. Alcohol withdrawal causes symptoms after stopping or cutting down. Brief psychotic disorder and schizophreniform disorder are diagnosed only when a substance or medical cause is excluded."
   },
   {
    "id": "pe-q244",
@@ -3352,7 +3402,8 @@
      "why": "hyperactivity and inattention."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Autism spectrum disorder starts in early childhood. It has two groups of features: poor social communication and interaction (prefers to play alone, poor eye contact, delayed or odd use of words) and restricted, repetitive behaviour (same toys, routines, repetitive movements). Early diagnosis and structured behavioural and speech therapy improve outcomes."
   },
   {
    "id": "pe-q245",
@@ -3381,7 +3432,8 @@
      "why": "supportive counseling is the treatment."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Adjustment disorder is an expected but excessive reaction to a stressor such as starting university. With mild symptoms and good functioning, the best help is reassurance plus a link to supportive counselling, which builds coping and problem-solving skills. It usually resolves within 6 months once the person adapts. Sleeping pills are not first-line."
   },
   {
    "id": "pe-q246",
@@ -3410,7 +3462,8 @@
      "why": "low mood, no psychosis."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Postpartum psychosis is a psychiatric emergency that usually starts within the first 2 weeks after birth. It shows restlessness, insomnia, mood swings, bizarre behaviour, delusions (often about the baby) and hallucinations. There is a risk of suicide and infanticide. Admit urgently and keep mother and baby safe. Postpartum blues are mild and short, and postpartum depression has no psychosis."
   },
   {
    "id": "pe-q247",
@@ -3439,7 +3492,8 @@
      "why": "unhelpful."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "People in denial are not ready to change. Building motivation (motivational interviewing) helps them see the gap between their goals and their substance use, and strengthens their own reasons for change, without arguing. Motivation is the strongest predictor of recovery. Confronting or lecturing increases resistance."
   },
   {
    "id": "pe-q248",
@@ -3468,7 +3522,8 @@
      "why": "optional."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "PTSD needs, after a traumatic exposure, all four symptom groups: intrusion (distressing dreams), avoidance of reminders, negative changes in thinking and mood (cannot feel love), and arousal (insomnia, irritability). Here everything is present except avoidance, so the avoidance criterion is missing. Depersonalisation and derealisation are optional dissociative features."
   },
   {
    "id": "pe-q249",
@@ -3497,7 +3552,8 @@
      "why": "one core only."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Major depression needs at least one of two core symptoms for 2 weeks or more: depressed mood or loss of interest and pleasure (anhedonia). It also needs other symptoms, making at least 5 in all: sleep and appetite changes, fatigue, poor concentration, worthlessness or guilt, slowing or agitation, and thoughts of death. Hopelessness and poor attention are associated, not core."
   },
   {
    "id": "pe-q250",
@@ -3526,7 +3582,8 @@
      "why": "no."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Progressive memory and language decline with wandering in an older person suggests dementia, most often Alzheimer's disease. It cannot be cured. Treatment, such as cholinesterase inhibitors, behavioural management and a safe environment, aims to slow decline, control behaviour and keep function and quality of life as long as possible. Families need support and teaching."
   },
   {
    "id": "pe-q251",
@@ -3555,7 +3612,8 @@
      "why": "fast relief of acute dystonia."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "A twisted neck (torticollis) and eyes rolling upward (oculogyric crisis) within days of starting an antipsychotic is acute dystonia. It needs fast relief with a parenteral anticholinergic or antihistamine, such as diphenhydramine 25–50 mg IM or IV, or benztropine or biperiden IM. Oral tablets act too slowly. Giving more antipsychotic worsens it."
   },
   {
    "id": "pe-q252",
@@ -3584,7 +3642,8 @@
      "why": "early cancer has good outcomes."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Early-stage breast cancer has a good outlook with treatment. At diagnosis, the patient is often shocked and frightened. Helping her keep realistic hope supports coping, adherence to treatment and quality of life. Talking about her grandmother's cancer, wills or childcare plans focuses on death and is premature."
   },
   {
    "id": "pe-q253",
@@ -3613,7 +3672,8 @@
      "why": "vague."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "People with schizotypal personality disorder are uncomfortable in close relationships, have odd beliefs and behaviour, and lack social skills. Teaching social skills (how to start conversations and read social cues) directly addresses their main difficulty and helps them function in the community. The other options are less specific to their needs."
   },
   {
    "id": "pe-q254",
@@ -3642,7 +3702,8 @@
      "why": "not the reason."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Patients with mania lose judgement and inhibition and may do things that are deeply embarrassing to them when well. The nurse calmly distracts her and helps her dress, with no punishment or lecture, to protect her dignity and prevent later shame. Teaching proper dress does not work during mania, because her judgement is impaired."
   },
   {
    "id": "pe-q255",
@@ -3671,7 +3732,8 @@
      "why": "dangerous combination with benzodiazepines."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Lorazepam is a benzodiazepine. Combined with alcohol, it greatly increases sedation and respiratory depression, which can be fatal. Benzodiazepines also cause dependence, and patients with alcohol problems are at higher risk of misuse. So ask about alcohol use before starting, and teach the patient to avoid alcohol during treatment."
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "course": "Nutrition",
- "version": 6,
- "updated": "2026-12-17",
+ "version": 7,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {},
  "units": [
@@ -1191,7 +1191,8 @@
      "correct": false,
      "why": "caused by vitamin A deficiency."
     }
-   ]
+   ],
+   "explain": "Protein supplies the amino acids the body uses to build new tissue and collagen, the 'glue' that holds a healing wound together. After surgery the need for protein rises. Without enough, healing is slow and the wound can break open (dehiscence) or get infected. Good sources are eggs, milk, meat, fish, legumes such as lentils and beans, and shiro."
   },
   {
    "id": "nu-vit-a-q1",
@@ -1219,7 +1220,8 @@
      "correct": true,
      "why": "correct dose for infants 6–11 months."
     }
-   ]
+   ],
+   "explain": "Ethiopia gives vitamin A to children every 6 months from 6 to 59 months. The dose depends on age: 100,000 IU (the blue capsule) for infants 6–11 months, and 200,000 IU (the red capsule) for children 12–59 months. Vitamin A prevents night blindness and xerophthalmia and lowers deaths from measles and diarrhoea. A 9-month-old gets 100,000 IU."
   },
   {
    "id": "nu-vit-dk-q1",
@@ -1247,7 +1249,8 @@
      "correct": false,
      "why": "this is not its role."
     }
-   ]
+   ],
+   "explain": "Vitamin K is needed to make clotting factors II, VII, IX and X. Newborns have little vitamin K: little crosses the placenta, breast milk has little, and the gut has no bacteria yet to make it. Without it a baby can get vitamin K deficiency bleeding into the gut, skin or brain. So every newborn gets vitamin K IM at birth: 1 mg, or 0.5 mg if preterm."
   },
   {
    "id": "nu-vit-bc-q1",
@@ -1275,7 +1278,8 @@
      "correct": false,
      "why": "causes eye problems."
     }
-   ]
+   ],
+   "explain": "Pellagra is niacin (vitamin B3) deficiency, remembered by the 4 Ds: dermatitis, diarrhoea, dementia and, if untreated, death. The rash is dark and rough on sun-exposed skin, such as a ring around the neck (Casal's necklace) and the backs of the hands. It occurs in people who live mainly on maize, because the niacin in maize is poorly available. Treat with niacin and a varied diet."
   },
   {
    "id": "nu-folate-iron-q1",
@@ -1303,7 +1307,8 @@
      "correct": false,
      "why": "black stool is an expected effect."
     }
-   ]
+   ],
+   "explain": "Vitamin C turns iron into a form the gut absorbs better, so taking iron with orange juice or other vitamin C-rich fruit increases absorption. Tea, coffee, milk, calcium and antacids reduce absorption, so keep them at least 1 to 2 hours apart from the tablet. Black stools and mild constipation are expected side effects, not a reason to stop."
   },
   {
    "id": "nu-iodine-zinc-q1",
@@ -1331,7 +1336,8 @@
      "correct": true,
      "why": "light, heat and moisture destroy iodine."
     }
-   ]
+   ],
+   "explain": "Iodine in iodised salt is lost through heat, light, moisture and air. Keep salt in a closed container away from the fire and sunlight, and add it at the end of cooking, not at the start of long boiling. Do not wash salt. Iodine deficiency causes goitre, and in pregnancy it causes cretinism (mental disability, deafness and stunting) in the baby."
   },
   {
    "id": "nu-abcd-q1",
@@ -1359,7 +1365,8 @@
      "correct": false,
      "why": "looks for physical signs."
     }
-   ]
+   ],
+   "explain": "Nutritional assessment uses the ABCD methods. Anthropometric means body measurements (weight, height, MUAC). Biochemical means laboratory tests (Hb, albumin). Clinical means looking for physical signs (oedema, wasting, hair changes). Dietary means asking about food intake. Asking everything eaten and drunk in the past day is the 24-hour recall, a dietary method."
   },
   {
    "id": "nu-muac-q1",
@@ -1387,7 +1394,8 @@
      "correct": false,
      "why": "stunting is low height-for-age."
     }
-   ]
+   ],
+   "explain": "For children 6–59 months, MUAC cut-offs are: under 11.5 cm is severe acute malnutrition (SAM); 11.5 to under 12.5 cm is moderate acute malnutrition (MAM); 12.5 cm or more is normal. Bilateral pitting oedema also means SAM, whatever the MUAC. A MUAC of 11.0 cm is SAM. Stunting is a different measure: low height-for-age."
   },
   {
    "id": "nu-kwash-q1",
@@ -1415,7 +1423,8 @@
      "correct": false,
      "why": "that is 60–80% without edema."
     }
-   ]
+   ],
+   "explain": "The Wellcome classification uses percent of expected weight and oedema. 60–80% without oedema is underweight, and 60–80% with oedema is kwashiorkor. Below 60% without oedema is marasmus, and below 60% with oedema is marasmic-kwashiorkor. So 55% with no oedema is marasmus. Marasmus looks like 'skin and bones', with an old-man face and loss of fat and muscle."
   },
   {
    "id": "nu-sam-care-q1",
@@ -1443,7 +1452,8 @@
      "correct": false,
      "why": "not the main change."
     }
-   ]
+   ],
+   "explain": "When a starved person starts eating, insulin rises and drives phosphate, potassium and magnesium into the cells, so blood levels fall fast. Low phosphate is the key sign of refeeding syndrome and can cause heart failure, weakness, confusion and death. That is why SAM is treated with small, frequent, low-energy F-75 feeds at first, while electrolytes are watched."
   },
   {
    "id": "nu-ebf-q1",
@@ -1471,7 +1481,8 @@
      "correct": false,
      "why": "not suitable for infants under 12 months."
     }
-   ]
+   ],
+   "explain": "Breast milk is about 88% water, so a baby who is exclusively breastfed needs no extra water before 6 months, even in hot weather. Giving water or other drinks fills the stomach, so the baby takes less breast milk and the milk supply falls. It also brings germs that cause diarrhoea. Advise the mother to breastfeed more often when it is hot."
   },
   {
    "id": "nu-attach-q1",
@@ -1499,7 +1510,8 @@
      "correct": true,
      "why": "one of the 4 good attachment signs."
     }
-   ]
+   ],
+   "explain": "The 4 signs of good attachment are: the chin touches the breast; the mouth is wide open; the lower lip is turned out; and more areola shows above the upper lip than below the lower lip. With good attachment the baby takes slow, deep sucks and the cheeks stay round. Pulled-in cheeks, a mouth only on the nipple and sore nipples mean poor attachment."
   },
   {
    "id": "nu-formula-q1",
@@ -1527,7 +1539,8 @@
      "correct": true,
      "why": "over-dilution causes malnutrition; use the tin's exact ratio."
     }
-   ]
+   ],
+   "explain": "Formula must be mixed exactly as the tin says. Adding extra water dilutes the energy and nutrients, so the baby gets malnutrition and can even get low sodium (water intoxication). Too little water is also dangerous, because it overloads the kidneys. Wash your hands, use boiled water, feed with a clean cup, and discard any milk left over after a feed."
   },
   {
    "id": "nu-compfeed-q1",
@@ -1555,7 +1568,8 @@
      "correct": false,
      "why": "breastfeeding continues to 2 years or more."
     }
-   ]
+   ],
+   "explain": "Breast milk alone meets all of a baby's needs up to 6 months. After that it no longer gives enough energy, iron, zinc and vitamin A, so complementary foods start at 6 months while breastfeeding continues to 2 years or beyond. Starting before 6 months increases diarrhoea and reduces breast milk intake. Starting late leads to malnutrition and stunting."
   },
   {
    "id": "nu-diabetic-lowna-q1",
@@ -1583,7 +1597,8 @@
      "correct": false,
      "why": "low in sodium."
     }
-   ]
+   ],
+   "explain": "In heart failure, sodium makes the body hold water, which worsens oedema, breathlessness and the load on the heart. Advise less than 2 g of sodium a day. Avoid processed and preserved foods such as canned soup, salted dried meat (quanta), salty snacks and added table salt. Fresh fruit, vegetables and plain cereals are naturally low in sodium."
   },
   {
    "id": "nu-renal-liver-q1",
@@ -1611,7 +1626,8 @@
      "correct": false,
      "why": "high in potassium."
     }
-   ]
+   ],
+   "explain": "Failing kidneys cannot remove potassium. A level above 5.5 mmol/L is dangerous because it can cause cardiac arrhythmia and arrest. Patients with CKD and high potassium should avoid high-potassium foods: banana, orange and orange juice, potato, tomato, avocado and dried fruits. Low-potassium choices include apple, pear, grapes, white rice and bread."
   },
   {
    "id": "nu-hospital-diets-q1",
@@ -1639,7 +1655,8 @@
      "correct": false,
      "why": "full liquid."
     }
-   ]
+   ],
+   "explain": "A clear liquid diet is made only of liquids you can see through that leave little residue: water, clear apple juice, clear broth, tea without milk, and plain gelatin. It is used before and after some surgery and procedures. A full liquid diet adds milk, ice cream, cream soups and custard. The diet usually moves from clear to full liquid to soft to regular."
   },
   {
    "id": "nu-food-safety-q1",
@@ -1667,7 +1684,8 @@
      "correct": false,
      "why": "does not remove toxins."
     }
-   ]
+   ],
+   "explain": "Bacteria multiply fastest between 5 °C and 60 °C, the 'danger zone'. Cooked food left at room temperature for more than 2 hours can grow enough bacteria or toxin to cause food poisoning. Refrigerate within 2 hours, keep raw and cooked foods apart to avoid cross-contamination, and reheat food until it is steaming hot. Washing cooked food does not remove toxins."
   },
   {
    "id": "bank-q035",
@@ -1696,7 +1714,8 @@
      "why": "correct concentration and safe preparation."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Safe formula feeding means following the manufacturer's instructions exactly: the right amount of powder and water, boiled water, clean utensils and a clean cup. Over-dilution to save money causes malnutrition and water intoxication. A 30-second rinse in tap water does not sterilise anything. The father should also be shown how to feed with a cup and to discard leftovers."
   },
   {
    "id": "bank-q036",
@@ -1725,7 +1744,8 @@
      "why": "not amino acids."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Amino acids are the building blocks of protein. Bone healing in osteomyelitis needs protein to make new bone matrix (collagen), repair tissue and produce antibodies to fight infection. Eating foods rich in essential amino acids (meat, eggs, milk, fish, legumes) prevents protein deficiency, which would delay healing. Carbohydrates, vitamins and minerals do not supply amino acids."
   },
   {
    "id": "pe-q292",
@@ -1754,7 +1774,8 @@
      "why": "shows underweight, a mixed measure."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Height-for-age shows stunting: a Z-score below −2 is stunting and below −3 is severe stunting. It reflects long-term (chronic) undernutrition. Weight-for-height shows wasting, which is acute (recent) malnutrition. Weight-for-age shows underweight, a mix of both. In young children, BMI is not used for these classifications."
   },
   {
    "id": "pe-q293",
@@ -1783,7 +1804,8 @@
      "why": "wrong calculation."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "BMI = weight (kg) ÷ height (m)². Height 150 cm = 1.5 m, and 1.5 × 1.5 = 2.25, so 75 ÷ 2.25 = 33.3 kg/m². The categories are: under 18.5 underweight; 18.5–24.9 normal; 25–29.9 overweight; 30 or more obese. This woman is obese, which raises her risk of gestational diabetes and pre-eclampsia."
   },
   {
    "id": "pe-q294",
@@ -1812,7 +1834,8 @@
      "why": "after the child is stable and appetite returns."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Complicated SAM (danger signs, severe oedema +++, failed appetite test or medical complications) is admitted to a stabilization center. Treatment starts with phase 1 (stabilization): treat hypoglycaemia, hypothermia, infection and dehydration carefully, and give small frequent F-75 feeds. When appetite returns and oedema starts to go, the child moves to the transition phase, then to rehabilitation (phase 2) with F-100 or RUTF."
   },
   {
    "id": "pe-q295",
@@ -1841,7 +1864,8 @@
      "why": "phase 1 is short, not 4 weeks."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Phase 1 (stabilization) uses F-75, which is low in protein and sodium, at about 130 mL/kg/day (100 kcal/kg/day) divided into 8 or more feeds. It lasts usually 2–7 days, until appetite returns and complications are controlled. F-75 restores metabolism safely and avoids refeeding syndrome. F-100 or RUTF are used later, in transition and rehabilitation, to gain weight."
   },
   {
    "id": "pe-q296",
@@ -1870,7 +1894,8 @@
      "why": "deficiency causes pellagra."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Folic acid (vitamin B9) is needed for the neural tube to close in the first 4 weeks of pregnancy, often before a woman knows she is pregnant. Deficiency causes neural tube defects such as anencephaly and spina bifida. Women should take 400 micrograms of folic acid daily from before conception through early pregnancy. Folate deficiency also causes megaloblastic anaemia."
   },
   {
    "id": "pe-q297",
@@ -1899,7 +1924,8 @@
      "why": "essential fats in vegetable oils."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Hydrogenation turns liquid vegetable oil into solid fat (margarine, shortening) and creates trans fatty acids. They raise LDL ('bad') cholesterol, lower HDL ('good') cholesterol, and strongly increase the risk of heart disease. Repeatedly reused frying oil also forms them. Omega-3 and omega-6 are healthy essential fats, and cis fats are the natural form."
   },
   {
    "id": "pe-q298",
@@ -1928,7 +1954,8 @@
      "why": "mostly protein; the 'good' cholesterol."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Lipoproteins carry fats in the blood. Chylomicrons are made in the gut after a meal and carry dietary fat; they are the most triglyceride-rich, about 85–90%. VLDL from the liver also carries triglyceride, but less. LDL is mostly cholesterol and carries it to the tissues ('bad'). HDL is mostly protein and returns cholesterol to the liver ('good')."
   },
   {
    "id": "pe-q299",
@@ -1957,7 +1984,8 @@
      "why": "vitamin D deficiency in adults: bone pain."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Vitamin C is needed to make collagen, which keeps blood vessels, gums and skin strong. Deficiency (scurvy) causes swollen bleeding gums, loose teeth, bleeding under the skin and around hair follicles, poor wound healing, joint pain and anaemia. It is common where people eat few fresh fruits and vegetables. Treat with vitamin C and fresh fruit and vegetables."
   },
   {
    "id": "pe-q300",
@@ -1986,7 +2014,8 @@
      "why": "vitamin D deficiency causes osteomalacia in adults (rickets in children)."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Vitamin D is needed to absorb calcium and phosphate and harden bone. Deficiency gives soft bones: rickets in children (bowed legs, delayed closure of the fontanelle) and osteomalacia in adults (bone pain, muscle weakness, fractures). Sources are sunlight on the skin, eggs, fish and fortified milk. Vitamin K deficiency causes bleeding, and vitamin C deficiency causes scurvy."
   },
   {
    "id": "pe-q301",
@@ -2015,7 +2044,8 @@
      "why": "not linked to this picture."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Potassium is needed for normal muscle and heart function. Low potassium (under 3.5 mmol/L) causes muscle weakness, cramps, fatigue, constipation and irregular heartbeat (arrhythmia). Common causes are diuretics, vomiting and diarrhoea. Banana, pineapple, orange, avocado, potato and tomato are rich in potassium, so advice to eat them points to hypokalaemia."
   },
   {
    "id": "pe-q302",
@@ -2044,7 +2074,8 @@
      "why": "an agent that can cause harm."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Food spoilage is when food decays and changes in colour, smell, taste or texture, making it unfit to eat. It is caused by microbes, enzymes, air, light and warmth, and it happens faster at room temperature. Food hygiene is the practice of keeping food clean. Food safety is the whole field of preventing foodborne illness. A food hazard is any agent that can cause harm."
   },
   {
    "id": "pe-q303",
@@ -2073,7 +2104,8 @@
      "why": "food intake history."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Anthropometry means measuring the body: weight, height, MUAC, skinfold thickness and head circumference. Measuring weight and height to calculate BMI is the anthropometric method. Biochemical assessment uses lab tests, clinical assessment looks for physical signs, and dietary assessment asks what a person eats."
   },
   {
    "id": "pe-q304",
@@ -2102,7 +2134,8 @@
      "why": "takes time."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Clinical assessment means looking at the child for signs of malnutrition: bilateral oedema, visible wasting, thin and pale hair, skin changes, pallor and eye signs of vitamin A deficiency. It needs no tools, so it is the quickest and cheapest. Its weakness is that it finds only clear, late malnutrition. Anthropometry needs scales and tape, biochemical tests need a lab, and dietary history takes time."
   },
   {
    "id": "pe-q305",
@@ -2131,7 +2164,8 @@
      "why": "causes night blindness."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Iodine is needed to make thyroid hormone. Lack of iodine causes goitre (an enlarged thyroid) and, when a mother lacks it in pregnancy, cretinism in the child: intellectual disability, deafness, speech problems and short stature. Many children in one area with goitre, deafness and speech problems points to iodine deficiency. Iodised salt prevents it."
   }
  ]
 }

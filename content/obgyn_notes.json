@@ -1,7 +1,7 @@
 {
  "course": "Obstetrics & Gynecology Nursing",
- "version": 5,
- "updated": "2026-12-17",
+ "version": 6,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {
   "OG slide": {
@@ -3692,7 +3692,8 @@
      "correct": false,
      "why": "a presumptive sign: subjective."
     }
-   ]
+   ],
+   "explain": "Signs of pregnancy come in three groups. Presumptive signs are felt by the woman: amenorrhoea, nausea, breast changes, quickening. Probable signs are found by the examiner: positive hCG, Hegar's, Chadwick's and Goodell's signs, ballottement, Braxton Hicks. Positive signs can only come from a fetus: fetal heart seen or heard, fetal movements felt by the examiner, and the fetus seen on ultrasound."
   },
   {
    "id": "og-edd-gtpal-q1",
@@ -3720,7 +3721,8 @@
      "correct": false,
      "why": "the current pregnancy is counted in gravida."
     }
-   ]
+   ],
+   "explain": "Gravida is the number of pregnancies, including the current one. Para counts pregnancies carried to viability (28 weeks in Ethiopia), not the number of babies, so twins count as one. She had 2 deliveries (one of them twins) and is pregnant now, so she is G3 P2. In GTPAL she is G3 T2 P0 A0 L3: 3 living children."
   },
   {
    "id": "og-leopold-q1",
@@ -3748,7 +3750,8 @@
      "correct": false,
      "why": "one finding does not show twins."
     }
-   ]
+   ],
+   "explain": "Leopold's first manoeuvre feels the fundus. The fetal head feels hard, round and movable (ballotable). The buttocks feel soft, irregular and less movable. A head in the fundus means the buttocks are at the pelvis, so the presentation is breech. In a cephalic (vertex) presentation, the buttocks are in the fundus and the head is at the pelvic brim."
   },
   {
    "id": "og-anc-q1",
@@ -3776,7 +3779,8 @@
      "correct": true,
      "why": "minimum interval between TT1 and TT2 is 4 weeks."
     }
-   ]
+   ],
+   "explain": "TT/Td schedule for women: TT1 at first contact; TT2 at least 4 weeks after TT1; TT3 at least 6 months after TT2; TT4 at least 1 year after TT3; TT5 at least 1 year after TT4. Two doses protect the newborn from neonatal tetanus if TT2 is given at least 2 weeks before delivery. Five doses give lifelong protection."
   },
   {
    "id": "og-minor-disorders-q1",
@@ -3804,7 +3808,8 @@
      "correct": true,
      "why": "diet measures are first-line and safe."
     }
-   ]
+   ],
+   "explain": "Mineral (liquid paraffin) oil reduces absorption of the fat-soluble vitamins A, D, E and K. It is avoided in pregnancy. Constipation in pregnancy (from progesterone, iron and pressure of the uterus) is managed first with more fibre (vegetables, fruit, whole grains), plenty of water, regular exercise and a regular toilet routine. If needed, a bulk-forming laxative or lactulose is safe."
   },
   {
    "id": "og-labor-stages-q1",
@@ -3832,7 +3837,8 @@
      "correct": false,
      "why": "requires full dilatation."
     }
-   ]
+   ],
+   "explain": "False labour: irregular contractions that do not get stronger or closer, felt mainly in the lower abdomen, often eased by walking or rest, and with no cervical change. True labour: regular contractions that get stronger, longer and closer, start in the back and spread to the front, are not relieved by rest, and dilate the cervix. Cervical change is the key difference."
   },
   {
    "id": "og-mechanism-q1",
@@ -3860,7 +3866,8 @@
      "correct": false,
      "why": "descent begins the process."
     }
-   ]
+   ],
+   "explain": "The cardinal movements of labour (vertex): engagement, descent (throughout), flexion (chin to chest), internal rotation (occiput turns to the front), extension (head delivers under the pubis), restitution and external rotation (head turns to line up with the shoulders), and expulsion (shoulders then body). Remember: Every Day Fine Infants Enjoy Real Exercise."
   },
   {
    "id": "og-partograph-q1",
@@ -3888,7 +3895,8 @@
      "correct": false,
      "why": "no such meaning."
     }
-   ]
+   ],
+   "explain": "The partograph's alert line starts at 4 cm and expects 1 cm of dilatation per hour. The action line is 4 hours to the right. Crossing the alert line means slow progress: assess and refer from a health center. Crossing the action line means labour is abnormal: urgent assessment and action (augmentation, or caesarean for obstruction), not more waiting."
   },
   {
    "id": "og-amtsl-q1",
@@ -3916,7 +3924,8 @@
      "correct": false,
      "why": "that is expectant management, with more bleeding."
     }
-   ]
+   ],
+   "explain": "Active management of the third stage (AMTSL) prevents PPH. Steps: (1) give oxytocin 10 IU IM within 1 minute of birth, after checking there is no second baby; (2) controlled cord traction with counter-traction on the uterus when it contracts; (3) uterine massage after the placenta delivers, and check that the placenta is complete. Oxytocin is the most important step."
   },
   {
    "id": "og-labor-monitoring-q1",
@@ -3944,7 +3953,8 @@
      "correct": false,
      "why": "sedation does not treat fetal hypoxia."
     }
-   ]
+   ],
+   "explain": "A fetal heart rate under 110/min (or over 160) and meconium-stained liquor suggest fetal distress. Start intrauterine resuscitation: turn the mother onto her left side (relieves pressure on the vena cava, improving placental flow), stop oxytocin, give oxygen and IV fluids, and inform the midwife or doctor for quick delivery. Pushing before full dilatation and sedation are harmful."
   },
   {
    "id": "og-episiotomy-tears-q1",
@@ -3972,7 +3982,8 @@
      "correct": false,
      "why": "would usually give a soft uterus."
     }
-   ]
+   ],
+   "explain": "The causes of PPH are the 4 Ts: tone (atony, 70%), trauma (tears), tissue (retained placenta) and thrombin (clotting problems). If the uterus is firm and well contracted but bright red bleeding continues, the cause is trauma: a laceration of the cervix, vagina or perineum. Examine the genital tract with good light and repair the tear."
   },
   {
    "id": "og-newborn-care-q1",
@@ -4000,7 +4011,8 @@
      "correct": true,
      "why": "appearance 1 + pulse 2 + grimace 1 + activity 1 + respiration 1 = 6."
     }
-   ]
+   ],
+   "explain": "APGAR scores five signs from 0–2. Appearance: blue/pale 0, blue extremities 1, all pink 2. Pulse: none 0, under 100 is 1, 100 or more 2. Grimace: none 0, grimace 1, cry/cough 2. Activity: limp 0, some flexion 1, active 2. Respiration: none 0, weak/irregular 1, good cry 2. Here 1 + 2 + 1 + 1 + 1 = 6, moderate depression (4–6)."
   },
   {
    "id": "og-puerperium-q1",
@@ -4028,7 +4040,8 @@
      "correct": false,
      "why": "normal involution."
     }
-   ]
+   ],
+   "explain": "Normal postpartum findings: lochia rubra (red, small clots) for days 1–3, then serosa, then alba; afterpains during breastfeeding; and the fundus descending about 1 cm per day. Fever (38 °C or more) after the first 24 hours with foul-smelling lochia, a tender uterus or slow involution suggests puerperal sepsis. Report it and start antibiotics."
   },
   {
    "id": "og-pmtct-q1",
@@ -4056,7 +4069,8 @@
      "correct": false,
      "why": "exclusive breastfeeding is recommended unless replacement feeding is AFASS."
     }
-   ]
+   ],
+   "explain": "Ethiopia recommends that HIV-positive mothers on ART breastfeed exclusively for 6 months, then add complementary foods and continue breastfeeding for up to 12–24 months, with ART throughout. Mixed feeding in the first 6 months (formula, water or food plus breast milk) damages the infant gut and raises transmission. ART with good viral suppression makes breastfeeding transmission very low."
   },
   {
    "id": "og-fp-natural-q1",
@@ -4084,7 +4098,8 @@
      "correct": true,
      "why": "after 6 months LAM no longer protects."
     }
-   ]
+   ],
+   "explain": "The lactational amenorrhoea method (LAM) protects only when all three are true: the baby is under 6 months, the mother is exclusively or nearly exclusively breastfeeding, and her periods have not returned. Once any one changes, such as the baby reaching 6 months, she needs another method, such as a progestin-only method or IUD. Breastfeeding should continue."
   },
   {
    "id": "og-fp-hormonal-q1",
@@ -4112,7 +4127,8 @@
      "correct": false,
      "why": "not a regular method."
     }
-   ]
+   ],
+   "explain": "Progestin-only pills (POPs, 'minipill') contain no oestrogen, so they do not reduce milk supply. They can be started any time after delivery in breastfeeding women. They must be taken at the same time every day. Combined pills contain oestrogen, which can reduce milk supply, and are avoided in breastfeeding women before 6 months."
   },
   {
    "id": "og-fp-iucd-barrier-q1",
@@ -4140,7 +4156,8 @@
      "correct": true,
      "why": "confirmation takes about 3 months."
     }
-   ]
+   ],
+   "explain": "After a vasectomy, sperm remain in the tubes beyond the cut for weeks. The couple must use another method (condoms) until a semen analysis shows no sperm, about 3 months or 20 ejaculations after the procedure. Once confirmed, vasectomy is over 99% effective, permanent, and does not affect erection, ejaculation or sexual desire."
   },
   {
    "id": "og-previa-q1",
@@ -4168,7 +4185,8 @@
      "correct": false,
      "why": "essential to assess the fetus."
     }
-   ]
+   ],
+   "explain": "Painless, bright red bleeding in late pregnancy is placenta praevia until proven otherwise. Never do a digital vaginal examination: a finger can tear the low-lying placenta and cause massive haemorrhage. Check vital signs, insert a large IV line, send blood for grouping and crossmatch, monitor the fetal heart, locate the placenta by ultrasound, and refer."
   },
   {
    "id": "og-abruption-q1",
@@ -4196,7 +4214,8 @@
      "correct": false,
      "why": "more common in previa."
     }
-   ]
+   ],
+   "explain": "Placental abruption is premature separation of a normally sited placenta. It causes painful bleeding (which may be concealed), a tense, rigid, tender 'woody' uterus, fetal distress or death, and shock out of proportion to the visible blood loss. Placenta praevia causes painless bright red bleeding with a soft, non-tender uterus, often with malpresentation."
   },
   {
    "id": "og-amniotic-fluid-q1",
@@ -4224,7 +4243,8 @@
      "correct": false,
      "why": "a fetal condition, not an AFI value."
     }
-   ]
+   ],
+   "explain": "The amniotic fluid index (AFI) adds the deepest fluid pocket in each of 4 uterine quadrants on ultrasound. Normal is about 5–25 cm. Under 5 cm is oligohydramnios, linked with ruptured membranes, placental insufficiency, post-term pregnancy and fetal kidney problems. Over 25 cm is polyhydramnios."
   },
   {
    "id": "og-prom-q1",
@@ -4252,7 +4272,8 @@
      "correct": true,
      "why": "increase the risk of ascending infection."
     }
-   ]
+   ],
+   "explain": "In preterm PROM, the barrier against infection is gone. Each digital vaginal exam carries bacteria up toward the uterus and raises the risk of chorioamnionitis. Avoid digital exams unless in labour; use a sterile speculum exam instead. Give corticosteroids for lung maturity (under 34 weeks) and antibiotics (such as erythromycin), and watch for infection."
   },
   {
    "id": "og-preterm-q1",
@@ -4280,7 +4301,8 @@
      "correct": false,
      "why": "no such effect."
     }
-   ]
+   ],
+   "explain": "Antenatal corticosteroids (betamethasone 12 mg IM, two doses 24 hours apart, or dexamethasone 6 mg IM every 12 hours for 4 doses) speed fetal lung maturity by increasing surfactant. They reduce respiratory distress syndrome, brain haemorrhage and newborn death. They are given between 28 (or 24) and 34 weeks when preterm birth is expected within 7 days."
   },
   {
    "id": "og-iugr-iufd-q1",
@@ -4308,7 +4330,8 @@
      "correct": false,
      "why": "jaundice is not the first concern at 2 hours."
     }
-   ]
+   ],
+   "explain": "IUGR babies have small glycogen and fat stores and use glucose fast, so they often develop hypoglycaemia in the first hours after birth. Jitteriness, poor feeding, lethargy, apnoea or seizures should prompt an immediate glucose check. Feed early and often, keep the baby warm, and treat low glucose. IUGR babies are also at risk of hypothermia and polycythaemia."
   },
   {
    "id": "og-postterm-twins-q1",
@@ -4336,7 +4359,8 @@
      "correct": false,
      "why": "not an indication."
     }
-   ]
+   ],
+   "explain": "The way to deliver twins depends mainly on the first twin's presentation. If twin A is vertex, vaginal delivery is usually possible, even if twin B is breech (assisted breech or version for twin B). If twin A is non-vertex (breech or transverse), caesarean section is recommended because of the risk of locked twins and cord problems. Monoamniotic twins and other complications also need caesarean."
   },
   {
    "id": "og-preeclampsia-q1",
@@ -4364,7 +4388,8 @@
      "correct": false,
      "why": "does not prevent seizures."
     }
-   ]
+   ],
+   "explain": "BP of 160/110 or more with proteinuria and severe headache is pre-eclampsia with severe features. Magnesium sulphate is the drug of choice to prevent and treat eclamptic convulsions. A loading dose of 4 g IV plus 10 g IM (Pritchard) is followed by 5 g IM every 4 hours for 24 hours. Also lower BP with hydralazine, labetalol or nifedipine, and plan delivery."
   },
   {
    "id": "og-eclampsia-mgso4-q1",
@@ -4392,7 +4417,8 @@
      "correct": false,
      "why": "would further depress breathing."
     }
-   ]
+   ],
+   "explain": "Before each MgSO4 dose, check: respiratory rate at least 16/min, knee reflexes present, and urine output at least 30 mL/hour (100 mL in 4 hours). An RR of 10 and absent reflexes mean magnesium toxicity, which can stop breathing and the heart. Withhold MgSO4 and give the antidote, 10% calcium gluconate 10 mL IV slowly over 10 minutes, and support breathing."
   },
   {
    "id": "og-rh-q1",
@@ -4420,7 +4446,8 @@
      "correct": true,
      "why": "prevents antibody formation."
     }
-   ]
+   ],
+   "explain": "When an Rh-negative mother delivers an Rh-positive baby, fetal red cells can enter her blood and make her produce anti-D antibodies, which attack an Rh-positive fetus in a future pregnancy (haemolytic disease of the newborn). A negative indirect Coombs test means she is not yet sensitised. Give anti-D immunoglobulin within 72 hours of delivery, and also after abortion, ectopic pregnancy or bleeding."
   },
   {
    "id": "og-hyperemesis-q1",
@@ -4448,7 +4475,8 @@
      "correct": false,
      "why": "she is dehydrated and ketotic."
     }
-   ]
+   ],
+   "explain": "Hyperemesis gravidarum is severe vomiting in pregnancy causing dehydration, ketosis, electrolyte imbalance and weight loss. Initially keep her nil by mouth, give IV fluids (normal saline or Ringer's with potassium as needed) and vitamins, especially thiamine (to prevent Wernicke's), and give antiemetics. Reintroduce small, frequent, dry meals gradually."
   },
   {
    "id": "og-anemia-preg-q1",
@@ -4476,7 +4504,8 @@
      "correct": false,
      "why": "uncommon in Ethiopia."
     }
-   ]
+   ],
+   "explain": "Anaemia in pregnancy is Hb under 11 g/dL. Iron deficiency causes most cases (80–95%), from increased needs for the fetus, blood volume expansion, poor diet, hookworm and short birth intervals. Prevent it with daily iron and folic acid throughout pregnancy, deworming after the first trimester, and malaria prevention. Treat with higher-dose iron."
   },
   {
    "id": "og-gdm-q1",
@@ -4504,7 +4533,8 @@
      "correct": true,
      "why": "fetal hyperinsulinemia continues after the glucose supply stops."
     }
-   ]
+   ],
+   "explain": "When the mother's blood sugar is high, glucose crosses the placenta and the fetus makes more insulin (hyperinsulinaemia). After birth the glucose supply stops, but the high insulin continues, so blood sugar drops in the first hours. Check glucose within 1–2 hours and feed early. Other risks: macrosomia, birth injury, RDS, low calcium, jaundice and polycythaemia."
   },
   {
    "id": "og-obstructed-labor-q1",
@@ -4532,7 +4562,8 @@
      "correct": false,
      "why": "can rupture the uterus."
     }
-   ]
+   ],
+   "explain": "A Bandl's ring (a visible ridge between the upper and lower uterine segments) means obstructed labour with impending uterine rupture. Management: rehydrate with IV fluids, catheterise the bladder, give broad-spectrum antibiotics, and deliver immediately by caesarean section, or destructive delivery if the fetus is dead. Never give oxytocin or fundal pressure: both can rupture the uterus."
   },
   {
    "id": "og-induction-q1",
@@ -4560,7 +4591,8 @@
      "correct": false,
      "why": "supine position reduces placental flow."
     }
-   ]
+   ],
+   "explain": "Contractions more often than 5 in 10 minutes, or lasting over 60–90 seconds, are hyperstimulation (tachysystole). They reduce placental blood flow, causing fetal distress. Stop the oxytocin infusion first. Then turn the mother onto her left side, give oxygen and IV fluids, and inform the doctor. A tocolytic may be needed. Never increase oxytocin."
   },
   {
    "id": "og-malpresentation-q1",
@@ -4588,7 +4620,8 @@
      "correct": false,
      "why": "most rotate and deliver."
     }
-   ]
+   ],
+   "explain": "In a brow presentation, the head is half extended and presents its largest diameter (mentovertical, about 13.5 cm), which cannot pass through a normal pelvis. A persistent brow at term with a live fetus needs caesarean section. Face presentation with the chin anterior (mentoanterior) can deliver vaginally. Most occiput posterior positions rotate and deliver."
   },
   {
    "id": "og-shoulder-cord-inversion-q1",
@@ -4616,7 +4649,8 @@
      "correct": true,
      "why": "keeps blood flowing through the cord."
     }
-   ]
+   ],
+   "explain": "In cord prolapse, the presenting part presses the cord and cuts off oxygen to the baby. Relieve the pressure at once: push the presenting part up with fingers in the vagina, put the mother in knee-chest or Trendelenburg position, or fill the bladder with 500 mL saline. Keep the cord moist and do not handle it (handling causes spasm). Arrange the fastest delivery, usually caesarean."
   },
   {
    "id": "og-instrumental-cs-q1",
@@ -4644,7 +4678,8 @@
      "correct": false,
      "why": "does not cause these signs."
     }
-   ]
+   ],
+   "explain": "A uterine scar from a previous caesarean can rupture in labour. Warning signs: pain and tenderness over the scar, a rising pulse, vaginal bleeding, fetal heart abnormalities (often bradycardia), contractions stopping, and the presenting part receding. Suspect impending rupture, stop oxytocin, resuscitate and prepare for emergency laparotomy."
   },
   {
    "id": "og-pph-q1",
@@ -4672,7 +4707,8 @@
      "correct": false,
      "why": "does not stop bleeding."
     }
-   ]
+   ],
+   "explain": "A soft, boggy uterus with heavy bleeding means uterine atony, the most common cause of PPH. The first action is to massage the fundus firmly to make the uterus contract, and to call for help. Then give uterotonics (oxytocin 10 IU IM or an IV infusion; misoprostol or ergometrine if BP is normal), empty the bladder, start IV fluids, and use bimanual compression if bleeding continues."
   },
   {
    "id": "og-puerperal-infection-q1",
@@ -4700,7 +4736,8 @@
      "correct": true,
      "why": "emptying the breast resolves stasis."
     }
-   ]
+   ],
+   "explain": "A red, hot, tender area on one breast with fever is mastitis, usually from milk stasis that becomes infected. The key is to keep emptying the breast: continue breastfeeding (starting on the affected side) or express milk. Apply warm compresses before feeds, rest, drink fluids, and take antibiotics (cloxacillin) and analgesics as ordered. Stopping feeding worsens stasis and can cause an abscess."
   },
   {
    "id": "og-postpartum-mood-q1",
@@ -4728,7 +4765,8 @@
      "correct": false,
      "why": "not the priority."
     }
-   ]
+   ],
+   "explain": "Hallucinations or delusions after birth, especially about the baby, mean postpartum psychosis, a psychiatric emergency with a risk of suicide and infanticide. The priority is the safety of mother and baby: do not leave her alone with the baby, and refer urgently for psychiatric admission. Postpartum blues are mild tearfulness in the first 2 weeks with no psychosis."
   },
   {
    "id": "og-aub-q1",
@@ -4756,7 +4794,8 @@
      "correct": false,
      "why": "unrelated."
     }
-   ]
+   ],
+   "explain": "Bleeding after intercourse (postcoital bleeding) is a key warning sign of cervical cancer, because the tumour is fragile and bleeds on contact. Every woman with postcoital bleeding needs a speculum exam of the cervix and screening (VIA, Pap or HPV test), and biopsy of any suspicious lesion. Other causes include cervicitis, polyps and ectropion."
   },
   {
    "id": "og-pid-q1",
@@ -4784,7 +4823,8 @@
      "correct": false,
      "why": "not caused by infection."
     }
-   ]
+   ],
+   "explain": "Pelvic inflammatory disease (infection of the uterus, tubes and ovaries, often from gonorrhoea or chlamydia) shows lower abdominal pain, fever, discharge and cervical motion tenderness. Infection scars the fallopian tubes, which can block them (tubal infertility) or trap a fertilised egg (ectopic pregnancy), and causes chronic pelvic pain. Prompt antibiotics and partner treatment prevent this."
   },
   {
    "id": "og-abortion-types-q1",
@@ -4812,7 +4852,8 @@
      "correct": true,
      "why": "bleeding with closed cervix and live fetus."
     }
-   ]
+   ],
+   "explain": "Types of abortion. Threatened: bleeding, mild cramps, closed cervix, live fetus; the pregnancy may continue. Inevitable: open cervix, but no tissue passed yet. Incomplete: some tissue passed, open cervix. Complete: all tissue passed, cervix closing. Missed: fetus dead but retained, closed cervix. Threatened abortion is managed with rest, reassurance and follow-up."
   },
   {
    "id": "og-safe-abortion-q1",
@@ -4840,7 +4881,8 @@
      "correct": false,
      "why": "not allowed."
     }
-   ]
+   ],
+   "explain": "Ethiopia's revised penal code (2005) allows legal termination of pregnancy when: it results from rape or incest; continuing it endangers the woman's life or health, or the fetus has a serious incurable deformity; the woman has a physical or mental disability; or she is a minor who is physically or mentally unprepared. The woman's statement is enough for rape; no proof is required."
   },
   {
    "id": "og-ectopic-q1",
@@ -4868,7 +4910,8 @@
      "correct": false,
      "why": "only for unruptured, stable ectopic."
     }
-   ]
+   ],
+   "explain": "Amenorrhoea, sudden severe pelvic pain, shoulder-tip pain (from blood irritating the diaphragm) and low BP point to a ruptured ectopic pregnancy with internal bleeding and shock. The priority is resuscitation (two large IV lines, fluids, crossmatch blood) and emergency laparotomy to stop the bleeding. Methotrexate is only for small, unruptured ectopics in stable women."
   },
   {
    "id": "og-cervical-cancer-q1",
@@ -4896,7 +4939,8 @@
      "correct": false,
      "why": "a minor factor only."
     }
-   ]
+   ],
+   "explain": "Persistent infection with high-risk human papillomavirus (HPV), especially types 16 and 18, causes almost all cervical cancers. HPV is sexually transmitted. Risk factors include early sexual activity, many partners, HIV, smoking and high parity. Prevent it with the HPV vaccine for girls (given in Ethiopia at age 14) and regular screening (VIA, HPV test) with treatment of precancer."
   },
   {
    "id": "og-ovarian-cancer-q1",
@@ -4924,7 +4968,8 @@
      "correct": false,
      "why": "a risk factor."
     }
-   ]
+   ],
+   "explain": "Ovarian cancer risk is linked to the number of ovulations. Anything that reduces lifetime ovulations protects: long-term combined oral contraceptive use (risk falls by up to half after 5 or more years), pregnancy and many births, and breastfeeding. Risk factors are nulliparity, family history (BRCA genes), older age, early menarche and late menopause."
   },
   {
    "id": "og-infertility-q1",
@@ -4952,7 +4997,8 @@
      "correct": false,
      "why": "requires pregnancy losses."
     }
-   ]
+   ],
+   "explain": "Infertility is failure to conceive after 12 months of regular unprotected intercourse (6 months if the woman is over 35). Primary infertility means she has never been pregnant. Secondary infertility means she has been pregnant before, whatever the outcome. Evaluate both partners: semen analysis, ovulation, and tubal patency."
   },
   {
    "id": "og-prolapse-q1",
@@ -4980,7 +5026,8 @@
      "correct": false,
      "why": "increases downward pressure."
     }
-   ]
+   ],
+   "explain": "Kegel (pelvic floor) exercises strengthen the muscles that support the uterus, bladder and rectum. Squeeze the muscles as if stopping urine flow, hold for about 5–10 seconds, then relax, repeating 10–15 times several times a day. They help mild prolapse and stress incontinence. Avoid heavy lifting, straining, chronic cough and constipation, which raise abdominal pressure."
   },
   {
    "id": "bank-q013",
@@ -5009,7 +5056,8 @@
      "why": "contains estrogen."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In the first 21 days after delivery, oestrogen-containing methods are avoided because of the high risk of blood clots after birth. Progestin-only methods (injectable DMPA, implant, POP) do not raise clot risk, so they are safe to start right away, even in women who are not breastfeeding. Sterilisation is permanent and only for women who want no more children."
   },
   {
    "id": "bank-q014",
@@ -5038,7 +5086,8 @@
      "why": "estrogen: contraindicated."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Both breast cancer (current or past) and a history of DVT are contraindications to oestrogen. Breast cancer is also a contraindication to progestin-only hormonal methods, because the tumour may be hormone-sensitive. The copper IUD contains no hormones, so it is safe and highly effective for up to 10–12 years. Condoms are another non-hormonal option."
   },
   {
    "id": "bank-q015",
@@ -5067,7 +5116,8 @@
      "why": "incorrect count."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "In the Ethiopian calendar, each of the 12 months has exactly 30 days. From 14/01 to 14/05 is 4 months = 120 days, and from 14/05 to 17/05 is 3 more days, giving 123 days. 123 ÷ 7 = 17 weeks and 4 days, so the gestational age is 17+4 weeks. Counting in days avoids errors."
   },
   {
    "id": "bank-q016",
@@ -5096,7 +5146,8 @@
      "why": "unrelated to amniotic fluid."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "An amniotic fluid index of 24 cm is at the upper limit of normal (5–25 cm), and values of 24–25 cm or more are often taken as polyhydramnios. It is the only finding here that actually measures amniotic fluid. Polyhydramnios is linked with maternal diabetes, multiple pregnancy, and fetal anomalies (such as oesophageal atresia and anencephaly). It can cause preterm labour, malpresentation, cord prolapse and PPH."
   },
   {
    "id": "bank-q017",
@@ -5125,7 +5176,8 @@
      "why": "below 11 g/dl in pregnancy confirms anemia."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Anaemia in pregnancy is defined by haemoglobin under 11 g/dL (in the first and third trimesters). Headache, breathlessness, fatigue and pale conjunctiva suggest anaemia but are not specific. The Hb of 10 g/dL confirms it: mild anaemia (10–10.9). Treat with iron and folic acid, deworm, and find and treat the cause."
   },
   {
    "id": "bank-q018",
@@ -5154,7 +5206,8 @@
      "why": "same as eversion; benign."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Postcoital bleeding, foul discharge and an exophytic (growing outward), friable cervical mass that bleeds on contact are typical of invasive cervical cancer. HIV raises the risk because the immune system clears HPV less well. Refer for biopsy and staging. A polyp is small and smooth, and eversion (ectropion) is a flat red area with no mass."
   },
   {
    "id": "bank-q019",
@@ -5183,7 +5236,8 @@
      "why": "medical treatment."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Her emotional reactions (fear, guilt, anxiety and denial) are common after a cancer diagnosis. They show a nursing need for psychological support. The nurse listens, encourages her to express her feelings, gives accurate information, involves the family and refers for counselling. Antibiotics, radiation and chemotherapy are medical treatments, not nursing interventions."
   },
   {
    "id": "bank-q020",
@@ -5212,7 +5266,8 @@
      "why": "the picture suggests pelvic infection (PID) linked to the IUCD."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Lower abdominal pain, painful intercourse, and uterine and cervical tenderness in an IUCD user suggest pelvic inflammatory disease. The IUCD raises PID risk mainly in the first 3 weeks after insertion or with STIs. The priority nursing diagnosis is risk for (or actual) infection. She needs antibiotics, partner treatment and assessment of whether the IUCD should stay."
   },
   {
    "id": "pe-q081",
@@ -5241,7 +5296,8 @@
      "why": "second stage starts at full dilatation (10 cm)."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "The first stage of labour has two phases. Latent: slow dilatation to about 4 cm (5 cm in the newer WHO guidance) with irregular contractions. Active: from about 4–5 cm to 10 cm with regular, strong contractions. The second stage is from full dilatation to birth of the baby, and the third from birth to delivery of the placenta. Going from 4 to 6 cm with regular contractions is the active phase."
   },
   {
    "id": "pe-q082",
@@ -5270,7 +5326,8 @@
      "why": "FHR 70 is fetal distress; waiting is wrong."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "A fetal heart rate of 70/min is severe bradycardia, and with thick meconium it means serious fetal distress. First perform intrauterine resuscitation: left lateral position, oxygen by face mask, IV fluids, and stop oxytocin. Then expedite delivery; as she is fully dilated with the head at 0 station, this may be by vacuum or forceps when criteria are met, otherwise caesarean. Prepare for newborn resuscitation."
   },
   {
    "id": "pe-q083",
@@ -5299,7 +5356,8 @@
      "why": "proteinuria and organ damage make this pre-eclampsia."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Pre-eclampsia is hypertension after 20 weeks with proteinuria or organ damage. Severe features: BP 160/110 or more, severe headache, visual disturbance, epigastric or right upper quadrant pain, low platelets, raised liver enzymes, oliguria or kidney injury, and pulmonary oedema. Without convulsions it is pre-eclampsia with severe features; with convulsions it is eclampsia. Give MgSO4, antihypertensives and plan delivery."
   },
   {
    "id": "pe-q084",
@@ -5328,7 +5386,8 @@
      "why": "ectopic is in early pregnancy."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Painful vaginal bleeding with a tender, hard uterus and fetal distress is placental abruption. Bleeding may be partly concealed, so shock can be worse than visible loss suggests. It is linked with hypertension, trauma, cocaine and smoking. Placenta praevia causes painless bleeding, and the fetus is usually fine at first."
   },
   {
    "id": "pe-q085",
@@ -5357,7 +5416,8 @@
      "why": "all three are core strategies to reduce maternal and newborn deaths."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Maternal and newborn deaths fall with several proven strategies. Family planning reduces high-risk and unwanted pregnancies and unsafe abortion. Skilled birth attendance means trained providers can manage complications. Emergency obstetric and newborn care (EmONC) treats complications such as haemorrhage, eclampsia, obstructed labour and sepsis. ANC, PNC and a working referral system complete the package."
   },
   {
    "id": "pe-q086",
@@ -5386,7 +5446,8 @@
      "why": "not the reference for station."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Station describes how far the presenting part has descended, measured in centimetres from the ischial spines. At station 0 the presenting part is level with the spines (engaged). Negative numbers (−1 to −5) are above the spines, and positive numbers (+1 to +5) are below, with +5 at the vulva. Station +1 is 1 cm below the spines. Ethiopia also uses abdominal descent in fifths on the partograph."
   },
   {
    "id": "pe-q087",
@@ -5415,7 +5476,8 @@
      "why": "flat, wide side-to-side inlet."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Caldwell–Moloy pelvis types. Gynecoid (about 50% of women) has a round inlet and wide outlet, and is best for vaginal delivery. Android (male-type) has a heart-shaped inlet and narrow outlet, with a high risk of obstructed labour. Anthropoid has an oval inlet, long from front to back, and favours occiput posterior. Platypelloid is flat with a wide transverse inlet."
   },
   {
    "id": "pe-q088",
@@ -5444,7 +5506,8 @@
      "why": "poor fetal growth (IUGR) leads to low birth weight and higher stillbirth risk."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "A uterus small for dates at 34 weeks suggests intrauterine growth restriction (IUGR), where the fetus is not growing as expected, often from placental insufficiency, hypertension, malnutrition or infection. IUGR babies are born with low birth weight and have a higher risk of stillbirth, fetal distress in labour, hypoglycaemia and hypothermia. So all the outcomes listed apply."
   },
   {
    "id": "pe-q090",
@@ -5473,7 +5536,8 @@
      "why": "not detected by VDRL."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "VDRL and RPR are non-treponemal screening tests for syphilis (Treponema pallidum). A reactive result is treated with benzathine penicillin and confirmed where possible with a treponemal test (TPHA or rapid test). In pregnancy, syphilis causes miscarriage, stillbirth and congenital syphilis. Chancroid, gonorrhoea and chlamydia are not detected by VDRL."
   },
   {
    "id": "pe-q091",
@@ -5502,7 +5566,8 @@
      "why": "a head still at station 0 after prolonged second stage means cesarean."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Vacuum or forceps delivery requires full dilatation, ruptured membranes, a vertex presentation, and the head engaged at station 0 or below, with no more than 1/5 palpable above the pubis. Many guidelines prefer +2 or lower for safety. With prolonged second stage and the head still at station 0, an instrumental delivery is risky and likely to fail, so caesarean section is safest."
   },
   {
    "id": "pe-q092",
@@ -5531,7 +5596,8 @@
      "why": "a mechanical ripening method, not a drug."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Augmentation strengthens contractions in labour that is already established but progressing slowly. The drug is an oxytocin IV infusion, increased gradually while monitoring contractions and the fetal heart. Membranes are usually ruptured first (amniotomy). Prostaglandins (misoprostol, dinoprostone) and Foley catheters are used to ripen the cervix and start induction, not to augment ongoing labour."
   },
   {
    "id": "pe-q093",
@@ -5560,7 +5626,8 @@
      "why": "os open, nothing passed yet."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "In a complete abortion, all products of conception (fetus and placenta) have been expelled, bleeding and pain settle, and the cervix closes. Usually no further treatment is needed beyond follow-up, anti-D if Rh-negative, and family planning. An incomplete abortion has retained tissue and an open cervix and needs evacuation (MVA or misoprostol)."
   },
   {
    "id": "pe-q094",
@@ -5589,7 +5656,8 @@
      "why": "an operative delivery."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Fetal surveillance is monitoring fetal growth and well-being during pregnancy: fundal height, fetal heart rate, fetal movements (kick counts), ultrasound, and screening for risk factors such as hypertension, diabetes or poor growth. It aims to find problems early so they can be managed. It is a core part of ANC."
   },
   {
    "id": "pe-q095",
@@ -5618,7 +5686,8 @@
      "why": "an Rh-positive mother cannot be sensitized to D."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Rh sensitisation can happen only when an Rh-negative mother carries an Rh-positive baby, which is possible when the father is Rh-positive. Fetal Rh-positive cells entering her blood make her produce anti-D, which harms the next Rh-positive baby. Give anti-D within 72 hours after delivery (if the baby is Rh-positive), and after abortion, ectopic pregnancy or antepartum bleeding."
   },
   {
    "id": "pe-q096",
@@ -5647,7 +5716,8 @@
      "why": "hips flexed, knees extended, feet by the face."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Breech types. Frank breech (most common): hips flexed and knees extended, so the feet lie near the face. Complete breech: hips and knees both flexed, the baby sitting cross-legged. Footling breech: one or both feet present first, with hips extended. Incomplete breech is a broader term for any breech where a hip or knee is extended."
   },
   {
    "id": "pe-q097",
@@ -5676,7 +5746,8 @@
      "why": "she delivered at term."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Primary PPH is heavy bleeding (500 mL or more after vaginal birth) within 24 hours of delivery. Secondary PPH is excessive bleeding from 24 hours up to 12 weeks after delivery, most often from retained placental tissue or infection (endometritis). Treat with antibiotics, uterotonics and evacuation of retained products, and correct anaemia."
   },
   {
    "id": "pe-q098",
@@ -5705,7 +5776,8 @@
      "why": "needs injection skills, usually by health extension workers."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Community-based distribution uses trained community agents (such as health extension workers) to give contraceptives at home or in the community. Methods that need no clinical procedure are easiest to distribute: oral pills and condoms. Injectables (DMPA) need injection skills, and implants and IUCDs need trained providers and a clinic setting."
   },
   {
    "id": "pe-q099",
@@ -5734,7 +5806,8 @@
      "why": "they asked for counseling."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "A couple with four children who want no more for a long time should be counselled on long-acting reversible contraception (implants for 3–5 years, the IUCD for up to 12 years) and permanent methods (tubal ligation, vasectomy) if they are sure they want no more children. These are the most effective and do not depend on daily use. Counselling should be balanced, and the couple decides."
   },
   {
    "id": "pe-q100",
@@ -5763,7 +5836,8 @@
      "why": "contractions improved."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In the active phase, the cervix should dilate about 1 cm per hour, and the head should descend steadily. Here the cervix went from 4 to 6 cm in 4 hours (half the expected rate), so the line crosses the alert line, and descent changed only from 3/5 to 2/5. Contractions actually improved, and rupture of membranes is not a sign of poor progress. Slow dilatation and descent mean unsatisfactory progress."
   },
   {
    "id": "pe-q101",
@@ -5792,7 +5866,8 @@
      "why": "identifies what is in the fundus (already found)."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Leopold's manoeuvres. First (fundal grip): what is in the fundus. Second (lateral grip): the fetal back and limbs. Third (Pawlik's grip): grasps the lower pole above the pubis with one hand to identify the presenting part and whether it is engaged. Fourth (pelvic grip): with both hands, checks descent and head flexion. A soft mass in the fundus suggests the head is below, and Pawlik's grip confirms it."
   },
   {
    "id": "pe-q102",
@@ -5821,7 +5896,8 @@
      "why": "encourages her to talk and builds trust."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Good family planning counselling uses two-way communication: asking open questions, listening actively, encouraging the client to share fears and questions, and responding without judgement. This builds trust, especially with young first-time clients. The GATHER approach: Greet, Ask, Tell, Help, Explain, Return. The client chooses her method freely."
   },
   {
    "id": "pe-q103",
@@ -5850,7 +5926,8 @@
      "why": "not needed."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Emergency contraception works best the sooner it is taken. Levonorgestrel pills work up to 72 hours (some effect up to 120), ulipristal up to 120 hours, and a copper IUD up to 5 days. At 40 hours, give EC now. A pregnancy test cannot detect a pregnancy from this act, and waiting reduces effectiveness. Also counsel on regular contraception, STIs and follow-up."
   },
   {
    "id": "pe-q104",
@@ -5879,7 +5956,8 @@
      "why": "dangerous."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Cord prolapse with a live fetus and an undilated cervix (2–3 cm) needs emergency caesarean section. Meanwhile relieve pressure on the cord: knee-chest or exaggerated Sims position, a gloved hand pushing the presenting part up, and avoid handling the cord. Bladder filling helps when transfer will take a long time. Do not push the cord back or let her walk."
   },
   {
    "id": "pe-q105",
@@ -5908,7 +5986,8 @@
      "why": "needs passed tissue with retained parts."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Inevitable abortion is bleeding and cramping with an open cervix (dilatation) but no tissue passed yet; the pregnancy cannot continue. Absent fetal heart activity supports pregnancy loss. Management is evacuation of the uterus (MVA or misoprostol), pain relief, and anti-D if Rh-negative. Threatened abortion has a closed cervix."
   },
   {
    "id": "pe-q106",
@@ -5937,7 +6016,8 @@
      "why": "the commonest normal site."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The blastocyst normally implants in the upper part of the uterus, most often on the posterior wall of the fundus or body, about 6–7 days after fertilisation. The upper segment has a thick, well-vascularised endometrium. Implantation in the lower segment leads to placenta praevia, and outside the uterus (usually the fallopian tube) to ectopic pregnancy."
   },
   {
    "id": "pe-q107",
@@ -5966,7 +6046,8 @@
      "why": "walking is encouraged."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "In normal labour, encourage the woman to empty her bladder every 2 hours. A full bladder slows descent, weakens contractions, and is easily injured. Respectful labour care also lets her move freely and choose a comfortable position, take oral fluids and light food, and have a companion. Routine IV fluids and restricted movement are not recommended."
   },
   {
    "id": "pe-q108",
@@ -5995,7 +6076,8 @@
      "why": "CPD typically causes arrest of dilatation or descent."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Cephalopelvic disproportion (CPD) means the head cannot pass through the pelvis. In labour it typically causes arrest disorders: dilatation stops (secondary arrest) or the head stops descending despite good contractions, often with moulding and caput. Arrest in the active phase with a vertex presentation should raise suspicion of CPD, and caesarean is usually needed."
   },
   {
    "id": "pe-q109",
@@ -6024,7 +6106,8 @@
      "why": "no signs of rupture."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A latent phase lasting longer than 8 hours is prolonged. It can lead to maternal exhaustion, dehydration and infection, and may signal a problem such as malposition or CPD. The woman should be referred to or managed in a facility that can assess, augment or do a caesarean. FHR 140 is normal, and there are no signs of rupture."
   },
   {
    "id": "pe-q110",
@@ -6053,7 +6136,8 @@
      "why": "not the issue."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Breast engorgement (swollen, tender, hard breasts, usually on days 3–5) can flatten the nipple so the baby cannot latch, which worsens the engorgement. The actual problem now is ineffective breastfeeding. Help her by expressing a little milk to soften the areola before feeding, feeding frequently with correct attachment, and using warm compresses before and cold after feeds."
   },
   {
    "id": "pe-q111",
@@ -6082,7 +6166,8 @@
      "why": "rehydration lowers hematocrit."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Ketones in urine show that the body is breaking down fat because of starvation and dehydration. With IV fluids and dextrose, ketones should clear, showing that the metabolic state and hydration are improving. Blood glucose rises with dextrose even if she is not better, and haematocrit falls with rehydration. Clearing ketones is the best marker."
   },
   {
    "id": "pe-q112",
@@ -6111,7 +6196,8 @@
      "why": "dangerous with toxicity signs."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Absent knee reflexes and urine output under 30 mL/hour are signs of magnesium sulphate toxicity, or of risk of toxicity because magnesium is excreted by the kidneys. Stop MgSO4 and give the antidote, 10% calcium gluconate 10 mL IV slowly. Monitor breathing, reflexes and urine closely. MgSO4 can be restarted only when reflexes return and urine output improves."
   },
   {
    "id": "pe-q113",
@@ -6140,7 +6226,8 @@
      "why": "needed, but stopping the bleeding by massage comes first."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Bleeding with a soft, boggy uterus after delivery is atonic PPH. The first action is uterine massage to stimulate contraction, while calling for help. Immediately after: give oxytocin, start IV fluids through a large cannula, and empty the bladder. If bleeding continues, use bimanual compression, a balloon tamponade, and surgery. She already shows signs of shock."
   },
   {
    "id": "pe-q114",
@@ -6169,7 +6256,8 @@
      "why": "weak contractions may be the cause, not the sign."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Prolonged labour is defined by lack of progress in cervical dilatation. Staying at 4 cm for 14 hours means no dilatation and an arrested labour, far beyond normal. It is assessed on the partograph and needs urgent evaluation for the cause (contractions, CPD, malposition) and intervention. Ruptured membranes increase the infection risk."
   },
   {
    "id": "pe-q115",
@@ -6198,7 +6286,8 @@
      "why": "a symptom only."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A good outcome criterion is specific and measurable. For anaemia in pregnancy (Hb under 11 g/dL), the outcome is 'Hb rises to 11 g/dL or more' within a stated time, with iron and folic acid treatment. 'Paleness subsides' and 'free from headache' are hard to measure, and anxiety is not her main problem."
   },
   {
    "id": "pe-q116",
@@ -6227,7 +6316,8 @@
      "why": "she can't keep it down."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Dry mucosa, ketones 4+ and urine of only 300 mL in 24 hours show significant dehydration in hyperemesis gravidarum. The first step is IV fluids (normal saline or Ringer's, with potassium and thiamine as needed). Antiemetics are given too, but correcting dehydration comes first. Oral feeding is reintroduced gradually once vomiting settles."
   },
   {
    "id": "pe-q117",
@@ -6256,7 +6346,8 @@
      "why": "no role."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Hb 10 g/dL with very low serum iron confirms iron-deficiency anaemia in pregnancy. Treat with oral iron, such as ferrous sulphate (about 120 mg elemental iron daily for treatment), plus folic acid. Take it with vitamin C and away from tea, coffee and milk. Deworm, check for malaria, and recheck Hb after 4 weeks. Transfusion is for severe anaemia or shock."
   },
   {
    "id": "pe-q118",
@@ -6285,7 +6376,8 @@
      "why": "may follow; fluids come first."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Hypotension (90/50) and tachycardia (110) with bleeding mean hypovolaemic shock. Restore circulation first with a rapid IV infusion of normal saline or Ringer's lactate through a large-bore cannula, while preparing blood and evacuating the uterus to stop the bleeding. Reassurance and analgesia come after stabilisation."
   },
   {
    "id": "pe-q119",
@@ -6314,7 +6406,8 @@
      "why": "no clear dehydration signs."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A temperature of 38.8 °C is hyperthermia, the immediate nursing problem in severe malaria. High fever in pregnancy raises maternal metabolic demand and can cause fetal distress and preterm labour. Lower it with paracetamol, tepid sponging and fluids, while she receives IV artesunate. Watch for hypoglycaemia, anaemia and convulsions."
   },
   {
    "id": "pe-q120",
@@ -6343,7 +6436,8 @@
      "why": "not related."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Poor maternal nutrition and poor weight gain limit nutrients reaching the fetus, causing intrauterine growth restriction. The baby is likely to be small for gestational age (below the 10th percentile) and of low birth weight, with risks of hypoglycaemia, hypothermia and poorer survival. Nutrition support and monitoring of fetal growth are needed."
   },
   {
    "id": "pe-q121",
@@ -6372,7 +6466,8 @@
      "why": "not a sign of polyhydramnios."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "In polyhydramnios (too much amniotic fluid), the uterus is larger than expected for gestational age, tense and shiny, and fetal parts and the fetal heart are hard to feel. Breathlessness comes from the large uterus pressing on the diaphragm. Confirm with ultrasound (AFI over 25 cm), and look for causes such as diabetes and fetal anomalies."
   },
   {
    "id": "pe-q122",
@@ -6401,7 +6496,8 @@
      "why": "the standard site."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Implanon (etonogestrel, 3 years) and Jadelle (levonorgestrel, 5 years) are inserted subdermally on the inner side of the non-dominant upper arm, about 8–10 cm above the elbow, under local anaesthesia. After insertion, check that the rod can be felt under the skin. They are among the most effective contraceptives, over 99%."
   },
   {
    "id": "pe-q123",
@@ -6430,7 +6526,8 @@
      "why": "sterile technique prevents infection."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Repairing an episiotomy is a sterile procedure: use sterile gloves, instruments and absorbable suture, and give local anaesthetic. Tie sutures firmly but not too tight (tissue swells), leave suture ends about 0.5–1 cm long so knots do not slip, and close the layers without leaving dead space. Teach perineal hygiene afterwards."
   },
   {
    "id": "pe-q124",
@@ -6459,7 +6556,8 @@
      "why": "no fever or flank pain."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Fever, chills, flank pain and costovertebral angle tenderness point to acute pyelonephritis. Pregnancy raises the risk because progesterone dilates the ureters and the uterus compresses them, causing urine stasis. Admit and give IV antibiotics (such as ceftriaxone) and fluids, and get a urine culture. It can cause preterm labour and sepsis. Cystitis has no fever or flank pain."
   },
   {
    "id": "pe-q125",
@@ -6488,7 +6586,8 @@
      "why": "from pre-existing disease worsened by pregnancy."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "WHO defines maternal death as the death of a woman while pregnant or within 42 days of the end of pregnancy, from any cause related to or worsened by the pregnancy or its management, but not from accidental or incidental causes. Direct deaths come from obstetric complications such as PPH and eclampsia. Indirect deaths come from existing disease worsened by pregnancy, such as heart disease."
   },
   {
    "id": "pe-q126",
@@ -6517,7 +6616,8 @@
      "why": "seizure with pre-eclampsia."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Eclampsia is the occurrence of convulsions in a woman with pre-eclampsia (hypertension plus proteinuria after 20 weeks), with no other cause. The BP may only be mildly raised, as here (120/90 with proteinuria and a growth-restricted fetus). Treat with MgSO4, control BP, protect the airway, and deliver once she is stable."
   },
   {
    "id": "pe-q127",
@@ -6546,7 +6646,8 @@
      "why": "important, but circulation comes first."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "BP 85/60 and pulse 120 with heavy bleeding mean hypovolaemic shock. The priority outcome is restoring circulation: BP stabilised within an hour, through rapid IV fluids and blood, and evacuating the uterus to stop the bleeding. Outcomes should address the most life-threatening problem first and be time-bound."
   },
   {
    "id": "pe-q128",
@@ -6575,7 +6676,8 @@
      "why": "offer both."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Good breastfeeding technique starts with good attachment: the baby's mouth wide open, covering the nipple and much of the areola (more above than below), lower lip turned out, and chin touching the breast. A deep latch prevents sore, cracked nipples and lets the baby remove milk well. Break the suction with a finger before removing the baby, and offer both breasts."
   },
   {
    "id": "pe-q132",
@@ -6604,7 +6706,8 @@
      "why": "the start of sexual maturity."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Abnormal uterine bleeding (AUB) is any uterine bleeding outside the normal pattern in frequency (normal every 24–38 days), regularity, duration (up to 8 days) or volume, or bleeding between periods or after intercourse. Causes are grouped as PALM-COEIN: Polyp, Adenomyosis, Leiomyoma, Malignancy; Coagulopathy, Ovulatory, Endometrial, Iatrogenic, Not yet classified."
   },
   {
    "id": "pe-q133",
@@ -6633,7 +6736,8 @@
      "why": "hidden menstruation: blood is made but trapped."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Cryptomenorrhoea ('hidden menstruation') means menstrual blood is produced each month but cannot flow out because of a blockage, such as an imperforate hymen or transverse vaginal septum. Blood collects in the vagina (haematocolpos) and uterus, causing cyclic lower abdominal pain without visible bleeding and sometimes a bulging bluish hymen. Treatment is a surgical opening."
   },
   {
    "id": "pe-q134",
@@ -6662,7 +6766,8 @@
      "why": "surgery is not first line in a young stable woman."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "In a young, haemodynamically stable woman with dysfunctional (anovulatory) uterine bleeding, first-line treatment is hormonal: high-dose combined oral contraceptive pills (or progestins) to stop the bleeding, then cyclic pills to regulate cycles. Also check Hb and give iron, and NSAIDs or tranexamic acid. D&C is for older women or when hormones fail."
   },
   {
    "id": "pe-q135",
@@ -6691,7 +6796,8 @@
      "why": "a symptom, not the diagnosis."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Turner syndrome (45,X0) features: short stature, sexual infantilism (primary amenorrhoea, no breast development), webbed neck, low hairline, a broad 'shield' chest with widely spaced nipples, coarctation of the aorta, and streak gonads. High FSH and LH show ovarian failure. Treatment is growth hormone, then oestrogen replacement."
   },
   {
    "id": "pe-q136",
@@ -6720,7 +6826,8 @@
      "why": "far too radical."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Fibroids often grow in pregnancy and can cause pain from red degeneration, but most are managed conservatively with rest, analgesia (paracetamol) and reassurance. Surgery (myomectomy) is avoided in pregnancy because of heavy bleeding and the risk of miscarriage or preterm labour. Fibroids can affect presentation and increase PPH risk at delivery."
   },
   {
    "id": "pe-q137",
@@ -6749,7 +6856,8 @@
      "why": "the anemia is urgent."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Severe anaemia from heavy bleeding is the immediate life threat: very low haemoglobin can cause heart failure and death. Stabilise first by controlling the bleeding, giving blood transfusion and IV fluids, and monitoring vital signs. Definitive cancer treatment (surgery, radiation) follows once she is stable. Discharge and an enlarged uterus are not immediately life-threatening."
   },
   {
    "id": "pe-q138",
@@ -6778,7 +6886,8 @@
      "why": "that is polyzoospermia."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Semen analysis terms: azoospermia means no sperm in the ejaculate; oligozoospermia means a low sperm count; asthenozoospermia means poor motility; teratozoospermia means abnormal shape. Azoospermia may be obstructive (blocked ducts, such as after infection) or non-obstructive (testicular failure), and needs further tests such as hormones and testicular evaluation."
   },
   {
    "id": "pe-q139",
@@ -6807,7 +6916,8 @@
      "why": "harsh soap irritates; not the key point."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Wiping from front to back after using the toilet keeps bacteria from the anus (especially E. coli) away from the urethra and vagina. It is a key way to prevent urinary tract infections in girls and women. Other advice: drink plenty of water, do not hold urine for long, urinate after intercourse, wear cotton underwear, and avoid harsh soaps and douching."
   },
   {
    "id": "pe-q140",
@@ -6836,7 +6946,8 @@
      "why": "fever, discharge, cervical motion and adnexal tenderness and a mass = PID."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Fever, offensive discharge, lower abdominal tenderness, cervical motion tenderness, adnexal tenderness and a raised WBC are signs of pelvic inflammatory disease. A pelvic mass suggests a tubo-ovarian abscess. It needs admission, IV antibiotics (such as ceftriaxone, doxycycline and metronidazole), possible drainage, and partner treatment."
   },
   {
    "id": "pe-q141",
@@ -6865,7 +6976,8 @@
      "why": "counseling for her hopelessness and suicide risk, plus iron."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Hopelessness and suicidal thoughts are the most urgent concern. Counselling should assess suicide risk, give emotional support, and explore her situation and options, including safe abortion services allowed by Ethiopian law, without judgement. Treat her anaemia with iron. Calling her family without consent breaks confidentiality, and her mental state must be addressed before any procedure."
   },
   {
    "id": "pe-q142",
@@ -6894,7 +7006,8 @@
      "why": "misses chlamydia."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "After rape, STI prophylaxis covers the main bacterial STIs: ceftriaxone (gonorrhoea), metronidazole (trichomonas and BV), and doxycycline or azithromycin (chlamydia and incubating syphilis). Also offer HIV PEP within 72 hours, emergency contraception within 120 hours, hepatitis B vaccine, tetanus prophylaxis if wounds, psychological support, and forensic documentation."
   },
   {
    "id": "pe-q143",
@@ -6923,7 +7036,8 @@
      "why": "timing matters."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Hysterosalpingography (HSG) checks whether the fallopian tubes are open. It is done after menstruation stops and before ovulation (about days 7–10 of the cycle). Then there is no menstrual blood to push into the tubes or peritoneum, and no risk of irradiating an early pregnancy. Avoid it with active pelvic infection, and give prophylactic antibiotics if there is a history of PID."
   },
   {
    "id": "pe-q144",
@@ -6952,7 +7066,8 @@
      "why": "the classic triad (excess estrogen and metabolic risk)."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The classic risk triad for endometrial cancer is obesity, diabetes and hypertension. Most endometrial cancer is driven by unopposed oestrogen. Fat tissue makes oestrogen, so obesity is the strongest risk factor. Other risks: nulliparity, early menarche, late menopause, PCOS, tamoxifen and oestrogen-only HRT. The key symptom is postmenopausal bleeding."
   },
   {
    "id": "pe-q145",
@@ -6981,7 +7096,8 @@
      "why": "supportive, but the odor remains."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A vesicovaginal fistula leaks urine continuously, causing a foul smell, skin irritation and social isolation. The nursing diagnosis is body image disturbance from the odour. The most effective intervention tackles the cause: teach self-care, including frequent perineal washing, frequent pad change, plenty of fluids to dilute urine, and skin protection, until surgical repair. Also give emotional support."
   },
   {
    "id": "pe-q146",
@@ -7010,7 +7126,8 @@
      "why": "not described."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Infertility causes great anxiety, guilt, stress and relationship strain, especially when no cause is found. The nursing priority is psychological support: listen, give accurate information, reassure them that many couples with unexplained infertility conceive later, involve both partners, and refer for counselling and specialist care. Fertility drugs are a medical decision."
   },
   {
    "id": "pe-q147",
@@ -7039,7 +7156,8 @@
      "why": "nurses don't prescribe."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Before surgery for uterine prolapse (often vaginal hysterectomy and repair), nursing care is pre-operative preparation. Physical preparation: consent, baseline vital signs and labs, bowel preparation, perineal hygiene, NPO and treating any ulceration of the prolapse. Psychological preparation: explaining the procedure, reducing anxiety and answering questions. Pelvic exercise and self-care teaching come after surgery."
   }
  ]
 }

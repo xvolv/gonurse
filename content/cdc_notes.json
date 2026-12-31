@@ -1,7 +1,7 @@
 {
  "course": "Communicable Disease Control",
- "version": 6,
- "updated": "2026-12-17",
+ "version": 7,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {},
  "units": [
@@ -1915,7 +1915,8 @@
      "correct": false,
      "why": "the exit route from the reservoir is not changed by her hands."
     }
-   ]
+   ],
+   "explain": "The chain of infection has six links: infectious agent, reservoir, portal of exit, mode of transmission, portal of entry and susceptible host. Breaking any link stops infection. Hands are the most common vehicle that carries germs from one patient to another, so hand hygiene breaks the mode of transmission. Vaccination protects the susceptible host, and treating cases removes the reservoir."
   },
   {
    "id": "cd-tb-diagnosis-q1",
@@ -1943,7 +1944,8 @@
      "correct": false,
      "why": "delays protection."
     }
-   ]
+   ],
+   "explain": "Children under 5 who live with an infectious (bacteriologically confirmed) TB patient are at high risk of progressing to severe TB, such as TB meningitis or miliary TB. If screening finds no symptoms or signs of active TB, give TB preventive treatment (for example 3 months of rifampicin and isoniazid, 3RH, or 6 months of isoniazid, 6H). If active TB is found, give full treatment instead."
   },
   {
    "id": "cd-tb-treatment-q1",
@@ -1971,7 +1973,8 @@
      "correct": false,
      "why": "pyrazinamide causes joint pain."
     }
-   ]
+   ],
+   "explain": "Isoniazid can cause peripheral neuropathy (numbness, tingling and burning in the hands and feet) because it depletes vitamin B6. Pyridoxine (B6) prevents and treats it; it is given routinely to high-risk patients such as those with HIV, malnutrition, diabetes, alcohol use or pregnancy. Rifampicin colours urine orange, ethambutol affects vision, and pyrazinamide causes joint pain and gout."
   },
   {
    "id": "cd-hiv-testing-q1",
@@ -1999,7 +2002,8 @@
      "correct": true,
      "why": "oral thrush and chronic diarrhea over 1 month are stage 3."
     }
-   ]
+   ],
+   "explain": "WHO clinical staging of HIV. Stage 1: no symptoms or persistent lymphadenopathy. Stage 2: mild, such as herpes zoster, recurrent respiratory infections or papular itchy rash. Stage 3: advanced, such as oral thrush, chronic diarrhoea or fever over 1 month, pulmonary TB, or weight loss over 10%. Stage 4: AIDS, such as PCP, oesophageal candidiasis, Kaposi sarcoma or cryptococcal meningitis."
   },
   {
    "id": "cd-art-q1",
@@ -2027,7 +2031,8 @@
      "correct": true,
      "why": "test and treat: ART for all regardless of CD4."
     }
-   ]
+   ],
+   "explain": "Ethiopia follows 'test and treat': everyone diagnosed with HIV starts ART as soon as they are ready, whatever their CD4 count or stage, ideally the same day. The preferred first-line regimen for adults is TLD (tenofovir + lamivudine + dolutegravir) as one tablet daily. Early ART protects the immune system, prevents illness and death, and lowers the viral load so HIV is not transmitted."
   },
   {
    "id": "cd-pep-q1",
@@ -2055,7 +2060,8 @@
      "correct": false,
      "why": "single-drug prophylaxis is not PEP for adults."
     }
-   ]
+   ],
+   "explain": "Amniotic fluid, blood, semen, vaginal fluid, CSF and pleural and peritoneal fluids can carry HIV. A splash onto mucous membranes from an HIV-positive source is a significant exposure. After first aid (wash with water and soap; flush eyes and mouth with water), start 3-drug PEP as soon as possible, ideally within 2 hours and no later than 72 hours, for 28 days (for example TDF + 3TC + DTG). Test at baseline and follow up."
   },
   {
    "id": "cd-sti-syndromic-q1",
@@ -2083,7 +2089,8 @@
      "correct": false,
      "why": "syndromic treatment is given without waiting for culture."
     }
-   ]
+   ],
+   "explain": "In STI care, the 4 Cs are part of every visit: compliance with treatment, condom promotion, counselling and contact tracing. Partners often have no symptoms but carry the infection. If they are not notified and treated, they reinfect the patient (the 'ping-pong' effect) and spread it to others. Syndromic treatment is given at once, without waiting for culture."
   },
   {
    "id": "cd-syphilis-q1",
@@ -2111,7 +2118,8 @@
      "correct": false,
      "why": "contraindicated in pregnancy."
     }
-   ]
+   ],
+   "explain": "Syphilis in pregnancy can cause miscarriage, stillbirth and congenital syphilis, so a positive test is always treated. Early syphilis (under 2 years) needs one dose of benzathine penicillin 2.4 million IU IM. Late latent syphilis or unknown duration needs 2.4 million IU weekly for 3 weeks. Treat the partner too. Doxycycline is contraindicated in pregnancy, and ciprofloxacin and metronidazole do not treat syphilis."
   },
   {
    "id": "cd-malaria-q1",
@@ -2139,7 +2147,8 @@
      "correct": true,
      "why": "chloroquine clears blood stage; primaquine prevents relapse."
     }
-   ]
+   ],
+   "explain": "P. vivax has dormant liver forms (hypnozoites) that cause relapses months later. Treatment needs two parts. Chloroquine for 3 days clears the blood stage; in Ethiopia AL may also be used. Primaquine 0.25 mg/kg daily for 14 days kills the liver forms (radical cure). Primaquine is not given in pregnancy, to infants under 6 months, or in G6PD deficiency."
   },
   {
    "id": "cd-severe-malaria-q1",
@@ -2167,7 +2176,8 @@
      "correct": false,
      "why": "does not treat blood-stage severe malaria."
     }
-   ]
+   ],
+   "explain": "Unconsciousness (cerebral malaria) is a sign of severe falciparum malaria. The drug of choice is parenteral artesunate (IV, or IM if IV is not possible), given at 0, 12 and 24 hours, then daily until the patient can swallow. It is then followed by a full 3-day oral course of AL. Artesunate clears parasites faster and saves more lives than quinine. Also treat hypoglycaemia and convulsions."
   },
   {
    "id": "cd-leishmaniasis-q1",
@@ -2195,7 +2205,8 @@
      "correct": false,
      "why": "treats schistosomiasis and tapeworms."
     }
-   ]
+   ],
+   "explain": "Prolonged fever, weight loss, a big spleen and a positive rK39 in a migrant worker from a lowland endemic area (such as Metema or Humera) is visceral leishmaniasis (kala-azar). First-line treatment for primary VL in East Africa is sodium stibogluconate (SSG) + paromomycin for 17 days. Liposomal amphotericin B is used for HIV co-infection, pregnancy, severe cases and relapse."
   },
   {
    "id": "cd-relapsing-typhus-q1",
@@ -2223,7 +2234,8 @@
      "correct": false,
      "why": "timing is linked to the antibiotic dose."
     }
-   ]
+   ],
+   "explain": "The Jarisch-Herxheimer reaction happens within hours of the first antibiotic dose in spirochaete infections, especially louse-borne relapsing fever. As the bacteria die they release toxins, causing rigors, a sharp rise in fever, then sweating and falling blood pressure. It shows the drug is working, not allergy or failure. Watch vital signs closely and give IV fluids if BP falls."
   },
   {
    "id": "cd-yellow-fever-q1",
@@ -2251,7 +2263,8 @@
      "correct": false,
      "why": "protection is not tied to outbreaks."
     }
-   ]
+   ],
+   "explain": "A single dose of yellow fever vaccine (a live attenuated vaccine) gives lifelong protection, and WHO no longer requires boosters. Protection starts about 10 days after vaccination. In endemic areas it is given at 9 months. It is avoided in infants under 6 months and in severely immunocompromised people. Yellow fever is spread by Aedes mosquitoes."
   },
   {
    "id": "cd-helminths-q1",
@@ -2279,7 +2292,8 @@
      "correct": false,
      "why": "typical of heavy Trichuris infection."
     }
-   ]
+   ],
+   "explain": "Hookworm larvae enter through the skin of bare feet. The adult worms attach to the small intestinal wall and suck blood, so chronic blood loss causes iron-deficiency anaemia and low protein. Prevention is wearing shoes and using latrines. Treatment is albendazole 400 mg single dose plus iron. Ascaris causes obstruction, and heavy Trichuris causes rectal prolapse."
   },
   {
    "id": "cd-giardia-amoeba-q1",
@@ -2307,7 +2321,8 @@
      "correct": true,
      "why": "fatty bulky stools and flatulence from malabsorption."
     }
-   ]
+   ],
+   "explain": "Giardia lamblia spreads through cysts in contaminated water and food, such as unwashed vegetables. It coats the small intestine and blocks absorption, causing bulky, greasy, foul-smelling stools, gas, cramps and weight loss, without blood. Treat with metronidazole or tinidazole. Entamoeba histolytica attacks the colon and causes bloody mucoid stools (amoebic dysentery)."
   },
   {
    "id": "cd-schisto-q1",
@@ -2335,7 +2350,8 @@
      "correct": false,
      "why": "causes fatty diarrhea."
     }
-   ]
+   ],
+   "explain": "Schistosoma haematobium lives in the veins around the bladder; its eggs injure the bladder wall, causing painless terminal haematuria and dysuria. People get it when larvae (cercariae) released by snails enter the skin during swimming or wading in fresh water. Praziquantel (40 mg/kg single dose) treats all schistosomes. S. mansoni causes intestinal disease and liver fibrosis."
   },
   {
    "id": "cd-cholera-q1",
@@ -2363,7 +2379,8 @@
      "correct": false,
      "why": "never delay rehydration for tests."
     }
-   ]
+   ],
+   "explain": "Lethargy and an absent radial pulse mean severe dehydration with shock. The priority is fast IV fluid: Ringer's lactate 100 mL/kg (adults: 30 mL/kg in the first 30 minutes, then 70 mL/kg over 2½ hours), with frequent reassessment. Start ORS as soon as the patient can drink. Antibiotics (such as doxycycline) only shorten illness and come after rehydration. Never delay fluids for tests."
   },
   {
    "id": "cd-typhoid-shigella-q1",
@@ -2391,7 +2408,8 @@
      "correct": false,
      "why": "watery diarrhea with vomiting."
     }
-   ]
+   ],
+   "explain": "Bloody mucoid stools with high fever, cramps and tenesmus (a painful urge to pass stool) is bacillary dysentery, most often caused by Shigella. It invades the colon wall. Treat with ciprofloxacin and give ORS and zinc to children. Cholera causes rice-water stools without blood, Giardia causes fatty stools, and rotavirus causes watery diarrhoea with vomiting in infants."
   },
   {
    "id": "cd-measles-q1",
@@ -2419,7 +2437,8 @@
      "correct": true,
      "why": "eye signs need the third dose to prevent blindness."
     }
-   ]
+   ],
+   "explain": "Measles lowers vitamin A levels, which can cause corneal damage and blindness. Every child with measles gets vitamin A on day 1 and day 2. If there are eye signs (clouding, Bitot's spots, corneal ulcer), a third dose is given 2–4 weeks later. The doses are 50,000 IU under 6 months, 100,000 IU at 6–11 months and 200,000 IU at 12 months and older. Also clean the eyes and apply tetracycline eye ointment."
   },
   {
    "id": "cd-polio-afp-q1",
@@ -2447,7 +2466,8 @@
      "correct": false,
      "why": "every AFP case needs stool specimens."
     }
-   ]
+   ],
+   "explain": "Every case of acute flaccid paralysis (AFP) in a child under 15 is reported immediately and investigated for polio. Collect two stool samples 24 hours apart within 14 days of the onset of paralysis. Each sample should be about 8 g (thumb size), kept in a reverse cold chain at 2–8 °C and reach the lab within 72 hours. This is required even if the child received OPV."
   },
   {
    "id": "cd-tetanus-dip-pert-q1",
@@ -2475,7 +2495,8 @@
      "correct": false,
      "why": "noise and light trigger spasms."
     }
-   ]
+   ],
+   "explain": "In tetanus, any stimulus (noise, light, touch, handling) can trigger painful muscle spasms that may stop breathing. Nurse the baby in a quiet, dim room, group care to handle as little as possible, and give diazepam for spasms. Feed by nasogastric tube because the baby cannot suck. Also give tetanus immunoglobulin, metronidazole and cord care. Prevent it with TT/Td vaccination of mothers and clean delivery."
   },
   {
    "id": "cd-meningitis-q1",
@@ -2503,7 +2524,8 @@
      "correct": false,
      "why": "this rate is an epidemic level."
     }
-   ]
+   ],
+   "explain": "For a population over 30,000 in the meningitis belt, the alert threshold is 3 suspected cases per 100,000 per week, and the epidemic threshold is 10 per 100,000 per week. Ten cases in 100,000 people in a week reaches the epidemic threshold. This triggers mass vaccination, case management with ceftriaxone, and intensified surveillance."
   },
   {
    "id": "cd-covid-flu-q1",
@@ -2531,7 +2553,8 @@
      "correct": true,
      "why": "restriction of well, exposed persons."
     }
-   ]
+   ],
+   "explain": "Quarantine separates and restricts the movement of well people who were exposed, to see if they become sick, usually for one incubation period. Isolation separates people who are already sick or confirmed. Contact tracing is finding and listing the people exposed to a case. Both measures cut transmission."
   },
   {
    "id": "cd-rabies-q1",
@@ -2559,7 +2582,8 @@
      "correct": false,
      "why": "does not prevent rabies."
     }
-   ]
+   ],
+   "explain": "Washing the wound immediately with soap and running water for about 15 minutes, then applying an antiseptic such as povidone-iodine or alcohol, is the first and most important step: it removes much of the virus. Then give rabies vaccine, plus rabies immunoglobulin for category III (bleeding) bites, and tetanus cover. Do not suture early, and never wait to watch the dog."
   },
   {
    "id": "cd-anthrax-q1",
@@ -2587,7 +2611,8 @@
      "correct": false,
      "why": "prevents hookworm, not anthrax."
     }
-   ]
+   ],
+   "explain": "Humans get anthrax mostly from animals that died of it: by skinning or butchering the carcass (cutaneous anthrax, a black painless sore), eating its meat (gastrointestinal) or breathing in spores from hides and wool (inhalational). Advise people never to open, skin or eat animals that died suddenly. Bury or burn carcasses, and vaccinate livestock."
   },
   {
    "id": "cd-leprosy-q1",
@@ -2615,7 +2640,8 @@
      "correct": false,
      "why": "monotherapy causes resistance."
     }
-   ]
+   ],
+   "explain": "WHO classifies leprosy by the number of skin lesions. Paucibacillary (PB) means 1–5 lesions; it is treated with 6 months of MDT (rifampicin, dapsone and clofazimine). Multibacillary (MB) means more than 5 lesions, more than one nerve involved, or a positive skin smear; it is treated with 12 months of MDT. Eight anaesthetic patches is MB. Never give one drug alone, because it causes resistance."
   },
   {
    "id": "cd-trachoma-q1",
@@ -2643,7 +2669,8 @@
      "correct": true,
      "why": "facial cleanliness."
     }
-   ]
+   ],
+   "explain": "The WHO SAFE strategy against trachoma: S is surgery for trichiasis (inturned eyelashes); A is antibiotics (azithromycin mass treatment, tetracycline eye ointment); F is facial cleanliness (washing children's faces daily to remove discharge that attracts flies); E is environmental improvement (water supply, latrines and fly control). Face washing is F."
   },
   {
    "id": "cd-scabies-q1",
@@ -2671,7 +2698,8 @@
      "correct": false,
      "why": "scabies needs treatment."
     }
-   ]
+   ],
+   "explain": "Scabies spreads by close skin-to-skin contact. Contacts may be infected for weeks before itching starts. So the patient and all close household contacts are treated at the same time, for example with permethrin 5% cream from neck to toes, repeated after 1 week. Wash clothes and bedding in hot water or sun them. Treating only the patient leads to reinfection."
   },
   {
    "id": "cd-hepatitis-q1",
@@ -2699,7 +2727,8 @@
      "correct": false,
      "why": "do not delay the birth dose."
     }
-   ]
+   ],
+   "explain": "Without prevention, babies of HBsAg-positive mothers often become infected at birth, and most infected newborns develop chronic hepatitis B, which leads to cirrhosis and liver cancer. A hepatitis B birth dose within 24 hours, plus HBIG where available, prevents most transmission, followed by the routine Penta doses. Breastfeeding is safe after vaccination."
   },
   {
    "id": "bank-q001",
@@ -2728,7 +2757,8 @@
      "why": "current WHO and Ethiopian guidance: three-drug PEP for every significant exposure, started as soon as possible."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Amniotic fluid is a potentially infectious body fluid, and a splash onto the conjunctiva and mouth from an HIV-positive source is a significant exposure, whatever the source's CD4 count. After washing, start 3-drug PEP (for example TDF + 3TC + DTG) as soon as possible, within 72 hours at the latest, for 28 days. Two-drug PEP is no longer used. ART is lifelong treatment for people with HIV; the nurse needs prophylaxis."
   },
   {
    "id": "bank-q002",
@@ -2757,7 +2787,8 @@
      "why": "a parasite spread by contaminated food and water; bulky, fatty, foul stools, gas, cramps and weight loss."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Bulky, watery, fatty stools with gas, cramps and weight loss after eating uncooked vegetables, with parasites seen in stool, points to Giardia lamblia. It is a protozoan spread by cysts in faecally contaminated food and water. It damages the small intestine lining and causes malabsorption, without blood or high fever. Treat with metronidazole or tinidazole, and teach washing vegetables and safe water."
   },
   {
    "id": "bank-q003",
@@ -2786,7 +2817,8 @@
      "why": "anemia; worms are not usually passed."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Ascaris lumbricoides is the large roundworm (up to 30 cm) that can be passed in stool or vomit. Its larvae migrate through the lungs before settling in the gut, causing cough, wheeze and breathlessness (Löffler syndrome). Heavy loads cause abdominal pain and bowel obstruction. Treat with albendazole 400 mg or mebendazole. Pinworm causes night anal itching, and hookworm causes anaemia."
   },
   {
    "id": "bank-q004",
@@ -2815,7 +2847,8 @@
      "why": "prevents reinfection but doesn't treat the current infection."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Haematuria and dysuria with eggs in urine after swimming in a river is urinary schistosomiasis (S. haematobium). The drug of choice is praziquantel 40 mg/kg as a single dose. Avoiding infected water, clearing vegetation and snail control prevent new infections but do not cure him. Diclofenac only relieves pain."
   },
   {
    "id": "pe-q260",
@@ -2844,7 +2877,8 @@
      "why": "diarrhea, not periodic fever."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Dire Dawa is a lowland area where malaria is common. Sudden, periodic high fever with chills and sweats after travel there points to malaria. Confirm with a blood film or RDT, and treat according to the species. Fever recurring every 48 hours fits P. vivax and P. falciparum (tertian); every 72 hours fits P. malariae."
   },
   {
    "id": "pe-q261",
@@ -2873,7 +2907,8 @@
      "why": "chains, rarely meningitis."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Streptococcus pneumoniae is a gram-positive diplococcus and the most common cause of bacterial meningitis in adults, often after pneumonia, otitis or sinusitis. Alcoholism raises the risk. CSF in bacterial meningitis is cloudy, with many neutrophils, high protein and very low glucose. Neisseria meningitidis is a gram-negative diplococcus, and Listeria is a gram-positive rod."
   },
   {
    "id": "pe-q262",
@@ -2902,7 +2937,8 @@
      "why": "inhalation infects the lung first."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Pneumococci infecting the lungs can enter the bloodstream (bacteraemia) and be carried to the meninges, so the spread is haematogenous. Other routes to the meninges are direct spread from nearby infection (sinusitis, otitis) and direct inoculation from skull fracture or surgery. Inhaled organisms infect the lungs first, not the brain."
   },
   {
    "id": "pe-q263",
@@ -2931,7 +2967,8 @@
      "why": "bulky, foul, fatty stool."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Cholera, caused by Vibrio cholerae, causes sudden, painless, profuse watery diarrhoea that looks like rice water, often with vomiting. It can cause severe dehydration and death within hours. Treatment is rapid rehydration: ORS, or IV Ringer's lactate if severe. Amoebiasis gives bloody mucoid stool, giardiasis gives fatty stool, and hepatitis A gives jaundice."
   },
   {
    "id": "pe-q264",
@@ -2960,7 +2997,8 @@
      "why": "the filarial worm (not a vector)."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Fever with chills, headache, a big spleen and parasites on a blood film is malaria. Malaria is transmitted by the bite of an infected female Anopheles mosquito, which bites mostly between dusk and dawn. Biomphalaria snails transmit schistosomiasis. Borrelia recurrentis is the bacterium of relapsing fever (spread by lice), and Wuchereria bancrofti is the filarial worm."
   },
   {
    "id": "pe-q265",
@@ -2989,7 +3027,8 @@
      "why": "used in pregnancy; dose adjusted in renal failure."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Streptomycin is an aminoglycoside. It crosses the placenta and damages the fetal 8th cranial nerve, causing congenital deafness. It is also nephrotoxic, so it is avoided in pregnancy and renal failure. Isoniazid, rifampicin, pyrazinamide and ethambutol are considered safe in pregnancy, with dose adjustment of ethambutol and pyrazinamide in renal failure."
   },
   {
    "id": "pe-q266",
@@ -3018,7 +3057,8 @@
      "why": "these may be given for the wound but are not rabies PEP."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Rabies post-exposure prophylaxis (PEP) has three parts: thorough wound washing with soap and water for 15 minutes, a full course of rabies vaccine, and rabies immunoglobulin for severe (category III) exposures. Tetanus cover and antibiotics may be needed for the wound itself, but on their own they do nothing against rabies, so they are not rabies PEP."
   },
   {
    "id": "pe-q267",
@@ -3047,7 +3087,8 @@
      "why": "prevents schistosomiasis."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Scabies is a 'water-washed' disease: it spreads where there is too little water for washing bodies, clothes and bedding. Providing enough water for personal hygiene, plus treating cases and contacts together, prevents it. Draining stagnant water prevents malaria, safe drinking water prevents diarrhoea, and avoiding infected water bodies prevents schistosomiasis."
   },
   {
    "id": "pe-q268",
@@ -3076,7 +3117,8 @@
      "why": "not described."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Timely reporting means cases are reported fast enough for action, here daily and immediately to the ministry. It is a key attribute of a good surveillance system, along with completeness, accuracy, sensitivity, simplicity, acceptability and usefulness. Delayed reports let outbreaks grow before the response starts."
   },
   {
    "id": "pe-q269",
@@ -3105,7 +3147,8 @@
      "why": "mild."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Plasmodium falciparum causes severe malaria: cerebral malaria (convulsions, coma), severe anaemia (haematocrit under 15%), parasitaemia over 5%, hypoglycaemia and organ failure. It invades red cells of all ages and makes them stick to small vessels. Pregnant women are at higher risk. Treat with IV artesunate. P. vivax, ovale and malariae are rarely severe."
   },
   {
    "id": "pe-q270",
@@ -3134,7 +3177,8 @@
      "why": "not prevention."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Anopheles mosquitoes breed in stagnant water. Draining or filling stagnant water (environmental management) removes breeding sites and lowers transmission. Other prevention measures are bed nets (ITNs), indoor residual spraying and prompt treatment of cases. Malaria is not spread person to person, so isolating patients does not help."
   },
   {
    "id": "pe-q271",
@@ -3163,7 +3207,8 @@
      "why": "that's for blood-borne/vector disease."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Hepatitis A follows the faecal-oral route. The virus leaves the infected person in stool (portal of exit), is carried by contaminated food, water or hands (mode of transmission), and enters a new host through the mouth into the GI tract (portal of entry). Prevention is handwashing, safe water, sanitation, food hygiene and the vaccine."
   },
   {
    "id": "pe-q272",
@@ -3192,7 +3237,8 @@
      "why": "bone marrow toxicity."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Gentamicin, an aminoglycoside used for gram-negative infections, damages the inner ear (ototoxicity: dizziness, tinnitus, hearing loss) and the kidneys (nephrotoxicity: rising BUN and creatinine). Monitor renal function, hearing and drug levels, keep the patient well hydrated, and avoid other nephrotoxic drugs. Chloramphenicol causes bone marrow suppression."
   },
   {
    "id": "pe-q273",
@@ -3221,7 +3267,8 @@
      "why": "true."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Some ART drugs cause metabolic side effects: raised triglycerides and LDL, low HDL, insulin resistance and diabetes, and body fat changes (lipodystrophy). These are not harmless: they increase the risk of heart disease, stroke and diabetes, and body changes can harm adherence and self-image. They can be managed with diet, exercise, lipid and glucose drugs, and switching ART."
   },
   {
    "id": "pe-q274",
@@ -3250,7 +3297,8 @@
      "why": "intestinal/liver."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Schistosoma haematobium lives in the veins around the bladder, so it causes urinary schistosomiasis with terminal haematuria. Long-term it causes bladder fibrosis and bladder cancer. S. mansoni and S. japonicum live in intestinal veins and cause intestinal and liver disease (portal hypertension). Praziquantel treats all species."
   },
   {
    "id": "pe-q275",
@@ -3279,7 +3327,8 @@
      "why": "whooping cough."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Diphtheria (Corynebacterium diphtheriae) forms a grey, thick pseudomembrane on the tonsils and throat that sticks and bleeds if you try to remove it. Swollen neck glands give a 'bull neck'. The toxin can damage the heart (myocarditis) and nerves. Treat with diphtheria antitoxin and penicillin or erythromycin. It is prevented by the DPT part of Penta."
   },
   {
    "id": "pe-q276",
@@ -3308,7 +3357,8 @@
      "why": "malaria."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "The Weil-Felix test is a cheap serological test for rickettsial infections such as typhus: patient serum agglutinates Proteus antigens. It is used to support the diagnosis of epidemic (louse-borne) and endemic (flea-borne) typhus. The Widal test is for typhoid, a blood film for malaria and relapsing fever, and a sputum smear for TB."
   }
  ]
 }

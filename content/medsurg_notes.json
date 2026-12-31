@@ -1,7 +1,7 @@
 {
  "course": "Medical-Surgical Nursing",
- "version": 9,
- "updated": "2026-12-17",
+ "version": 10,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {
   "CVS slide": {
@@ -7223,7 +7223,8 @@
      "correct": false,
      "why": "dangerous drop in BP; doses are spaced 5 minutes apart."
     }
-   ]
+   ],
+   "explain": "For angina at home, take one sublingual nitroglycerin and rest. If the pain is not relieved or is worse after 5 minutes, call emergency help (pain lasting this long may be an MI), then take a second tablet. Take a third after another 5 minutes if needed, for a maximum of 3. Sit down while taking it, because it can cause dizziness and low BP. Store tablets in a dark glass bottle."
   },
   {
    "id": "ms-mi-q1",
@@ -7251,7 +7252,8 @@
      "correct": true,
      "why": "immediate MI care limits damage and detects arrhythmia."
     }
-   ]
+   ],
+   "explain": "Chest pain with ST elevation is a STEMI: a coronary artery is blocked and heart muscle is dying. Immediate care: chewable aspirin 300 mg, oxygen only if SpO2 is under 90–94%, a cardiac monitor (arrhythmias such as VF are the main early killers), IV access, nitrates, and IV morphine for pain. Then arrange urgent reperfusion (thrombolysis or PCI). Avoid IM injections and keep him at rest."
   },
   {
    "id": "ms-hf-q1",
@@ -7279,7 +7281,8 @@
      "correct": false,
      "why": "salt worsens fluid retention in heart failure."
     }
-   ]
+   ],
+   "explain": "Nausea, poor appetite, visual changes (yellow halos) and a slow pulse are signs of digoxin toxicity. Furosemide lowers potassium, and low potassium makes digoxin more toxic. Hold digoxin if the apical pulse is under 60/min or toxicity signs appear, report to the doctor, and check potassium and digoxin levels. Correct the potassium."
   },
   {
    "id": "ms-pulm-edema-q1",
@@ -7307,7 +7310,8 @@
      "correct": false,
      "why": "delays urgent treatment."
     }
-   ]
+   ],
+   "explain": "Sudden breathlessness, crackles and pink frothy sputum during IV fluids is acute pulmonary oedema from fluid overload. First stop the infusion, sit the patient upright with legs down (reduces venous return), and give oxygen. Then call the doctor and expect IV furosemide, and nitrates if BP allows. Lying flat or raising the legs worsens lung congestion."
   },
   {
    "id": "ms-cardiac-arrest-q1",
@@ -7335,7 +7339,8 @@
      "correct": false,
      "why": "causes are searched during CPR, not before it."
     }
-   ]
+   ],
+   "explain": "An unresponsive patient who is not breathing normally and has no pulse is in cardiac arrest. After calling for help and an AED, start high-quality chest compressions immediately: rate 100–120/min, depth 5–6 cm, full recoil and minimal pauses, with 30:2 compressions to breaths. Attach the AED as soon as it arrives. Every minute without compressions lowers survival."
   },
   {
    "id": "ms-arrhythmias-q1",
@@ -7363,7 +7368,8 @@
      "correct": true,
      "why": "VF is a shockable rhythm; shock as soon as possible."
     }
-   ]
+   ],
+   "explain": "Ventricular fibrillation is chaotic electrical activity with no effective pumping, so the patient has no pulse. It is a shockable rhythm: defibrillate as soon as possible, then resume CPR at once for 2 minutes before rechecking the rhythm. Adrenaline and amiodarone are given after repeated shocks. Pulseless VT is treated the same way."
   },
   {
    "id": "ms-cor-pulmonale-q1",
@@ -7391,7 +7397,8 @@
      "correct": false,
      "why": "sudden, with low BP and muffled heart sounds."
     }
-   ]
+   ],
+   "explain": "Cor pulmonale is right heart failure caused by lung disease, most often COPD. Chronic hypoxia narrows the pulmonary vessels, raising pulmonary pressure and overloading the right ventricle. Signs: leg oedema, raised JVP, an enlarged liver and ascites. Chronic hypoxia also stimulates red cell production, giving a high haematocrit (secondary polycythaemia)."
   },
   {
    "id": "ms-valves-q1",
@@ -7419,7 +7426,8 @@
      "correct": false,
      "why": "unrelated."
     }
-   ]
+   ],
+   "explain": "Mitral stenosis, usually from rheumatic heart disease, gives a low-pitched diastolic rumble at the apex. It enlarges the left atrium, which often leads to atrial fibrillation (an irregularly irregular pulse). In AF, blood pools in the left atrium and forms clots that can travel to the brain and cause stroke. These patients need anticoagulation, usually with warfarin."
   },
   {
    "id": "ms-rhd-ie-q1",
@@ -7447,7 +7455,8 @@
      "correct": false,
      "why": "not before infection is controlled."
     }
-   ]
+   ],
+   "explain": "Fever, a new or changed murmur and splinter haemorrhages in a patient with valve disease suggest infective endocarditis. Take at least 3 sets of blood cultures from different sites before starting antibiotics, because antibiotics can make cultures negative and hide the organism. Then start IV antibiotics promptly, usually for 4–6 weeks. Dental work is done once infection is controlled."
   },
   {
    "id": "ms-pericarditis-q1",
@@ -7475,7 +7484,8 @@
      "correct": true,
      "why": "Beck's triad: low BP, raised JVP, muffled heart sounds."
     }
-   ]
+   ],
+   "explain": "Cardiac tamponade is fluid or blood in the pericardial sac that compresses the heart and stops it filling. Beck's triad: hypotension, distended neck veins (raised JVP) and muffled heart sounds. Pulsus paradoxus may also be present. After trauma it is a surgical emergency, treated by pericardiocentesis (needle drainage) or surgery."
   },
   {
    "id": "ms-cardiomyopathy-q1",
@@ -7503,7 +7513,8 @@
      "correct": false,
      "why": "dehydration worsens obstruction."
     }
-   ]
+   ],
+   "explain": "In hypertrophic cardiomyopathy, the thick heart muscle can block blood leaving the left ventricle and cause dangerous arrhythmias. Strenuous exercise and competitive sports can trigger sudden cardiac death, and HCM is a leading cause of sudden death in young athletes. Teach avoidance of strenuous sports, good hydration, and taking prescribed β-blockers. Digoxin, nitrates and dehydration worsen obstruction."
   },
   {
    "id": "ms-htn-q1",
@@ -7531,7 +7542,8 @@
      "correct": false,
      "why": "unsafe; dose changes are made by the prescriber."
     }
-   ]
+   ],
+   "explain": "Hypertension is usually silent: most people have no symptoms even with high BP, and a headache does not show whether BP is controlled. Treatment is usually lifelong. Stopping drugs leads to uncontrolled BP and, with some drugs such as clonidine and β-blockers, dangerous rebound. Teach daily adherence, lifestyle measures (less salt, exercise, no smoking) and regular BP checks."
   },
   {
    "id": "ms-htn-crisis-q1",
@@ -7559,7 +7571,8 @@
      "correct": false,
      "why": "emergency with organ damage needs immediate treatment."
     }
-   ]
+   ],
+   "explain": "A hypertensive emergency is very high BP with acute organ damage, such as confusion (encephalopathy), chest pain, pulmonary oedema or kidney injury. Lower BP with IV drugs in a controlled way: about 25% in the first hour, then toward 160/100 over the next 2–6 hours. A sudden drop can cause stroke, MI or kidney failure because organs are used to high pressure."
   },
   {
    "id": "ms-shock-q1",
@@ -7587,7 +7600,8 @@
      "correct": true,
      "why": "BP holds up by vasoconstriction while perfusion falls."
     }
-   ]
+   ],
+   "explain": "In early (compensated) hypovolaemic shock, the body keeps BP near normal through tachycardia and vasoconstriction. Early signs are anxiety, thirst, a fast pulse, cool pale skin, slow capillary refill and falling urine output (under 0.5 mL/kg/hour). A normal BP does not rule out shock; hypotension is a late sign. Start IV fluids, control bleeding and monitor closely."
   },
   {
    "id": "ms-hemorrhage-classes-q1",
@@ -7615,7 +7629,8 @@
      "correct": false,
      "why": "the signs clearly show major blood loss."
     }
-   ]
+   ],
+   "explain": "ATLS haemorrhage classes in a 70 kg adult. Class I: under 15% loss, normal vitals. Class II: 15–30%, pulse 100–120, normal BP, anxious. Class III: 30–40% (1.5–2 L), pulse 120–140, falling BP, confused, urine 5–15 mL/h. Class IV: over 40%, pulse over 140, very low BP, lethargic, almost no urine. Class III needs fluids and blood transfusion."
   },
   {
    "id": "ms-dvt-q1",
@@ -7643,7 +7658,8 @@
      "correct": false,
      "why": "detects pulmonary embolism early."
     }
-   ]
+   ],
+   "explain": "A swollen, tender, warm calf after surgery suggests deep vein thrombosis. Never massage the leg, because this can dislodge the clot and cause a pulmonary embolism. Correct care: elevate the leg, give anticoagulants (heparin, then warfarin) as ordered, use rest initially as advised, and watch for PE signs (sudden chest pain, breathlessness, tachycardia)."
   },
   {
    "id": "ms-aneurysm-varicose-q1",
@@ -7671,7 +7687,8 @@
      "correct": true,
      "why": "sudden pain with shock means bleeding from the aorta."
     }
-   ]
+   ],
+   "explain": "Sudden severe back or abdominal pain with shock (low BP, fast pulse) in a patient with an abdominal aortic aneurysm suggests rupture, a life-threatening haemorrhage. A pulsatile abdominal mass may be felt. Call for help, keep the patient lying flat, start two large IV lines, crossmatch blood, avoid raising BP too much, and prepare for emergency surgery."
   },
   {
    "id": "ms-congenital-q1",
@@ -7699,7 +7716,8 @@
      "correct": false,
      "why": "crying worsens the spell."
     }
-   ]
+   ],
+   "explain": "In tetralogy of Fallot, crying and exertion increase the right-to-left shunt through the VSD, causing a hypercyanotic ('tet') spell. The knee-chest position (squatting in older children) raises systemic vascular resistance, so more blood goes through the lungs. Then calm the child and give oxygen, morphine and IV fluids as ordered. Crying makes it worse."
   },
   {
    "id": "ms-resp-assessment-q1",
@@ -7727,7 +7745,8 @@
      "correct": false,
      "why": "increases aspiration risk."
     }
-   ]
+   ],
+   "explain": "Bronchoscopy uses local anaesthetic spray in the throat, which numbs the gag and cough reflexes. Eating or drinking before they return risks aspiration into the lungs. Keep the patient NPO until the gag reflex returns (usually 2 hours), test it gently, then start with sips of water. Watch for bleeding, fever and breathing difficulty."
   },
   {
    "id": "ms-oxygen-chest-drain-q1",
@@ -7755,7 +7774,8 @@
      "correct": false,
      "why": "tidaling is expected while the space is open."
     }
-   ]
+   ],
+   "explain": "In a water-seal chest drain, the water level normally rises and falls with breathing (tidaling). If tidaling stops, either the lung has fully re-expanded (good; confirm with X-ray) or the tube is kinked, clamped or blocked by a clot. Check the tubing from patient to bottle and assess the patient. Keep the bottle below chest level, and never lift it above the chest."
   },
   {
    "id": "ms-uri-q1",
@@ -7783,7 +7803,8 @@
      "correct": false,
      "why": "unrelated."
     }
-   ]
+   ],
+   "explain": "Group A streptococcal tonsillitis can trigger rheumatic fever 2–3 weeks later, which can damage heart valves (rheumatic heart disease). A full 10-day course of oral penicillin V or amoxicillin, or one IM injection of benzathine penicillin, eradicates the bacteria and prevents rheumatic fever. Stopping early when symptoms improve leaves bacteria behind."
   },
   {
    "id": "ms-pneumonia-q1",
@@ -7811,7 +7832,8 @@
      "correct": false,
      "why": "acute picture fits bacterial pneumonia."
     }
-   ]
+   ],
+   "explain": "Severity scores such as CURB-65 guide pneumonia care: Confusion, Urea over 7 mmol/L, Respiratory rate 30 or more, low BP (systolic under 90 or diastolic 60 or less), and age 65 or more. RR 34, BP 85/50 and new confusion mean severe pneumonia. Admit for IV antibiotics (such as ceftriaxone), oxygen and fluids, and consider ICU."
   },
   {
    "id": "ms-atelectasis-abscess-q1",
@@ -7839,7 +7861,8 @@
      "correct": true,
      "why": "empty stomach, and clears secretions before sleep."
     }
-   ]
+   ],
+   "explain": "Postural drainage uses gravity to drain secretions from specific lung segments. Do it before meals (at least 1–2 hours after eating) to avoid vomiting and aspiration, and at bedtime to clear secretions for better sleep. It is often done 2–4 times daily, combined with percussion, vibration and coughing. Give a bronchodilator first if ordered."
   },
   {
    "id": "ms-copd-q1",
@@ -7867,7 +7890,8 @@
      "correct": false,
      "why": "worsens breathing."
     }
-   ]
+   ],
+   "explain": "Some COPD patients retain CO2 and depend partly on low oxygen levels to drive breathing. High-flow oxygen can reduce that drive and worsen ventilation-perfusion matching, so CO2 rises (CO2 narcosis), causing drowsiness, headache and slow breathing. Switch to controlled low-flow oxygen (Venturi 24–28% or nasal cannula 1–2 L/min), aim for SpO2 of 88–92%, and notify the doctor."
   },
   {
    "id": "ms-lung-cancer-q1",
@@ -7895,7 +7919,8 @@
      "correct": true,
      "why": "smoking is the leading cause."
     }
-   ]
+   ],
+   "explain": "Smoking causes about 85% of lung cancers, and the risk rises with the number of cigarettes and years smoked. Stopping at any age lowers the risk over time. Other causes include second-hand smoke, indoor smoke from biomass fuels, asbestos and radon. Health education against tobacco is the most important prevention."
   },
   {
    "id": "ms-pleural-q1",
@@ -7923,7 +7948,8 @@
      "correct": false,
      "why": "not used for pleurisy."
     }
-   ]
+   ],
+   "explain": "Pleurisy is inflammation of the pleura, so the layers rub and cause sharp pain on breathing. Lying on the affected side splints the chest wall on that side, reducing its movement and the pain. Also give analgesia (NSAIDs), and teach splinting the chest with a pillow when coughing. Deep breathing should still be encouraged to prevent atelectasis."
   },
   {
    "id": "ms-pulm-embolism-q1",
@@ -7951,7 +7977,8 @@
      "correct": false,
      "why": "dangerous to assume without ruling out PE."
     }
-   ]
+   ],
+   "explain": "Sudden chest pain, breathlessness, tachypnoea and tachycardia after surgery are classic signs of pulmonary embolism, usually from a DVT in the legs. Raise the head of the bed, give oxygen, call for help urgently and prepare for anticoagulation. Risk factors: surgery, immobility, cancer, pregnancy and oestrogen. Prevent with early ambulation, leg exercises and prophylactic heparin."
   },
   {
    "id": "ms-chest-trauma-q1",
@@ -7979,7 +8006,8 @@
      "correct": false,
      "why": "the patient will deteriorate."
     }
-   ]
+   ],
+   "explain": "Severe breathlessness, tracheal deviation away from the injured side, distended neck veins, absent breath sounds and hypotension mean tension pneumothorax. Air trapped in the pleura compresses the lung and pushes the mediastinum, stopping venous return. It is a clinical diagnosis: do immediate needle decompression (2nd intercostal space, midclavicular line, or 4th–5th space anterior axillary line), then insert a chest tube."
   },
   {
    "id": "ms-tb-diagnosis-q1",
@@ -8007,7 +8035,8 @@
      "correct": false,
      "why": "suggests asthma."
     }
-   ]
+   ],
+   "explain": "Presumptive TB in Ethiopia means a cough lasting 2 weeks or more (any duration in PLHIV), often with fever, night sweats, weight loss, chest pain or haemoptysis. These people should be tested with sputum GeneXpert or microscopy and a chest X-ray. A short cough with a runny nose is usually a viral cold."
   },
   {
    "id": "ms-tb-treatment-q1",
@@ -8035,7 +8064,8 @@
      "correct": false,
      "why": "pyrazinamide causes joint pain and liver injury."
     }
-   ]
+   ],
+   "explain": "Isoniazid binds and depletes vitamin B6 (pyridoxine), causing peripheral neuropathy: tingling, numbness and burning in the feet and hands. Pyridoxine supplements prevent and treat it, and are given routinely to people with HIV, diabetes, malnutrition, alcohol use or pregnancy. Continue the TB drugs. Rifampicin causes orange urine, ethambutol affects vision, and pyrazinamide causes joint pain."
   },
   {
    "id": "ms-anemia-q1",
@@ -8063,7 +8093,8 @@
      "correct": false,
      "why": "black stools are an expected harmless effect."
     }
-   ]
+   ],
+   "explain": "Iron is best absorbed on an empty stomach and with vitamin C, such as orange juice, which keeps it in its absorbable form. If it upsets the stomach, it can be taken with food, though absorption falls. Avoid taking it with milk, tea, coffee or antacids. Black stools and constipation are expected. Treatment continues for about 3 months after Hb normalises, to refill stores."
   },
   {
    "id": "ms-polycythemia-q1",
@@ -8091,7 +8122,8 @@
      "correct": true,
      "why": "thick blood clots easily; thrombosis is the main cause of death."
     }
-   ]
+   ],
+   "explain": "Polycythaemia vera is a bone marrow disorder with too many red cells (often also white cells and platelets), making the blood thick. The most dangerous complication is thrombosis: stroke, MI, DVT, PE and Budd-Chiari syndrome. Treatment includes regular phlebotomy to keep the haematocrit under 45%, low-dose aspirin and sometimes hydroxyurea. Teach hydration and recognising clot symptoms."
   },
   {
    "id": "ms-leukemia-neutropenia-q1",
@@ -8119,7 +8151,8 @@
      "correct": true,
      "why": "protects a patient with very low neutrophils."
     }
-   ]
+   ],
+   "explain": "A neutrophil count under 500/mm3 is severe neutropenia, with a high risk of life-threatening infection. Protective measures: strict hand hygiene by everyone, no visitors with infections, no fresh flowers or plants, avoiding raw or unwashed foods, a private room, and daily checks for infection signs. Fever in neutropenia is an emergency that needs immediate antibiotics."
   },
   {
    "id": "ms-lymphoma-myeloma-q1",
@@ -8147,7 +8180,8 @@
      "correct": false,
      "why": "causes thick blood and clots, not bone destruction."
     }
-   ]
+   ],
+   "explain": "Multiple myeloma is a cancer of plasma cells in the bone marrow, usually in older adults. Myeloma cells destroy bone (back pain, lytic lesions, fractures after minor trauma, high calcium) and make abnormal proteins that damage the kidneys (Bence Jones proteinuria). The CRAB features are hyperCalcaemia, Renal failure, Anaemia and Bone lesions."
   },
   {
    "id": "ms-bleeding-disorders-q1",
@@ -8175,7 +8209,8 @@
      "correct": false,
      "why": "not the first step and risks more bleeding."
     }
-   ]
+   ],
+   "explain": "In haemophilia A (factor VIII deficiency), joint bleeding (haemarthrosis) is common after minor injury. Immediate care: replace factor VIII as soon as possible, and follow RICE (rest, ice, compression, elevation) for the joint. Give paracetamol for pain. Avoid aspirin, NSAIDs and IM injections, which worsen bleeding. Heat and walking increase bleeding."
   },
   {
    "id": "ms-dic-q1",
@@ -8203,7 +8238,8 @@
      "correct": false,
      "why": "causes clots, high Hct, not consumption bleeding."
     }
-   ]
+   ],
+   "explain": "Disseminated intravascular coagulation (DIC) is widespread activation of clotting, triggered by sepsis, obstetric complications, trauma or cancer. Clotting factors and platelets are used up, so the patient bleeds: oozing from IV sites, petechiae and bruising, with low platelets, prolonged PT and aPTT, low fibrinogen and high D-dimer. Treat the cause and replace blood products."
   },
   {
    "id": "ms-transfusion-q1",
@@ -8231,7 +8267,8 @@
      "correct": true,
      "why": "stops the reaction and keeps IV access for treatment."
     }
-   ]
+   ],
+   "explain": "Chills, fever, back (flank) pain, hypotension and dark urine during a transfusion suggest an acute haemolytic reaction from ABO-incompatible blood. Stop the transfusion immediately, keep the vein open with normal saline through new tubing, call the doctor, monitor vital signs, and send the blood bag and the patient's blood and urine samples to the lab. Recheck the patient's identity and the blood label."
   },
   {
    "id": "ms-malaria-uncomplicated-q1",
@@ -8259,7 +8296,8 @@
      "correct": false,
      "why": "single dose is for falciparum transmission; vivax needs 14 days."
     }
-   ]
+   ],
+   "explain": "P. vivax forms dormant liver stages (hypnozoites) that cause relapses. Treatment in Ethiopia: chloroquine for 3 days (total 25 mg base/kg) to clear blood-stage parasites, plus primaquine 0.25 mg/kg daily for 14 days to kill liver forms (radical cure). Primaquine is avoided in pregnancy, infants under 6 months and G6PD deficiency."
   },
   {
    "id": "ms-malaria-severe-q1",
@@ -8287,7 +8325,8 @@
      "correct": false,
      "why": "not relevant to the emergency."
     }
-   ]
+   ],
+   "explain": "Hypoglycaemia is common in severe falciparum malaria, especially in children and pregnant women. It is caused by the parasites using glucose, poor intake, and quinine. It can cause or worsen unconsciousness and convulsions, and it is easily missed but quickly corrected. Check blood glucose immediately and give IV dextrose if low, while starting IV artesunate."
   },
   {
    "id": "ms-malaria-pregnancy-q1",
@@ -8315,7 +8354,8 @@
      "correct": false,
      "why": "reserved for severe malaria."
     }
-   ]
+   ],
+   "explain": "Ethiopia's guideline uses artemether-lumefantrine (AL) for uncomplicated falciparum malaria in all trimesters of pregnancy, following WHO's 2022 update that found AL safe in the first trimester. Primaquine is contraindicated throughout pregnancy. Severe malaria in pregnancy is treated with IV artesunate. Malaria in pregnancy causes anaemia, miscarriage, low birth weight and stillbirth."
   },
   {
    "id": "ms-meningitis-recognize-q1",
@@ -8343,7 +8383,8 @@
      "correct": false,
      "why": "CSF would be normal."
     }
-   ]
+   ],
+   "explain": "CSF patterns. Normal: clear, under 5 WBC, protein 15–45 mg/dL, glucose about 60% of blood. Bacterial meningitis: cloudy, many neutrophils (often over 1,000), high protein and low glucose. Viral meningitis: clear, lymphocytes, mildly raised protein, normal glucose. TB meningitis: lymphocytes, very high protein and low glucose. This CSF is bacterial meningitis."
   },
   {
    "id": "ms-meningitis-treat-q1",
@@ -8371,7 +8412,8 @@
      "correct": false,
      "why": "it reduces hearing loss and neurologic sequelae."
     }
-   ]
+   ],
+   "explain": "When antibiotics kill bacteria in the CSF, the dying bacteria release substances that cause a burst of inflammation, which can damage the brain and the hearing nerve. Dexamethasone given 10–20 minutes before or with the first antibiotic dose reduces this. It lowers hearing loss and neurological damage, especially in pneumococcal and Hib meningitis. It is not useful once antibiotics have started for a while."
   },
   {
    "id": "ms-asthma-attack-q1",
@@ -8399,7 +8441,8 @@
      "correct": false,
      "why": "cyanosis and silent chest are not anxiety."
     }
-   ]
+   ],
+   "explain": "In severe asthma, wheeze needs air flow. When obstruction becomes extreme, little air moves and the wheeze disappears: a 'silent chest'. With drowsiness, exhaustion and cyanosis, it means a life-threatening attack with rising CO2 and failing breathing. Call for help, give high-flow oxygen, continuous nebulised salbutamol, ipratropium and IV steroids, and prepare for ICU."
   },
   {
    "id": "ms-asthma-control-q1",
@@ -8427,7 +8470,8 @@
      "correct": true,
      "why": "removes steroid residue that causes oral thrush."
     }
-   ]
+   ],
+   "explain": "Inhaled corticosteroids such as beclomethasone leave drug on the mouth and throat, which can cause oral thrush (candidiasis) and hoarseness. Prevent this by rinsing the mouth with water and spitting after each use, and using a spacer. Continue the inhaler daily even when well, because it controls airway inflammation. Thrush is treated with nystatin."
   },
   {
    "id": "ms-burns-first-aid-q1",
@@ -8455,7 +8499,8 @@
      "correct": false,
      "why": "blisters protect against infection."
     }
-   ]
+   ],
+   "explain": "After stopping the burning (stop, drop and roll), cool the burn under cool running water for at least 20 minutes. This stops the heat damage spreading deeper and reduces pain and swelling. It helps up to 3 hours after the burn. Remove jewellery and loose clothing, but not clothing stuck to the skin. Cover with cling film or a clean cloth. Ice, butter and bursting blisters cause harm."
   },
   {
    "id": "ms-burns-fluids-q1",
@@ -8483,7 +8528,8 @@
      "correct": false,
      "why": "double the correct 24-hour total."
     }
-   ]
+   ],
+   "explain": "Parkland formula: 4 mL × weight (kg) × %TBSA burned = Ringer's lactate over the first 24 hours from the time of the burn. Here 4 × 60 × 30 = 7,200 mL. Give half (3,600 mL) in the first 8 hours, and the other half over the next 16 hours. Adjust to urine output, aiming for 0.5–1 mL/kg/hour in adults."
   },
   {
    "id": "ms-food-poisoning-q1",
@@ -8511,7 +8557,8 @@
      "correct": true,
      "why": "preformed toxin acts within 1–6 hours."
     }
-   ]
+   ],
+   "explain": "The incubation period points to the cause. Staphylococcus aureus makes a heat-stable toxin in foods such as cream, custard and meat left warm. The toxin is already formed, so vomiting and cramps start within 1–6 hours. Bacillus cereus (rice) is similar. Salmonella takes 12–72 hours with fever and diarrhoea. Botulism causes paralysis, and hepatitis A takes weeks."
   },
   {
    "id": "ms2-aki-q1",
@@ -8539,7 +8586,8 @@
      "correct": false,
      "why": "function and output would be improving."
     }
-   ]
+   ],
+   "explain": "Acute kidney injury has phases. Initiation is the injury itself. Oliguric: urine under 400 mL/day (or under 0.5 mL/kg/hour), fluid overload, and rising creatinine, urea and potassium, lasting days to weeks. Diuretic: urine output rises, sometimes several litres, with risk of dehydration and electrolyte loss. Recovery: kidney function gradually returns. Oedema, breathlessness and 250 mL/day is the oliguric phase."
   },
   {
    "id": "ms2-ckd-q1",
@@ -8567,7 +8615,8 @@
      "correct": false,
      "why": "furosemide increases calcium loss, not gain."
     }
-   ]
+   ],
+   "explain": "Furosemide is a loop diuretic that blocks sodium, chloride and potassium reabsorption in the loop of Henle, so it causes potassium loss (hypokalaemia). This can cause muscle weakness, cramps and dangerous arrhythmias, especially with digoxin. Monitor potassium, sodium, magnesium, fluid balance and hearing (ototoxicity at high doses). In ESRD, high doses may be needed to get any diuresis."
   },
   {
    "id": "ms2-hyperk-q1",
@@ -8595,7 +8644,8 @@
      "correct": false,
      "why": "K-sparing diuretic; raises K."
     }
-   ]
+   ],
+   "explain": "Severe hyperkalaemia (K over 6.5 mmol/L or ECG changes such as peaked T waves) can cause cardiac arrest. Treatment order: (1) IV calcium gluconate 10% 10 mL to stabilise the heart muscle within minutes, without lowering potassium; (2) shift potassium into cells with IV insulin plus glucose and nebulised salbutamol; (3) remove potassium with Kayexalate, diuretics or dialysis."
   },
   {
    "id": "ms2-dialysis-q1",
@@ -8623,7 +8673,8 @@
      "correct": false,
      "why": "suggests infection."
     }
-   ]
+   ],
+   "explain": "A working AV fistula has a palpable thrill (a buzzing vibration) and an audible bruit (a whooshing sound), showing blood flow. Check them every shift. Protect the fistula arm: no BP, injections, IV lines or blood draws in that arm, no tight clothing, and no sleeping on it. A missing thrill or bruit suggests clotting. A cold, pale hand suggests steal syndrome. Redness suggests infection."
   },
   {
    "id": "ms2-uti-q1",
@@ -8651,7 +8702,8 @@
      "correct": true,
      "why": "culture must be taken before antibiotics."
     }
-   ]
+   ],
+   "explain": "A urine culture identifies the organism and its antibiotic sensitivity, but antibiotics kill bacteria in the urine and can make a later culture falsely negative. So collect a clean-catch midstream specimen before the first dose, then start antibiotics promptly. Encourage fluids. Catheters are avoided unless needed, because they increase infection risk."
   },
   {
    "id": "ms2-calculi-q1",
@@ -8679,7 +8731,8 @@
      "correct": true,
      "why": "catching the stone allows analysis of its type."
     }
-   ]
+   ],
+   "explain": "Strain all urine through gauze or a strainer to catch the stone. Analysing its composition (calcium oxalate, uric acid, struvite or cystine) guides diet and drugs to prevent recurrence. Other care: strong pain relief (NSAIDs, opioids), fluids of 2–3 L/day unless restricted, and walking to help the stone pass. Report fever with obstruction urgently."
   },
   {
    "id": "ms2-bph-q1",
@@ -8707,7 +8760,8 @@
      "correct": false,
      "why": "this is the irrigation volume."
     }
-   ]
+   ],
+   "explain": "After TURP, continuous bladder irrigation flows in and out through the catheter. True urine output = total drainage − irrigation infused: 3,000 − 2,200 = 800 mL. Monitor the colour (should go from red to pink to clear), watch for clots blocking the catheter, and watch for bladder spasms and TUR syndrome (low sodium from absorbed fluid)."
   },
   {
    "id": "ms2-nephrotic-q1",
@@ -8735,7 +8789,8 @@
      "correct": false,
      "why": "more typical of nephritic."
     }
-   ]
+   ],
+   "explain": "Nephrotic syndrome: massive proteinuria (over 3.5 g/day), low serum albumin, generalised oedema and high lipids, usually without much blood or hypertension. Nephritic syndrome (such as post-streptococcal glomerulonephritis): haematuria with cola-coloured urine, hypertension, oliguria and mild oedema, often after a strep throat or skin infection. Heavy protein loss is the hallmark of nephrotic."
   },
   {
    "id": "ms2-dm-q1",
@@ -8763,7 +8818,8 @@
      "correct": false,
      "why": "below 200 mg/dl."
     }
-   ]
+   ],
+   "explain": "Diabetes is diagnosed by any of: fasting glucose 126 mg/dL or more; 2-hour OGTT 200 mg/dL or more; HbA1c 6.5% or more; or random glucose 200 mg/dL or more with classic symptoms (polyuria, polydipsia, weight loss). Without symptoms, the test is repeated to confirm. Fasting 100–125 mg/dL or HbA1c 5.7–6.4% is prediabetes."
   },
   {
    "id": "ms2-insulin-q1",
@@ -8791,7 +8847,8 @@
      "correct": false,
      "why": "past the main peak."
     }
-   ]
+   ],
+   "explain": "Insulin action times. Regular (short-acting): onset 30–60 min, peak 2–4 hours, duration 6–8 hours. NPH (intermediate): onset 1–2 hours, peak 4–12 hours, duration 12–18 hours. Glargine (long-acting): no peak, lasts 24 hours. NPH at 7 a.m. peaks around 11 a.m. to 7 p.m., the time of highest hypoglycaemia risk. Make sure lunch and an afternoon snack are eaten."
   },
   {
    "id": "ms2-hypoglycemia-q1",
@@ -8819,7 +8876,8 @@
      "correct": false,
      "why": "used when unconscious or unable to swallow."
     }
-   ]
+   ],
+   "explain": "For a conscious patient with blood glucose under 70 mg/dL who can swallow, use the rule of 15: give 15 g of fast-acting carbohydrate (half a glass of juice or soft drink, 3–4 glucose tablets, or a tablespoon of sugar or honey), recheck after 15 minutes, and repeat if still low. Then give a snack or meal with complex carbohydrate. If unconscious, give IV 50% dextrose or IM glucagon."
   },
   {
    "id": "ms2-dka-q1",
@@ -8847,7 +8905,8 @@
      "correct": true,
      "why": "dehydration is severe; fluids restore perfusion first."
     }
-   ]
+   ],
+   "explain": "DKA causes severe dehydration (often 5–8 L) from osmotic diuresis and vomiting, shown here by high BUN and creatinine. The first step is IV normal saline (about 1 L in the first hour) to restore circulation. Then start an insulin infusion once potassium is known (it must be at least 3.3 mmol/L). Add potassium as needed, and switch to dextrose-containing fluid when glucose falls to about 250 mg/dL."
   },
   {
    "id": "ms2-footcare-q1",
@@ -8875,7 +8934,8 @@
      "correct": false,
      "why": "risk of unnoticed injury."
     }
-   ]
+   ],
+   "explain": "Diabetes damages nerves (patients may not feel injuries) and blood flow (poor healing), so small foot injuries can become ulcers and lead to amputation. Teach: inspect feet daily (with a mirror if needed), wash in lukewarm water and dry well between the toes, cut nails straight across, moisturise but not between the toes, always wear well-fitting shoes, never walk barefoot, and see a health worker early for any wound."
   },
   {
    "id": "ms2-thyroid-q1",
@@ -8903,7 +8963,8 @@
      "correct": false,
      "why": "causes weight loss and bronzing."
     }
-   ]
+   ],
+   "explain": "Hypothyroidism slows metabolism: fatigue, weight gain, cold intolerance, constipation, dry skin, hair loss, slow pulse, hoarse voice, menstrual problems, depression and slow reflexes. Treat with levothyroxine daily on an empty stomach. Hyperthyroidism is the opposite: weight loss, heat intolerance, tremor, tachycardia, diarrhoea and anxiety."
   },
   {
    "id": "ms2-thyroidectomy-q1",
@@ -8931,7 +8992,8 @@
      "correct": false,
      "why": "treats hyperthyroidism, not tetany."
     }
-   ]
+   ],
+   "explain": "The parathyroid glands lie behind the thyroid and can be injured or removed during thyroidectomy, causing hypocalcaemia, usually 1–3 days after surgery. Signs: tingling around the lips and in the fingers, muscle cramps, Trousseau's sign (carpal spasm with a BP cuff) and Chvostek's sign (facial twitch when the cheek is tapped), then laryngospasm and seizures. Keep IV calcium gluconate ready."
   },
   {
    "id": "ms2-adrenal-q1",
@@ -8959,7 +9021,8 @@
      "correct": true,
      "why": "sudden steroid withdrawal causes acute cortisol lack."
     }
-   ]
+   ],
+   "explain": "Long-term steroids suppress the adrenal glands. Stopping suddenly leaves the body without cortisol, causing an Addisonian (adrenal) crisis: severe hypotension and shock, vomiting, abdominal pain, confusion, low sodium, high potassium and low glucose. Treat with IV hydrocortisone, IV normal saline and dextrose. Prevent it by tapering steroids and increasing the dose during illness or surgery."
   },
   {
    "id": "ms2-di-siadh-q1",
@@ -8987,7 +9050,8 @@
      "correct": false,
      "why": "lowers Na further."
     }
-   ]
+   ],
+   "explain": "In SIADH, excess ADH makes the kidneys keep water, diluting sodium (dilutional hyponatraemia) and producing concentrated urine. Sodium of 122 mmol/L risks confusion, seizures and brain swelling. Restrict fluids (often 800–1,000 mL/day), take seizure precautions, monitor sodium, weight and neurological status, and correct sodium slowly to avoid osmotic demyelination."
   },
   {
    "id": "ms2-gcs-q1",
@@ -9015,7 +9079,8 @@
      "correct": false,
      "why": "would need spontaneous eye opening or oriented speech."
     }
-   ]
+   ],
+   "explain": "GCS. Eyes: spontaneous 4, to voice 3, to pain 2, none 1. Verbal: oriented 5, confused 4, inappropriate words 3, incomprehensible sounds 2, none 1. Motor: obeys 6, localises pain 5, withdraws 4, abnormal flexion 3, extension 2, none 1. Eyes to voice (3) + confused (4) + localises (5) = 12, a moderate head injury (9–12)."
   },
   {
    "id": "ms2-icp-q1",
@@ -9043,7 +9108,8 @@
      "correct": true,
      "why": "promotes venous drainage from the brain."
     }
-   ]
+   ],
+   "explain": "To reduce intracranial pressure, raise the head of the bed 30 degrees and keep the head and neck midline, not flexed or rotated, so venous blood drains from the brain. Avoid hip flexion, coughing, straining (prevent constipation), and clustered stressful care. Suction no longer than 10 seconds, with pre-oxygenation. Keep a calm environment, normal CO2, and treat fever."
   },
   {
    "id": "ms2-headinjury-q1",
@@ -9071,7 +9137,8 @@
      "correct": false,
      "why": "develops over days to weeks."
     }
-   ]
+   ],
+   "explain": "An epidural haematoma is arterial bleeding (often from the middle meningeal artery after a temporal skull fracture) between the skull and dura. The classic pattern: brief loss of consciousness, then a lucid interval where the patient seems well, then rapid decline as the clot expands, with a fixed dilated pupil on the same side. It needs urgent surgery (burr hole or craniotomy)."
   },
   {
    "id": "ms2-stroke-q1",
@@ -9099,7 +9166,8 @@
      "correct": false,
      "why": "only if swallow screen is failed and ordered."
     }
-   ]
+   ],
+   "explain": "Up to half of stroke patients have dysphagia, even if alert, and they are at high risk of aspiration pneumonia. Before giving any food, fluid or oral medicine, do a bedside swallow screen. Keep the patient NPO until it is passed. If it fails, refer for swallowing assessment and use NG feeding if ordered. Thickened liquids are safer than thin ones."
   },
   {
    "id": "ms2-seizure-q1",
@@ -9127,7 +9195,8 @@
      "correct": true,
      "why": "keeps the airway clear and prevents injury."
     }
-   ]
+   ],
+   "explain": "During a tonic-clonic seizure: stay with the patient, ease him to the floor or keep him in bed with padded rails, protect the head, loosen tight clothing, and turn him onto his side to keep the airway clear and let saliva drain. Time the seizure. Never insert anything in the mouth, restrain the limbs or give oral fluids. Give IV diazepam or lorazepam if it lasts more than 5 minutes."
   },
   {
    "id": "ms2-sci-q1",
@@ -9155,7 +9224,8 @@
      "correct": false,
      "why": "not the treatment."
     }
-   ]
+   ],
+   "explain": "Autonomic dysreflexia occurs in spinal cord injury at T6 or above. A stimulus below the injury, most often a full bladder, blocked catheter, constipation or a pressure sore, triggers a massive sympathetic response: severe hypertension, pounding headache, flushing and sweating above the injury, and bradycardia. First sit the patient up and lower the legs to reduce BP. Then find and remove the cause, starting with the bladder."
   },
   {
    "id": "ms2-parkinson-mg-q1",
@@ -9183,7 +9253,8 @@
      "correct": false,
      "why": "spinal cord injury complication."
     }
-   ]
+   ],
+   "explain": "In myasthenia gravis, too much anticholinesterase (pyridostigmine) causes a cholinergic crisis: excess acetylcholine gives muscle weakness plus salivation, sweating, small pupils, abdominal cramps, diarrhoea and a slow pulse. A myasthenic crisis (too little drug, or a trigger such as infection) gives weakness without cholinergic signs. Both can stop breathing, so support ventilation first. Atropine is the antidote for cholinergic crisis."
   },
   {
    "id": "ms2-fracture-q1",
@@ -9211,7 +9282,8 @@
      "correct": false,
      "why": "not relevant at this stage."
     }
-   ]
+   ],
+   "explain": "In trauma, first assess airway, breathing and circulation. With these intact, the most immediate problem is often acute pain from tissue injury, which causes distress, irritability and even shock. Relieve pain with immobilisation (splinting), elevation, cold, and analgesics as ordered, while watching neurovascular status. Mobility and body image problems come later."
   },
   {
    "id": "ms2-cast-traction-q1",
@@ -9239,7 +9311,8 @@
      "correct": false,
      "why": "dependent position increases swelling."
     }
-   ]
+   ],
+   "explain": "After casting, swelling inside a rigid cast can compress nerves and vessels (compartment syndrome), causing permanent damage within hours. Teach neurovascular checks (the 5 Ps: pain, pallor, pulselessness, paraesthesia, paralysis) and to report severe pain, numbness, tingling, cold, pale or blue fingers, or inability to move the fingers. Elevate the limb, keep the cast dry, and never put objects inside."
   },
   {
    "id": "ms2-compartment-q1",
@@ -9267,7 +9340,8 @@
      "correct": true,
      "why": "suspected compartment syndrome is an emergency."
     }
-   ]
+   ],
+   "explain": "Severe pain out of proportion to the injury, not relieved by analgesics and worse with passive stretching of the toes or fingers, is the earliest sign of compartment syndrome. Pressure in a muscle compartment cuts off blood flow. Notify the surgeon immediately, loosen or bivalve the cast as ordered, and keep the limb at heart level: raising it reduces arterial flow, and lowering it increases swelling. Fasciotomy may be needed."
   },
   {
    "id": "ms2-hip-q1",
@@ -9295,7 +9369,8 @@
      "correct": false,
      "why": "hip flexion beyond 90°."
     }
-   ]
+   ],
+   "explain": "After total hip replacement (posterior approach), the hip can dislocate with flexion beyond 90 degrees, adduction (crossing the midline) or internal rotation. Teach: keep an abduction pillow between the legs, do not cross the legs, use a raised toilet seat and high chairs, do not bend to put on shoes (use long-handled aids), and turn with a pillow between the knees."
   },
   {
    "id": "ms2-bone-joint-q1",
@@ -9323,7 +9398,8 @@
      "correct": false,
      "why": "no joint swelling."
     }
-   ]
+   ],
+   "explain": "Rheumatoid arthritis is an autoimmune inflammatory arthritis. It affects small joints of the hands and feet symmetrically, causing swelling, warmth and morning stiffness lasting over an hour, plus fatigue and later deformities. Osteoarthritis is degenerative: weight-bearing joints, stiffness under 30 minutes, worse with use. Gout causes sudden attacks in one joint, often the big toe."
   },
   {
    "id": "ms2-pud-q1",
@@ -9351,7 +9427,8 @@
      "correct": false,
      "why": "does not cause board-like abdomen."
     }
-   ]
+   ],
+   "explain": "Perforation of a peptic ulcer lets stomach contents into the peritoneal cavity, causing chemical then bacterial peritonitis. It presents with sudden severe abdominal pain, a rigid board-like abdomen, rebound tenderness, absent bowel sounds and shock, with free air under the diaphragm on an upright X-ray. Keep NPO, insert an NG tube, start IV fluids and antibiotics, and prepare for emergency surgery."
   },
   {
    "id": "ms2-appendicitis-q1",
@@ -9379,7 +9456,8 @@
      "correct": false,
      "why": "increases rupture risk."
     }
-   ]
+   ],
+   "explain": "Heat applied to the abdomen increases blood flow to the inflamed appendix and can speed rupture and peritonitis. In suspected appendicitis: keep the patient NPO, give IV fluids, and apply an ice pack if ordered for comfort. Give analgesia as ordered (it does not hide the diagnosis). Avoid laxatives and enemas, which can cause rupture. Prepare for surgery."
   },
   {
    "id": "ms2-colostomy-q1",
@@ -9407,7 +9485,8 @@
      "correct": true,
      "why": "suggests stoma necrosis from poor blood supply."
     }
-   ]
+   ],
+   "explain": "A healthy stoma is moist and pink to beefy red. A dark red, purple, brown or black stoma means poor blood supply and possible necrosis, a surgical emergency. Report to the surgeon immediately. Some swelling is normal in the first weeks. Also monitor the stoma size, skin around it, and output, and check that the appliance opening is not too tight."
   },
   {
    "id": "ms2-ngtube-q1",
@@ -9435,7 +9514,8 @@
      "correct": false,
      "why": "unsafe and unreliable."
     }
-   ]
+   ],
+   "explain": "An X-ray is the gold standard for confirming NG tube placement, especially before the first feed or medication, and for fine-bore tubes. At the bedside, testing aspirate pH (5 or less suggests stomach) is acceptable, depending on policy. Listening for injected air ('whoosh test') and the water-bubble test are unreliable, because a tube in the lung may still seem to pass these."
   },
   {
    "id": "ms2-cirrhosis-q1",
@@ -9463,7 +9543,8 @@
      "correct": false,
      "why": "not a treatment for encephalopathy."
     }
-   ]
+   ],
+   "explain": "In cirrhosis, the liver cannot clear ammonia from the gut, which builds up and affects the brain (hepatic encephalopathy). It causes confusion, a flapping tremor (asterixis), drowsiness and coma. Lactulose acidifies the colon, trapping ammonia as ammonium, and causes 2–3 soft stools a day to remove it. Rifaximin may be added. Avoid sedatives, and treat triggers such as GI bleeding, infection and constipation."
   },
   {
    "id": "ms2-hepatitis-gb-q1",
@@ -9491,7 +9572,8 @@
      "correct": false,
      "why": "stimulates pancreatic secretion."
     }
-   ]
+   ],
+   "explain": "Severe epigastric pain radiating to the back with raised lipase or amylase is acute pancreatitis, often from gallstones or alcohol. Priorities: keep NPO to rest the pancreas (an NG tube if vomiting), give aggressive IV fluids (large fluid losses into tissues), strong pain relief, and monitor for shock, hypocalcaemia and hyperglycaemia. Sitting up or knee-chest positions ease the pain."
   },
   {
    "id": "ms2-preop-q1",
@@ -9519,7 +9601,8 @@
      "correct": false,
      "why": "only if ordered; not the first step."
     }
-   ]
+   ],
+   "explain": "Informed consent must be obtained and signed before any premedication or sedation, because sedated patients cannot give valid consent. The surgeon explains the procedure, risks, benefits and alternatives, and the nurse witnesses the signature and checks understanding. In a life-threatening emergency where the patient cannot consent, emergency consent rules apply. Other preparation follows."
   },
   {
    "id": "ms2-postop-q1",
@@ -9547,7 +9630,8 @@
      "correct": true,
      "why": "keeps organs moist and protected."
     }
-   ]
+   ],
+   "explain": "'Something gave way' with bowel visible in the wound is evisceration (after dehiscence), a surgical emergency, usually around days 5–10. Cover the exposed organs with sterile dressings soaked in warm normal saline. Put the patient in low Fowler's position with the knees bent to reduce tension, keep NPO, monitor for shock, stay with the patient, and call the surgeon. Never push organs back."
   },
   {
    "id": "ms2-postop-fluid-pain-q1",
@@ -9575,7 +9659,8 @@
      "correct": false,
      "why": "does not explain tachycardia and hypotension."
     }
-   ]
+   ],
+   "explain": "Tachycardia, hypotension and urine output under 0.5 mL/kg/hour after surgery suggest hypovolaemia from bleeding or fluid loss (early shock). Check the wound and drains for bleeding, increase IV fluids as ordered, raise the legs, give oxygen, monitor vital signs closely and notify the surgeon. Fluid overload would cause high BP, crackles and oedema."
   },
   {
    "id": "ms2-trauma-q1",
@@ -9603,7 +9688,8 @@
      "correct": false,
      "why": "disability comes after A, B, C."
     }
-   ]
+   ],
+   "explain": "Trauma care follows the primary survey ABCDE: Airway with cervical spine protection, Breathing, Circulation with bleeding control, Disability (GCS, pupils), and Exposure. Noisy breathing (snoring, gurgling, stridor) means a partly blocked airway. Open it with a jaw thrust, not head tilt, to protect the neck, and suction. Splinting the fracture comes after the life threats."
   },
   {
    "id": "bank-q037",
@@ -9632,7 +9718,8 @@
      "why": "essential, but given after fluid resuscitation has started."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "High glucose (400 mg/dL), ketones, abdominal pain and vomiting mean diabetic ketoacidosis. High BUN and creatinine show severe dehydration. The first nursing intervention is IV fluid replacement with normal saline. Fluids restore circulation, improve kidney blood flow and lower glucose. An insulin infusion follows once fluids are running and potassium is checked. Oral hypoglycaemics have no role."
   },
   {
    "id": "bank-q038",
@@ -9661,7 +9748,8 @@
      "why": "the initial insult, before oliguria."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In the oliguric phase of acute kidney injury, urine output falls below 400 mL in 24 hours. Water, sodium, potassium and waste build up, causing oedema, breathlessness, rising creatinine and urea, and high potassium. It lasts days to weeks. Restrict fluids to output plus about 500 mL, monitor weight and electrolytes, and dialyse if needed. The diuretic phase follows with high urine output."
   },
   {
    "id": "bank-q039",
@@ -9690,7 +9778,8 @@
      "why": "caused by K⁺-sparing drugs, not furosemide."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Furosemide is a loop diuretic that causes large losses of potassium (and sodium, magnesium and calcium) in urine. Hypokalaemia can cause muscle weakness, ileus and dangerous arrhythmias, especially in patients on digoxin. In ESRD, potassium levels must be watched closely, since kidney failure itself tends to raise potassium. Monitor ECG and electrolytes."
   },
   {
    "id": "bank-q040",
@@ -9719,7 +9808,8 @@
      "why": "a whoosh over the stomach is expected if placed correctly."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Among these options, no air bubbles when the tube's end is placed in water suggests it is not in the airway. Bubbling in time with breathing would suggest the trachea. Remember that this test is not reliable on its own; X-ray or aspirate pH of 5 or less are the recommended checks. Cyanosis and breathlessness suggest the tube is in the lungs, so remove it at once."
   },
   {
    "id": "bank-q041",
@@ -9748,7 +9838,8 @@
      "why": "higher GCS."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "GCS here: no eye opening = 1, incomprehensible sounds = 2, abnormal flexion = 3, total 6. A GCS of 8 or less is coma, so this patient is comatose and needs airway protection (he is already ventilated). Somnolent is drowsy but easily roused. Stupor responds only to strong pain. These terms are less precise than GCS."
   },
   {
    "id": "bank-q042",
@@ -9777,7 +9868,8 @@
      "why": "severe, advanced hypothyroidism (or coma); the picture here is ordinary hypothyroidism."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Fatigue, poor appetite, weight gain, cold intolerance and a hoarse voice point to hypothyroidism: low thyroid hormone slows metabolism. Others include dry skin, constipation, slow pulse and heavy periods. Myxoedema refers to severe hypothyroidism, and myxoedema coma is a life-threatening crisis. Graves' disease and thyroid storm are hyperthyroid conditions."
   },
   {
    "id": "bank-q043",
@@ -9806,7 +9898,8 @@
      "why": "present, but airway is the priority."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Prioritise by ABC. A productive cough with accessory muscle use shows that secretions are blocking the airways and breathing is laboured, so ineffective airway clearance comes first. Interventions: position upright, encourage coughing and deep breathing, give fluids to thin secretions, suction if needed, and give oxygen. Fever and fatigue are addressed next. Presumptive TB signs also mean infection control and testing."
   },
   {
    "id": "bank-q044",
@@ -9835,7 +9928,8 @@
      "why": "not the urgent danger."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "After casting, the main danger to teach about is compartment syndrome: swelling under the rigid cast compresses nerves and vessels. Teach the patient to elevate the arm, move the fingers, and report at once severe or increasing pain, numbness, tingling, pale or blue cold fingers, or inability to move the fingers. The cast may need to be split urgently. Fat embolism occurs early with long-bone fractures."
   },
   {
    "id": "bank-q045",
@@ -9864,7 +9958,8 @@
      "why": "no cast yet."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In an injured child with no severe bleeding and an intact airway and breathing, the most immediate problem is pain from tissue injury and swelling, which causes the irritability. Relieve it with immobilisation (splinting), elevation, cold, and analgesia as ordered, and keep checking circulation, sensation and movement below the injury. The risk of compartment syndrome from a cast comes later."
   },
   {
    "id": "bank-q046",
@@ -9893,7 +9988,8 @@
      "why": "first decide whether he can consent himself."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Before surgery, informed consent comes first, and that starts with assessing whether the patient can give it: is he conscious, oriented, able to understand the information and make a decision? If he can, he consents himself. A relative consents only if he lacks capacity, and in a life-threatening emergency, emergency consent rules apply. Skin preparation, fluids and antibiotics follow."
   },
   {
    "id": "pe-q011",
@@ -9922,7 +10018,8 @@
      "why": "a groin swelling would be found."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Appendicitis classically starts as vague periumbilical colicky pain, which moves to the right lower quadrant (McBurney's point) as the inflammation reaches the parietal peritoneum. This is followed by nausea, vomiting and low fever. Rovsing's sign (RLQ pain when the LLQ is pressed) supports it. Keep NPO, give IV fluids and analgesia, and prepare for appendectomy."
   },
   {
    "id": "pe-q012",
@@ -9951,7 +10048,8 @@
      "why": "not indicated by these findings."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Parkland: 4 mL × 50 kg × 35% = 7,000 mL in 24 hours (3,500 mL in the first 8 hours). She received 8,400 mL, more than calculated. Fluid is adjusted to urine output, with a target of 0.5–1 mL/kg/hour, which is 25–50 mL/hour for 50 kg. Her output of 56 mL/hour is above target and her vital signs are stable, so decrease the IV rate to avoid fluid overload, especially at age 67."
   },
   {
    "id": "pe-q013",
@@ -9980,7 +10078,8 @@
      "why": "only after CT excludes hemorrhage."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Sudden one-sided weakness, facial droop and slurred speech are acute stroke. An urgent non-contrast CT of the head must be done first to tell ischaemic stroke from haemorrhage, because clot-busting drugs (rt-PA) would be fatal in a bleed. Time is brain: note the time of onset, check glucose, and do the CT within about 25 minutes of arrival."
   },
   {
    "id": "pe-q014",
@@ -10009,7 +10108,8 @@
      "why": "not a contraindication."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "A lumbar puncture is contraindicated when intracranial pressure is raised, especially with a mass, a large bleed or signs of herniation (papilloedema, falling consciousness, focal signs). Removing CSF from below can cause the brain to shift down (herniation) and cause death. In suspected SAH, CT is done first, and LP is done only if CT is negative and ICP is not raised."
   },
   {
    "id": "pe-q015",
@@ -10038,7 +10138,8 @@
      "why": "relevant but secondary."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Thrombolysis with t-PA (alteplase) for ischaemic stroke is effective and safe only within a narrow window, about 4.5 hours from symptom onset or from when the patient was last known well. The priority assessment is the exact time the symptoms started. Other checks include CT excluding bleeding, BP under 185/110, glucose, and no recent surgery, bleeding or anticoagulants."
   },
   {
    "id": "pe-q016",
@@ -10067,7 +10168,8 @@
      "why": "not a proper nursing diagnosis format."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Losing 4.5 kg in a month because breathlessness makes eating hard is imbalanced nutrition: less than body requirements, related to dyspnoea and fatigue when eating. Help by offering small, frequent, high-calorie, high-protein meals, rest before meals, oxygen during meals if prescribed, and avoiding gas-forming foods. Weigh regularly."
   },
   {
    "id": "pe-q017",
@@ -10096,7 +10198,8 @@
      "why": "IV osmotic diuretic, not endotracheal."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Suctioning causes coughing and stimulation that raise intracranial pressure. Lidocaine given down the endotracheal tube (or IV) before suctioning blunts the cough reflex and the ICP rise. Also pre-oxygenate, suction for no more than 10 seconds, and limit the number of passes. Mannitol is an IV osmotic diuretic used to lower ICP, not given into the tube."
   },
   {
    "id": "pe-q018",
@@ -10125,7 +10228,8 @@
      "why": "less urgent."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Guillain-Barré syndrome is an autoimmune attack on peripheral nerves, causing ascending weakness from the legs upward, often after an infection. When it reaches the diaphragm and intercostal muscles, breathing fails. So the priority nursing diagnosis is ineffective breathing pattern. Monitor vital capacity and breathing closely, and prepare for mechanical ventilation. Treatment is IVIG or plasmapheresis."
   },
   {
    "id": "pe-q019",
@@ -10154,7 +10258,8 @@
      "why": "not a typical sign."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Excess thyroid hormone increases metabolism and sensitivity to adrenaline, causing tachycardia (often over 100/min), palpitations, atrial fibrillation, weight loss despite good appetite, heat intolerance, sweating, tremor, anxiety, diarrhoea and exophthalmos in Graves' disease. Very high fever occurs only in thyroid storm. Bradycardia is a sign of hypothyroidism."
   },
   {
    "id": "pe-q020",
@@ -10183,7 +10288,8 @@
      "why": "that is E4 V2 M1."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "GCS components. Eyes: spontaneous 4, to sound 3, to pain 2, none 1. Verbal: oriented 5, confused 4, inappropriate words 3, incomprehensible sounds 2, none 1. Motor: obeys 6, localises 5, withdraws 4, abnormal flexion 3, extension 2, none 1. E3 V3 M5 means eyes open to voice, inappropriate words, and localises pain, total 11."
   },
   {
    "id": "pe-q021",
@@ -10212,7 +10318,8 @@
      "why": "non-specific."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Rheumatic fever is diagnosed with the Jones criteria plus evidence of a recent strep infection. Major criteria: carditis, migratory polyarthritis, chorea, erythema marginatum and subcutaneous nodules. Minor criteria: fever, arthralgia, raised ESR or CRP, and prolonged PR interval. Two major, or one major plus two minor, are needed. Erythema marginatum and nodules (major) plus fever (minor) fit."
   },
   {
    "id": "pe-q022",
@@ -10241,7 +10348,8 @@
      "why": "not normal for flu."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Influenza damages the airway lining, so older adults are at high risk of secondary bacterial pneumonia (often Streptococcus pneumoniae or Staphylococcus aureus). It typically appears as worsening after initial flu symptoms, with productive yellow or green sputum, fever and crackles. Get a chest X-ray and start antibiotics. Flu vaccination and pneumococcal vaccines help prevent it."
   },
   {
    "id": "pe-q023",
@@ -10270,7 +10378,8 @@
      "why": "leakage happens when abdominal pressure rises."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Stress incontinence is leakage of urine when abdominal pressure rises (coughing, sneezing, laughing, lifting) and pushes on the bladder, with weak pelvic floor muscles and urethral support, often after childbirth or menopause. Treatment includes pelvic floor (Kegel) exercises, weight loss and surgery. Urge incontinence is a sudden strong urge, and overflow incontinence comes from a full bladder that cannot empty."
   },
   {
    "id": "pe-q024",
@@ -10299,7 +10408,8 @@
      "why": "wrong order."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "A tonic-clonic seizure may start with an aura (a warning sensation). Then comes the tonic phase: sudden loss of consciousness and stiffening of the whole body, often with a cry and apnoea. Next the clonic phase: rhythmic jerking of the limbs, tongue biting and incontinence. The tonic and clonic phases together are the ictal phase. Then the post-ictal phase: confusion, drowsiness, headache and muscle aches."
   },
   {
    "id": "pe-q025",
@@ -10328,7 +10438,8 @@
      "why": "low."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Cholesterol levels in adults: desirable total cholesterol is under 200 mg/dL, borderline high is 200–239, and high is 240 or more. LDL over 130 mg/dL and HDL under 40 mg/dL also raise coronary risk. Above 200, the risk of atherosclerosis and coronary artery disease rises significantly. Diet, exercise, weight control, not smoking and statins lower risk."
   },
   {
    "id": "pe-q026",
@@ -10357,7 +10468,8 @@
      "why": "meningitis."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Low calcium makes nerves and muscles over-excitable. Trousseau's sign: inflating a BP cuff above systolic pressure for 3 minutes causes carpal spasm (flexed wrist and MCP joints, adducted thumb). Chvostek's sign: tapping the facial nerve in front of the ear causes twitching of the mouth and face. Both suggest hypocalcaemia, which can follow thyroid or parathyroid surgery."
   },
   {
    "id": "pe-q027",
@@ -10386,7 +10498,8 @@
      "why": "small stiff lungs."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Emphysema destroys alveolar walls, so the lungs trap air and become hyperinflated. This gives a barrel chest (larger front-to-back diameter), reduced tactile fremitus and breath sounds, hyper-resonance on percussion, pursed-lip breathing and use of accessory muscles. Pneumonia (consolidation) increases fremitus. Chronic bronchitis is defined by a productive cough for 3 months in 2 consecutive years."
   },
   {
    "id": "pe-q028",
@@ -10415,7 +10528,8 @@
      "why": "not relevant."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "In atrial fibrillation, the atria quiver instead of contracting, so blood pools and forms clots, especially in the left atrial appendage. These clots can travel to the brain and cause a TIA or stroke. After a TIA with AF, long-term oral anticoagulation (warfarin with INR 2–3, or a DOAC) is given to prevent stroke. Beta-blockers control the rate but do not prevent clots."
   },
   {
    "id": "pe-q029",
@@ -10444,7 +10558,8 @@
      "why": "no."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Thrombolytic drugs (streptokinase, alteplase, tenecteplase) activate plasminogen to plasmin, which breaks down fibrin and dissolves clots. They are used in STEMI, acute ischaemic stroke and massive PE to restore blood flow. The main risk is bleeding, including intracranial haemorrhage, so watch for bleeding and neurological changes, and avoid invasive procedures."
   },
   {
    "id": "pe-q030",
@@ -10473,7 +10588,8 @@
      "why": "the classic triad."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The classic asthma triad is cough (often worse at night or early morning), chest tightness and wheezing, with shortness of breath. Symptoms are variable and often triggered by allergens, exercise, cold air, infections or smoke. They come from airway inflammation, bronchospasm and mucus. Sweating, cyanosis and confusion are signs of a severe attack."
   },
   {
    "id": "pe-q031",
@@ -10502,7 +10618,8 @@
      "why": "delays care."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Alcohol withdrawal can start 6–24 hours after the last drink, often after admission or surgery when drinking stops. Signs are tremor, sweating, tachycardia, hypertension and anxiety; seizures occur at 12–48 hours and delirium tremens at 48–96 hours. A withdrawal seizure is an emergency: protect the patient and inform the physician at once for benzodiazepines and thiamine. Document afterwards."
   },
   {
    "id": "pe-q032",
@@ -10531,7 +10648,8 @@
      "why": "vague."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Acute confusion (delirium) in a previously healthy person has a medical cause, such as infection, hypoxia, drugs, electrolyte or glucose problems, or withdrawal, which must be found. The first nursing care is reorientation (calmly telling him the time, place and who you are), a calm, well-lit environment, family presence and safety measures. Restraints are a last resort because they increase agitation and injury."
   },
   {
    "id": "pe-q033",
@@ -10560,7 +10678,8 @@
      "why": "not the problem."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Memory loss in dementia means the person forgets to eat, leading to weight loss and malnutrition. The best intervention targets this cause: provide or supervise meals (meal services, reminders, family or caregiver help, finger foods) plus psychological support for the patient and family. Monitor weight. Exercise and recreational programmes do not solve the missed meals."
   },
   {
    "id": "pe-q034",
@@ -10589,7 +10708,8 @@
      "why": "opposite."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "When cardiac output falls, the body activates the sympathetic system (faster heart rate, vasoconstriction raising vascular resistance) and the renin-angiotensin-aldosterone system (sodium and water retention, more vasoconstriction). These keep BP up in the short term but overload the failing heart in the long term. ACE inhibitors, β-blockers and spironolactone block these responses in heart failure."
   },
   {
    "id": "pe-q035",
@@ -10618,7 +10738,8 @@
      "why": "some risk, but bleeding is the major one."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Anticoagulants (warfarin, heparin, DOACs) and antiplatelets (aspirin, clopidogrel) greatly raise the risk of bleeding during and after surgery. They usually need to be stopped days before surgery, sometimes with bridging, and INR is checked. Older adults often take several drugs, so a full medication history is part of pre-operative assessment."
   },
   {
    "id": "pe-q036",
@@ -10647,7 +10768,8 @@
      "why": "not the classic comfort position."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Patients with appendicitis often find relief lying with the right hip and knee flexed (drawn up), which reduces tension on the abdominal muscles and the inflamed peritoneum. Other comfort measures: keep NPO, give IV fluids and analgesia as ordered, apply an ice pack if ordered, and never use heat, laxatives or enemas."
   },
   {
    "id": "pe-q037",
@@ -10676,7 +10798,8 @@
      "why": "forceful blowing can cause nosebleeds."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "With a low platelet count, teach bleeding precautions: use a soft toothbrush and an electric razor, dab or blow the nose gently (forceful blowing causes nosebleeds), avoid aspirin and NSAIDs (they impair platelets further), avoid contact sports, constipation and straining, and report bleeding, bruising, black stools or blood in urine. Avoid IM injections when possible."
   },
   {
    "id": "pe-q038",
@@ -10705,7 +10828,8 @@
      "why": "doesn't improve control."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Kegel (pelvic floor) exercises strengthen the muscles around the urethra and bladder neck, improving control in stress and urge incontinence. Teach: tighten the muscles used to stop urine flow, hold for 5–10 seconds, relax, repeat 10 times, 3 times daily. Results take several weeks. Bladder training (timed voiding) also helps. Containment devices do not improve control."
   },
   {
    "id": "pe-q039",
@@ -10734,7 +10858,8 @@
      "why": "later."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Assessment of a heart failure patient on admission includes reviewing home medications and adherence, diet and salt intake, and activities or factors that worsen symptoms (exertion, salt, missed doses). It also includes vital signs, weight, oedema, lung sounds, JVP and oxygen saturation. Applying oxygen is an intervention, and setting goals and discharge planning are planning steps."
   },
   {
    "id": "pe-q040",
@@ -10763,7 +10888,8 @@
      "why": "minor."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "When an artery is blocked in a stroke, how much brain tissue dies depends mostly on collateral circulation: alternate vessels (such as the circle of Willis) that can supply blood to the affected area. Good collaterals keep the surrounding 'penumbra' alive longer and limit the infarct size. Fast reperfusion and good BP and oxygenation also matter."
   },
   {
    "id": "pe-q041",
@@ -10792,7 +10918,8 @@
      "why": "less urgent."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Irregular breathing after a head injury, especially with pupil changes and tachycardia, suggests raised ICP and pressure on the brainstem's breathing centres. It threatens life immediately. By ABC, the priority nursing diagnosis is ineffective breathing pattern. Secure the airway, give oxygen, support ventilation, raise the head 30 degrees, and call for urgent help."
   },
   {
    "id": "pe-q042",
@@ -10821,7 +10948,8 @@
      "why": "less common."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Depression is very common after a stroke, in about a third of survivors. It comes from loss of function, body image changes, dependence and direct brain injury. It slows rehabilitation and recovery. Nurses should watch for low mood, loss of interest, poor sleep and withdrawal, give emotional support and involve family, and refer for treatment (antidepressants, counselling)."
   },
   {
    "id": "pe-q043",
@@ -10850,7 +10978,8 @@
      "why": "not the issue."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Epoprostenol (for pulmonary hypertension) has a very short half-life of 3–5 minutes. Any interruption of the infusion can cause rapid rebound pulmonary hypertension and death. When the pump alarms for a downstream obstruction, immediately check the line for kinks, clamps or blockage and restore flow. Keep a backup pump and line ready."
   },
   {
    "id": "pe-q044",
@@ -10879,7 +11008,8 @@
      "why": "steroids cause hyperglycemia."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Long-term corticosteroids cause bone loss (osteoporosis) by reducing calcium absorption and bone formation. Teach adequate calcium (about 1,000–1,500 mg/day) and vitamin D, weight-bearing exercise, and avoiding smoking and alcohol. Other effects to teach about: high blood sugar, infection risk, weight gain, stomach irritation (take with food), and never stopping suddenly. Live vaccines are avoided."
   },
   {
    "id": "pe-q045",
@@ -10908,7 +11038,8 @@
      "why": "less urgent."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Hyperosmolar hyperglycaemic state (HHNS) in type 2 diabetes has extremely high glucose (often over 600 mg/dL) without significant ketosis. Severe osmotic diuresis causes profound dehydration (often 8–10 L) and shock, shown by BP 90/40 and pulse 120. The priority is fluid volume deficit: aggressive IV normal saline, then insulin and potassium. Watch neurological status."
   },
   {
    "id": "pe-q046",
@@ -10937,7 +11068,8 @@
      "why": "no."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Captopril is an ACE inhibitor that blocks the formation of angiotensin II, a powerful vasoconstrictor, and reduces aldosterone. It dilates arteries and veins, which reduces afterload and preload, and reduces sodium and water retention. In heart failure this eases the heart's work and improves survival. Side effects: dry cough, hyperkalaemia, first-dose hypotension and angioedema."
   },
   {
    "id": "pe-q047",
@@ -10966,7 +11098,8 @@
      "why": "the key difference."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "The difference between a hypertensive emergency and urgency is target organ damage, not the BP number. An emergency has acute organ damage (encephalopathy, stroke, MI, pulmonary oedema, aortic dissection, acute kidney injury, eclampsia) and needs immediate IV treatment in hospital. Urgency is very high BP (often 180/120 or more) without organ damage, and is treated with oral drugs over hours to days."
   },
   {
    "id": "pe-q048",
@@ -10995,7 +11128,8 @@
      "why": "expected."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "The earliest and most reliable sign of compartment syndrome is pain out of proportion to the injury that increases with passive stretching of the muscles, such as passive finger extension for the forearm. Later signs: paraesthesia, pallor, paralysis, and loss of pulse (very late). Report immediately; fasciotomy within hours prevents permanent muscle and nerve damage."
   },
   {
    "id": "pe-q049",
@@ -11024,7 +11158,8 @@
      "why": "usually allowed."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "After total hip replacement, avoid positions that can dislocate the prosthesis: crossing the legs or knees (adduction), bending the hip beyond 90 degrees (low chairs, bending to tie shoes), and turning the leg inward. Keep an abduction pillow between the legs, use a raised toilet seat, and follow physiotherapy. Abduction exercises are encouraged."
   },
   {
    "id": "pe-q050",
@@ -11053,7 +11188,8 @@
      "why": "no."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "After an above-knee amputation, elevating the residual limb on a pillow for long periods keeps the hip flexed, which causes a hip flexion contracture. That makes walking with a prosthesis difficult. Elevate only in the first 24 hours if ordered to reduce oedema. Then encourage lying prone for 30 minutes several times a day to stretch the hip, and do range-of-motion exercises."
   },
   {
    "id": "pe-q051",
@@ -11082,7 +11218,8 @@
      "why": "no."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Open reduction and internal fixation (ORIF) is surgery to realign a fracture and fix it with plates, screws, rods or nails. It is indicated when acceptable alignment cannot be achieved or maintained by closed reduction and casting or traction, such as in displaced, unstable, intra-articular or some hip fractures. It allows early mobility but carries surgical and infection risks."
   },
   {
    "id": "pe-q052",
@@ -11111,7 +11248,8 @@
      "why": "natural position helps."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Bladder training after a stroke includes a regular voiding schedule (for example every 2 hours), adequate fluids during the day (fewer at night), quick access to the toilet or urinal, and a normal voiding position. For men this means helping him stand, which uses gravity and the natural reflex to empty the bladder better. Indwelling catheters and fluid restriction are avoided."
   },
   {
    "id": "pe-q053",
@@ -11140,7 +11278,8 @@
      "why": "physical, not her response."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Withdrawing from work and social contact because she feels her appearance is disgusting shows social isolation related to fear of rejection and an altered body image. The nurse encourages her to express her feelings, gives accurate information that psoriasis is not contagious and can be controlled, supports treatment, and connects her with support groups or counselling."
   }
  ]
 }

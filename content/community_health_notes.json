@@ -1,7 +1,7 @@
 {
  "course": "Community Health Nursing",
- "version": 6,
- "updated": "2026-12-17",
+ "version": 7,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {},
  "units": [
@@ -1436,7 +1436,8 @@
      "correct": false,
      "why": "a specialized hospital is tertiary level."
     }
-   ]
+   ],
+   "explain": "Ethiopia's health tier system has three levels. The primary level is the Primary Health Care Unit (PHCU) plus the primary hospital. A PHCU is one health center with about five satellite health posts and serves about 25,000 people. The health posts are run by health extension workers. Secondary level is the general hospital, and tertiary level is the specialized hospital."
   },
   {
    "id": "ch-hep-q1",
@@ -1464,7 +1465,8 @@
      "correct": false,
      "why": "this is under disease prevention and control."
     }
-   ]
+   ],
+   "explain": "The Health Extension Program has 16 packages in four groups. Family health (5): maternal and child health, family planning, immunization, nutrition, and adolescent reproductive health. Disease prevention and control includes HIV/TB, malaria, first aid and others. Hygiene and environmental sanitation includes excreta and waste disposal, water safety, and personal hygiene. Health education and communication is the fourth group."
   },
   {
    "id": "ch-phc-q1",
@@ -1492,7 +1494,8 @@
      "correct": false,
      "why": "this is about fair access for all groups."
     }
-   ]
+   ],
+   "explain": "Community participation means the people themselves take part in deciding, planning and doing health work, for example choosing the site and giving labour for a spring. The other PHC principles are equitable distribution (fair access for all), intersectoral collaboration (health working with water, agriculture, education), and appropriate technology (methods that are affordable, acceptable and work locally)."
   },
   {
    "id": "ch-prevention-levels-q1",
@@ -1520,7 +1523,8 @@
      "correct": true,
      "why": "healthy people are protected from getting the disease."
     }
-   ]
+   ],
+   "explain": "Primary prevention stops a disease before it starts in healthy people, through health education, vaccination and avoiding exposure. Secondary prevention finds disease early and treats it (screening). Tertiary prevention limits disability and complications from established disease (rehabilitation). Primordial prevention stops the risk factors themselves from appearing in a population, usually through policy and social conditions. Teaching people to reduce exposure is primary prevention."
   },
   {
    "id": "ch-community-diagnosis-q1",
@@ -1548,7 +1552,8 @@
      "correct": false,
      "why": "community entry is the first step."
     }
-   ]
+   ],
+   "explain": "Community diagnosis follows set steps: community entry (meeting leaders), data collection, data analysis, problem identification and prioritization, planning, implementation, and evaluation. Once the data are analysed, the next step is to list the problems and rank them by size, seriousness, feasibility and community concern. Planning and health education come only after priorities are set."
   },
   {
    "id": "ch-home-visit-q1",
@@ -1576,7 +1581,8 @@
      "correct": false,
      "why": "correct practice."
     }
-   ]
+   ],
+   "explain": "Bag technique keeps the nurse's home-visit bag clean so it does not carry germs from one family to the next. Place the bag on a clean surface or paper, wash your hands before opening it and after care, and keep it closed when not in use. Used items must be cleaned or disinfected before going back into the bag. A dirty thermometer put back into the bag contaminates it and spreads infection."
   },
   {
    "id": "ch-behavior-change-q1",
@@ -1604,7 +1610,8 @@
      "correct": true,
      "why": "she does not believe she can get malaria."
     }
-   ]
+   ],
+   "explain": "The health belief model says people act when they believe they are at risk (perceived susceptibility) and that the disease is serious (perceived severity). They also need to see benefits greater than barriers, have a cue to action and believe they can act (self-efficacy). Believing that malaria only affects children means she does not see herself at risk, which is low perceived susceptibility. Teaching should show that adults get malaria too."
   },
   {
    "id": "ch-health-education-q1",
@@ -1632,7 +1639,8 @@
      "correct": false,
      "why": "lectures do not build a hands-on skill."
     }
-   ]
+   ],
+   "explain": "For a practical skill such as mixing ORS, the best method is demonstration followed by return demonstration. The nurse shows each step, and then each mother does it herself while the nurse corrects her. People learn skills by doing, and this does not depend on reading. Leaflets need literacy, and lectures and radio raise awareness but do not build hands-on skill."
   },
   {
    "id": "ch-school-health-q1",
@@ -1660,7 +1668,8 @@
      "correct": true,
      "why": "screening and referral are services."
     }
-   ]
+   ],
+   "explain": "A school health program has components including school health services, health education, a healthful school environment, and a school–community link. School health services are the screening, first aid, immunization and referral given to pupils, so checking eyesight and weight and referring problems belongs here. Health education is teaching. The environment is water, latrines and buildings."
   },
   {
    "id": "ch-occupational-health-q1",
@@ -1688,7 +1697,8 @@
      "correct": false,
      "why": "training alone does not remove the hazard."
     }
-   ]
+   ],
+   "explain": "The hierarchy of controls ranks ways to reduce a workplace hazard from most to least effective: elimination, substitution, engineering controls, administrative controls, and PPE. Replacing a toxic solvent with a safer one (substitution) removes the danger at its source, so it protects everyone without depending on worker behaviour. PPE is the last line of defence, because it only protects whoever wears it correctly."
   },
   {
    "id": "ch-outbreak-types-q1",
@@ -1716,7 +1726,8 @@
      "correct": false,
      "why": "pandemic spreads across countries and continents."
     }
-   ]
+   ],
+   "explain": "In a common-source point outbreak, a group is exposed to one source at one time, such as contaminated food at one meal. So all cases appear suddenly, within one incubation period, giving a single sharp peak on the epidemic curve. A propagated outbreak spreads from person to person in successive waves. Endemic means the usual constant presence of a disease, and pandemic means spread across countries and continents."
   },
   {
    "id": "ch-epi-terms-q1",
@@ -1744,7 +1755,8 @@
      "correct": false,
      "why": "wrong calculation."
     }
-   ]
+   ],
+   "explain": "Attack rate is the proportion of exposed people who become ill during an outbreak: ill ÷ exposed × 100. Here 50 ÷ 200 × 100 = 25%. It is a type of cumulative incidence used for short outbreaks such as food poisoning. Comparing attack rates between people who ate and did not eat each food helps find the source."
   },
   {
    "id": "ch-surveillance-q1",
@@ -1772,7 +1784,8 @@
      "correct": false,
      "why": "reporting must not be delayed."
     }
-   ]
+   ],
+   "explain": "Under Ethiopia's public health emergency management (PHEM), some diseases are immediately reportable: one suspected case is reported to the next level at once, by phone, without waiting for lab confirmation. They include neonatal tetanus, measles, polio (AFP), cholera, anthrax, avian influenza, yellow fever, and others. Diseases on the weekly list are reported in the weekly report."
   },
   {
    "id": "ch-epi-schedule-q1",
@@ -1800,7 +1813,8 @@
      "correct": false,
      "why": "delays protection unnecessarily."
     }
-   ]
+   ],
+   "explain": "If a child misses vaccines, give the doses that are due now and continue the schedule from where the child stopped. Doses are never restarted, because earlier doses still count. Keep at least 4 weeks between doses of the same vaccine. Ethiopia's schedule: BCG and OPV0 at birth; Penta, PCV and OPV at 6, 10 and 14 weeks; Rota at 6 and 10 weeks; IPV at 14 weeks; measles at 9 and 15 months."
   },
   {
    "id": "ch-cold-chain-q1",
@@ -1828,7 +1842,8 @@
      "correct": true,
      "why": "correct range for all vaccines at facility level."
     }
-   ]
+   ],
+   "explain": "All vaccines at health facility level are stored in the refrigerator at +2 to +8 °C. Freezing destroys freeze-sensitive vaccines such as Penta, PCV, Td, HepB and IPV, and the shake test checks for this. Heat reduces the potency of others, especially OPV and measles, and the vaccine vial monitor checks heat exposure. Record the fridge temperature twice a day."
   },
   {
    "id": "ch-safe-water-q1",
@@ -1856,7 +1871,8 @@
      "correct": false,
      "why": "time of drinking does not make it safe."
     }
-   ]
+   ],
+   "explain": "Boiling is reliable when water is brought to a rolling boil (big bubbles) for at least 1 minute (3 minutes at high altitude). This kills bacteria, viruses and parasites. Boiled water must then be stored covered in a clean container and poured, not dipped, to prevent recontamination. Letting water settle only removes dirt, and warming water does not kill germs."
   },
   {
    "id": "ch-sanitation-q1",
@@ -1884,7 +1900,8 @@
      "correct": false,
      "why": "a cover does not stop groundwater contamination."
     }
-   ]
+   ],
+   "explain": "A pit latrine should be at least 30 m from a water source and downhill from it, so that seepage from the pit does not flow toward the well. The bottom of the pit should also be at least 1.5 to 2 m above the groundwater level. A latrine uphill or close to the well lets faecal germs reach drinking water and cause diarrhoea and typhoid, even if the latrine has a cover."
   },
   {
    "id": "ch-family-planning-q1",
@@ -1912,7 +1929,8 @@
      "correct": false,
      "why": "permanent; she wants spacing only."
     }
-   ]
+   ],
+   "explain": "An implant (Jadelle 5 years, Implanon 3 years) is long-acting, very effective (over 99%), reversible and contains only progestin, so it does not reduce breast milk. It can be inserted from soon after delivery in breastfeeding women. It fits a woman who wants to space births for 3–4 years. Combined pills contain oestrogen, which can reduce milk supply; avoid them in breastfeeding women before 6 months."
   },
   {
    "id": "ch-anc-pnc-q1",
@@ -1940,7 +1958,8 @@
      "correct": false,
      "why": "normal for a breastfed baby."
     }
-   ]
+   ],
+   "explain": "Newborn danger signs needing urgent referral: not able to feed, convulsions, fast breathing (60/min or more), severe chest indrawing, temperature 37.5 °C or above or below 35.5 °C, movement only when stimulated or none, jaundice in the first 24 hours or on the palms and soles, and pus from the umbilicus. A breathing rate of 45, milia and yellow seedy stools are normal."
   },
   {
    "id": "ch-community-nutrition-q1",
@@ -1968,7 +1987,8 @@
      "correct": true,
      "why": "uncomplicated SAM with appetite → OTP with RUTF."
     }
-   ]
+   ],
+   "explain": "MUAC under 11.5 cm (or bilateral pitting oedema, or WFH below −3 Z) in a child 6–59 months is severe acute malnutrition (SAM). If the child passes the appetite test and has no medical complications, treat at home in the Outpatient Therapeutic Program (OTP) with RUTF (Plumpy'Nut) and routine drugs, with weekly follow-up. SAM with complications, failed appetite or severe oedema goes to a stabilization center."
   },
   {
    "id": "ch-disaster-q1",
@@ -1996,7 +2016,8 @@
      "correct": true,
      "why": "plans, training, drills and stockpiles before the event."
     }
-   ]
+   ],
+   "explain": "The disaster management cycle has mitigation, preparedness, response and recovery (rehabilitation and reconstruction). Preparedness is everything done before a disaster so people can respond well: plans, training, drills, early warning and stockpiling supplies. Response is what is done during and just after the event (rescue, care). Recovery is rebuilding afterwards."
   },
   {
    "id": "bank-q005",
@@ -2025,7 +2046,8 @@
      "why": "exposure continues over a long period."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "When many people get sick suddenly within a short time after sharing one meal, it is a point common-source epidemic. Everyone was exposed to the same source at the same moment, so all cases fall within one incubation period, giving one sharp peak. In a continuous or intermittent common source, the exposure goes on or comes and goes. A propagated epidemic spreads person to person in waves."
   },
   {
    "id": "bank-q006",
@@ -2054,7 +2076,8 @@
      "why": "stopping the disease before it starts in healthy people, e.g. avoiding exposure."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Primary prevention protects healthy people so the disease never starts, through avoiding exposure, handwashing, masks, health education and vaccination. Secondary prevention is early detection and treatment (screening, testing). Tertiary prevention reduces disability from existing disease. Primordial prevention prevents the risk factors themselves through social, economic and environmental policy. Minimizing exposure to COVID-19 keeps healthy people from getting it, so it is primary."
   },
   {
    "id": "bank-q007",
@@ -2083,7 +2106,8 @@
      "why": "the standard cold-chain range for vaccines in a refrigerator."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "The vaccine refrigerator is kept at +2 °C to +8 °C. Any temperature below 0 °C freezes and destroys freeze-sensitive vaccines such as Penta, PCV, HepB, Td and IPV. Above 8 °C, vaccines slowly lose potency. Check and record the thermometer reading twice daily. Only OPV and measles are kept frozen, and then only at central and regional stores."
   },
   {
    "id": "bank-q008",
@@ -2112,7 +2136,8 @@
      "why": "the final stage: the message led to practice and better health."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Health communication works in stages. First the message must reach the intended audience and attract their attention. Then they must understand it, accept it, and change their behaviour. Finally, the behaviour improves health. Here the community practised infection prevention daily and stayed healthy, so the communication reached its final stage: improving health."
   },
   {
    "id": "pe-q281",
@@ -2141,7 +2166,8 @@
      "why": "all three are harmful traditional practices against girls."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Early marriage, female genital mutilation and marriage by abduction are all harmful traditional practices against girls in Ethiopia. When schools closed during COVID-19, girls lost the protection school gives and these practices increased. Nurses should be able to name them, report them, and counsel families, because they cause obstetric fistula, birth complications, psychological harm and school drop-out."
   },
   {
    "id": "pe-q282",
@@ -2170,7 +2196,8 @@
      "why": "replacing the hazard at its source is substitution, more effective than engineering, administrative controls or PPE."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "The hierarchy of hazard controls, from most to least effective: elimination, substitution, engineering controls, administrative and work-practice controls, and personal protective equipment. Replacing a toxic chemical with a non-toxic one is substitution: it removes the danger at the source, so it protects everyone without relying on how workers behave. PPE is the weakest because it only protects whoever wears it correctly."
   },
   {
    "id": "pe-q283",
@@ -2199,7 +2226,8 @@
      "why": "the content itself."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "The communication process has a sender (encoder), a message, a channel, a receiver (decoder) and feedback. The channel is the medium that carries the message, such as speech, a phone call, radio, a leaflet or gestures. The encoder turns ideas into the message, and the receiver decodes it. Choosing the right channel for the audience is key in health education."
   },
   {
    "id": "pe-q284",
@@ -2228,7 +2256,8 @@
      "why": "peer influence is a factor."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "The PRECEDE model sorts influences on behaviour into three factors. Predisposing factors are inside the person: knowledge, attitudes, beliefs and values. Enabling factors make the behaviour possible: skills, resources, access and services. Reinforcing factors come after the behaviour and reward it: approval from peers, family or health workers. Peer pressure that praises having a boyfriend is a reinforcing factor."
   },
   {
    "id": "pe-q285",
@@ -2257,7 +2286,8 @@
      "why": "only removes particles; not disinfection."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Household chlorination (for example WaterGuard or Aquatabs) is cheap, simple and reliable, and it leaves a residual amount of chlorine that keeps protecting the water from recontamination during storage. Boiling also kills germs, but fuel is costly and boiled water can be recontaminated. Cloth and candle filters mainly remove particles and do not reliably disinfect."
   },
   {
    "id": "pe-q286",
@@ -2286,7 +2316,8 @@
      "why": "open-ended and non-threatening."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Open-ended, non-threatening questions help a quiet client start talking, and \"How have things been going?\" invites him to share at his own pace. Closed questions such as \"How many partners?\" or \"Can we discuss...?\" get only short answers and can feel judging, especially early in VCT counselling. Start broad and gentle, build trust, and then move to sensitive topics."
   },
   {
    "id": "pe-q287",
@@ -2315,7 +2346,8 @@
      "why": "not standard."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "In the informed decision-making approach, the nurse gives full, balanced information on all options, including benefits, side effects and effectiveness. The client then makes her own choice. This respects autonomy and is the standard for family planning counselling (the right to informed choice). Directive and persuasive approaches push the nurse's preference and are not acceptable."
   },
   {
    "id": "pe-q288",
@@ -2344,7 +2376,8 @@
      "why": "not for farmers."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Community-based health insurance (CBHI) is designed for the informal and rural sector in Ethiopia, such as farmers. Households pay a small yearly premium, which covers the whole family at public facilities, and the poorest are subsidised. Social health insurance is for formal-sector employees, with payroll contributions. Private individual insurance is not affordable for most farmers."
   },
   {
    "id": "pe-q289",
@@ -2373,7 +2406,8 @@
      "why": "conventional."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "People-centered primary health care works with the community and other sectors at the primary level to solve the root cause of health problems. Working with kebele leaders on latrine use against trachoma does this, as part of the SAFE strategy (Surgery, Antibiotics, Facial cleanliness, Environmental improvement). A vertical disease control program or clinic-based care would only treat cases and not change the conditions that cause them."
   }
  ]
 }

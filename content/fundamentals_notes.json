@@ -1,7 +1,7 @@
 {
  "course": "Fundamentals of Nursing",
- "version": 7,
- "updated": "2026-12-17",
+ "version": 8,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {
   "IP slide": {
@@ -3579,7 +3579,8 @@
      "correct": false,
      "why": "it is assessment data, not a diagnosis."
     }
-   ]
+   ],
+   "explain": "Subjective data is what the patient says he feels and only he can describe: pain and its rating, nausea, worry, itching. Objective data is what the nurse can observe or measure: vital signs, a red swollen wound, guarding, lab results. A primary source is the patient himself, and secondary sources are family, records and other staff. A pain score of 7/10 is the patient's report, so it is subjective."
   },
   {
    "id": "fn-goals-priority-q1",
@@ -3607,7 +3608,8 @@
      "correct": true,
      "why": "airway obstruction is the top priority (A of ABC)."
     }
-   ]
+   ],
+   "explain": "Prioritise by ABC (airway, breathing, circulation) and Maslow: life-threatening physiological problems first. Stridor is a high-pitched noise from a narrowed upper airway, and the airway can close completely within minutes. So the patient with stridor is seen first. Pain, a full urine bag and discharge teaching are real needs, but they are not immediately life-threatening."
   },
   {
    "id": "fn-documentation-q1",
@@ -3635,7 +3637,8 @@
      "correct": false,
      "why": "removing pages is falsifying the record."
     }
-   ]
+   ],
+   "explain": "A patient record is a legal document. To correct an error, draw a single line through it so it can still be read, write 'error' (or 'mistaken entry'), add your initials, date and time, then write the correct entry. Erasing, using correction fluid, scribbling over or tearing out pages looks like hiding or falsifying records and can lead to legal and disciplinary action."
   },
   {
    "id": "fn-admission-discharge-q1",
@@ -3663,7 +3666,8 @@
      "correct": false,
      "why": "the event must be documented and the form signed."
     }
-   ]
+   ],
+   "explain": "A competent adult has the right to refuse treatment and leave. The nurse informs the physician, makes sure the patient understands the risks of leaving, and asks him to sign the 'against medical advice' (AMA) form. She documents everything. Locking the door or sedating him against his will is false imprisonment and battery, even if meant to help."
   },
   {
    "id": "fn-vital-ranges-q1",
@@ -3691,7 +3695,8 @@
      "correct": false,
      "why": "newborn rates are normally higher."
     }
-   ]
+   ],
+   "explain": "Normal newborn vital signs: pulse 120–160/min, respiration 30–60/min, temperature 36.5–37.5 °C. They are higher than an adult's (pulse 60–100, RR 12–20) because of the baby's high metabolic rate and small size. A pulse of 140 and RR of 48 are normal. A newborn RR of 60 or more is fast breathing, a danger sign."
   },
   {
    "id": "fn-vital-technique-q1",
@@ -3719,7 +3724,8 @@
      "correct": false,
      "why": "cuff size does not change pulse count."
     }
-   ]
+   ],
+   "explain": "The cuff bladder should cover about 80% of the arm's circumference, with a width of about 40%. A cuff that is too small or narrow needs extra pressure to squeeze the artery, so the reading is falsely high, a common error in obese patients. A cuff that is too large gives a falsely low reading. Also keep the arm at heart level and let the patient rest 5 minutes before measuring."
   },
   {
    "id": "fn-pain-q1",
@@ -3747,7 +3753,8 @@
      "correct": true,
      "why": "self-report is the most reliable indicator of pain."
     }
-   ]
+   ],
+   "explain": "Pain is whatever the person says it is. Self-report is the most reliable measure. Patients cope in different ways: laughing, sleeping or talking can be distraction, and vital signs often stay normal in ongoing pain. Accept his 8/10, give analgesia as ordered and reassess. Placebos to 'test' pain are deceptive and unethical."
   },
   {
    "id": "fn-chain-hand-hygiene-q1",
@@ -3775,7 +3782,8 @@
      "correct": false,
      "why": "hand hygiene is needed at each moment."
     }
-   ]
+   ],
+   "explain": "WHO's 5 moments for hand hygiene: (1) before touching a patient, (2) before a clean or aseptic procedure, (3) after body fluid exposure risk, (4) after touching a patient, and (5) after touching the patient's surroundings. The bed, rails, table and equipment carry the patient's germs, so hand hygiene is needed even if the patient was not touched. Gloves never replace hand hygiene."
   },
   {
    "id": "fn-precautions-ppe-q1",
@@ -3803,7 +3811,8 @@
      "correct": false,
      "why": "sterile items are not needed for isolation."
     }
-   ]
+   ],
+   "explain": "Measles, TB, varicella and disseminated zoster spread through the air on tiny particles that stay suspended and travel far. They need airborne precautions: a fitted N95 (or higher) respirator, a single room with the door closed (negative pressure if available), and a surgical mask on the patient during transport. Surgical masks protect only against larger droplets, such as influenza and meningococcus."
   },
   {
    "id": "fn-sterile-field-q1",
@@ -3831,7 +3840,8 @@
      "correct": false,
      "why": "speed does not prevent infection."
     }
-   ]
+   ],
+   "explain": "A sterile item that touches anything non-sterile, including the patient's clean skin, is contaminated. During catheterisation, change the gloves (and the catheter if it touched anything) before going on, to prevent a catheter-associated urinary tract infection. Alcohol does not make a glove sterile, and speed does not undo contamination. When in doubt, consider it contaminated."
   },
   {
    "id": "fn-instrument-processing-q1",
@@ -3859,7 +3869,8 @@
      "correct": true,
      "why": "decontamination protects staff and starts killing organisms."
     }
-   ]
+   ],
+   "explain": "Instrument processing order: (1) decontaminate by soaking in 0.5% chlorine for 10 minutes, which kills HIV and HBV and makes handling safer; (2) clean by scrubbing with detergent and water to remove blood and tissue, then rinse; (3) sterilise (autoclave, dry heat) or high-level disinfect (boiling 20 minutes, chemicals); (4) store properly. Dirt shields germs from sterilisation, so cleaning must come first."
   },
   {
    "id": "fn-needlestick-waste-q1",
@@ -3887,7 +3898,8 @@
      "correct": false,
      "why": "harsh chemicals damage skin and are not recommended."
     }
-   ]
+   ],
+   "explain": "After a needle-stick, first let the wound bleed freely and wash it immediately with soap and running water. Do not squeeze, scrub, suck or apply bleach. Then report at once, assess the risk and the source patient's status, and start PEP within hours (no later than 72 hours) if indicated. Do not wait for the source's test result before starting care."
   },
   {
    "id": "fn-med-rights-q1",
@@ -3915,7 +3927,8 @@
      "correct": false,
      "why": "deceptive and ignores the concern."
     }
-   ]
+   ],
+   "explain": "A patient's question about his medicine is a safety check. It may be a different brand, but it may be the wrong drug, dose or patient. Hold the drug and recheck the order, the label and the patient's identity against the rights of medication administration. Then explain the result to the patient. Giving it anyway or hiding it in food ignores a possible error and breaks trust."
   },
   {
    "id": "fn-injections-q1",
@@ -3943,7 +3956,8 @@
      "correct": false,
      "why": "used for subcutaneous, not IM, injections."
     }
-   ]
+   ],
+   "explain": "For infants and children under about 3 years, the vastus lateralis (outer middle third of the thigh) is the preferred IM site. It is large and well developed, with no major nerves or vessels. The deltoid is too small in infants. The dorsogluteal site risks injury to the sciatic nerve and is avoided. The abdomen is for subcutaneous injections."
   },
   {
    "id": "fn-insulin-mixing-q1",
@@ -3971,7 +3985,8 @@
      "correct": true,
      "why": "clear before cloudy prevents contaminating the regular vial with NPH."
     }
-   ]
+   ],
+   "explain": "When mixing insulins: inject air into the cloudy (NPH) vial first without touching the insulin, then inject air into the clear (regular) vial and draw up the regular, then draw up the NPH. 'Clear before cloudy' keeps NPH from contaminating the regular vial, which would change how it acts. Regular and NPH can be mixed safely in one syringe."
   },
   {
    "id": "fn-dose-calculation-q1",
@@ -3999,7 +4014,8 @@
      "correct": false,
      "why": "this would be 120 mg."
     }
-   ]
+   ],
+   "explain": "Use: dose ordered ÷ dose available × volume. Here (60 mg ÷ 80 mg) × 2 mL = 0.75 × 2 = 1.5 mL. Always check the answer makes sense: 60 mg is less than the 80 mg in the ampoule, so the volume must be less than 2 mL. Double-check high-risk drug calculations with a second nurse."
   },
   {
    "id": "fn-drip-rate-q1",
@@ -4027,7 +4043,8 @@
      "correct": false,
      "why": "uses 8 hours instead of 12."
     }
-   ]
+   ],
+   "explain": "Drops per minute = volume (mL) × drop factor ÷ time (minutes). Here: 1500 × 20 ÷ (12 × 60) = 30,000 ÷ 720 = 41.7, so about 42 drops/min. Standard (macro) sets are usually 20 drops/mL, blood sets 15, and micro (paediatric) sets 60 drops/mL. Always change the hours into minutes."
   },
   {
    "id": "fn-iv-fluids-q1",
@@ -4055,7 +4072,8 @@
      "correct": true,
      "why": "isotonic; stays in vessels and restores volume."
     }
-   ]
+   ],
+   "explain": "In hypovolaemic shock, you need fluid that stays in the blood vessels to restore circulating volume. Isotonic crystalloids (0.9% normal saline or Ringer's lactate) do this. Hypotonic fluids (0.45% saline, D5W once the glucose is used) move into the cells and expand the vessels poorly. Hypertonic 3% saline is for severe hyponatraemia, not volume replacement."
   },
   {
    "id": "fn-iv-complications-q1",
@@ -4083,7 +4101,8 @@
      "correct": false,
      "why": "treats phlebitis, not overload."
     }
-   ]
+   ],
+   "explain": "Sudden breathlessness, crackles in the lungs, distended neck veins, high blood pressure and a bounding pulse during IV therapy mean fluid overload (circulatory overload). First slow the infusion to a keep-vein-open rate and sit the patient upright to ease breathing. Then inform the doctor, give oxygen, and expect a diuretic such as furosemide. Monitor intake and output and vital signs."
   },
   {
    "id": "fn-blood-transfusion-q1",
@@ -4111,7 +4130,8 @@
      "correct": false,
      "why": "IV access is needed; keep vein open with saline."
     }
-   ]
+   ],
+   "explain": "Chills, fever, low back (flank) pain, low blood pressure and dark urine soon after starting blood suggest an acute haemolytic reaction from incompatible blood. The first action is to stop the transfusion immediately, keep the vein open with new tubing and normal saline, and call the doctor. Monitor vital signs, and send the blood bag and the patient's blood and urine to the lab."
   },
   {
    "id": "fn-oxygen-q1",
@@ -4139,7 +4159,8 @@
      "correct": false,
      "why": "concentration varies; may be too high."
     }
-   ]
+   ],
+   "explain": "A Venturi mask gives a fixed, precise oxygen concentration (24%, 28%, 31%, 35%, 40% or 60%) whatever the patient's breathing pattern. This matters in COPD patients who retain carbon dioxide, where too much oxygen can depress breathing. Target an SpO2 of 88–92% in COPD. Nasal cannula, simple masks and non-rebreathers give variable concentrations."
   },
   {
    "id": "fn-pressure-ulcers-q1",
@@ -4167,7 +4188,8 @@
      "correct": false,
      "why": "the base is visible and skin is intact."
     }
-   ]
+   ],
+   "explain": "Pressure ulcer stages. Stage 1: intact skin with redness that does not blanch (fade) when pressed. Stage 2: partial-thickness skin loss, a shallow open sore or blister. Stage 3: full-thickness loss into fat, no bone or tendon. Stage 4: exposed bone, tendon or muscle. Unstageable: the base is covered by slough or eschar. Relieve pressure, turning at least every 2 hours."
   },
   {
    "id": "fn-positioning-q1",
@@ -4195,7 +4217,8 @@
      "correct": true,
      "why": "follows the natural curve of the rectum and sigmoid colon."
     }
-   ]
+   ],
+   "explain": "In the left Sims' (left lateral) position, the rectum and sigmoid colon lie downward on the left side. Gravity then helps the enema solution flow along the natural curve of the colon. The upper (right) knee is bent toward the chest. Right lateral, prone or sitting positions make the fluid flow poorly and cause early expulsion."
   },
   {
    "id": "fn-body-mechanics-q1",
@@ -4223,7 +4246,8 @@
      "correct": false,
      "why": "chair placement affects safety."
     }
-   ]
+   ],
+   "explain": "With hemiplegia, the strong side bears the weight and leads the transfer. Place the chair at a slight angle on the patient's strong side (left, if the right is weak), so he stands and pivots on his good leg. The nurse guards and supports the weak side, usually blocking the weak knee. A chair on the weak side forces him to turn onto a leg that cannot support him."
   },
   {
    "id": "fn-catheterization-q1",
@@ -4251,7 +4275,8 @@
      "correct": false,
      "why": "it is not in the bladder."
     }
-   ]
+   ],
+   "explain": "If the catheter enters the vagina by mistake, it is no longer sterile. Leave it there as a landmark showing where not to go, and insert a new sterile catheter into the urethra just above it. Then remove the vaginal catheter. Reusing the contaminated catheter or 'cleaning' it puts vaginal bacteria into the bladder and causes infection."
   },
   {
    "id": "fn-enema-q1",
@@ -4279,7 +4304,8 @@
      "correct": true,
      "why": "slower flow lets the bowel adjust."
     }
-   ]
+   ],
+   "explain": "Cramping during an enema usually means the solution is flowing too fast or the bowel is distending. Lower the container to slow the flow, or clamp the tubing for 30 seconds, and ask the patient to take slow deep breaths. Then resume slowly. Raising the container increases pressure and cramping. The container should be about 30–45 cm above the anus."
   },
   {
    "id": "fn-ng-tube-q1",
@@ -4307,7 +4333,8 @@
      "correct": false,
      "why": "increases aspiration risk."
     }
-   ]
+   ],
+   "explain": "Violent coughing, choking, inability to speak and cyanosis during insertion mean the tube has entered the larynx or trachea instead of the oesophagus. Withdraw it immediately, let the patient rest and recover, then try again, asking him to swallow (sips of water if allowed) as you advance. Never inject air or fluid when airway placement is suspected."
   },
   {
    "id": "fn-wound-care-q1",
@@ -4335,7 +4362,8 @@
      "correct": false,
      "why": "puts pressure on the organs."
     }
-   ]
+   ],
+   "explain": "Evisceration means the wound has opened and organs are protruding; it is a surgical emergency. Cover the organs with sterile dressings soaked in warm sterile normal saline to keep them moist and protected. Put the patient in low Fowler's position with the knees bent to reduce tension, keep NPO, monitor for shock and call the surgeon. Never push organs back or use dry gauze."
   },
   {
    "id": "fn-hot-cold-q1",
@@ -4363,7 +4391,8 @@
      "correct": false,
      "why": "heat and long duration both harmful now."
     }
-   ]
+   ],
+   "explain": "For a fresh injury (the first 24–48 hours), cold narrows the vessels, reducing swelling, bleeding and pain. Apply a cold pack wrapped in cloth for 15–20 minutes at a time. Follow RICE: rest, ice, compression and elevation. Heat opens the vessels and increases swelling in an acute injury; it is used later to relax muscles and improve healing."
   },
   {
    "id": "fn-specimens-q1",
@@ -4391,7 +4420,8 @@
      "correct": true,
      "why": "the bladder is emptied so collection starts with an empty bladder."
     }
-   ]
+   ],
+   "explain": "A 24-hour urine collection starts with an empty bladder. At the start time, the patient voids and that urine is discarded, because it was made before the collection period. All urine for the next 24 hours is then saved, usually kept cold, including a final void at exactly the end time. If any urine is lost, the collection restarts."
   },
   {
    "id": "fn-electrolytes-q1",
@@ -4419,7 +4449,8 @@
      "correct": false,
      "why": "potassium builds up in renal failure."
     }
-   ]
+   ],
+   "explain": "Potassium chloride must never be given as an IV push or IM; a rapid dose can cause cardiac arrest. It is always diluted in IV fluid and infused slowly (usually no faster than 10 mmol/hour on a general ward), with cardiac monitoring at higher rates. First confirm the patient is passing urine (at least 0.5 mL/kg/h), because failing kidneys cannot excrete potassium."
   },
   {
    "id": "fn-dying-last-offices-q1",
@@ -4447,7 +4478,8 @@
      "correct": false,
      "why": "family presence is encouraged."
     }
-   ]
+   ],
+   "explain": "Hearing is thought to be one of the last senses to go in dying patients. The nurse encourages the family to talk to him, hold his hand and say what they want to say, in a normal calm voice. This comforts both patient and family. Staff should also speak to him and explain care as if he can hear."
   },
   {
    "id": "pe-q054",
@@ -4476,7 +4508,8 @@
      "why": "the other arm can be used."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Never take blood pressure on an arm with an IV infusion, a fistula or shunt, lymph node removal (mastectomy side), injury or a cast. Inflating the cuff stops the infusion, can damage the vein and cannula, and may cause infiltration. Use the other arm (here the left), or the thigh with a large cuff."
   },
   {
    "id": "pe-q055",
@@ -4505,7 +4538,8 @@
      "why": "the temperature is raised, not low."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "A mild rise in temperature (about 37.5–38 °C) with no other signs of infection, in someone who has had no fluids for 10 hours, is most likely from dehydration: less fluid means less sweating and heat loss. Encourage fluids if allowed or give IV fluid as ordered, and recheck. If it persists or other signs appear, look for infection."
   },
   {
    "id": "pe-q056",
@@ -4534,7 +4568,8 @@
      "why": "heat given off to the surroundings."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The body loses heat in four ways. Evaporation: sweat turning to vapour, also used in tepid sponging. Radiation: heat given off to cooler surroundings. Conduction: direct contact with a cooler object, such as a cold mattress or an ice pack. Convection: moving air or water carrying heat away, as with a fan. Sweating in fever cools by evaporation."
   },
   {
    "id": "pe-q057",
@@ -4563,7 +4598,8 @@
      "why": "C is a true statement about wellness diagnoses."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "NANDA has several types of nursing diagnosis. Actual (problem-focused) describes a current problem with signs and symptoms. Risk describes a problem that may happen, with risk factors. Wellness (health promotion) describes a client's strength and readiness to reach a higher level of health, worded 'Readiness for enhanced...' (for example nutrition or parenting). Syndrome diagnoses group several related diagnoses."
   },
   {
    "id": "pe-q058",
@@ -4592,7 +4628,8 @@
      "why": "true."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "First aid is the immediate care given at the scene of an injury or sudden illness, before professional help arrives or the casualty reaches a health facility. Its aims are to preserve life, prevent the condition from getting worse and promote recovery. Anyone trained can give it, using whatever materials are at hand. Saying it is given only after reaching a facility is false."
   },
   {
    "id": "pe-q059",
@@ -4621,7 +4658,8 @@
      "why": "airway and breathing come first (ABC)."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "When planning care, problems are ranked by threat to life: airway and breathing first, then circulation (ABC), then other physiological needs (Maslow), then safety, love and esteem needs. An ineffective breathing pattern threatens oxygenation directly, so it comes first. Nutrition, sleep and self-care deficits matter but are less urgent."
   },
   {
    "id": "pe-q060",
@@ -4650,7 +4688,8 @@
      "why": "X-ray is the gold standard when pH is not acidic."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Stomach aspirate is usually acidic, with a pH of 5 or less. A pH of 7.35 is near blood pH and suggests the tube may be in the lungs (respiratory secretions) or past the stomach in the intestine. Do not feed. Get a chest X-ray, the gold standard, to confirm the tube's position. Listening to injected air ('whoosh test') is unreliable."
   },
   {
    "id": "pe-q061",
@@ -4679,7 +4718,8 @@
      "why": "wrong: elevate at least 30–45 degrees during and for 30–60 minutes after feeding to prevent aspiration."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "To prevent aspiration during NG feeding, raise the head of the bed to at least 30–45 degrees during the feed and keep it raised for 30–60 minutes afterwards. Only 25 degrees is too flat, especially in a comatose patient who cannot protect the airway. Other correct steps: check placement and residual before each feed, give the feed at room temperature, and flush the tube."
   },
   {
    "id": "pe-q062",
@@ -4708,7 +4748,8 @@
      "why": "deep, fast breathing."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Orthopnoea is difficulty breathing when lying flat, relieved by sitting or standing up. It is typical of left heart failure (fluid shifts into the lungs when flat) and of severe lung disease. It is often measured by the number of pillows needed. Eupnoea is normal breathing, tachypnoea is fast breathing, and hyperventilation is fast, deep breathing."
   },
   {
    "id": "pe-q063",
@@ -4737,7 +4778,8 @@
      "why": "general term, often meaning sterile."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Medical asepsis (clean technique) reduces the number and spread of microorganisms: hand hygiene, clean gloves, cleaning equipment and environmental hygiene. Surgical asepsis (sterile technique) removes all microorganisms and keeps an area completely free of them, as in surgery, catheterisation and sterile dressings. Hand washing is one practice within medical asepsis."
   },
   {
    "id": "pe-q064",
@@ -4766,7 +4808,8 @@
      "why": "emotional."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Pain causes several kinds of responses. Behavioural responses are visible actions, such as guarding or holding the painful part, grimacing, crying, moaning and restlessness. Physiological responses are changes in pulse, BP, breathing, sweating and pupil size. Affective responses are emotional, such as fear, anxiety and depression. Holding an injured wrist is behavioural (guarding)."
   },
   {
    "id": "pe-q065",
@@ -4795,7 +4838,8 @@
      "why": "sterile technique is required."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "The male urethra is long (about 18–20 cm) and has curves, so it is more easily injured than the female urethra (about 4 cm). Lubricate well, hold the penis at 60–90 degrees to straighten the urethra, and never force the catheter. Insert about 17–22 cm, until urine flows, then a little further before inflating the balloon. Catheterisation is always sterile, and closed systems still carry infection risk."
   },
   {
    "id": "pe-q066",
@@ -4824,7 +4868,8 @@
      "why": "oil retention uses small volume."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "An oil-retention enema uses a small volume (about 90–120 mL) of mineral or olive oil to soften hard stool and lubricate the rectum. The patient lies on the left side and holds it for at least 30 minutes, so the oil can soak into the stool. A cleansing enema follows if needed. Large volumes are for cleansing enemas."
   },
   {
    "id": "pe-q067",
@@ -4853,7 +4898,8 @@
      "why": "they are effective."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Relieving pain is a priority in end-of-life care. Opioids such as morphine are appropriate and effective for moderate to severe pain. Addiction is not a concern in dying patients, and correctly titrated doses do not hasten death. Undertreating pain causes needless suffering. Give regularly, anticipate side effects (constipation, nausea), and reassess."
   },
   {
    "id": "pe-q068",
@@ -4882,7 +4928,8 @@
      "why": "no."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Removing a faecal impaction digitally stimulates the vagus nerve in the rectal wall, which can slow the heart (bradycardia) and cause fainting. Check the pulse before and during the procedure. Stop if the pulse drops markedly or the patient feels faint. Use plenty of lubricant, work gently, and take rests."
   },
   {
    "id": "pe-q069",
@@ -4911,7 +4958,8 @@
      "why": "distends the bowel and causes evacuation."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "A hypertonic enema (for example a phosphate enema, Fleet) has a higher concentration than body fluids. It draws water from the body into the colon by osmosis, which distends the bowel, stimulates peristalsis and causes evacuation. It uses a small volume (about 120 mL) and acts in 5–10 minutes. Avoid it in dehydration, renal failure and infants."
   },
   {
    "id": "pe-q070",
@@ -4940,7 +4988,8 @@
      "why": "not for placement."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "An X-ray is the gold standard for confirming NG tube placement, especially after first insertion and for fine-bore feeding tubes. At the bedside, testing aspirate pH (5 or less suggests the stomach) is the best check, but it is less certain. Listening for injected air and checking residual volume are unreliable and should not be used alone."
   },
   {
    "id": "pe-q071",
@@ -4969,7 +5018,8 @@
      "why": "clear, simple speech."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "For moderate hearing loss: face the patient in good light so he can lip-read, get his attention first, reduce background noise, speak clearly at a normal pace and in a slightly lower pitch, and use short, simple sentences. Check understanding. Raising pitch makes speech harder to hear, and exaggerated mouth movements distort lip-reading."
   },
   {
    "id": "pe-q072",
@@ -4998,7 +5048,8 @@
      "why": "less effective."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "After surgery, anaesthesia, pain, anxiety and lying flat can make voiding hard. Help with comfort and relaxation: warm the bedpan, give privacy, let the patient sit or stand if allowed, run water within hearing, and pour warm water over the perineum. A cold bedpan makes the muscles tense. Report if the patient cannot void within about 6–8 hours after surgery."
   },
   {
    "id": "pe-q073",
@@ -5027,7 +5078,8 @@
      "why": "breaks the closed system."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "With an indwelling catheter, encourage generous fluid intake (about 2–3 L/day unless restricted). It produces dilute urine that flushes the bladder and reduces infection and stone formation. Keep the closed drainage system intact, keep the bag below bladder level, clean the meatus daily, and do not irrigate routinely. Burning or cloudy urine suggests infection and should be reported."
   },
   {
    "id": "pe-q074",
@@ -5056,7 +5108,8 @@
      "why": "first step."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "When there may be a language barrier, the first step is to find out whether the patient needs an interpreter. Then use a trained medical interpreter where possible. Family members, especially children, may change or leave out information and can break privacy. Speak to the patient, not the interpreter, and use simple words."
   },
   {
    "id": "pe-q075",
@@ -5085,7 +5138,8 @@
      "why": "for immunocompromised."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Standard precautions combine universal precautions (treating blood and certain fluids as infectious) and body substance isolation (treating all moist body substances as infectious). They apply to all patients at all times: hand hygiene, PPE based on expected exposure, safe sharps handling, respiratory hygiene and cleaning. Transmission-based precautions are added for specific infections."
   },
   {
    "id": "pe-q379",
@@ -5115,7 +5169,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Emotional (psychological) abuse at work includes repeated insults, humiliation, threats, undermining and belittling colleagues. It harms mental health, teamwork and patient care. Physical abuse uses force, sexual abuse involves unwanted sexual behaviour, and economic abuse controls someone's money or resources. Workplace violence should be reported and addressed."
   },
   {
    "id": "pe-q380",
@@ -5145,7 +5200,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Every patient deserves respect and dignified care until death, whatever the prognosis. When cure is no longer possible, the focus moves to comfort: hygiene, mouth care, pain relief, positioning, skin care and emotional support. Stopping basic care neglects the patient and breaks the nurse's duty of care."
   },
   {
    "id": "pe-q381",
@@ -5175,7 +5231,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Informed consent requires a competent patient, full information (procedure, risks, benefits, alternatives) and a voluntary decision, documented by the patient's signature, witnessed. A facial expression is not consent. After explaining and confirming understanding, get the signed form before any pre-operative preparation. The surgeon is responsible for explaining, and the nurse often witnesses."
   },
   {
    "id": "pe-q382",
@@ -5205,7 +5262,8 @@
     }
    ],
    "source": "2016 Model Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Beneficence means doing good and acting in the patient's best interest. Advocating for pain relief, even with side effects like drowsiness, puts the patient's comfort first; the benefit outweighs the side effect. Nonmaleficence is avoiding harm, autonomy is respecting the patient's choices, justice is fairness, and fidelity is keeping promises."
   },
   {
    "id": "pe-q383",
@@ -5235,7 +5293,8 @@
     }
    ],
    "source": "2016 Model Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Fidelity means being faithful: keeping promises, being loyal and meeting commitments to patients. It builds the trust that the nurse–patient relationship depends on. Do not promise what you cannot deliver. Veracity is telling the truth, beneficence is doing good, justice is fairness, and autonomy is self-determination."
   },
   {
    "id": "pe-q384",
@@ -5265,7 +5324,8 @@
     }
    ],
    "source": "2016 Model Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "The four main principles of ethics are: beneficence (doing good, acting for the patient's benefit), nonmaleficence (avoiding harm), autonomy (respecting the patient's right to decide) and justice (fair treatment and fair distribution of resources). Others include fidelity (keeping promises) and veracity (telling the truth). Doing good is beneficence."
   },
   {
    "id": "pe-q385",
@@ -5295,7 +5355,8 @@
     }
    ],
    "source": "2016 Model Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Nonmaleficence, 'first, do no harm', means avoiding actions that cause injury or suffering. It includes preventing errors, following safe practice and not abandoning patients. It differs from beneficence, which means actively doing good. Many decisions balance the two, such as giving a drug that helps but has side effects."
   },
   {
    "id": "pe-q386",
@@ -5325,7 +5386,8 @@
     }
    ],
    "source": "2016 Model Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Justice means treating all patients fairly and equally, regardless of status, wealth, ethnicity, religion or relationship to the nurse. It includes distributing limited resources (beds, time, drugs) by need. Favouring one patient over another for personal reasons breaks justice."
   },
   {
    "id": "pe-q387",
@@ -5355,7 +5417,8 @@
     }
    ],
    "source": "2016 Model Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Statements of intent to infect others are often driven by anger, shock and despair after an HIV diagnosis. The first step is to keep the relationship open and continue counselling: explore his feelings, give support, and work toward safer sex and voluntary disclosure. If he still plans to harm a specific person, the issue goes through the proper process with the team. Accusing him ends the counselling."
   },
   {
    "id": "pe-q388",
@@ -5385,7 +5448,8 @@
     }
    ],
    "source": "January 2016 Exit Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Nurses are legally and ethically responsible for every medication they give, even if a doctor ordered it. If an order is unclear, incomplete or seems wrong (drug, dose, route, patient), the nurse must clarify it with the prescriber before giving it. This protects the patient from harm and prevents malpractice. Giving a doubtful order without checking is negligence."
   },
   {
    "id": "pe-q389",
@@ -5415,7 +5479,8 @@
     }
    ],
    "source": "January 2016 Exit Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Proportionality weighs benefits against harms: an action is justified when its good outcome clearly outweighs its harm. Saving his life by amputation outweighs the loss of property. Here the nurse persuaded him with information, and he chose freely, so it is not paternalism (overriding his choice). Veracity is truthfulness."
   },
   {
    "id": "pe-q390",
@@ -5445,7 +5510,8 @@
     }
    ],
    "source": "January 2016 Exit Exam",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "A licence is legal permission from the government (in Ethiopia, the Ministry of Health or regional health bureau) to practise a profession, given after meeting educational and exam requirements such as the exit exam. Certification recognises specialty competence, usually from a professional body. Accreditation approves institutions and programmes. Registration lists a person on an official register."
   },
   {
    "id": "pe-q391",
@@ -5475,7 +5541,8 @@
     }
    ],
    "source": "2017 Exit Exam Review",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Patients may not follow treatment because of cost, side effects, beliefs, misunderstanding, distance, stigma or poor communication. The professional response is non-judgemental: explore the reasons, educate, and work with the patient to find solutions or alternatives (a simpler regimen, support, follow-up). Blaming or giving up harms the patient and the relationship."
   },
   {
    "id": "pe-q392",
@@ -5505,7 +5572,8 @@
     }
    ],
    "source": "2017 Exit Exam Review",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Justice requires fair distribution of limited resources according to need, not personal relationships. Delaying a cancer patient's radiotherapy so a relative can use the bed is unfair, abuses the nurse's position, and may harm the patient. It is also a conflict of interest. Beds and treatment should be allocated by clinical priority."
   },
   {
    "id": "pe-q393",
@@ -5535,7 +5603,8 @@
     }
    ],
    "source": "2017 Exit Exam Review",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Fidelity and responsibility include keeping professional boundaries and avoiding dual relationships, such as becoming close friends with a client. Dual relationships can cloud judgement, allow exploitation and harm the therapy. The therapist must stay faithful to the professional role and responsibilities, serving the client's interest."
   }
  ]
 }

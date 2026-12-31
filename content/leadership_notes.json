@@ -1,7 +1,7 @@
 {
  "course": "Leadership, Management, Ethics & Nursing Education",
- "version": 6,
- "updated": "2026-12-17",
+ "version": 7,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {},
  "units": [
@@ -1905,7 +1905,8 @@
      "correct": true,
      "why": "arranging and mobilizing resources to run the plan is organizing."
     }
-   ]
+   ],
+   "explain": "The management functions are planning (deciding what to do), organizing (arranging and mobilizing people, money, materials and structure to carry out the plan), staffing, directing (leading, motivating, communicating) and controlling (comparing performance with standards and correcting). The plan existed, but the resources needed to carry it out were not mobilized, so organizing failed."
   },
   {
    "id": "le-planning-process-q1",
@@ -1933,7 +1934,8 @@
      "correct": false,
      "why": "the last step."
     }
-   ]
+   ],
+   "explain": "The health planning cycle: situation analysis, then identifying and prioritizing problems, then setting objectives and targets, then choosing strategies and finding obstacles, then the action plan, implementation, and monitoring and evaluation. Once problems are ranked, the next step is to write SMART objectives for the priority problems."
   },
   {
    "id": "le-prioritization-q1",
@@ -1961,7 +1963,8 @@
      "correct": false,
      "why": "this is how serious the harm is."
     }
-   ]
+   ],
+   "explain": "Problems are prioritized using criteria such as magnitude (how many are affected), severity (how serious the harm is), feasibility (can it be solved with the resources available), community concern (how much the community wants it solved), and government policy. When the community itself raises the problem and demands action, the criterion is community concern."
   },
   {
    "id": "le-action-plan-q1",
@@ -1989,7 +1992,8 @@
      "correct": false,
      "why": "shows structure, not activities."
     }
-   ]
+   ],
+   "explain": "An action plan turns strategies into practical steps. Each activity states what will be done, who is responsible, what resources are needed, when it will be done (start and end time) and how progress will be measured. Without a time frame, activities can be delayed endlessly and progress cannot be monitored. A Gantt chart is often used to show it."
   },
   {
    "id": "le-leadership-styles-q1",
@@ -2017,7 +2021,8 @@
      "correct": false,
      "why": "focuses on rewards and punishment for tasks."
     }
-   ]
+   ],
+   "explain": "A transformational leader inspires followers with a shared vision, acts as a role model, coaches and develops each person, and motivates them to go beyond their own interests and grow. A transactional leader exchanges rewards and punishments for task performance. An autocratic leader decides alone. A laissez-faire leader gives little direction."
   },
   {
    "id": "le-mintzberg-q1",
@@ -2045,7 +2050,8 @@
      "correct": false,
      "why": "a symbolic interpersonal role."
     }
-   ]
+   ],
+   "explain": "Mintzberg's 10 managerial roles fall into three groups. Interpersonal: figurehead, leader, liaison. Informational: monitor, disseminator, spokesperson. Decisional: entrepreneur, disturbance handler, resource allocator, negotiator. Setting priorities, assigning staff, scheduling, distributing materials and budgeting all decide who gets what, so this is the resource allocator role."
   },
   {
    "id": "le-motivation-q1",
@@ -2073,7 +2079,8 @@
      "correct": true,
      "why": "promotion is advancement, a Herzberg motivator."
     }
-   ]
+   ],
+   "explain": "Herzberg's two-factor theory has two groups. Hygiene factors (salary, working conditions, job security, policies, supervision, relationships) prevent dissatisfaction when present but do not motivate by themselves. Motivators (achievement, recognition, the work itself, responsibility, advancement, growth) create satisfaction and motivation. Preparing staff for promotion is advancement, a motivator."
   },
   {
    "id": "le-hrm-q1",
@@ -2101,7 +2108,8 @@
      "correct": false,
      "why": "evaluates existing staff."
     }
-   ]
+   ],
+   "explain": "Human resource management steps: HR planning (deciding staffing needs), recruitment (attracting applicants), selection (choosing the best candidate through screening, exams and interviews), placement and orientation, training and development, and performance appraisal. Reviewing applicants, testing, interviewing and choosing the best is selection."
   },
   {
    "id": "le-delegation-time-q1",
@@ -2129,7 +2137,8 @@
      "correct": false,
      "why": "unstable patients stay with the RN."
     }
-   ]
+   ],
+   "explain": "The RN keeps tasks that need nursing judgement: assessment, care planning, teaching, evaluation and care of unstable patients. Delegate tasks that are routine, predictable, low-risk and within the helper's skill, such as vital signs of stable patients, bathing or ambulation. The five rights of delegation: right task, circumstance, person, direction and supervision. The RN stays accountable."
   },
   {
    "id": "le-conflict-q1",
@@ -2157,7 +2166,8 @@
      "correct": false,
      "why": "the conflict is ignored."
     }
-   ]
+   ],
+   "explain": "Conflict styles (Thomas–Kilmann) differ in assertiveness and cooperation. Collaborating (high on both) finds a win-win solution that fully meets both sides' needs. Compromising has each side give up part. Accommodating has one side give in. Competing has one side win and the other lose. Avoiding ignores the conflict. Working together to fully satisfy both is collaborating."
   },
   {
    "id": "le-groups-roles-q1",
@@ -2185,7 +2195,8 @@
      "correct": true,
      "why": "an individual role that resists and obstructs group goals."
     }
-   ]
+   ],
+   "explain": "Group members play task roles (initiator, information giver, coordinator), maintenance roles (harmonizer, encourager, gatekeeper, compromiser), and individual (self-serving) roles that hinder the group. Individual roles include the blocker (opposes and resists every idea), aggressor, dominator and recognition seeker. Refusing standards and resisting all ideas is blocking."
   },
   {
    "id": "le-change-decision-q1",
@@ -2213,7 +2224,8 @@
      "correct": false,
      "why": "a Tuckman group stage."
     }
-   ]
+   ],
+   "explain": "Lewin's change theory has three stages. Unfreezing creates awareness of the need to change and reduces resistance. Moving (changing) introduces and tries the new way. Refreezing stabilizes the change so it becomes the norm, through policies, procedures, rewards and support. Writing the new charting into policy and rewarding its use is refreezing."
   },
   {
    "id": "le-supply-management-q1",
@@ -2241,7 +2253,8 @@
      "correct": false,
      "why": "removing expired or damaged items."
     }
-   ]
+   ],
+   "explain": "The material management cycle: selection, procurement (buying), receiving, storing, distribution (issuing) and use, with inventory control and disposal. Storing means recording received items, labelling and grouping them, and placing each in its proper location under the right conditions, so they are safe and easy to find. First-expiry, first-out (FEFO) guides issuing."
   },
   {
    "id": "le-budget-communication-q1",
@@ -2269,7 +2282,8 @@
      "correct": false,
      "why": "covers salaries."
     }
-   ]
+   ],
+   "explain": "Zero-based budgeting starts from zero each period: every item and programme must be justified as if new, so no old spending continues automatically. Incremental budgeting takes last year's budget and adds a percentage. Operating, capital and personnel budgets are types of budget by content, not methods of building one."
   },
   {
    "id": "le-ethical-principles-q1",
@@ -2297,7 +2311,8 @@
      "correct": false,
      "why": "telling the truth."
     }
-   ]
+   ],
+   "explain": "Beneficence means acting for the patient's good. Here the team saved her life with a hysterectomy, even though it ended her hope of more children. Overriding a patient's wishes for her own good is called paternalism. It is controversial and should be limited to life-threatening emergencies when she cannot decide. Usually a competent patient's informed choice (autonomy) must be respected."
   },
   {
    "id": "le-ethical-dilemma-q1",
@@ -2325,7 +2340,8 @@
      "correct": true,
      "why": "autonomy of a competent adult is respected."
     }
-   ]
+   ],
+   "explain": "A competent adult who understands the information has the right to refuse treatment, even if refusal may harm them; this is autonomy. The nurse makes sure the patient understands the consequences, explores reasons, informs the doctor, documents the refusal (often with a signed form) and keeps giving other care. Treating against the refusal is battery. Families cannot consent for a competent adult."
   },
   {
    "id": "le-informed-consent-q1",
@@ -2353,7 +2369,8 @@
      "correct": false,
      "why": "a competent adult consents for himself."
     }
-   ]
+   ],
+   "explain": "Informed consent needs disclosure, understanding, voluntariness and competence, not just a signature. If the patient cannot explain the operation, understanding is missing. The nurse should hold the procedure and inform the surgeon, who is responsible for explaining it again. The nurse's role is to witness the signature and act as advocate."
   },
   {
    "id": "le-legal-concepts-q1",
@@ -2381,7 +2398,8 @@
      "correct": false,
      "why": "written defamation."
     }
-   ]
+   ],
+   "explain": "Battery is intentional touching or treatment of a person without consent, even if meant to help, such as giving an injection the patient refused. Assault is a threat or attempt that makes a person fear being touched. Defamation is false statements that harm reputation: slander when spoken, libel when written. Respect a patient's refusal and document it."
   },
   {
    "id": "le-code-scope-q1",
@@ -2409,7 +2427,8 @@
      "correct": true,
      "why": "protects the patient and the nurse."
     }
-   ]
+   ],
+   "explain": "A nurse's scope of practice is set by law and the licensing body. A doctor's order cannot widen it. Doing a procedure outside her scope exposes the patient to harm and the nurse to legal and disciplinary action, even if documented. Politely decline, explain the reason, and suggest who can do it."
   },
   {
    "id": "le-professionalism-q1",
@@ -2437,7 +2456,8 @@
      "correct": false,
      "why": "unprofessional and unsafe."
     }
-   ]
+   ],
+   "explain": "Drug diversion endangers patients and the colleague. If talking to the colleague does not stop it, the nurse must report through the proper chain of command: the nurse in charge, then the nursing director. Protecting patients comes before team harmony. Social media and public confrontation are unprofessional and may be defamation."
   },
   {
    "id": "le-crc-respectful-care-q1",
@@ -2465,7 +2485,8 @@
      "correct": false,
      "why": "procedures without consent."
     }
-   ]
+   ],
+   "explain": "Compassionate and respectful care (CRC) identifies 7 forms of disrespect and abuse: physical abuse, non-consented care, non-confidential care, non-dignified care (such as shouting or insults), discrimination, abandonment or neglect, and detention in facilities. Holding a patient after discharge because she cannot pay is detention."
   },
   {
    "id": "le-adult-learning-q1",
@@ -2493,7 +2514,8 @@
      "correct": false,
      "why": "adults are mainly internally motivated."
     }
-   ]
+   ],
+   "explain": "Knowles' andragogy says adults are self-directed, bring a rich store of experience that is a resource for learning, are ready to learn what they need for their roles, are problem-centred, and are mainly internally motivated. Using nurses' own clinical experiences as the basis for discussion uses experience as a resource."
   },
   {
    "id": "le-domains-bloom-q1",
@@ -2521,7 +2543,8 @@
      "correct": true,
      "why": "a hands-on physical skill."
     }
-   ]
+   ],
+   "explain": "Bloom's three learning domains are cognitive (knowledge and thinking: define, explain, analyse), affective (attitudes, values and feelings: value, respect, accept), and psychomotor (physical, hands-on skills: insert, demonstrate, perform). Inserting a catheter with sterile technique is a motor skill, so it is psychomotor."
   },
   {
    "id": "le-behavioral-objectives-q1",
@@ -2549,7 +2572,8 @@
      "correct": false,
      "why": "the standard: with no error."
     }
-   ]
+   ],
+   "explain": "A good behavioural objective follows ABCD. A, audience: who will learn (the student). B, behaviour: the observable action (take BP). C, condition: the circumstances or materials given ('given a mannequin'). D, degree: the standard of acceptable performance ('with no error'). So 'given a mannequin' is the condition."
   },
   {
    "id": "le-teaching-methods-q1",
@@ -2577,7 +2601,8 @@
      "correct": false,
      "why": "analysis of a patient case."
     }
-   ]
+   ],
+   "explain": "Demonstration and return demonstration are the best methods for teaching skills. The instructor shows the procedure step by step and explains it, then each learner performs it while the instructor watches and corrects. This builds skill and confidence. Lectures share facts, role play explores feelings and communication, and case studies build problem-solving."
   },
   {
    "id": "le-clinical-teaching-q1",
@@ -2605,7 +2630,8 @@
      "correct": false,
      "why": "evaluates staff performance."
     }
-   ]
+   ],
+   "explain": "Preceptorship is a time-limited, one-to-one arrangement in which an experienced nurse (the preceptor) orients and teaches a new nurse or student in the clinical area, helping her move into the role. Mentorship is a longer-term relationship focused on career and professional growth. Performance appraisal evaluates work."
   },
   {
    "id": "le-curriculum-syllabus-q1",
@@ -2633,7 +2659,8 @@
      "correct": false,
      "why": "reading materials."
     }
-   ]
+   ],
+   "explain": "A syllabus usually includes the course description, objectives, content outline, teaching methods, assessment methods, schedule and references. The assessment method tells students how they will be evaluated and how marks are given, such as oral, written and practical exams."
   },
   {
    "id": "le-evaluation-q1",
@@ -2661,7 +2688,8 @@
      "correct": true,
      "why": "judges overall worth at the end of a period."
     }
-   ]
+   ],
+   "explain": "Summative evaluation comes at the end of a course or period and judges overall quality or achievement, for example final exams or curriculum review for accreditation. Formative evaluation happens during teaching to give feedback and improve. Diagnostic evaluation is done before teaching to find baseline knowledge and problems. Placement evaluation puts learners at the right level."
   },
   {
    "id": "le-health-education-q1",
@@ -2689,7 +2717,8 @@
      "correct": false,
      "why": "the last step."
     }
-   ]
+   ],
+   "explain": "The teaching process follows the nursing process: assess, plan, implement, evaluate. Assess learning needs, what the patient already knows, readiness, literacy, culture and barriers first. Then set objectives, choose methods, teach (demonstration with return demonstration for injection), and evaluate. Teaching without assessment may miss the patient's real needs."
   },
   {
    "id": "le-quality-improvement-q1",
@@ -2717,7 +2746,8 @@
      "correct": false,
      "why": "not a Donabedian category."
     }
-   ]
+   ],
+   "explain": "Donabedian's quality model has three parts. Structure is the setting and resources: staff, equipment, buildings, supplies. Process is what is done in giving care, such as hand hygiene compliance, following protocols and timely drug administration. Outcome is the result of care: infection rates, mortality, patient satisfaction. Nurses performing hand hygiene is a process indicator."
   },
   {
    "id": "le-patient-safety-q1",
@@ -2745,7 +2775,8 @@
      "correct": true,
      "why": "errors are reported promptly through the proper channel."
     }
-   ]
+   ],
+   "explain": "After an error, first make sure the patient is safe and treated. Then report promptly to the nurse in charge or director and fill an incident report. Document the facts of what happened and the care given in the patient's chart, but do not write 'incident report filed' there. Hiding or delaying the report endangers patients. A just culture learns from errors."
   },
   {
    "id": "bank-q054",
@@ -2774,7 +2805,8 @@
      "why": "comes after objectives."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In the planning process, after the situation analysis and identifying and ranking problems, the next step is to set objectives and targets for the priority problems. Objectives should be SMART (specific, measurable, achievable, realistic, time-bound). Strategies, obstacles and the action plan come after objectives."
   },
   {
    "id": "bank-q055",
@@ -2803,7 +2835,8 @@
      "why": "attracting applicants; happens before selection."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Recruitment attracts a pool of qualified applicants (advertising). Selection chooses the most suitable candidate from them by screening profiles, written or practical exams and interviews. Orientation introduces the new employee to the organization after hiring. Reviewing, testing, interviewing and choosing is selection."
   },
   {
    "id": "bank-q056",
@@ -2832,7 +2865,8 @@
      "why": "activities were listed."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "A complete action plan lists each activity, the responsible person, required resources and the time frame (when each activity starts and ends), plus indicators. Here activities, people and resources were set, but no timeline, so the time to do the activities is missing. Without it, progress cannot be tracked."
   },
   {
    "id": "bank-q057",
@@ -2861,7 +2895,8 @@
      "why": "requesting purchase."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Storing in material management means receiving items, recording them in the stock record (bin card), labelling and grouping them, and putting each in its proper place under the right conditions (temperature, light, security). It keeps supplies safe and easy to find. Issuing gives items out, and ordering requests new stock."
   },
   {
    "id": "bank-q058",
@@ -2890,7 +2925,8 @@
      "why": "starting change and new projects."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In Mintzberg's decisional roles, the resource allocator decides how the organization's resources (staff, time, money, materials) are distributed: setting priorities, assigning staff, scheduling, distributing materials and preparing budgets. The disturbance handler deals with crises, the negotiator bargains, and the entrepreneur starts improvements."
   },
   {
    "id": "bank-q059",
@@ -2919,7 +2955,8 @@
      "why": "accomplishing goals."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In Herzberg's theory, motivators come from the job itself: achievement, recognition, responsibility, the work itself, advancement and growth. Hygiene factors (pay, environment, security, policies) only prevent dissatisfaction. Supporting staff to prepare for promotion is advancement, a true motivator."
   },
   {
    "id": "bank-q060",
@@ -2948,7 +2985,8 @@
      "why": "watching without acting."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Group members can take individual (dysfunctional) roles that block group goals. Opposing or blocking means resisting ideas, refusing to cooperate and refusing to meet standards. Leaders should address it early by clarifying expectations, listening to concerns, involving members and, if needed, using disciplinary procedures."
   },
   {
    "id": "bank-q061",
@@ -2977,7 +3015,8 @@
      "why": "whether it can be solved."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Prioritization criteria include magnitude, severity, feasibility, community concern, and sometimes cost and sustainability. When community leaders themselves raise a problem and ask for action, its priority comes from community concern. Problems the community cares about are easier to solve because people take part."
   },
   {
    "id": "bank-q062",
@@ -3006,7 +3045,8 @@
      "why": "leading and motivating staff."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Organizing is the function of arranging and mobilizing human, material and financial resources and setting up the structure (who does what, with what) to carry out the plan. The plan was prepared, but it failed because people and materials could not be mobilized, so organizing failed."
   },
   {
    "id": "bank-q063",
@@ -3036,7 +3076,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Empathy means understanding the patient's feelings from their point of view and responding with care: tolerating crying from pain, protecting patients from insults, and helping colleagues understand what patients feel. It is a core part of compassionate, respectful and dignified care. Sympathy is feeling pity, which keeps a distance."
   },
   {
    "id": "bank-q064",
@@ -3066,7 +3107,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Detention in health facilities means keeping patients (or their bodies, or babies) after discharge because they cannot pay. It is one of the 7 forms of disrespect and abuse in respectful care, along with physical abuse, non-consented care, non-confidential care, non-dignified care, discrimination and abandonment. It violates human rights."
   },
   {
    "id": "bank-q065",
@@ -3096,7 +3138,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "The team acted on beneficence, doing what they believed was good for her by saving her life. Because she refused, this overrode her autonomy, which is paternalism. A competent adult's informed refusal is normally respected, so this case shows a conflict between beneficence and autonomy, an ethical dilemma."
   },
   {
    "id": "bank-q066",
@@ -3126,7 +3169,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "When a nurse sees a colleague's medication error, the patient's safety comes first, then reporting through the proper chain of command (the nurse in charge or director) and filling an incident report. Errors should be reported, not hidden, so the system can learn and prevent repeats. Going to court or secretly 'supervising' is not the right first step."
   },
   {
    "id": "bank-q067",
@@ -3156,7 +3200,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "A perineal burn involves the genitals, so care requires exposing intimate areas. In a crowded emergency room with no space or screens, a young woman may refuse care because there is no privacy. Respectful care means providing privacy (a screen or separate room, same-sex staff if possible) and explaining procedures."
   },
   {
    "id": "bank-q068",
@@ -3186,7 +3231,8 @@
     }
    ],
    "source": "2016 Exit Exam (recalled)",
-   "domain": "professionalism"
+   "domain": "professionalism",
+   "explain": "Physical abuse is using force that causes or may cause injury: slapping, kicking, hitting, pushing or burning. The husband's lack of support may also be economic neglect, but slapping and kicking point to physical violence. Nurses should screen for intimate partner violence, give support and refer to protection and legal services."
   },
   {
    "id": "bank-q069",
@@ -3215,7 +3261,8 @@
      "why": "to find learning problems."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Summative evaluation judges the overall quality or outcome at the end of a period, such as reviewing curricula every 5 years for accreditation and setting standards. Formative evaluation is ongoing during a programme to improve it. Diagnostic evaluation finds baseline problems, and placement evaluation places learners."
   },
   {
    "id": "bank-q070",
@@ -3244,7 +3291,8 @@
      "why": "how students are evaluated."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "The assessment (evaluation) method in a syllabus tells students how their learning will be measured: oral exams, written tests, practical exams, assignments, and the weight of each. The course description summarizes content, the teaching method describes how it is taught, and the schedule gives dates."
   },
   {
    "id": "bank-q071",
@@ -3273,7 +3321,8 @@
      "why": "talking through a topic."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Demonstration is the teacher showing a procedure step by step while explaining. When students then perform it themselves under supervision, that is return demonstration. Together they are the best way to teach clinical skills such as catheterisation. Simulation uses realistic scenarios, a case study analyses a patient, and discussion talks through a topic."
   },
   {
    "id": "pe-q352",
@@ -3302,7 +3351,8 @@
      "why": "adjusting future values; not an evaluation type."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Cost-minimization analysis is used when two options give the same outcome, so you only compare costs and choose the cheaper, such as day surgery versus an overnight stay. Cost-effectiveness analysis compares cost per natural unit of outcome (cost per life saved) when outcomes differ. Cost-utility analysis uses QALYs or DALYs. Cost-benefit analysis puts outcomes in money."
   },
   {
    "id": "pe-q353",
@@ -3331,7 +3381,8 @@
      "why": "is long-term planning, not a leadership style."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "A democratic (participative) leader involves staff in decisions, shares information, gives little direct instruction and trusts staff to work without constant supervision. This raises motivation, commitment and creativity, but decisions can be slower. An autocratic leader decides alone and controls closely. A bureaucratic leader follows rules strictly."
   },
   {
    "id": "pe-q354",
@@ -3360,7 +3411,8 @@
      "why": "from being admired."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "French and Raven's power bases. Legitimate: from position. Reward: from the ability to give rewards (praise, incentives, recognition). Coercive: from the ability to punish. Expert: from knowledge and skill. Referent: from being liked and admired. Praising and giving incentives to high performers uses reward power."
   },
   {
    "id": "pe-q355",
@@ -3389,7 +3441,8 @@
      "why": "leaders are born."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Hersey–Blanchard situational leadership says there is no one best style; the leader adapts to the followers' readiness (ability and willingness) for a task. Telling suits low readiness, selling suits low ability with willingness, participating suits ability without confidence, and delegating suits high readiness."
   },
   {
    "id": "pe-q356",
@@ -3418,7 +3471,8 @@
      "why": "later step."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Situational analysis is the first step in planning. It assesses the current situation (health status, resources, services, problems and community needs) using data and stakeholders. It gives the information to identify and prioritize problems. Objectives and strategies come later."
   },
   {
    "id": "pe-q357",
@@ -3447,7 +3501,8 @@
      "why": "levels of authority."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Departmentalization groups similar jobs and tasks into departments or units (for example by function, service or patient type) to coordinate work. Division of labour splits work into specialised tasks. Span of control is the number of staff one manager supervises. Hierarchy is the levels of authority."
   },
   {
    "id": "pe-q358",
@@ -3476,7 +3531,8 @@
      "why": "already stated (reduce disease burden)."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Good health planning involves the community at every step: identifying problems, deciding, contributing resources and implementing. Without community participation, plans for communicable disease control often fail because people do not own or accept them. The plan had objectives, staff and budget but did not involve the community."
   },
   {
    "id": "pe-q359",
@@ -3505,7 +3561,8 @@
      "why": "setting goals and activities."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Controlling is the management function of setting standards, measuring actual performance (checklists, indicators), comparing it with the standards and taking corrective action (feedback). It ensures work meets the plan. Supportive supervision and quality audits are controlling activities."
   },
   {
    "id": "pe-q360",
@@ -3534,7 +3591,8 @@
      "why": "win-win, fully satisfying both."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Compromising means each side gives up something to reach a middle solution that is partly acceptable to both but fully satisfies neither. It is moderate in assertiveness and cooperation, useful when time is short or power is equal. Collaborating aims for a win-win that fully meets both sides' needs."
   },
   {
    "id": "pe-q361",
@@ -3563,7 +3621,8 @@
      "why": "premature."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The first step in managing conflict is to find out its source: what is causing the friction, such as differences in values, roles, communication or resources. Understanding the cause lets her choose the right strategy, such as an open discussion or collaborating. Quitting or ignoring it leaves it unsolved, and going to the director first skips her own role."
   },
   {
    "id": "pe-q362",
@@ -3592,7 +3651,8 @@
      "why": "gathering information."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "The figurehead role (interpersonal) involves ceremonial and symbolic duties representing the organization: giving speeches, attending public events, signing documents and welcoming visitors. A CEO speaking at a city workshop on behalf of the hospital is acting as figurehead. The liaison builds outside networks, and the spokesperson informs outsiders."
   },
   {
    "id": "pe-q363",
@@ -3621,7 +3681,8 @@
      "why": "human/people skills."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Katz's managerial skills vary by level. First-line managers (ward or unit heads) need mostly technical skills: clinical knowledge and procedures. Middle managers need mostly human (interpersonal) skills. Top managers need mostly conceptual skills: seeing the whole organization and planning strategy. Human skills are important at all levels."
   },
   {
    "id": "pe-q364",
@@ -3650,7 +3711,8 @@
      "why": "participation in decision-making."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A democratic (participative) leader involves staff in decisions, shares responsibility and encourages innovation. Staff feel valued and committed. A transformational leader inspires with a vision and develops followers. An authoritarian leader decides alone. A laissez-faire leader gives little direction or support."
   },
   {
    "id": "pe-q365",
@@ -3679,7 +3741,8 @@
      "why": "low on both."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "In the Thomas–Kilmann model, collaboration is high in both assertiveness (meeting your own concerns) and cooperation (meeting the other's), aiming for a win-win. Competition is assertive and uncooperative, accommodation is cooperative and unassertive, avoidance is low in both, and compromise is in the middle."
   },
   {
    "id": "pe-q366",
@@ -3708,7 +3771,8 @@
      "why": "collecting information."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Mintzberg's informational roles: the monitor gathers information, the disseminator shares information inside the organization, and the spokesperson gives information to outsiders (media, public, other organizations). Informing the media and public about a measles outbreak is the spokesperson role."
   },
   {
    "id": "pe-q367",
@@ -3737,7 +3801,8 @@
      "why": "both sides' needs met."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A win-win strategy finds a solution that meets both sides' important needs, so both gain. Staff work regular hours (the managers' need) and can also work part time in private clinics (the staff's need for income). Win-lose has one winner, and lose-lose leaves both unsatisfied, as in a poor compromise."
   },
   {
    "id": "pe-q368",
@@ -3766,7 +3831,8 @@
      "why": "without community acceptance, uptake fails."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Even with materials and authority support, a project fails if the community does not accept it. People may not see the need, may have cultural beliefs about latrines, or were not involved in planning. Community participation and behaviour change communication build acceptance and use."
   },
   {
    "id": "pe-q369",
@@ -3795,7 +3861,8 @@
      "why": "unethical."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Ethical nurse leaders act with integrity: advocating for patients' rights, dignity and autonomy, being honest and fair, following professional codes, and putting patients' interests before their own. Self-interest, dishonesty and ignoring guidelines are unethical and harm trust."
   },
   {
    "id": "pe-q370",
@@ -3824,7 +3891,8 @@
      "why": "short-term, usually annual."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Operational planning is short-term (usually one year), detailed planning of day-to-day activities to carry out strategies, such as the annual plan. Strategic planning is long-term (3–5 years or more), set by top management with the organization's mission and goals. Tactical planning is medium-term at middle-management level."
   },
   {
    "id": "pe-q371",
@@ -3853,7 +3921,8 @@
      "why": "operational."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Strategic leadership sets the organization's long-term direction: developing the vision, mission and goals, and leading their implementation. Direct patient care, training staff and research are operational or professional activities, not strategic leadership."
   },
   {
    "id": "pe-q372",
@@ -3882,7 +3951,8 @@
      "why": "self-focus."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "In groups, task roles focus on getting the work done, while social-emotional (maintenance) roles focus on relationships, harmony and morale. A head nurse who builds relationships among staff plays a social-emotional role, which keeps the team cohesive. Individual roles serve personal needs and hinder the group."
   },
   {
    "id": "pe-q397",
@@ -3911,7 +3981,8 @@
      "why": "about teaching methods."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Learning resources are the materials and facilities that support teaching and learning: equipment, skills lab models, reference books, procedure manuals, computers and clinical sites. Checking their availability is part of curriculum planning. Teaching strategies are methods, student evaluation is assessment, and quality assurance monitors standards."
   },
   {
    "id": "pe-q398",
@@ -3940,7 +4011,8 @@
      "why": "talking it through."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Role play has learners act out the parts of different people in a realistic situation, so they experience the feelings, attitudes and communication involved. It is useful for the affective domain and communication skills, such as breaking bad news or counselling. Demonstration shows a skill, and a case study analyses a case."
   }
  ]
 }

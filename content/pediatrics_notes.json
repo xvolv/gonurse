@@ -1,7 +1,7 @@
 {
  "course": "Pediatrics & Child Health Nursing",
- "version": 6,
- "updated": "2026-12-17",
+ "version": 7,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {},
  "units": [
@@ -2061,7 +2061,8 @@
      "correct": false,
      "why": "walkers cause injuries and do not speed walking."
     }
-   ]
+   ],
+   "explain": "Key gross motor milestones: head control by about 3 months, rolling at 4–5 months, sitting without support at 6–8 months, crawling at 8–9 months, standing with support at 9–10 months, walking alone at 12–15 months. A 9-month-old who sits and crawls is on track. Walking is not expected yet, so reassure the mother. Not walking by 18 months needs assessment."
   },
   {
    "id": "pd-epi-schedule-q1",
@@ -2089,7 +2090,8 @@
      "correct": true,
      "why": "give the missed first doses now and continue with 4-week intervals."
     }
-   ]
+   ],
+   "explain": "When doses are missed, give the doses due now and continue the schedule. Never restart, because doses already given (BCG, OPV0) still count. This baby never got the 6-week doses, so give the first doses today: Penta 1, OPV1, PCV1 and Rota 1. Then give the next doses at least 4 weeks apart. Rota has an age limit for starting, so do not miss the chance."
   },
   {
    "id": "pd-vaccine-facts-q1",
@@ -2117,7 +2119,8 @@
      "correct": false,
      "why": "no reason to withhold injectable vaccines."
     }
-   ]
+   ],
+   "explain": "A mild illness such as a cold, runny nose, mild diarrhoea or low fever (under 38.5 °C) is not a reason to delay vaccination. Missed opportunities leave children unprotected. True contraindications are few: a severe allergic reaction to a previous dose, severe illness needing admission, and live vaccines in severe immunosuppression. Give the scheduled vaccines today."
   },
   {
    "id": "pd-imnci-danger-q1",
@@ -2145,7 +2148,8 @@
      "correct": false,
      "why": "dangerous; child needs urgent care."
     }
-   ]
+   ],
+   "explain": "IMNCI general danger signs in a child 2 months to 5 years: not able to drink or breastfeed, vomits everything, has had convulsions or is convulsing now, and lethargic or unconscious. Any one means a severe classification, so give pre-referral treatment and refer urgently. For diarrhoea with lethargy, assess for severe dehydration, which needs Plan C IV fluids."
   },
   {
    "id": "pd-imnci-young-q1",
@@ -2173,7 +2177,8 @@
      "correct": false,
      "why": "for pneumonia with fast breathing only."
     }
-   ]
+   ],
+   "explain": "In a young infant (under 2 months), signs of very severe disease include: not feeding well, convulsions, fast breathing (60/min or more), severe chest indrawing, temperature 37.5 °C or above or below 35.5 °C, and movement only when stimulated or none. Give the first dose of IM ampicillin and gentamicin, prevent low blood sugar, keep the baby warm (skin to skin), and refer urgently."
   },
   {
    "id": "pd-pneumonia-q1",
@@ -2201,7 +2206,8 @@
      "correct": false,
      "why": "not a fever classification."
     }
-   ]
+   ],
+   "explain": "IMNCI fast breathing cut-offs: 60/min or more under 2 months, 50/min or more at 2–12 months, 40/min or more at 12 months to 5 years. A 2-year-old breathing 44/min with no chest indrawing, stridor or danger signs has pneumonia. Treat with oral amoxicillin (5 days in Ethiopian IMNCI), soothe the throat and cough, and follow up in 3 days."
   },
   {
    "id": "pd-dehydration-q1",
@@ -2229,7 +2235,8 @@
      "correct": false,
      "why": "too little; 30 ml/kg is the first part of Plan C."
     }
-   ]
+   ],
+   "explain": "Plan B treats some dehydration: give 75 mL/kg of ORS over 4 hours at the health facility. For a 10 kg child, 75 × 10 = 750 mL. Give it in small, frequent sips by cup and spoon, keep breastfeeding, and reassess after 4 hours. Plan A (home, no dehydration) gives fluid after each stool. Plan C (severe) gives IV Ringer's lactate 100 mL/kg."
   },
   {
    "id": "pd-persistent-dysentery-q1",
@@ -2257,7 +2264,8 @@
      "correct": true,
      "why": "standard treatment for dysentery."
     }
-   ]
+   ],
+   "explain": "Blood in the stool means dysentery, usually from Shigella. In Ethiopian IMNCI it is treated with oral ciprofloxacin for 3 days, plus ORS as needed and zinc for 10 days. Follow up after 3 days, and refer if not better. Children under 2 months, and those with severe malnutrition or dehydration, are referred. Amoebiasis is a less common cause in young children."
   },
   {
    "id": "pd-malaria-q1",
@@ -2285,7 +2293,8 @@
      "correct": false,
      "why": "diagnosis is already confirmed; act now."
     }
-   ]
+   ],
+   "explain": "Fever with a general danger sign (convulsions) is very severe febrile disease, here severe malaria. Give pre-referral artesunate (rectal or IM), stop the convulsion with diazepam, prevent low blood sugar (breast milk, sugar water or IV glucose), give the first dose of antibiotic, treat high fever, and refer urgently. Oral AL is only for uncomplicated malaria."
   },
   {
    "id": "pd-measles-q1",
@@ -2313,7 +2322,8 @@
      "correct": true,
      "why": "vitamin A protects the cornea; ointment treats the eye infection."
     }
-   ]
+   ],
+   "explain": "Measles lowers vitamin A levels and can damage the cornea, leading to blindness. Give vitamin A on day 1 and day 2, with a third dose 2–4 weeks later if there are eye signs. Pus from the eyes is a bacterial eye infection: clean the eyes and apply tetracycline eye ointment 3 times a day for 7 days. Steroid eye drops worsen infection."
   },
   {
    "id": "pd-sam-criteria-q1",
@@ -2341,7 +2351,8 @@
      "correct": false,
      "why": "SAM needs treatment."
     }
-   ]
+   ],
+   "explain": "SAM in a child 6–59 months is MUAC under 11.5 cm, bilateral pitting oedema, or WFH below −3 Z. The appetite test decides where to treat. A child who passes and has no medical complications goes to OTP with RUTF at home. A child who fails the appetite test or has complications (or +++ oedema) has complicated SAM and is admitted to a stabilization center."
   },
   {
    "id": "pd-sam-10steps-q1",
@@ -2369,7 +2380,8 @@
      "correct": false,
      "why": "IV fluids are avoided except in shock."
     }
-   ]
+   ],
+   "explain": "In the stabilization phase, the gut, heart and liver of a child with SAM are weak, and too much protein, sodium or energy can cause heart failure and refeeding syndrome. F-75 is low in protein and sodium. It is given in small amounts every 2–3 hours, day and night (which also prevents hypoglycaemia and hypothermia). F-100 or RUTF is used later in transition and rehabilitation."
   },
   {
    "id": "pd-resuscitation-q1",
@@ -2397,7 +2409,8 @@
      "correct": true,
      "why": "breathing for the baby is the most important step."
     }
-   ]
+   ],
+   "explain": "Most newborns who do not breathe after drying and stimulation need ventilation, not compressions. Within the 'golden minute' after birth, start bag-and-mask ventilation at 40–60 breaths per minute, watching the chest rise. Chest compressions start only if the heart rate stays below 60/min despite 30 seconds of good ventilation. Never wait for the APGAR score."
   },
   {
    "id": "pd-jaundice-q1",
@@ -2425,7 +2438,8 @@
      "correct": false,
      "why": "yellow skin in the first day is not normal."
     }
-   ]
+   ],
+   "explain": "Jaundice in the first 24 hours of life is always pathological, usually from haemolysis (Rh or ABO incompatibility, G6PD deficiency) or infection. Bilirubin can rise fast and cause kernicterus (brain damage). Evaluate urgently and start phototherapy. Physiological jaundice appears after 24 hours, peaks on days 3–5 and fades by about 2 weeks."
   },
   {
    "id": "pd-neonatal-sepsis-q1",
@@ -2453,7 +2467,8 @@
      "correct": false,
      "why": "delay can be fatal."
     }
-   ]
+   ],
+   "explain": "Lethargy and a low temperature (under 35.5 °C) in a newborn are signs of possible serious bacterial infection (sepsis). Newborns often show low, not high, temperature. Give the first dose of IM ampicillin and gentamicin without delay, keep the baby warm, prevent hypoglycaemia, and refer or admit. Bathing causes heat loss, and observing first can be fatal."
   },
   {
    "id": "pd-hypothermia-kmc-q1",
@@ -2481,7 +2496,8 @@
      "correct": false,
      "why": "causes more cooling."
     }
-   ]
+   ],
+   "explain": "An axillary temperature of 36.0–36.4 °C is mild hypothermia, and 32–35.9 °C is moderate. For a stable low-birth-weight baby, skin-to-skin contact (kangaroo mother care) is the best way to rewarm. Place the baby naked on the mother's chest, cover the head and back, and keep breastfeeding frequently. Recheck the temperature within the hour. Never bathe a cold baby."
   },
   {
    "id": "pd-chd-acyanotic-q1",
@@ -2509,7 +2525,8 @@
      "correct": false,
      "why": "fixed split S2, usually quiet."
     }
-   ]
+   ],
+   "explain": "The ductus arteriosus normally closes soon after birth. In patent ductus arteriosus (PDA), common in preterm babies, blood flows from the aorta to the pulmonary artery. This gives a continuous 'machinery' murmur, bounding pulses and a wide pulse pressure. Treatment is ibuprofen or paracetamol, or surgical or catheter closure. A VSD gives a harsh pansystolic murmur."
   },
   {
    "id": "pd-tof-q1",
@@ -2537,7 +2554,8 @@
      "correct": false,
      "why": "not the first action."
     }
-   ]
+   ],
+   "explain": "During a 'tet spell' (hypercyanotic spell), more blood bypasses the lungs through the VSD. The knee-chest position (squatting) raises systemic vascular resistance, so more blood goes to the lungs. Calm the child, give oxygen, and expect morphine, IV fluids and propranolol if the spell continues. Crying worsens the spell."
   },
   {
    "id": "pd-rheumatic-fever-q1",
@@ -2565,7 +2583,8 @@
      "correct": false,
      "why": "no role."
     }
-   ]
+   ],
+   "explain": "Repeat group A streptococcal throat infections cause recurrences of rheumatic fever, each damaging the heart valves further (rheumatic heart disease). Secondary prophylaxis with benzathine penicillin IM every 3–4 weeks prevents this. It continues for years: at least 5 years or until 21 years without carditis, and longer if the heart is affected. Adherence is the key teaching."
   },
   {
    "id": "pd-croup-epi-bronch-q1",
@@ -2593,7 +2612,8 @@
      "correct": true,
      "why": "can trigger complete airway obstruction."
     }
-   ]
+   ],
+   "explain": "Sudden high fever, drooling, difficulty swallowing and a tripod position suggest epiglottitis. The swollen epiglottis can block the airway completely. Never examine the throat with a tongue depressor or force the child to lie down, because this can trigger total obstruction. Keep the child calm on the mother's lap, give oxygen as tolerated, and prepare for an emergency airway."
   },
   {
    "id": "pd-asthma-q1",
@@ -2621,7 +2641,8 @@
      "correct": false,
      "why": "drowsiness may be from hypoxia and CO2 retention."
     }
-   ]
+   ],
+   "explain": "In a severe asthma attack, wheeze needs air flow. When almost no air moves, the wheeze disappears: a 'silent chest'. Together with drowsiness, exhaustion, cyanosis or inability to talk, it means a life-threatening attack with rising CO2 and failing breathing. Give oxygen, continuous salbutamol and steroids, and call for urgent help."
   },
   {
    "id": "pd-agn-nephrotic-q1",
@@ -2649,7 +2670,8 @@
      "correct": false,
      "why": "proteinuria 4+ points to the kidney."
     }
-   ]
+   ],
+   "explain": "Nephrotic syndrome typically affects children aged 2–6. It shows heavy proteinuria (3+ to 4+, frothy urine), low albumin, generalised oedema (starting around the eyes) and high cholesterol, usually with normal BP and no haematuria. It is treated with prednisolone. Acute glomerulonephritis shows haematuria (cola-coloured urine), hypertension and mild oedema, often after a strep infection."
   },
   {
    "id": "pd-febrile-seizure-q1",
@@ -2677,7 +2699,8 @@
      "correct": false,
      "why": "never give oral drugs during a seizure."
     }
-   ]
+   ],
+   "explain": "During a febrile seizure, protect the child: turn him on his side to keep the airway clear and let saliva drain, move away hard objects, loosen clothing and note the time. Never put anything in the mouth, restrain the limbs or give oral drugs during a fit. If it lasts more than 5 minutes, give rectal diazepam. Afterwards, treat the fever and find its cause."
   },
   {
    "id": "pd-meningitis-q1",
@@ -2705,7 +2728,8 @@
      "correct": true,
      "why": "bulging fontanelle + fever + irritability in an infant."
     }
-   ]
+   ],
+   "explain": "In infants, the classic neck stiffness of meningitis is often absent. Instead look for a bulging fontanelle, fever, irritability, high-pitched cry, poor feeding, vomiting, lethargy and convulsions. A bulging fontanelle with fever suggests raised intracranial pressure from meningitis, so do a lumbar puncture and start antibiotics urgently. Dehydration causes a sunken fontanelle."
   },
   {
    "id": "pd-hydrocephalus-sb-q1",
@@ -2733,7 +2757,8 @@
      "correct": false,
      "why": "the sac must be covered and kept moist."
     }
-   ]
+   ],
+   "explain": "A myelomeningocele sac contains nerves and spinal cord and can rupture or become infected (meningitis). Before surgery, keep the baby prone (or side-lying) so nothing presses on the sac. Cover it with a sterile, moist, non-stick dressing (warm normal saline) to keep it from drying. Watch for leakage and for signs of hydrocephalus (head circumference)."
   },
   {
    "id": "pd-sickle-cell-q1",
@@ -2761,7 +2786,8 @@
      "correct": true,
      "why": "fluids reduce sickling; pain control is essential."
     }
-   ]
+   ],
+   "explain": "In a sickle cell pain (vaso-occlusive) crisis, sickled red cells block small vessels, causing severe pain and tissue ischaemia. The priorities are hydration (oral or IV fluids), which thins the blood and reduces sickling, and strong pain relief, often opioids. Keep the child warm, give oxygen if hypoxic, and treat infection. Cold and dehydration trigger sickling."
   },
   {
    "id": "pd-hiv-q1",
@@ -2789,7 +2815,8 @@
      "correct": false,
      "why": "also detects maternal antibodies."
     }
-   ]
+   ],
+   "explain": "Babies of HIV-positive mothers carry maternal HIV antibodies for up to 18 months, so antibody tests (rapid test, ELISA) can be positive even if the baby is not infected. Under 18 months, HIV is diagnosed by virological tests that detect the virus itself: DNA PCR, done at 6 weeks in Ethiopia. Antibody tests are used from 18 months and after breastfeeding ends."
   },
   {
    "id": "pd-poisoning-choking-q1",
@@ -2817,7 +2844,8 @@
      "correct": false,
      "why": "harmful and causes vomiting."
     }
-   ]
+   ],
+   "explain": "Kerosene is a hydrocarbon. The main danger is aspiration into the lungs, causing chemical pneumonitis; coughing after ingestion suggests some aspiration may have happened. Do not induce vomiting, do not give activated charcoal (it does not bind hydrocarbons), and do not give salt water. Monitor breathing, give oxygen if needed, and observe for at least 6 hours."
   },
   {
    "id": "pd-drug-calc-q1",
@@ -2845,7 +2873,8 @@
      "correct": true,
      "why": "20 × 10 = 200 mg; 200 ÷ 250 × 5 = 4 ml."
     }
-   ]
+   ],
+   "explain": "First find the dose in mg: 20 kg × 10 mg/kg = 200 mg. Then convert to mL: dose ÷ concentration × volume = 200 ÷ 250 × 5 = 4 mL. Check that it makes sense: 200 mg is a bit less than 250 mg, so the volume should be a bit less than 5 mL. In children, always calculate by weight and double-check."
   },
   {
    "id": "pd-child-abuse-q1",
@@ -2873,7 +2902,8 @@
      "correct": false,
      "why": "suspicion is enough to protect and report."
     }
-   ]
+   ],
+   "explain": "When abuse is suspected, the priority is the child's safety: do not send the child home into danger. Document findings objectively: describe the injuries (size, shape, colour, location), use the exact words of the child and parents, and take photos if allowed. Report to the right authority according to policy. Do not confront or accuse the parents, which can endanger the child."
   },
   {
    "id": "bank-q021",
@@ -2902,7 +2932,8 @@
      "why": "wouldn't cause wheeze and asymmetric breath sounds."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Inhaled foreign bodies usually lodge in a main bronchus, most often the right, which is wider, shorter and more vertical. A bronchial foreign body causes sudden cough and choking, then one-sided wheeze, reduced air entry and asymmetric breath sounds. A tracheal foreign body affects both sides and causes stridor. Removal is by bronchoscopy."
   },
   {
    "id": "bank-q022",
@@ -2931,7 +2962,8 @@
      "why": "a late, non-specific sign."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Cardiac arrest is confirmed by an unresponsive child, no normal breathing, and no central pulse (brachial in infants, carotid or femoral in children) checked for no more than 10 seconds. If no pulse, or the heart rate is under 60/min with poor perfusion in a child, start chest compressions right away. Do not waste time on BP or urine output."
   },
   {
    "id": "bank-q023",
@@ -2960,7 +2992,8 @@
      "why": "starts at 6 weeks, not first."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "A baby is high-risk for HIV if the mother was diagnosed at or after delivery, was not on ART, or has a high viral load, and especially if she is breastfeeding. High-risk infants get dual prophylaxis: AZT + NVP, given for 6 weeks and extended to 12 weeks if breastfeeding. Low-risk infants get NVP alone for 6 weeks. Co-trimoxazole starts at 6 weeks, with DNA PCR testing."
   },
   {
    "id": "bank-q024",
@@ -2989,7 +3022,8 @@
      "why": "no central line before the illness."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Early-onset neonatal sepsis (in the first 72 hours) comes from organisms acquired from the mother during labour and delivery. Risk factors: maternal fever or infection (chorioamnionitis, foul discharge), membranes ruptured over 18 hours, preterm labour, and maternal GBS. Late-onset sepsis comes from the environment: the cord, hospital infection, and lines. Treat with ampicillin and gentamicin."
   },
   {
    "id": "bank-q025",
@@ -3018,7 +3052,8 @@
      "why": "gonococcal eye infection in a newborn needs systemic ceftriaxone."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Pus from both eyes in a newborn whose mother had an STI suggests ophthalmia neonatorum. Gonococcal infection (usually days 2–5) can rapidly destroy the cornea and cause blindness. Treat with a single dose of ceftriaxone IM (50 mg/kg, max 125 mg), plus frequent saline eye washes. Also treat the mother and her partner. Chlamydial conjunctivitis is treated with oral erythromycin."
   },
   {
    "id": "bank-q026",
@@ -3047,7 +3082,8 @@
      "why": "too much for infant IM vaccines."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "The pneumococcal conjugate vaccine (PCV) protects against pneumococcal pneumonia, meningitis and sepsis. It is given as 0.5 mL IM into the anterolateral thigh at 6, 10 and 14 weeks. Penta and IPV are also 0.5 mL IM. BCG is 0.05 mL intradermal for infants (0.1 mL for older children). OPV is 2 drops by mouth."
   },
   {
    "id": "bank-q027",
@@ -3076,7 +3112,8 @@
      "why": "for pneumonia (fast breathing), which she doesn't have."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "For a child aged 12 months to 5 years, fast breathing is 40/min or more. A breathing rate of 38/min, SpO2 95%, no chest indrawing, no stridor and no danger signs is 'cough or cold' (no pneumonia). Manage at home: soothe the throat and relieve cough with a safe remedy, continue feeding and fluids, and return if breathing becomes fast or difficult or the child gets worse."
   },
   {
    "id": "bank-q028",
@@ -3105,7 +3142,8 @@
      "why": "low body temperature."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Sunken eyes, a dry mouth, eager thirst and a skin pinch that goes back slowly after watery stools mean dehydration. In SAM, dehydration is hard to judge (wasting also causes slow skin pinch and sunken eyes), and fluids can easily cause heart failure. Rehydrate slowly with ReSoMal by mouth or NG, not standard ORS, and use IV fluids only for shock."
   },
   {
    "id": "bank-q029",
@@ -3134,7 +3172,8 @@
      "why": "not a defined category."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Treatment failure on ART can be clinical, immunological or virological. Clinical failure is new or recurrent WHO stage 4 conditions (such as PJP or oesophageal candidiasis) after at least 6 months of ART. Immunological failure is a falling or persistently low CD4. Virological failure is a viral load above 1,000 copies/mL on two tests 3 months apart, with adherence support. Here the CD4 is fine and the viral load unknown, so it is clinical failure."
   },
   {
    "id": "bank-q030",
@@ -3163,7 +3202,8 @@
      "why": "provides iron for iron-deficiency anemia."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Fatigue with palmar and conjunctival pallor in a 7-month-old suggests iron-deficiency anaemia. Iron stores from birth run low after 6 months, and this baby lacks breast milk. Give iron-rich complementary foods (iron-fortified cereals, meat, eggs, legumes, dark leafy greens) and iron supplements as prescribed, plus deworming at the right age. Cow's milk before 12 months worsens anaemia."
   },
   {
    "id": "bank-q031",
@@ -3192,7 +3232,8 @@
      "why": "2.3 kg is low birth weight."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Gestational age: preterm is under 37 completed weeks, term is 37–41 weeks, post-term is 42 weeks or more. Birth weight: low birth weight is under 2,500 g, very low under 1,500 g, extremely low under 1,000 g. A baby born at 35 weeks weighing 2.3 kg is both preterm and low birth weight, and both raise the risk of jaundice, hypothermia, hypoglycaemia and infection."
   },
   {
    "id": "bank-q032",
@@ -3221,7 +3262,8 @@
      "why": "correct reversible causes first."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Subtle seizures (lip smacking, sucking, eye deviation, apnoea) are common in newborns. Hypoglycaemia is the most common and most easily reversible cause, especially in the first hours after birth. Check the blood glucose immediately and treat low glucose (IV 10% dextrose 2 mL/kg) before giving anticonvulsants. Other causes include asphyxia, infection and low calcium or magnesium."
   },
   {
    "id": "bank-q033",
@@ -3250,7 +3292,8 @@
      "why": "chronic cough, weight loss."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Croup (laryngotracheobronchitis), usually viral, affects children of 6 months to 3 years. It causes a barking, seal-like cough, a hoarse voice and inspiratory stridor, often worse at night. Stridor in a calm child means severe croup. Treat with oral dexamethasone, and add nebulised adrenaline for severe cases. Keep the child calm."
   },
   {
    "id": "bank-q034",
@@ -3279,7 +3322,8 @@
      "why": "chronic = stunting (height-for-age)."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "By the older percent-of-median method, weight-for-height of 80–90% was mild, 70–80% moderate and under 70% severe acute malnutrition. At 65%, this child has SAM, which now corresponds to a Z-score below −3. With no complications and a good appetite, the child can be treated in OTP with RUTF. Stunting is low height-for-age."
   },
   {
    "id": "pe-q162",
@@ -3308,7 +3352,8 @@
      "why": "pneumococcal vaccine starts at 6 weeks and is an injection."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "At birth, Ethiopian babies get BCG (0.05 mL intradermal in the right upper arm) and OPV0 (2 drops by mouth). OPV0 is the birth dose of oral polio vaccine, given ideally within the first 2 weeks. The routine series (Penta, PCV, OPV1–3, Rota) starts at 6 weeks."
   },
   {
    "id": "pe-q163",
@@ -3337,7 +3382,8 @@
      "why": "stridor is upper-airway; the danger signs make this severe."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "In IMNCI, any general danger sign (not able to drink, vomits everything, convulsions, lethargic or unconscious) or stridor in a calm child means 'severe pneumonia or very severe disease'. Give the first dose of an appropriate antibiotic (such as IM ampicillin plus gentamicin), treat to prevent low blood sugar, and refer urgently. Chest indrawing alone, without these, is classified as pneumonia in the current IMNCI."
   },
   {
    "id": "pe-q164",
@@ -3366,7 +3412,8 @@
      "why": "MAM is WFH -3 to -2 or MUAC 11.5–12.5 cm without edema."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "This child meets all SAM criteria: bilateral oedema +++, MUAC 9 cm (under 11.5) and WFH below −3 Z. Medical complications (vomiting, convulsion, fast breathing), +++ oedema and a failed appetite test make it complicated SAM. Admit to a stabilization center for phase 1: F-75, antibiotics, and treatment of hypoglycaemia, hypothermia and infection."
   },
   {
    "id": "pe-q165",
@@ -3395,7 +3442,8 @@
      "why": "F-100 is the transition/rehabilitation milk; phase one uses F-75."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Children with complicated SAM often have hidden infection without fever. All are given routine systemic antibiotics on admission: ampicillin plus gentamicin first line (amoxicillin for uncomplicated SAM). Other routine care includes F-75 in phase 1, treating and preventing hypoglycaemia and hypothermia, and later folic acid, measles vaccine and deworming. Iron is not given early."
   },
   {
    "id": "pe-q166",
@@ -3424,7 +3472,8 @@
      "why": "oral thrush does not cause severe breathing difficulty."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Pneumocystis jirovecii pneumonia (PCP/PJP) is a common and often fatal opportunistic infection in HIV-infected infants and children, especially those under 1 year. It causes severe fast breathing, hypoxia and cyanosis with little fever or few chest signs. It is treated with high-dose co-trimoxazole plus steroids. Co-trimoxazole prophylaxis from 6 weeks prevents it."
   },
   {
    "id": "pe-q167",
@@ -3453,7 +3502,8 @@
      "why": "no negative test yet, and breastfeeding exposure continues."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "An HIV-exposed infant is any baby born to an HIV-positive mother until the baby's status is confirmed. The baby gets ARV prophylaxis (NVP, or AZT + NVP if high risk), co-trimoxazole from 6 weeks, DNA PCR at 6 weeks, and follow-up until final status is known, 18 months or 6 weeks after breastfeeding ends. Only confirmed infants are called HIV-infected."
   },
   {
    "id": "pe-q168",
@@ -3482,7 +3532,8 @@
      "why": "normal is 15."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "GCS = eyes (4) + verbal (5) + motor (6), from 3 to 15. Eyes open to pain = 2. Sounds only (no words) = 2. Abnormal flexion to pain = 3. Total 7. GCS 13–15 is mild, 9–12 moderate, and 8 or less severe brain injury. A GCS of 8 or less means the child cannot protect the airway: secure it and refer urgently."
   },
   {
    "id": "pe-q169",
@@ -3511,7 +3562,8 @@
      "why": "airway must be opened before breaths, and compressions come first."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Current BLS follows C-A-B: compressions, airway, breathing. Chest compressions keep blood flowing to the brain and heart, and starting them first avoids delay. For children, compress at least one-third of the chest depth at 100–120/min, with 30:2 for one rescuer and 15:2 for two. In children (often arrested from lack of oxygen) and drowning, early rescue breaths are especially important."
   },
   {
    "id": "pe-q170",
@@ -3540,7 +3592,8 @@
      "why": "wrong age group."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "A neonate is a baby under 28 days. Neonatal danger signs include: not able to feed or poor sucking, convulsions, vomiting everything, fast breathing (60/min or more), severe chest indrawing, grunting or gasping, central cyanosis, temperature 37.5 °C or above or below 35.5 °C, and lethargy. They suggest possible serious bacterial infection: give the first dose of ampicillin and gentamicin, keep warm and refer urgently."
   },
   {
    "id": "pe-q171",
@@ -3569,7 +3622,8 @@
      "why": "cord clamping is delayed 1–3 minutes."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Essential newborn care starts by drying the baby thoroughly with a warm, dry cloth immediately after birth. Drying prevents heat loss and stimulates breathing. While drying, check breathing. Then place the baby skin to skin on the mother's chest, delay cord clamping by 1–3 minutes, and start breastfeeding within the first hour. A baby not breathing after drying needs bag-and-mask ventilation."
   },
   {
    "id": "pe-q172",
@@ -3598,7 +3652,8 @@
      "why": "no jaundice is described; fever and breathing problems point to infection."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Neonatal sepsis is grouped by when it starts. Early-onset (first 72 hours) comes from the mother during labour and birth. Late-onset (after 72 hours, up to 28 days) comes from the environment, the community or the hospital (cord, skin, hands). A 1-week-old with poor sucking, fever, cyanosis, breathing problems and poor weight gain has late-onset sepsis. Treat with IV ampicillin and gentamicin."
   },
   {
    "id": "pe-q173",
@@ -3627,7 +3682,8 @@
      "why": "bowel disease of preterms: distension, bloody stool."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Down syndrome (trisomy 21) features: flat face and nasal bridge, upward-slanting eyes with epicanthic folds, small ears, short neck, short broad hands with a single palmar crease, poor muscle tone, and a gap between the first and second toes. The risk rises sharply with maternal age over 35. These babies often have heart defects (AVSD), so they need a heart check."
   },
   {
    "id": "pe-q174",
@@ -3656,7 +3712,8 @@
      "why": "primaquine is an add-on (gametocytes/vivax), never a cure for falciparum alone."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Uncomplicated P. falciparum malaria (no danger signs, able to drink) is treated in Ethiopia with artemether-lumefantrine (Coartem) for 3 days, dosed by weight, taken with fatty food or milk. A single low dose of primaquine may be added to block transmission. Chloroquine is for P. vivax, and IV artesunate is for severe malaria."
   },
   {
    "id": "pe-q175",
@@ -3685,7 +3742,8 @@
      "why": "no fever, Koplik spots or cough pattern."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Measles shows a high fever with the 3 Cs (cough, coryza or runny nose, conjunctivitis or red eyes), then Koplik spots (white spots on the inner cheek) and a red blotchy rash that starts on the face and behind the ears and spreads down the body. It is most common in unvaccinated children. Give vitamin A, and watch for pneumonia, diarrhoea, eye damage and encephalitis."
   },
   {
    "id": "pe-q176",
@@ -3714,7 +3772,8 @@
      "why": "needs an aspiration history."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Lobar pneumonia is a typical bacterial pneumonia (usually Streptococcus pneumoniae) that fills one lobe with exudate (consolidation). Signs over that lobe: dullness to percussion, crackles, bronchial breathing and increased vocal resonance, plus fever, cough and fast breathing. Interstitial and atypical pneumonias give diffuse signs without lobar dullness."
   },
   {
    "id": "pe-q177",
@@ -3743,7 +3802,8 @@
      "why": "a cause, not the syndrome described."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Congestive heart failure in children shows tiredness and sweating with feeding or exercise, failure to thrive, fast breathing, tachycardia, gallop rhythm, an enlarged liver, ascites, oedema and raised JVP. Rheumatic, congenital and valvular heart disease are possible causes, but the picture described is the failure itself. Treat with diuretics, other heart failure drugs, and oxygen as needed."
   },
   {
    "id": "pe-q178",
@@ -3772,7 +3832,8 @@
      "why": "Wilms tumor presents as an abdominal mass."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Nephrotic syndrome is massive proteinuria, low serum albumin, generalised oedema (starting with a puffy face, then ascites) and high cholesterol. BP is usually normal and there is little or no blood in the urine. It is common in children aged 2–7 and treated with prednisolone. Glomerulonephritis shows haematuria, hypertension and less protein."
   },
   {
    "id": "pe-q179",
@@ -3801,7 +3862,8 @@
      "why": "a chronic non-progressive motor disorder."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Fever, a purpuric (non-blanching) rash, shock, reduced consciousness and meningeal signs (positive Kernig, neck stiffness) point to meningococcal meningitis with septicaemia (Neisseria meningitidis). It can kill within hours. Give IV ceftriaxone immediately, without waiting for a lumbar puncture, and treat shock. Close contacts need prophylaxis."
   },
   {
    "id": "pe-q180",
@@ -3830,7 +3892,8 @@
      "why": "polyuria without high glucose or ketones."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Type 1 diabetes in children often first presents as diabetic ketoacidosis (DKA). It starts with the classic 3 Ps (polyuria, polydipsia, polyphagia) and weight loss. Then come vomiting, abdominal pain, deep fast Kussmaul breathing, fruity (acetone) breath, dehydration and drowsiness. Treat with careful IV fluids, insulin and potassium. Type 2 diabetes is rare in children."
   },
   {
    "id": "pe-q181",
@@ -3859,7 +3922,8 @@
      "why": "a steroid can worsen infection."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Impetigo is a superficial bacterial skin infection by Staphylococcus aureus or Streptococcus pyogenes. Blisters or pustules rupture and leave honey-coloured crusts. Limited impetigo is treated with topical antibiotics after washing the crusts. Widespread impetigo needs an oral anti-staphylococcal antibiotic such as cloxacillin (or cephalexin). Antifungals, antivirals and steroids are wrong."
   },
   {
    "id": "pe-q182",
@@ -3888,7 +3952,8 @@
      "why": "only for very high bilirubin."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "Physiological jaundice appears after 24 hours, peaks on days 3–5, spreads from the face downward, and fades within 1–2 weeks in a term baby. A well, feeding term baby with jaundice on the face only and bilirubin of 8 mg/dL on day 3 needs no treatment. Reassure the mother, encourage frequent breastfeeding, and return if the yellow spreads to the palms and soles."
   },
   {
    "id": "pe-q183",
@@ -3917,7 +3982,8 @@
      "why": "that is about duration (14+ days)."
     }
    ],
-   "source": "2015 Model Exam"
+   "source": "2015 Model Exam",
+   "explain": "IMNCI dehydration. Severe: two of lethargic or unconscious, sunken eyes, not able to drink or drinking poorly, skin pinch very slow (over 2 s); treat with Plan C. Some: two of restless or irritable, sunken eyes, drinks eagerly, skin pinch slow; treat with Plan B, ORS 75 mL/kg over 4 hours. No dehydration: not enough signs; treat with Plan A at home."
   },
   {
    "id": "pe-q184",
@@ -3946,7 +4012,8 @@
      "why": "not linked."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Ophthalmia neonatorum (pus from the eyes in the first month) is mostly caused by gonorrhoea or chlamydia passed from the mother during birth. Having multiple sexual partners raises her STI risk. Hypertension, diabetes and malaria do not cause eye discharge. Prevent it with tetracycline eye ointment at birth, and treat with ceftriaxone (gonococcal) or erythromycin (chlamydial)."
   },
   {
    "id": "pe-q185",
@@ -3975,7 +4042,8 @@
      "why": "too late."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Breastfeed exclusively for the first 6 months: breast milk meets all needs. Start complementary foods at 6 months while continuing breastfeeding up to 2 years or beyond. Starting earlier raises the risk of diarrhoea and reduces breast milk intake. Starting later leads to malnutrition, because breast milk alone no longer gives enough energy, iron and zinc."
   },
   {
    "id": "pe-q186",
@@ -4004,7 +4072,8 @@
      "why": "no fast heart rate is described."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "A convulsion in a neonate is first treated as possible hypoglycaemia, the most common and quickly reversible cause, especially in a cold, poorly feeding baby. Give 10% dextrose 2 mL/kg IV (or by NG tube if no IV) and check glucose. If seizures continue, give phenobarbital. Hypothermia is treated with warming."
   },
   {
    "id": "pe-q187",
@@ -4033,7 +4102,8 @@
      "why": "in a malaria area, classify as malaria."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "In IMNCI, a child with fever living in or visiting a malaria-risk area is tested with an RDT or blood film. When no test is available and there is no other obvious cause of fever (such as measles, pneumonia or ear infection), the child is classified and treated as malaria. Unnecessary antimalarials are reduced by testing whenever possible."
   },
   {
    "id": "pe-q188",
@@ -4062,7 +4132,8 @@
      "why": "a localized abscess with a clear head."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Cellulitis is a spreading bacterial infection of the deeper skin and subcutaneous tissue (usually streptococcus or staphylococcus) that often follows a break in the skin. It shows a painful, red, warm, swollen area with unclear borders, plus fever and malaise. Treat with antibiotics (cloxacillin, or IV if severe), elevate the part, and mark the edge to watch spread."
   },
   {
    "id": "pe-q189",
@@ -4091,7 +4162,8 @@
      "why": "mainly causes bronchiolitis."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Croup is most often caused by parainfluenza virus, especially type 1. Others include RSV, influenza and adenovirus. It causes a barking cough, hoarse voice and inspiratory stridor, usually in children of 6 months to 3 years, often worse at night. RSV mainly causes bronchiolitis in infants, and rhinovirus causes the common cold."
   },
   {
    "id": "pe-q190",
@@ -4120,7 +4192,8 @@
      "why": "no role."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "Mastoiditis is infection of the mastoid bone behind the ear, usually a complication of middle ear infection. IMNCI: a tender swelling behind the ear means mastoiditis, a severe classification. Give the first dose of an injectable antibiotic (such as ceftriaxone, or ampicillin plus gentamicin) and paracetamol for pain, then refer urgently. It can spread to cause meningitis or brain abscess."
   },
   {
    "id": "pe-q191",
@@ -4149,7 +4222,8 @@
      "why": "asymptomatic or lymph node swelling only."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "WHO paediatric HIV staging. Stage III includes unexplained moderate malnutrition not responding to treatment, persistent diarrhoea, persistent fever, oral candidiasis after 6 weeks of age, pulmonary TB, severe recurrent bacterial pneumonia, and LIP. Stage IV includes severe wasting or SAM not responding to treatment, PCP, oesophageal candidiasis and extrapulmonary TB."
   },
   {
    "id": "pe-q192",
@@ -4178,7 +4252,8 @@
      "why": "complicated SAM: stabilize (sugar, warmth), first-dose antibiotic, refer to a stabilization center."
     }
    ],
-   "source": "2016 Exit Exam (recalled)"
+   "source": "2016 Exit Exam (recalled)",
+   "explain": "This infant has complicated SAM: MUAC under 11.5 cm, WFL below −3 Z, oedema, and a complication (hypoglycaemia, glucose under 54 mg/dL in SAM). At a health center: treat hypoglycaemia (10% glucose orally or by NG, or IV if unconscious), keep warm, give the first dose of antibiotics, and refer to a stabilization center. OTP is only for uncomplicated SAM."
   },
   {
    "id": "pe-q193",
@@ -4207,7 +4282,8 @@
      "why": "too slow and unsafe."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Night cough, chest tightness and wheeze point to asthma. Chest indrawing, cyanosis and SpO2 of 68% mean a severe, life-threatening attack with hypoxia. Give oxygen at once to reach SpO2 of 94% or more, and inhaled salbutamol by spacer or nebuliser, repeated every 20 minutes. Add systemic steroids, and admit for close monitoring."
   },
   {
    "id": "pe-q194",
@@ -4236,7 +4312,8 @@
      "why": "major criterion."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The Jones criteria for rheumatic fever. Major: carditis, migratory polyarthritis, Sydenham chorea, erythema marginatum, subcutaneous nodules. Minor: fever, arthralgia (joint pain without swelling), raised ESR or CRP, prolonged PR interval on ECG. Diagnosis needs evidence of a recent strep infection plus 2 major, or 1 major and 2 minor, criteria."
   },
   {
    "id": "pe-q195",
@@ -4265,7 +4342,8 @@
      "why": "shows response to diuretics and fluid balance."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "In nephrotic syndrome on diuretics, measure intake and output and weigh daily (same time, same scale, same clothes). This shows whether the oedema is going down and warns of dehydration or low blood volume from too much diuresis. Also check urine protein, watch for infection and blood clots, give a no-added-salt diet, and protect oedematous skin."
   },
   {
    "id": "pe-q196",
@@ -4294,7 +4372,8 @@
      "why": "reduces contamination."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "A clean-catch midstream urine sample is the best non-invasive method for a toilet-trained child. Clean the genital area, let the first part of the stream go, then collect the middle part in a sterile container. This reduces contamination from skin and genital bacteria, which causes false-positive cultures. Send it to the lab promptly or refrigerate it."
   },
   {
    "id": "pe-q197",
@@ -4323,7 +4402,8 @@
      "why": "unconscious with low sugar: give 10% glucose (5 ml/kg) IV now."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "This child has complicated SAM and is unconscious with very low glucose and convulsions, which is a life-threatening emergency. First give 10% glucose 5 mL/kg IV (or by NG tube if no IV), then F-75 feeds, warmth and antibiotics. Do not use concentrated glucose such as 40% or 50%, which irritates veins and causes swings in glucose. In SAM, use ReSoMal, not standard ORS."
   },
   {
    "id": "pe-q198",
@@ -4352,7 +4432,8 @@
      "why": "the birth dose is critical."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Babies of HBsAg-positive mothers should get hepatitis B vaccine and hepatitis B immunoglobulin (HBIG) at birth, ideally within 12–24 hours, at different sites. HBIG gives immediate antibodies, and the vaccine builds lasting immunity. Together they prevent over 90% of transmission. The baby then completes the Penta series, and breastfeeding is safe."
   },
   {
    "id": "pe-q199",
@@ -4381,7 +4462,8 @@
      "why": "not the priority."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Prioritise life-threatening problems. A glucose of 38 mg/dL with convulsions and lethargy is severe hypoglycaemia, which can cause brain damage and death within minutes, so it comes first. Give 10% glucose, then start frequent feeds and keep warm. Malnutrition, anaemia (Hb 9) and fatigue are important but are addressed after stabilising."
   },
   {
    "id": "pe-q200",
@@ -4410,7 +4492,8 @@
      "why": "discard."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "The vaccine vial monitor (VVM) is a heat-sensitive square inside a circle on the vial label. It darkens with cumulative heat exposure. If the inner square is lighter than the outer circle, the vaccine is usable (if not expired). Once the square matches or is darker than the circle, the vaccine has had too much heat: discard it. VVM does not show freezing; use the shake test for that."
   },
   {
    "id": "pe-q201",
@@ -4439,7 +4522,8 @@
      "why": "not an IMNCI class."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "IMNCI young infant jaundice: severe jaundice is jaundice in the first 24 hours of life, or yellow palms and soles at any age. These need urgent referral for phototherapy or exchange. Jaundice is yellow skin or eyes after the first day without yellow palms and soles; advise breastfeeding and follow-up. No jaundice means no yellow colour."
   },
   {
    "id": "pe-q202",
@@ -4468,7 +4552,8 @@
      "why": "eager drinking + slow skin pinch = some dehydration → Plan B."
     }
    ],
-   "source": "2016 Model Exam"
+   "source": "2016 Model Exam",
+   "explain": "Two signs (drinks eagerly and slow skin pinch) mean some dehydration, so use IMNCI Plan B: ORS 75 mL/kg over 4 hours at the clinic. Show the mother how to give it in small sips, continue breastfeeding, and reassess after 4 hours. Plan A is home fluids for no dehydration. Plan C is IV Ringer's for severe dehydration. ReSoMal is only for SAM."
   },
   {
    "id": "pe-q203",
@@ -4497,7 +4582,8 @@
      "why": "a general term; the clinical diagnosis is asphyxia."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Birth asphyxia is failure to start or keep up breathing at birth, causing lack of oxygen. The baby does not cry or breathe, is floppy (poor tone) and has weak reflexes such as the Moro. Preterm babies are at higher risk. Start resuscitation immediately: dry and stimulate, clear the airway if needed, and bag-and-mask ventilation within the golden minute."
   },
   {
    "id": "pe-q204",
@@ -4526,7 +4612,8 @@
      "why": "cardiac arrest: start compressions and breaths."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "An unresponsive child who is not breathing and has no pulse is in cardiac arrest. Start CPR immediately: chest compressions (at least one-third of the chest depth, 100–120/min) with rescue breaths, 30:2 for a single rescuer or 15:2 for two. Call for help and an AED. Gastric lavage and NG feeding have no role."
   },
   {
    "id": "pe-q205",
@@ -4555,7 +4642,8 @@
      "why": "fast breathing (≥50/min at 2–12 months) without danger signs."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "IMNCI fast breathing: 50/min or more at 2–12 months, 40/min or more at 12 months to 5 years, 60/min or more under 2 months. A 2-month-old breathing 50/min with cough, without danger signs or stridor, is classified as pneumonia. Treat with oral amoxicillin, give home care advice, and follow up in 3 days."
   },
   {
    "id": "pe-q206",
@@ -4584,7 +4672,8 @@
      "why": "the most common serious complication of measles."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Pneumonia, viral or secondary bacterial, is the most common serious complication of measles and its main cause of death. It explains the need for oxygen. Other complications include diarrhoea, otitis media, croup, mouth ulcers, eye damage (corneal ulcers and blindness), malnutrition and, rarely, encephalitis. Vitamin A reduces complications."
   },
   {
    "id": "pe-q207",
@@ -4613,7 +4702,8 @@
      "why": "there is no wound."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Septic arthritis is a bacterial infection of a joint, often from Staphylococcus aureus. It can destroy cartilage within days. The key treatment is prompt IV antibiotics (such as cloxacillin plus ceftriaxone), usually with drainage of the joint by aspiration or surgery. Rest and splint the joint, and give pain relief. Nutrition is only supportive."
   },
   {
    "id": "pe-q208",
@@ -4642,7 +4732,8 @@
      "why": "he can drink; not everything is vomited."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "IMNCI general danger signs: not able to drink or breastfeed, vomits everything, convulsions during this illness, and lethargic or unconscious. Even one convulsion at home during the illness counts, even if the child now seems well. It means a severe classification: give pre-referral treatment and refer urgently. Fever and cough are not danger signs."
   },
   {
    "id": "pe-q209",
@@ -4671,7 +4762,8 @@
      "why": "antifungal for oral candidiasis."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "White curd-like patches on the tongue and palate that do not wipe off easily are oral thrush (candidiasis). Recurrent infections with thrush after 6 weeks of age may suggest HIV. Treat with nystatin oral suspension 4 times daily for 7 days (or miconazole gel). Check breastfeeding, and treat the mother's nipples if needed. Steroids and antibiotics worsen thrush."
   },
   {
    "id": "pe-q210",
@@ -4700,7 +4792,8 @@
      "why": "RLQ pain on pressing the LLQ."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "Rovsing's sign is pain in the right lower quadrant when the left lower quadrant is pressed, supporting appendicitis. Other signs include McBurney's point tenderness, rebound tenderness, the psoas sign and the obturator sign. Kernig and Brudzinski are meningeal signs, and Barlow is a test for hip dysplasia in infants."
   },
   {
    "id": "pe-q211",
@@ -4729,7 +4822,8 @@
      "why": "after clearing the airway."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "A newborn with severe breathing difficulty, cyanosis and inability to suck needs the airway cleared and opened first: position the head neutral and suction the mouth then nose if there are secretions. Then support breathing (bag-and-mask or oxygen) and circulation. Warmth is given throughout, but airway and breathing come first."
   },
   {
    "id": "pe-q212",
@@ -4758,7 +4852,8 @@
      "why": "an X-ray finding."
     }
    ],
-   "source": "January 2016 Exit Exam"
+   "source": "January 2016 Exit Exam",
+   "explain": "The strongest clue to foreign body aspiration is a history of sudden choking, gagging or a coughing episode while eating or playing with small objects, followed by cough, wheeze or reduced breath sounds on one side. Infection, haemoptysis and atelectasis on X-ray are later or less specific findings. Suspect it in any toddler with sudden respiratory symptoms."
   },
   {
    "id": "pe-q213",
@@ -4787,7 +4882,8 @@
      "why": "assume spinal injury in a head-first fall."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "A head-first fall with loss of consciousness carries a high risk of cervical spine injury. Vomiting and unequal pupils suggest raised intracranial pressure. The first step is to stabilise the neck and spine (manual in-line stabilisation, a collar) while managing the airway with a jaw thrust, breathing and circulation. Raise the head only after the spine is cleared, and refer urgently."
   },
   {
    "id": "pe-q214",
@@ -4816,7 +4912,8 @@
      "why": "safe feeding counseling is an early priority."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "For an HIV-exposed newborn, early priorities are ARV prophylaxis and counselling the mother on safe infant feeding. In Ethiopia this means exclusive breastfeeding for 6 months with the mother on ART, then complementary foods while breastfeeding continues to 12–24 months. Co-trimoxazole starts at 6 weeks with the DNA PCR test. ART is started only if the baby is confirmed infected."
   },
   {
    "id": "pe-q215",
@@ -4845,7 +4942,8 @@
      "why": "poor attachment/suckling = feeding problem."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "In IMNCI, a young infant who is not well attached or not suckling effectively has a feeding problem. Feeding very often (more than 18 times a day) may mean each feed is ineffective. Teach correct positioning and attachment, observe a feed, and follow up in 2 days. Not able to feed at all is a sign of very severe disease."
   },
   {
    "id": "pe-q216",
@@ -4874,7 +4972,8 @@
      "why": "these milestones fit 18 months; sentences come at 2 years."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "At 18 months a child usually walks well, climbs onto furniture, feeds with a spoon (messily), points to and names some body parts, and says about 10–20 words. Simple two-word sentences come around 2 years. At 12 months the child walks with help and says 1–3 words. At 15 months the child walks alone but cannot yet name body parts."
   },
   {
    "id": "pe-q217",
@@ -4903,7 +5002,8 @@
      "why": "no."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "In the current Ethiopian young infant guidelines, an infant aged 7–59 days with fast breathing (60/min or more) as the only sign is classified as pneumonia. This is treated with oral amoxicillin for 7 days at home, with follow-up on day 4. In infants under 7 days, or with any other danger sign, fast breathing means very severe disease: give the first dose and refer."
   },
   {
    "id": "pe-q218",
@@ -4932,7 +5032,8 @@
      "why": "still breastfeeding: exposure continues."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "A breastfed infant of an HIV-positive mother with a negative DNA PCR is still HIV-exposed, because every feed is a new exposure. A positive antibody test at 4 weeks only shows maternal antibodies. The baby continues prophylaxis and co-trimoxazole and is retested. Final status is decided 6 weeks after breastfeeding stops, and by antibody test from 18 months."
   },
   {
    "id": "pe-q219",
@@ -4961,7 +5062,8 @@
      "why": "has a covering sac."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "Gastroschisis is an abdominal wall defect, usually to the right of the umbilicus, with bowel outside the body and no covering sac. Omphalocele is a defect at the umbilicus with organs inside a membrane sac, often with other anomalies. For both, wrap the bowel in sterile moist dressings or plastic wrap, keep the baby warm, pass an NG tube, and refer for surgery."
   },
   {
    "id": "pe-q220",
@@ -4990,7 +5092,8 @@
      "why": "not confirmed."
     }
    ],
-   "source": "2017 Exit Exam Review"
+   "source": "2017 Exit Exam Review",
+   "explain": "In IMNCI, any child with fever and a general danger sign (convulsion, lethargy, unable to drink, vomiting everything) or a stiff neck is classified as very severe febrile disease, whatever the malaria risk. Give the first dose of an antibiotic, the first dose of artesunate if in a malaria area, prevent hypoglycaemia, treat high fever, and refer urgently."
   }
  ]
 }

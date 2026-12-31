@@ -1,7 +1,7 @@
 {
  "course": "Pharmacology",
- "version": 3,
- "updated": "2026-10-05",
+ "version": 4,
+ "updated": "2026-12-31",
  "language": "en",
  "sources": {
   "Gen slide": {
@@ -6737,11 +6737,6 @@
      "why": "she will vomit it."
     },
     {
-     "text": "Rectal suppository",
-     "correct": true,
-     "why": "works when vomiting; suitable for children."
-    },
-    {
      "text": "Subcutaneous injection",
      "correct": false,
      "why": "paracetamol isn't given SC."
@@ -6750,8 +6745,14 @@
      "text": "Transdermal patch",
      "correct": false,
      "why": "too slow; no paracetamol patch."
+    },
+    {
+     "text": "Rectal suppository",
+     "correct": true,
+     "why": "works when vomiting; suitable for children."
     }
-   ]
+   ],
+   "explain": "When a child is vomiting, oral drugs are lost before they are absorbed. A rectal suppository bypasses the stomach, is absorbed through the rectal mucosa, and is easy and painless to give to young children. Paracetamol is given orally, rectally or IV, never SC. The child also needs assessment for the cause of fever and vomiting, and for dehydration."
   },
   {
    "id": "v2-absorption-q1",
@@ -6760,14 +6761,14 @@
    "stem": "A patient takes tetracycline with a glass of milk every morning, and the infection isn't improving. What is the most likely reason?",
    "options": [
     {
-     "text": "The dose is too high",
-     "correct": false,
-     "why": "a high dose wouldn't cause failure."
-    },
-    {
      "text": "Calcium in milk binds tetracycline and reduces absorption",
      "correct": true,
      "why": "milk and antacids form insoluble complexes with tetracycline."
+    },
+    {
+     "text": "The dose is too high",
+     "correct": false,
+     "why": "a high dose wouldn't cause failure."
     },
     {
      "text": "Milk speeds up the stomach",
@@ -6779,7 +6780,8 @@
      "correct": false,
      "why": "it's an oral drug."
     }
-   ]
+   ],
+   "explain": "Tetracyclines bind (chelate) calcium, magnesium, aluminium and iron to form insoluble complexes that the gut cannot absorb. Taking them with milk, dairy, antacids or iron tablets lowers blood levels, and the infection may not respond. Teach patients to take tetracycline on an empty stomach with water, 1 hour before or 2 hours after meals, and away from these products."
   },
   {
    "id": "v2-special-patients-q1",
@@ -6793,21 +6795,22 @@
      "why": "this picture is a drug toxicity."
     },
     {
-     "text": "Gray baby syndrome from immature liver metabolism",
-     "correct": true,
-     "why": "newborns can't metabolize chloramphenicol."
-    },
-    {
      "text": "Allergy to chloramphenicol",
      "correct": false,
      "why": "allergy causes rash or anaphylaxis, not this."
+    },
+    {
+     "text": "Gray baby syndrome from immature liver metabolism",
+     "correct": true,
+     "why": "newborns can't metabolize chloramphenicol."
     },
     {
      "text": "Underdosing",
      "correct": false,
      "why": "it's a toxicity from accumulation."
     }
-   ]
+   ],
+   "explain": "Newborns, especially preterm babies, have an immature liver that cannot conjugate chloramphenicol with glucuronic acid, and immature kidneys that excrete it slowly. The drug builds up and causes gray baby syndrome: ashen grey colour, cyanosis, floppiness, vomiting, hypothermia, circulatory collapse and death. Chloramphenicol is avoided in newborns."
   },
   {
    "id": "v2-interactions-q1",
@@ -6835,7 +6838,8 @@
      "correct": false,
      "why": "the pill may fail."
     }
-   ]
+   ],
+   "explain": "Rifampicin (rifampin) strongly induces liver enzymes (CYP450), so oestrogen and progestin in the pill are broken down faster and contraception can fail. Women on rifampicin should use a different or extra method, such as an IUD, the DMPA injection or condoms, during treatment and for about 4 weeks after. TB treatment must continue."
   },
   {
    "id": "v2-half-life-q1",
@@ -6849,21 +6853,22 @@
      "why": "wide safety margin at normal doses."
     },
     {
-     "text": "Digoxin",
-     "correct": true,
-     "why": "narrow therapeutic index; toxic dose close to effective dose."
-    },
-    {
      "text": "Penicillin",
      "correct": false,
      "why": "wide therapeutic index."
+    },
+    {
+     "text": "Digoxin",
+     "correct": true,
+     "why": "narrow therapeutic index; toxic dose close to effective dose."
     },
     {
      "text": "Vitamin C",
      "correct": false,
      "why": "very safe."
     }
-   ]
+   ],
+   "explain": "Drugs with a narrow therapeutic index have toxic doses close to effective doses, so small changes in level can cause toxicity or failure. These need monitoring of blood levels: digoxin, lithium, phenytoin, theophylline, aminoglycosides (gentamicin), vancomycin, and warfarin (by INR). Penicillin, normal-dose paracetamol and vitamin C have wide safety margins."
   },
   {
    "id": "v2-antagonists-q1",
@@ -6872,14 +6877,14 @@
    "stem": "A child swallowed a mercury-containing substance. Which antidote acts by chemical antagonism?",
    "options": [
     {
-     "text": "Atropine",
-     "correct": false,
-     "why": "competitive antagonist at muscarinic receptors."
-    },
-    {
      "text": "Dimercaprol",
      "correct": true,
      "why": "binds the metal directly and removes it."
+    },
+    {
+     "text": "Atropine",
+     "correct": false,
+     "why": "competitive antagonist at muscarinic receptors."
     },
     {
      "text": "Naloxone",
@@ -6891,7 +6896,8 @@
      "correct": false,
      "why": "functional antagonist of histamine."
     }
-   ]
+   ],
+   "explain": "Antagonism can be chemical, pharmacological or functional. Chemical antagonism: the antidote binds the toxic substance directly and inactivates it, as dimercaprol and other chelators bind heavy metals (mercury, arsenic, lead), and protamine binds heparin. Pharmacological (receptor) antagonism: naloxone at opioid receptors, atropine at muscarinic receptors. Functional (physiological) antagonism: adrenaline opposing histamine through different receptors."
   },
   {
    "id": "v2-adr-q1",
@@ -6919,7 +6925,8 @@
      "correct": false,
      "why": "tolerance means a reduced response."
     }
-   ]
+   ],
+   "explain": "Idiosyncrasy is an abnormal, unpredictable reaction to a normal dose in a few people, often genetically determined, such as aplastic anaemia from chloramphenicol or haemolysis in G6PD deficiency. Side effects are common, expected and dose-related. Overdose is too much drug. Tolerance is a reduced response with repeated use."
   },
   {
    "id": "v2-allergy-q1",
@@ -6933,11 +6940,6 @@
      "why": "too slow and too weak for anaphylaxis."
     },
     {
-     "text": "Adrenaline",
-     "correct": true,
-     "why": "first-line treatment of anaphylactic shock."
-    },
-    {
      "text": "Paracetamol",
      "correct": false,
      "why": "no role."
@@ -6946,8 +6948,14 @@
      "text": "Salbutamol inhaler alone",
      "correct": false,
      "why": "doesn't treat the shock."
+    },
+    {
+     "text": "Adrenaline",
+     "correct": true,
+     "why": "first-line treatment of anaphylactic shock."
     }
-   ]
+   ],
+   "explain": "Wheeze, lip swelling and low BP within minutes of penicillin is anaphylactic shock. IM adrenaline 0.5 mg (0.5 mL of 1:1000) in the outer thigh is the first and most important drug. It raises BP by vasoconstriction, opens the airways and reduces swelling. Repeat every 5 minutes if needed. Also give oxygen and IV fluids. Antihistamines and hydrocortisone are second-line."
   },
   {
    "id": "v2-dependence-q1",
@@ -6975,7 +6983,8 @@
      "correct": false,
      "why": "tolerance is a reduced response while taking the drug."
     }
-   ]
+   ],
+   "explain": "Long-term corticosteroids suppress the body's own cortisol production (HPA axis suppression), and the adrenal glands shrink. Stopping suddenly leaves the body without cortisol, causing acute adrenal insufficiency (Addisonian crisis): weakness, dizziness, hypotension, low sodium and low glucose. It can be fatal. Steroids taken for more than about 2–3 weeks must be tapered slowly."
   },
   {
    "id": "v2-pregnancy-drugs-q1",
@@ -6984,14 +6993,14 @@
    "stem": "At 6 weeks of pregnancy, a woman asks which time is most dangerous for drug-induced birth defects. The nurse's best answer:",
    "options": [
     {
-     "text": "The last month",
-     "correct": false,
-     "why": "growth problems, not major malformations."
-    },
-    {
      "text": "About days 18 to 55, when organs form",
      "correct": true,
      "why": "organogenesis is the most vulnerable period."
+    },
+    {
+     "text": "The last month",
+     "correct": false,
+     "why": "growth problems, not major malformations."
     },
     {
      "text": "Only the first 2 weeks",
@@ -7003,7 +7012,8 @@
      "correct": false,
      "why": "the risk is highest during organ formation."
     }
-   ]
+   ],
+   "explain": "Weeks 3–8 after conception (about days 18–55) is organogenesis, when major organs form, so drugs then are most likely to cause major birth defects. In the first 2 weeks, an 'all or none' effect usually causes miscarriage or no harm. In later pregnancy, drugs mainly affect growth and function. Use drugs in pregnancy only when needed, choosing known safe ones."
   },
   {
    "id": "v2-drug-basics-q1",
@@ -7022,16 +7032,17 @@
      "why": "first in patients, dose-finding."
     },
     {
-     "text": "Phase III",
-     "correct": false,
-     "why": "before approval."
-    },
-    {
      "text": "Phase IV",
      "correct": true,
      "why": "post-marketing surveillance."
+    },
+    {
+     "text": "Phase III",
+     "correct": false,
+     "why": "before approval."
     }
-   ]
+   ],
+   "explain": "Clinical trial phases. Phase I: a few healthy volunteers, testing safety and dose. Phase II: a small number of patients, testing efficacy and dose. Phase III: large numbers of patients compared with standard treatment, before approval. Phase IV: post-marketing surveillance after approval, in thousands of real-world patients, to detect rare and long-term side effects."
   },
   {
    "id": "v2-ans-patterns-q1",
@@ -7045,11 +7056,6 @@
      "why": "that's the cholinergic pattern."
     },
     {
-     "text": "Dilated pupils, dry mouth, fast pulse, urine retention",
-     "correct": true,
-     "why": "the atropine (antimuscarinic) pattern."
-    },
-    {
      "text": "Wheeze, diarrhea, sweating",
      "correct": false,
      "why": "cholinergic signs."
@@ -7058,8 +7064,14 @@
      "text": "Low BP with slow pulse",
      "correct": false,
      "why": "not typical of antimuscarinics."
+    },
+    {
+     "text": "Dilated pupils, dry mouth, fast pulse, urine retention",
+     "correct": true,
+     "why": "the atropine (antimuscarinic) pattern."
     }
-   ]
+   ],
+   "explain": "Antimuscarinic (anticholinergic) toxicity is remembered as 'dry as a bone (dry skin and mouth), red as a beet (flushing), hot as a hare (fever), blind as a bat (dilated pupils, blurred vision), mad as a hatter (confusion), full as a flask (urine retention)', plus a fast pulse. The opposite cholinergic picture is small pupils, salivation, sweating, slow pulse, wheeze and diarrhoea."
   },
   {
    "id": "v2-op-poisoning-q1",
@@ -7067,11 +7079,6 @@
    "note": "v2-op-poisoning",
    "stem": "A 40-year-old farmer arrives 1 hour after spraying insecticide: drooling, sweating, wheezing, pinpoint pupils, pulse 48. Which drug is the priority?",
    "options": [
-    {
-     "text": "Atropine",
-     "correct": true,
-     "why": "blocks the excess acetylcholine; the cornerstone."
-    },
     {
      "text": "Neostigmine",
      "correct": false,
@@ -7086,8 +7093,14 @@
      "text": "Naloxone",
      "correct": false,
      "why": "reverses opioids; this picture is cholinergic."
+    },
+    {
+     "text": "Atropine",
+     "correct": true,
+     "why": "blocks the excess acetylcholine; the cornerstone."
     }
-   ]
+   ],
+   "explain": "Organophosphate insecticides inhibit acetylcholinesterase, so acetylcholine builds up. This gives the cholinergic (SLUDGE) picture: salivation, lacrimation, urination, diarrhoea, GI cramps and emesis, plus sweating, wheeze, small pupils and a slow pulse. Atropine IV, repeated and doubled until secretions dry and the chest is clear, is the key drug. Pralidoxime may reactivate the enzyme. Decontaminate the skin."
   },
   {
    "id": "v2-cholinergic-uses-q1",
@@ -7101,21 +7114,22 @@
      "why": "would worsen retention."
     },
     {
-     "text": "Bethanechol",
-     "correct": true,
-     "why": "stimulates the bladder in non-obstructive retention."
-    },
-    {
      "text": "Prazosin",
      "correct": false,
      "why": "used in men with prostate enlargement."
+    },
+    {
+     "text": "Bethanechol",
+     "correct": true,
+     "why": "stimulates the bladder in non-obstructive retention."
     },
     {
      "text": "Oxybutynin",
      "correct": false,
      "why": "treats overactive bladder; worsens retention."
     }
-   ]
+   ],
+   "explain": "Bethanechol is a muscarinic agonist that contracts the bladder detrusor muscle. It is used for urinary retention without obstruction, such as after delivery or surgery. It must not be used if there is obstruction, because the bladder would contract against a blockage. Atropine and oxybutynin relax the bladder and worsen retention."
   },
   {
    "id": "v2-anticholinergics-q1",
@@ -7124,14 +7138,14 @@
    "stem": "An elderly man becomes confused and can't pass urine after starting an anticholinergic. His pupils are dilated and his mouth is dry. What is the best explanation?",
    "options": [
     {
-     "text": "Stroke",
-     "correct": false,
-     "why": "the drug explains every finding."
-    },
-    {
      "text": "Anticholinergic toxicity",
      "correct": true,
      "why": "classic dry, retention, dilated pupils, confusion."
+    },
+    {
+     "text": "Stroke",
+     "correct": false,
+     "why": "the drug explains every finding."
     },
     {
      "text": "Cholinergic crisis",
@@ -7143,7 +7157,8 @@
      "correct": false,
      "why": "doesn't explain the pupils and retention."
     }
-   ]
+   ],
+   "explain": "Older adults are very sensitive to anticholinergic drugs (for example antihistamines, tricyclics, antiparkinson drugs and oxybutynin). They commonly cause confusion, urinary retention (especially with an enlarged prostate), dry mouth, dilated pupils, constipation and a fast heart rate. All his findings are explained by anticholinergic toxicity. Stop the drug."
   },
   {
    "id": "v2-muscle-relaxants-q1",
@@ -7171,7 +7186,8 @@
      "correct": false,
      "why": "worsens it."
     }
-   ]
+   ],
+   "explain": "Malignant hyperthermia is a rare inherited reaction to volatile anaesthetics (halothane) and succinylcholine. Calcium floods the muscle cells, causing rigidity, a rapidly rising temperature, high CO2, tachycardia and acidosis. Stop the triggering agents, give dantrolene IV (it blocks calcium release in muscle), cool the patient and correct acidosis and high potassium."
   },
   {
    "id": "v2-shock-drugs-q1",
@@ -7180,14 +7196,14 @@
    "stem": "A patient's noradrenaline infusion leaks into the tissue of the forearm, which turns pale and cold. Which drug should be prepared?",
    "options": [
     {
-     "text": "Phentolamine",
-     "correct": true,
-     "why": "reverses the vasoconstriction and prevents necrosis."
-    },
-    {
      "text": "Adrenaline",
      "correct": false,
      "why": "worsens vasoconstriction."
+    },
+    {
+     "text": "Phentolamine",
+     "correct": true,
+     "why": "reverses the vasoconstriction and prevents necrosis."
     },
     {
      "text": "Dopamine",
@@ -7199,7 +7215,8 @@
      "correct": false,
      "why": "no role here."
     }
-   ]
+   ],
+   "explain": "Noradrenaline is a strong vasoconstrictor. If it leaks out of the vein (extravasation), it constricts the vessels in the tissue, which turns pale and cold and can die (necrosis). Stop the infusion, and infiltrate the area with phentolamine (an alpha-blocker) as soon as possible to reverse the vasoconstriction. Give vasopressors through a large or central vein."
   },
   {
    "id": "v2-asthma-q1",
@@ -7227,7 +7244,8 @@
      "correct": false,
      "why": "causes bronchospasm."
     }
-   ]
+   ],
+   "explain": "Inhaled salbutamol, a short-acting β2 agonist (SABA), relaxes airway smooth muscle within minutes and lasts 4–6 hours, so it is the reliever for acute asthma. Steroids reduce inflammation but take hours to work. Salmeterol is long-acting and slow to start, so it is used for maintenance with an inhaled steroid. Non-selective β-blockers such as propranolol cause bronchospasm."
   },
   {
    "id": "v2-beta-blockers-q1",
@@ -7241,11 +7259,6 @@
      "why": "a common use."
     },
     {
-     "text": "A woman with asthma",
-     "correct": true,
-     "why": "non-selective β-blockers cause bronchospasm."
-    },
-    {
      "text": "A patient with migraine",
      "correct": false,
      "why": "propranolol prevents migraine."
@@ -7254,8 +7267,14 @@
      "text": "A patient with hyperthyroid tremor",
      "correct": false,
      "why": "reduces symptoms."
+    },
+    {
+     "text": "A woman with asthma",
+     "correct": true,
+     "why": "non-selective β-blockers cause bronchospasm."
     }
-   ]
+   ],
+   "explain": "Propranolol blocks both β1 (heart) and β2 receptors. Blocking β2 in the airways causes bronchoconstriction, which can trigger a severe asthma attack, so it is contraindicated in asthma. It is used for performance anxiety, migraine prevention, thyrotoxicosis symptoms, tremor and portal hypertension. If a β-blocker is essential, a cardioselective one (bisoprolol) is used with caution."
   },
   {
    "id": "v2-alpha-drugs-q1",
@@ -7269,21 +7288,22 @@
      "why": "fainting risk while active."
     },
     {
-     "text": "Take it at bedtime and get up slowly",
-     "correct": true,
-     "why": "first-dose orthostatic hypotension."
-    },
-    {
      "text": "Double the dose if urine doesn't improve",
      "correct": false,
      "why": "unsafe."
+    },
+    {
+     "text": "Take it at bedtime and get up slowly",
+     "correct": true,
+     "why": "first-dose orthostatic hypotension."
     },
     {
      "text": "Avoid fluids",
      "correct": false,
      "why": "not relevant."
     }
-   ]
+   ],
+   "explain": "Alpha-1 blockers (prazosin, doxazosin) relax prostate and bladder-neck smooth muscle, which improves urine flow in BPH. They also dilate blood vessels, so the first dose can cause marked orthostatic hypotension and fainting ('first-dose effect'). Teach the patient to take the first dose at bedtime, to get up slowly, and to sit or lie down if dizzy."
   },
   {
    "id": "v2-anxiety-sleep-q1",
@@ -7297,21 +7317,22 @@
      "why": "sedating and causes dependence long-term."
     },
     {
-     "text": "Buspirone",
-     "correct": true,
-     "why": "non-sedating, no dependence; suits long-term anxiety."
-    },
-    {
      "text": "Phenobarbital",
      "correct": false,
      "why": "sedating and addictive."
+    },
+    {
+     "text": "Buspirone",
+     "correct": true,
+     "why": "non-sedating, no dependence; suits long-term anxiety."
     },
     {
      "text": "Midazolam",
      "correct": false,
      "why": "for procedures, not long-term anxiety."
     }
-   ]
+   ],
+   "explain": "Buspirone is a non-benzodiazepine anxiolytic that acts on serotonin receptors. It does not cause sedation, does not impair driving, and does not cause dependence or withdrawal, so it suits long-term treatment of generalized anxiety, especially in someone who drives. It takes 2–4 weeks to work. SSRIs are also first-line. Benzodiazepines are for short-term use only."
   },
   {
    "id": "v2-sedative-overdose-q1",
@@ -7320,14 +7341,14 @@
    "stem": "A patient is brought in drowsy with slow breathing after swallowing many diazepam tablets. After securing the airway, which drug reverses the effect?",
    "options": [
     {
-     "text": "Naloxone",
-     "correct": false,
-     "why": "reverses opioids."
-    },
-    {
      "text": "Flumazenil",
      "correct": true,
      "why": "benzodiazepine antagonist."
+    },
+    {
+     "text": "Naloxone",
+     "correct": false,
+     "why": "reverses opioids."
     },
     {
      "text": "Atropine",
@@ -7339,7 +7360,8 @@
      "correct": false,
      "why": "for anticholinergic overdose."
     }
-   ]
+   ],
+   "explain": "Flumazenil is a competitive benzodiazepine receptor antagonist that reverses sedation and breathing depression from diazepam, midazolam and similar drugs. Supporting the airway and breathing comes first. Use flumazenil with caution: it can trigger seizures in long-term benzodiazepine users or mixed overdoses (such as with tricyclics). Naloxone reverses opioids."
   },
   {
    "id": "v2-alcohol-q1",
@@ -7353,11 +7375,6 @@
      "why": "this is a drug-alcohol interaction."
     },
     {
-     "text": "Disulfiram-like reaction",
-     "correct": true,
-     "why": "acetaldehyde builds up."
-    },
-    {
      "text": "Alcohol withdrawal",
      "correct": false,
      "why": "he just drank."
@@ -7366,8 +7383,14 @@
      "text": "Methanol poisoning",
      "correct": false,
      "why": "no blurred vision or acidosis."
+    },
+    {
+     "text": "Disulfiram-like reaction",
+     "correct": true,
+     "why": "acetaldehyde builds up."
     }
-   ]
+   ],
+   "explain": "Metronidazole, tinidazole and some cephalosporins block aldehyde dehydrogenase, as disulfiram does. Alcohol is then broken down only to acetaldehyde, which builds up and causes flushing, headache, palpitations, nausea, vomiting and low BP (a disulfiram-like reaction). Teach patients to avoid all alcohol during treatment and for at least 48–72 hours after the last dose."
   },
   {
    "id": "v2-seizure-drugs-q1",
@@ -7395,7 +7418,8 @@
      "correct": false,
      "why": "not the drug of choice for absence."
     }
-   ]
+   ],
+   "explain": "Brief staring spells with blinking, many times a day, without falling or a post-ictal phase, in a school-age child are absence (petit mal) seizures. Ethosuximide is the first choice for pure absence seizures, and sodium valproate is used if there are also tonic-clonic seizures. Carbamazepine and phenytoin can make absence seizures worse."
   },
   {
    "id": "v2-status-epilepticus-q1",
@@ -7409,11 +7433,6 @@
      "why": "can't swallow; too slow."
     },
     {
-     "text": "IV lorazepam or diazepam",
-     "correct": true,
-     "why": "fast-acting first line in status epilepticus."
-    },
-    {
      "text": "IV phenytoin alone",
      "correct": false,
      "why": "given after the benzodiazepine."
@@ -7422,8 +7441,14 @@
      "text": "Paracetamol",
      "correct": false,
      "why": "no role."
+    },
+    {
+     "text": "IV lorazepam or diazepam",
+     "correct": true,
+     "why": "fast-acting first line in status epilepticus."
     }
-   ]
+   ],
+   "explain": "Status epilepticus is a seizure lasting 5 minutes or more, or repeated seizures without recovery between them. It is an emergency that can cause brain damage. After airway, oxygen and checking glucose, give a fast-acting IV benzodiazepine first (lorazepam or diazepam; rectal diazepam or buccal midazolam if there is no IV access). If seizures continue, give a loading dose of phenytoin or phenobarbital."
   },
   {
    "id": "v2-aed-side-effects-q1",
@@ -7451,7 +7476,8 @@
      "correct": false,
      "why": "allergy causes rash."
     }
-   ]
+   ],
+   "explain": "Gingival hyperplasia (overgrown, swollen gums) is a classic side effect of long-term phenytoin, seen in up to half of patients. Good oral hygiene and dental care reduce it. Other phenytoin effects: hirsutism, coarse facial features, nystagmus and ataxia at high levels, and folate deficiency. Valproate causes weight gain, hair loss, tremor and liver toxicity."
   },
   {
    "id": "v2-parkinson-q1",
@@ -7479,7 +7505,8 @@
      "correct": false,
      "why": "can reduce nausea."
     }
-   ]
+   ],
+   "explain": "Parkinson's disease is caused by a lack of dopamine. Metoclopramide (and prochlorperazine, haloperidol) blocks dopamine D2 receptors in the brain, which worsens Parkinson's symptoms and opposes levodopa. Use domperidone (which does not easily enter the brain) or ondansetron instead. Taking levodopa with a small snack can reduce nausea."
   },
   {
    "id": "v2-psychosis-q1",
@@ -7487,11 +7514,6 @@
    "note": "v2-psychosis",
    "stem": "Three days after starting haloperidol, a young man suddenly has his neck twisted to one side and his eyes rolled up. What is the most appropriate drug?",
    "options": [
-    {
-     "text": "Benztropine",
-     "correct": true,
-     "why": "treats acute dystonia (EPS)."
-    },
     {
      "text": "More haloperidol",
      "correct": false,
@@ -7503,11 +7525,17 @@
      "why": "not used for drug-induced EPS."
     },
     {
+     "text": "Benztropine",
+     "correct": true,
+     "why": "treats acute dystonia (EPS)."
+    },
+    {
      "text": "Paracetamol",
      "correct": false,
      "why": "no role."
     }
-   ]
+   ],
+   "explain": "Acute dystonia (torticollis, oculogyric crisis, tongue protrusion) usually appears within days of starting a high-potency antipsychotic such as haloperidol. It is caused by dopamine blockade with relative excess of acetylcholine. An anticholinergic (benztropine or biperiden) or diphenhydramine IM or IV relieves it within minutes. More haloperidol worsens it, and levodopa is not used for drug-induced EPS."
   },
   {
    "id": "v2-psychosis-q2",
@@ -7521,21 +7549,22 @@
      "why": "may hide agranulocytosis."
     },
     {
-     "text": "Hold clozapine and check the WBC count",
-     "correct": true,
-     "why": "clozapine can cause agranulocytosis."
-    },
-    {
      "text": "Start an antibiotic",
      "correct": false,
      "why": "check WBC first."
+    },
+    {
+     "text": "Hold clozapine and check the WBC count",
+     "correct": true,
+     "why": "clozapine can cause agranulocytosis."
     },
     {
      "text": "Increase the dose",
      "correct": false,
      "why": "harmful."
     }
-   ]
+   ],
+   "explain": "Clozapine can cause agranulocytosis, a dangerous drop in white cells, especially in the first months. Fever, sore throat or mouth ulcers may be the first sign of infection. Hold clozapine and check the WBC and neutrophil count urgently. If neutrophils are low, clozapine is stopped permanently. Regular blood counts are required throughout treatment."
   },
   {
    "id": "v2-depression-q1",
@@ -7544,14 +7573,14 @@
    "stem": "A man started fluoxetine 5 days ago and says it isn't working, so he wants to stop. What is the nurse's best response?",
    "options": [
     {
-     "text": "Stop it and try another drug",
-     "correct": false,
-     "why": "too early to judge."
-    },
-    {
      "text": "Antidepressants take at least 2 weeks to start working; continue",
      "correct": true,
      "why": "effect needs time."
+    },
+    {
+     "text": "Stop it and try another drug",
+     "correct": false,
+     "why": "too early to judge."
     },
     {
      "text": "Double the dose today",
@@ -7563,7 +7592,8 @@
      "correct": false,
      "why": "doesn't address the issue."
     }
-   ]
+   ],
+   "explain": "Antidepressants such as fluoxetine take about 2–4 weeks to start improving mood, and up to 6–8 weeks for full effect, while side effects may appear first. After 5 days it is too early to judge. Encourage him to continue, explain the timeline, watch for side effects and suicidal thoughts, and review at follow-up. Stopping early leads to relapse."
   },
   {
    "id": "v2-lithium-q1",
@@ -7577,11 +7607,6 @@
      "why": "the drug combination explains everything."
     },
     {
-     "text": "Lithium toxicity",
-     "correct": true,
-     "why": "thiazides raise lithium levels."
-    },
-    {
      "text": "Low thyroid",
      "correct": false,
      "why": "doesn't cause these acute signs."
@@ -7590,8 +7615,14 @@
      "text": "Worsening mania",
      "correct": false,
      "why": "these are signs of toxicity."
+    },
+    {
+     "text": "Lithium toxicity",
+     "correct": true,
+     "why": "thiazides raise lithium levels."
     }
-   ]
+   ],
+   "explain": "Thiazide diuretics make the kidneys keep sodium, and lithium is handled like sodium, so lithium levels rise. NSAIDs, ACE inhibitors, dehydration and a low-salt diet also raise them. Vomiting, diarrhoea, coarse tremor, ataxia and confusion are signs of lithium toxicity. Hold lithium, check the level and kidney function, and give fluids."
   },
   {
    "id": "v2-analgesic-choice-q1",
@@ -7619,7 +7650,8 @@
      "correct": false,
      "why": "not appropriate for simple fever in a child."
     }
-   ]
+   ],
+   "explain": "Aspirin given to children and teenagers with viral infections, especially chickenpox and influenza, can cause Reye's syndrome: acute liver failure and brain swelling, often fatal. Paracetamol is the safe choice for fever in children. NSAIDs such as ibuprofen are also best avoided in chickenpox because they increase the risk of severe skin infection. Aspirin is avoided under 16 years except for specific conditions."
   },
   {
    "id": "v2-opioids-q1",
@@ -7633,21 +7665,22 @@
      "why": "reverses benzodiazepines."
     },
     {
-     "text": "Naloxone",
-     "correct": true,
-     "why": "opioid antagonist; drug of choice for overdose."
-    },
-    {
      "text": "Atropine",
      "correct": false,
      "why": "no role."
+    },
+    {
+     "text": "Naloxone",
+     "correct": true,
+     "why": "opioid antagonist; drug of choice for overdose."
     },
     {
      "text": "Another dose of morphine",
      "correct": false,
      "why": "dangerous."
     }
-   ]
+   ],
+   "explain": "Hard to wake, a breathing rate under 8–10/min and pinpoint pupils after morphine is opioid toxicity. Support breathing (bag-valve mask, oxygen), then give naloxone IV, 0.1–0.4 mg titrated, repeated every 2–3 minutes as needed. Naloxone has a shorter duration than morphine, so monitor closely and repeat or infuse. Give it carefully in post-operative patients to avoid sudden severe pain."
   },
   {
    "id": "v2-anesthesia-q1",
@@ -7675,7 +7708,8 @@
      "correct": false,
      "why": "an inhaled agent; lowers BP."
     }
-   ]
+   ],
+   "explain": "Ketamine stimulates the sympathetic system, so it keeps or raises BP and heart rate, and it relaxes the airways while keeping breathing and airway reflexes. This makes it a good induction agent in shock, hypovolaemia and asthma. Side effects include emergence hallucinations and raised intracranial and intraocular pressure. Thiopental and propofol lower BP and depress breathing."
   },
   {
    "id": "v2-stroke-q1",
@@ -7689,11 +7723,6 @@
      "why": "reduces brain blood flow."
     },
     {
-     "text": "Leave it untreated unless above 220/120 or another emergency",
-     "correct": true,
-     "why": "the recommended approach."
-    },
-    {
      "text": "Give sublingual nifedipine",
      "correct": false,
      "why": "sudden drops are dangerous."
@@ -7702,8 +7731,14 @@
      "text": "Give furosemide",
      "correct": false,
      "why": "not the treatment."
+    },
+    {
+     "text": "Leave it untreated unless above 220/120 or another emergency",
+     "correct": true,
+     "why": "the recommended approach."
     }
-   ]
+   ],
+   "explain": "In acute ischaemic stroke, the brain area around the infarct depends on blood pressure for its blood flow. Lowering BP quickly can extend the stroke. Do not treat BP unless it is above 220/120 mmHg, the patient is getting thrombolysis (then keep it below 185/110), or there is another emergency (heart failure, aortic dissection). Avoid sublingual nifedipine."
   },
   {
    "id": "v2-diuretics-q1",
@@ -7712,14 +7747,14 @@
    "stem": "A 60-year-old man is admitted with acute pulmonary edema: severe breathlessness and crackles in both lungs. Which drug will the nurse expect to give first?",
    "options": [
     {
-     "text": "Hydrochlorothiazide by mouth",
-     "correct": false,
-     "why": "too weak and too slow for an emergency."
-    },
-    {
      "text": "IV furosemide",
      "correct": true,
      "why": "the strongest, fastest diuretic; the key drug in acute pulmonary edema."
+    },
+    {
+     "text": "Hydrochlorothiazide by mouth",
+     "correct": false,
+     "why": "too weak and too slow for an emergency."
     },
     {
      "text": "Spironolactone",
@@ -7731,7 +7766,8 @@
      "correct": false,
      "why": "weak diuretic; used for glaucoma."
     }
-   ]
+   ],
+   "explain": "In acute pulmonary oedema, fluid floods the lungs. IV furosemide, a loop diuretic, acts within minutes: it reduces preload by dilating veins and quickly removes fluid through the kidneys. Also sit the patient up, give oxygen, and nitrates if BP allows. Thiazides are too weak and slow, and spironolactone and acetazolamide are weak diuretics."
   },
   {
    "id": "v2-diuretics-q2",
@@ -7739,11 +7775,6 @@
    "note": "cvs-loop",
    "stem": "A patient on furosemide for 2 weeks has muscle cramps, weakness and an irregular pulse. Which result does the nurse expect?",
    "options": [
-    {
-     "text": "Potassium 2.9 mEq/L",
-     "correct": true,
-     "why": "furosemide causes potassium loss."
-    },
     {
      "text": "Potassium 5.9 mEq/L",
      "correct": false,
@@ -7755,11 +7786,17 @@
      "why": "loop diuretics lower calcium."
     },
     {
+     "text": "Potassium 2.9 mEq/L",
+     "correct": true,
+     "why": "furosemide causes potassium loss."
+    },
+    {
      "text": "Blood sugar 60 mg/dL",
      "correct": false,
      "why": "diuretics tend to raise blood sugar."
     }
-   ]
+   ],
+   "explain": "Loop diuretics such as furosemide cause loss of potassium, sodium, magnesium and calcium. Low potassium (under 3.5 mEq/L) causes muscle cramps, weakness, fatigue, constipation and arrhythmias, and raises the risk of digoxin toxicity. Monitor electrolytes, and give potassium supplements, potassium-rich foods or a potassium-sparing diuretic. Spironolactone causes high potassium."
   },
   {
    "id": "v2-htn-basics-q1",
@@ -7773,11 +7810,6 @@
      "why": "one reading is not enough to diagnose hypertension."
     },
     {
-     "text": "Repeat the BP on another day to confirm",
-     "correct": true,
-     "why": "diagnosis needs raised readings on two different days."
-    },
-    {
      "text": "Refer for emergency care",
      "correct": false,
      "why": "he has no signs of an emergency."
@@ -7786,8 +7818,14 @@
      "text": "Tell him the reading is normal",
      "correct": false,
      "why": "150/95 is raised and must be rechecked."
+    },
+    {
+     "text": "Repeat the BP on another day to confirm",
+     "correct": true,
+     "why": "diagnosis needs raised readings on two different days."
     }
-   ]
+   ],
+   "explain": "Hypertension is diagnosed by raised readings (140/90 mmHg or more) on at least two separate visits, measured correctly. A single high reading may be due to stress, white-coat effect, recent exercise or poor technique. Without symptoms or organ damage, recheck on another day before starting drugs, and give lifestyle advice meanwhile."
   },
   {
    "id": "v2-choose-bp-drug-q1",
@@ -7815,7 +7853,8 @@
      "correct": false,
      "why": "ARBs are also contraindicated in pregnancy."
     }
-   ]
+   ],
+   "explain": "ACE inhibitors (lisinopril, enalapril) and ARBs (losartan) are contraindicated in pregnancy, especially in the second and third trimesters. They cause fetal kidney damage, low amniotic fluid, skull defects and fetal death. Switch to a safe drug: methyldopa (preferred in Ethiopia), labetalol or nifedipine. Women of childbearing age on ACE inhibitors need contraception counselling."
   },
   {
    "id": "v2-choose-bp-drug-q2",
@@ -7824,14 +7863,14 @@
    "stem": "A 56-year-old man with diabetes and hypertension has had a dry, tickly cough for a month since starting enalapril. What is the most appropriate action?",
    "options": [
     {
-     "text": "Add a cough syrup and continue enalapril",
-     "correct": false,
-     "why": "treats the symptom, not the cause."
-    },
-    {
      "text": "Switch to losartan",
      "correct": true,
      "why": "ARBs give the same kidney protection without the bradykinin cough."
+    },
+    {
+     "text": "Add a cough syrup and continue enalapril",
+     "correct": false,
+     "why": "treats the symptom, not the cause."
     },
     {
      "text": "Stop all BP drugs",
@@ -7843,7 +7882,8 @@
      "correct": false,
      "why": "doesn't protect the kidneys; not the logical replacement."
     }
-   ]
+   ],
+   "explain": "ACE inhibitors stop the breakdown of bradykinin, which builds up in the airways and causes a dry, tickly cough in up to 10–15% of patients; it is not dangerous but often intolerable. ARBs (losartan) block the same system further along, without raising bradykinin, so they give the same BP control and kidney protection in diabetes without the cough."
   },
   {
    "id": "v2-bp-side-effects-q1",
@@ -7871,7 +7911,8 @@
      "correct": false,
      "why": "allergy would cause rash or angioedema, not ankle edema."
     }
-   ]
+   ],
+   "explain": "Dihydropyridine calcium channel blockers (amlodipine, nifedipine) dilate small arteries more than veins, raising capillary pressure in the legs, so fluid leaks into the ankles. Ankle oedema is common, dose-related and harmless, but annoying. It does not respond well to diuretics. Lowering the dose, adding an ACE inhibitor or switching drugs can help. Heart failure would cause breathlessness and crackles."
   },
   {
    "id": "v2-bp-side-effects-q2",
@@ -7885,21 +7926,22 @@
      "why": "overdose lowers BP and causes sleepiness."
     },
     {
-     "text": "Rebound hypertension from stopping clonidine suddenly",
-     "correct": true,
-     "why": "receptors are up-regulated; stopping causes a crisis."
-    },
-    {
      "text": "Anxiety attack",
      "correct": false,
      "why": "BP this high after missed clonidine is rebound until proven otherwise."
+    },
+    {
+     "text": "Rebound hypertension from stopping clonidine suddenly",
+     "correct": true,
+     "why": "receptors are up-regulated; stopping causes a crisis."
     },
     {
      "text": "Normal variation",
      "correct": false,
      "why": "200/120 is a hypertensive crisis."
     }
-   ]
+   ],
+   "explain": "Clonidine is a central α2 agonist that reduces sympathetic outflow. If it is stopped suddenly, the sympathetic system rebounds: severe hypertension, headache, sweating, palpitations, anxiety and tremor, often within 1–2 days. This can be a hypertensive crisis. Teach patients never to stop clonidine suddenly; it is tapered over 2–4 days."
   },
   {
    "id": "v2-hf-drugs-q1",
@@ -7913,11 +7955,6 @@
      "why": "they relieve symptoms but don't improve survival."
     },
     {
-     "text": "Enalapril and carvedilol",
-     "correct": true,
-     "why": "ACE inhibitors and β-blockers improve survival in heart failure."
-    },
-    {
      "text": "Dobutamine and furosemide",
      "correct": false,
      "why": "dobutamine is short-term IV for acute failure."
@@ -7926,8 +7963,14 @@
      "text": "Nifedipine and hydralazine",
      "correct": false,
      "why": "not first-line heart failure drugs."
+    },
+    {
+     "text": "Enalapril and carvedilol",
+     "correct": true,
+     "why": "ACE inhibitors and β-blockers improve survival in heart failure."
     }
-   ]
+   ],
+   "explain": "In chronic heart failure with reduced ejection fraction, ACE inhibitors (enalapril) or ARBs, β-blockers (carvedilol, bisoprolol, metoprolol) and spironolactone are proven to reduce deaths and hospital admissions. Furosemide relieves congestion and breathlessness, and digoxin reduces symptoms and admissions, but neither prolongs life."
   },
   {
    "id": "v2-digoxin-q1",
@@ -7936,14 +7979,14 @@
    "stem": "A 70-year-old man with heart failure takes digoxin and furosemide. He reports nausea and yellow halos. Pulse 54/min, irregular. K⁺ 2.8 mEq/L. What is the nurse's most appropriate action?",
    "options": [
     {
-     "text": "Give the morning digoxin dose as scheduled",
-     "correct": false,
-     "why": "signs of toxicity, pulse below 60."
-    },
-    {
      "text": "Hold digoxin and report; check potassium and digoxin level",
      "correct": true,
      "why": "toxicity from low potassium; stop and correct."
+    },
+    {
+     "text": "Give the morning digoxin dose as scheduled",
+     "correct": false,
+     "why": "signs of toxicity, pulse below 60."
     },
     {
      "text": "Increase the furosemide",
@@ -7955,7 +7998,8 @@
      "correct": false,
      "why": "nausea is an early toxicity sign."
     }
-   ]
+   ],
+   "explain": "Nausea, vomiting, visual changes (yellow-green halos, blurred vision), a slow or irregular pulse, and confusion are signs of digoxin toxicity. Low potassium, often from furosemide, greatly increases digoxin's effect on the heart. Hold digoxin when the apical pulse is under 60/min in adults or there are toxicity signs, report, and check the digoxin level and potassium. Correct the potassium."
   },
   {
    "id": "v2-chest-pain-q1",
@@ -7969,11 +8013,6 @@
      "why": "β-blockers are not useful in variant angina."
     },
     {
-     "text": "A calcium channel blocker",
-     "correct": true,
-     "why": "most effective prevention of coronary spasm (variant angina)."
-    },
-    {
      "text": "Furosemide",
      "correct": false,
      "why": "not an antianginal."
@@ -7982,8 +8021,14 @@
      "text": "Digoxin",
      "correct": false,
      "why": "not an antianginal."
+    },
+    {
+     "text": "A calcium channel blocker",
+     "correct": true,
+     "why": "most effective prevention of coronary spasm (variant angina)."
     }
-   ]
+   ],
+   "explain": "Chest pain at rest, often at night or early morning, with temporary ECG changes and a normal exercise test is variant (Prinzmetal) angina, caused by coronary artery spasm. Calcium channel blockers (diltiazem, nifedipine, amlodipine) relax the coronary arteries and are the main preventive drugs, along with nitrates. β-blockers alone can worsen spasm."
   },
   {
    "id": "v2-chest-pain-q2",
@@ -7997,21 +8042,22 @@
      "why": "worsening pain at rest means danger."
     },
     {
-     "text": "Refer urgently: this is unstable angina",
-     "correct": true,
-     "why": "unstable angina needs hospital admission and aggressive treatment."
-    },
-    {
      "text": "Reassure and review in a month",
      "correct": false,
      "why": "risk of heart attack and death."
+    },
+    {
+     "text": "Refer urgently: this is unstable angina",
+     "correct": true,
+     "why": "unstable angina needs hospital admission and aggressive treatment."
     },
     {
      "text": "Stop his aspirin",
      "correct": false,
      "why": "aspirin is essential in unstable angina."
     }
-   ]
+   ],
+   "explain": "Unstable angina is new angina, angina at rest, or stable angina that suddenly becomes more frequent, longer or triggered by less effort. It is an acute coronary syndrome and can lead to myocardial infarction or death. Refer urgently for hospital care: aspirin, anticoagulation, nitrates, β-blockers and investigation. Never increase exercise or stop aspirin."
   },
   {
    "id": "v2-nitrates-q1",
@@ -8039,7 +8085,8 @@
      "correct": false,
      "why": "the combination is contraindicated regardless."
     }
-   ]
+   ],
+   "explain": "Both nitrates and sildenafil (a PDE-5 inhibitor) raise cGMP and dilate blood vessels. Together they can cause a sudden, severe, life-threatening fall in BP. Sildenafil is contraindicated in anyone taking any form of nitrate (patches, tablets or sublingual GTN). Nitrates must not be given within 24 hours of sildenafil (48 hours for tadalafil)."
   },
   {
    "id": "v2-arrhythmia-q1",
@@ -8067,7 +8114,8 @@
      "correct": false,
      "why": "too slow for an acute attack."
     }
-   ]
+   ],
+   "explain": "A regular, narrow-complex tachycardia at about 150–250/min in a stable patient is usually paroxysmal supraventricular tachycardia (PSVT). After vagal manoeuvres (Valsalva, carotid massage) fail, give adenosine 6 mg by rapid IV push with a flush, then 12 mg if needed. It briefly blocks the AV node and stops the re-entry circuit. Warn the patient of a brief, unpleasant feeling of impending doom."
   },
   {
    "id": "v2-arrhythmia-q2",
@@ -8081,11 +8129,6 @@
      "why": "new cough on amiodarone points to the drug."
     },
     {
-     "text": "Pulmonary fibrosis from amiodarone",
-     "correct": true,
-     "why": "a known serious toxicity."
-    },
-    {
      "text": "ACE inhibitor cough",
      "correct": false,
      "why": "he is on amiodarone, not an ACE inhibitor."
@@ -8094,8 +8137,14 @@
      "text": "Normal aging",
      "correct": false,
      "why": "new breathlessness needs investigation."
+    },
+    {
+     "text": "Pulmonary fibrosis from amiodarone",
+     "correct": true,
+     "why": "a known serious toxicity."
     }
-   ]
+   ],
+   "explain": "Amiodarone has several serious long-term toxicities: pulmonary fibrosis (dry cough, breathlessness), thyroid problems (both hypo- and hyperthyroidism), liver injury, corneal deposits, blue-grey skin and photosensitivity. A new cough and breathlessness on amiodarone suggests lung toxicity and must be reported for a chest X-ray and lung function tests."
   },
   {
    "id": "v2-lipids-q1",
@@ -8123,7 +8172,8 @@
      "correct": false,
      "why": "harmful."
     }
-   ]
+   ],
+   "explain": "Statins can damage muscle, from mild aches to rhabdomyolysis, where muscle breaks down and releases myoglobin. This causes dark (cola-coloured) urine and can lead to acute kidney injury. Combining a statin with gemfibrozil greatly raises this risk. Hold the drugs, report urgently, check CK and kidney function, and give IV fluids."
   },
   {
    "id": "v2-pud-q1",
@@ -8137,21 +8187,22 @@
      "why": "amoxicillin is a penicillin."
     },
     {
-     "text": "PPI + metronidazole + clarithromycin",
-     "correct": true,
-     "why": "metronidazole replaces amoxicillin in penicillin allergy."
-    },
-    {
      "text": "Antacid alone",
      "correct": false,
      "why": "doesn't eradicate H. pylori."
+    },
+    {
+     "text": "PPI + metronidazole + clarithromycin",
+     "correct": true,
+     "why": "metronidazole replaces amoxicillin in penicillin allergy."
     },
     {
      "text": "Misoprostol alone",
      "correct": false,
      "why": "doesn't eradicate H. pylori."
     }
-   ]
+   ],
+   "explain": "H. pylori eradication uses triple therapy for 14 days: a PPI plus two antibiotics, usually amoxicillin and clarithromycin. In penicillin allergy, metronidazole replaces amoxicillin: PPI + clarithromycin + metronidazole. Eradication heals the ulcer and prevents recurrence. Antacids and misoprostol do not kill H. pylori."
   },
   {
    "id": "v2-pud-q2",
@@ -8160,14 +8211,14 @@
    "stem": "A pregnant woman with an NSAID-related stomach ulcer needs treatment. Which drug must be avoided?",
    "options": [
     {
-     "text": "Omeprazole",
-     "correct": false,
-     "why": "not the main concern here."
-    },
-    {
      "text": "Misoprostol",
      "correct": true,
      "why": "contraindicated in pregnancy; can cause abortion."
+    },
+    {
+     "text": "Omeprazole",
+     "correct": false,
+     "why": "not the main concern here."
     },
     {
      "text": "Antacid",
@@ -8179,7 +8230,8 @@
      "correct": false,
      "why": "acts locally."
     }
-   ]
+   ],
+   "explain": "Misoprostol is a prostaglandin E1 analogue that protects the stomach lining against NSAIDs. It also makes the uterus contract, so it can cause abortion, preterm labour and uterine rupture. It is contraindicated in pregnancy for ulcer treatment. PPIs such as omeprazole, antacids and sucralfate are generally used in pregnancy."
   },
   {
    "id": "v2-bowel-q1",
@@ -8193,21 +8245,22 @@
      "why": "bismuth causes harmless black stools."
     },
     {
-     "text": "Black stools are an expected, harmless effect of bismuth",
-     "correct": true,
-     "why": "correct."
-    },
-    {
      "text": "Stop the drug and start loperamide",
      "correct": false,
      "why": "not needed."
+    },
+    {
+     "text": "Black stools are an expected, harmless effect of bismuth",
+     "correct": true,
+     "why": "correct."
     },
     {
      "text": "Black stools mean the diarrhea is getting worse",
      "correct": false,
      "why": "unrelated."
     }
-   ]
+   ],
+   "explain": "Bismuth reacts with sulphur in the gut to form bismuth sulphide, which turns stools (and sometimes the tongue) black. It is harmless and stops when the drug is stopped. Unlike melaena from bleeding, bismuth stools are not sticky or tarry and there are no signs of blood loss. Reassure the patient, but ask about dizziness or weakness to rule out bleeding."
   },
   {
    "id": "v2-tb-treatment-q1",
@@ -8216,14 +8269,14 @@
    "stem": "A man with TB feels better after 3 weeks and wants to stop his tablets. What is the nurse's best response?",
    "options": [
     {
-     "text": "Stop, since symptoms are gone",
-     "correct": false,
-     "why": "early stopping causes relapse and resistance."
-    },
-    {
      "text": "Continue the full course; stopping early causes relapse and drug resistance",
      "correct": true,
      "why": "correct."
+    },
+    {
+     "text": "Stop, since symptoms are gone",
+     "correct": false,
+     "why": "early stopping causes relapse and resistance."
     },
     {
      "text": "Take only isoniazid from now",
@@ -8235,7 +8288,8 @@
      "correct": false,
      "why": "irregular use causes resistance."
     }
-   ]
+   ],
+   "explain": "TB symptoms often improve within 2–3 weeks, but many bacilli are still alive, especially slow-growing ones. Stopping early, taking drugs irregularly or taking only one drug allows relapse and the emergence of drug-resistant (MDR) TB, which is much harder and longer to treat. The full 6-month course (2RHZE/4RH), with DOT, must be completed."
   },
   {
    "id": "v2-tb-side-effects-q1",
@@ -8243,11 +8297,6 @@
    "note": "v2-tb-side-effects",
    "stem": "A 35-year-old diabetic on TB treatment for 6 weeks has burning and numbness in both feet. What is the most appropriate intervention?",
    "options": [
-    {
-     "text": "Give pyridoxine (vitamin B6) as ordered",
-     "correct": true,
-     "why": "isoniazid neuropathy; diabetes raises the risk."
-    },
     {
      "text": "Stop all TB drugs",
      "correct": false,
@@ -8262,8 +8311,14 @@
      "text": "Check his color vision",
      "correct": false,
      "why": "that's for ethambutol."
+    },
+    {
+     "text": "Give pyridoxine (vitamin B6) as ordered",
+     "correct": true,
+     "why": "isoniazid neuropathy; diabetes raises the risk."
     }
-   ]
+   ],
+   "explain": "Isoniazid causes peripheral neuropathy (burning, numbness and tingling in the feet and hands) by depleting vitamin B6. Diabetes, HIV, malnutrition, alcohol use, pregnancy and old age increase the risk. Pyridoxine (B6) prevents and treats it, so continue TB drugs and give B6. Rifampicin colours body fluids orange, and ethambutol affects colour vision."
   },
   {
    "id": "v2-tb-side-effects-q2",
@@ -8291,7 +8346,8 @@
      "correct": false,
      "why": "not the recommended approach."
     }
-   ]
+   ],
+   "explain": "Rifampicin induces liver enzymes and speeds the breakdown of oestrogen and progestin, so combined pills, implants and the progestin-only pill may fail. Advise an additional or alternative method: copper IUD, DMPA (with a shorter interval if advised) or condoms, during treatment and for about 4 weeks after. TB treatment must continue."
   },
   {
    "id": "v2-choose-contraception-q1",
@@ -8319,7 +8375,8 @@
      "correct": false,
      "why": "also contains estrogen."
     }
-   ]
+   ],
+   "explain": "In the first 21 days after delivery, oestrogen-containing methods (combined pills, patch, ring) are avoided because the postpartum woman already has a high risk of blood clots. Progestin-only methods (injectable DMPA, implant, progestin-only pill) do not raise clot risk and can be started immediately after delivery, whether or not she is breastfeeding. Sterilisation is permanent."
   },
   {
    "id": "v2-choose-contraception-q2",
@@ -8333,21 +8390,22 @@
      "why": "best within 72 hours; less effective at 4 days."
     },
     {
-     "text": "Copper IUD insertion",
-     "correct": true,
-     "why": "most effective, works up to 5 days."
-    },
-    {
      "text": "Combined pill started today",
      "correct": false,
      "why": "not emergency contraception."
+    },
+    {
+     "text": "Copper IUD insertion",
+     "correct": true,
+     "why": "most effective, works up to 5 days."
     },
     {
      "text": "Condoms from now on",
      "correct": false,
      "why": "doesn't prevent pregnancy from the past act."
     }
-   ]
+   ],
+   "explain": "A copper IUD inserted within 5 days (120 hours) of unprotected sex is the most effective emergency contraception (over 99%). It works mainly by preventing fertilisation, and it gives ongoing contraception for up to 10–12 years. Levonorgestrel pills work best within 72 hours and lose effect with time. Ulipristal works up to 5 days but is less effective than the IUD."
   },
   {
    "id": "v2-pill-problems-q1",
@@ -8361,11 +8419,6 @@
      "why": "the pill raises clot risk."
     },
     {
-     "text": "Deep vein thrombosis from estrogen",
-     "correct": true,
-     "why": "estrogen increases thromboembolism."
-    },
-    {
      "text": "Progestin side effect",
      "correct": false,
      "why": "progestin effects are weight gain, mood change."
@@ -8374,8 +8427,14 @@
      "text": "Normal pill effect",
      "correct": false,
      "why": "this is a danger sign."
+    },
+    {
+     "text": "Deep vein thrombosis from estrogen",
+     "correct": true,
+     "why": "estrogen increases thromboembolism."
     }
-   ]
+   ],
+   "explain": "Oestrogen raises clotting factors and the risk of venous thrombosis. Calf pain and swelling in one leg on combined pills suggests DVT, which can cause pulmonary embolism. Warning signs (ACHES): Abdominal pain, Chest pain, Headaches (severe), Eye problems, Severe leg pain. Stop the pill and refer urgently for assessment."
   },
   {
    "id": "v2-skin-drugs-q1",
@@ -8403,7 +8462,8 @@
      "correct": false,
      "why": "retinoids cause photosensitivity."
     }
-   ]
+   ],
+   "explain": "Isotretinoin is highly teratogenic: even a short exposure in pregnancy causes severe birth defects (face, heart, brain). Before starting, confirm the patient is not pregnant (with a negative test) and that she uses reliable contraception, often two methods, from 1 month before, during and 1 month after treatment. It also causes dry skin and lips, photosensitivity, raised lipids, and mood changes."
   }
  ]
 }
