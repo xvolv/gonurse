@@ -1919,14 +1919,14 @@
      "why": "'why' questions put the patient on the defensive."
     },
     {
-     "text": "'You feel your family would be better off without you. Are you thinking of killing yourself?'",
-     "correct": true,
-     "why": "reflects the feeling and asks directly about suicide."
-    },
-    {
      "text": "'Let's talk about something more cheerful.'",
      "correct": false,
      "why": "changes the subject; blocks communication."
+    },
+    {
+     "text": "'You feel your family would be better off without you. Are you thinking of killing yourself?'",
+     "correct": true,
+     "why": "reflects the feeling and asks directly about suicide."
     }
    ]
   },
@@ -1947,14 +1947,14 @@
      "why": "open-ended; therapeutic."
     },
     {
-     "text": "'What makes you feel that way?'",
-     "correct": false,
-     "why": "explores the feeling; acceptable."
-    },
-    {
      "text": "'Dr. Abebe is the best doctor in this hospital.'",
      "correct": true,
      "why": "defending; blocks the patient from expressing concern."
+    },
+    {
+     "text": "'What makes you feel that way?'",
+     "correct": false,
+     "why": "explores the feeling; acceptable."
     }
    ]
   },
@@ -2049,14 +2049,14 @@
    "stem": "A man arrives at the clinic in crisis after his house burned down. What is the nurse's first priority?",
    "options": [
     {
-     "text": "Assess his risk of harming himself",
-     "correct": true,
-     "why": "safety is always first in crisis."
-    },
-    {
      "text": "Explore his childhood relationships",
      "correct": false,
      "why": "crisis work focuses on the present."
+    },
+    {
+     "text": "Assess his risk of harming himself",
+     "correct": true,
+     "why": "safety is always first in crisis."
     },
     {
      "text": "Refer him for long-term psychotherapy",
@@ -2077,6 +2077,11 @@
    "stem": "A patient on the ward repeats every word the nurse says. What is this called?",
    "options": [
     {
+     "text": "Echolalia",
+     "correct": true,
+     "why": "repeating another person's words."
+    },
+    {
      "text": "Neologism",
      "correct": false,
      "why": "inventing new words."
@@ -2090,11 +2095,6 @@
      "text": "Clang association",
      "correct": false,
      "why": "rhyming words."
-    },
-    {
-     "text": "Echolalia",
-     "correct": true,
-     "why": "repeating another person's words."
     }
    ]
   },
@@ -2133,6 +2133,11 @@
    "stem": "A woman on chlorpromazine for 5 years has repeated lip smacking and tongue thrusting. What is this?",
    "options": [
     {
+     "text": "Tardive dyskinesia",
+     "correct": true,
+     "why": "late, involuntary mouth and face movements after long use."
+    },
+    {
      "text": "Acute dystonia",
      "correct": false,
      "why": "sudden spasm in the first days of treatment."
@@ -2141,11 +2146,6 @@
      "text": "Akathisia",
      "correct": false,
      "why": "restlessness and inability to sit still."
-    },
-    {
-     "text": "Tardive dyskinesia",
-     "correct": true,
-     "why": "late, involuntary mouth and face movements after long use."
     },
     {
      "text": "Neuroleptic malignant syndrome",
@@ -2194,14 +2194,14 @@
      "why": "increases isolation."
     },
     {
-     "text": "Ask her to lead the ward group meeting",
-     "correct": false,
-     "why": "too demanding; sets her up to fail."
-    },
-    {
      "text": "Sit with her for short periods, even in silence",
      "correct": true,
      "why": "shows acceptance and builds trust without pressure."
+    },
+    {
+     "text": "Ask her to lead the ward group meeting",
+     "correct": false,
+     "why": "too demanding; sets her up to fail."
     },
     {
      "text": "Tell her to cheer up because she has much to live for",
@@ -2217,11 +2217,6 @@
    "stem": "When is a depressed patient most at risk of suicide?",
    "options": [
     {
-     "text": "When energy improves after starting antidepressants",
-     "correct": true,
-     "why": "the patient now has the energy to carry out a plan."
-    },
-    {
      "text": "On the first day of admission when deeply withdrawn",
      "correct": false,
      "why": "risk is present, but too little energy to act is common."
@@ -2235,6 +2230,11 @@
      "text": "During group therapy",
      "correct": false,
      "why": "observed setting; not the highest risk."
+    },
+    {
+     "text": "When energy improves after starting antidepressants",
+     "correct": true,
+     "why": "the patient now has the energy to carry out a plan."
     }
    ]
   },
@@ -2245,14 +2245,14 @@
    "stem": "A manic patient cannot sit still long enough to eat. Which intervention is best?",
    "options": [
     {
-     "text": "Insist he sits at the table until he finishes",
-     "correct": false,
-     "why": "unrealistic; leads to power struggles."
-    },
-    {
      "text": "Offer sandwiches and fruit he can eat while walking",
      "correct": true,
      "why": "high-calorie finger foods meet nutrition needs."
+    },
+    {
+     "text": "Insist he sits at the table until he finishes",
+     "correct": false,
+     "why": "unrealistic; leads to power struggles."
     },
     {
      "text": "Wait until he is hungry enough to sit",
@@ -2273,14 +2273,14 @@
    "stem": "A patient on lithium has severe diarrhea, coarse tremor and ataxia. What should the nurse do first?",
    "options": [
     {
-     "text": "Hold the dose and notify for a lithium level",
-     "correct": true,
-     "why": "signs of toxicity; stop and check the level."
-    },
-    {
      "text": "Give the next dose with food",
      "correct": false,
      "why": "may worsen toxicity."
+    },
+    {
+     "text": "Hold the dose and notify for a lithium level",
+     "correct": true,
+     "why": "signs of toxicity; stop and check the level."
     },
     {
      "text": "Restrict fluids",
@@ -2311,14 +2311,14 @@
      "why": "fresh meat is low in tyramine."
     },
     {
-     "text": "Rice",
-     "correct": false,
-     "why": "allowed."
-    },
-    {
      "text": "Aged cheese",
      "correct": true,
      "why": "high in tyramine; can cause hypertensive crisis."
+    },
+    {
+     "text": "Rice",
+     "correct": false,
+     "why": "allowed."
     }
    ]
   },
@@ -2339,14 +2339,14 @@
      "why": "first check that she is fully awake and the gag reflex is present."
     },
     {
-     "text": "Calmly reorient her to time, place and the treatment",
-     "correct": true,
-     "why": "post-ECT confusion is managed by reorientation."
-    },
-    {
      "text": "Cancel the remaining treatments",
      "correct": false,
      "why": "not indicated for expected confusion."
+    },
+    {
+     "text": "Calmly reorient her to time, place and the treatment",
+     "correct": true,
+     "why": "post-ECT confusion is managed by reorientation."
     }
    ]
   },
@@ -2357,11 +2357,6 @@
    "stem": "A patient is having a panic attack in the clinic. What should the nurse do first?",
    "options": [
     {
-     "text": "Stay with her and guide slow breathing in a calm voice",
-     "correct": true,
-     "why": "presence and simple directions reduce panic."
-    },
-    {
      "text": "Teach her about the causes of panic attacks",
      "correct": false,
      "why": "she cannot learn during panic."
@@ -2370,6 +2365,11 @@
      "text": "Leave her alone to calm down",
      "correct": false,
      "why": "she may feel abandoned and unsafe."
+    },
+    {
+     "text": "Stay with her and guide slow breathing in a calm voice",
+     "correct": true,
+     "why": "presence and simple directions reduce panic."
     },
     {
      "text": "Ask her why she is so anxious",
@@ -2395,14 +2395,14 @@
      "why": "punitive; does not reduce anxiety."
     },
     {
-     "text": "Wake him earlier so he has time for the ritual before breakfast",
-     "correct": true,
-     "why": "allows the ritual early on while meeting needs."
-    },
-    {
      "text": "Explain that his fears are not logical",
      "correct": false,
      "why": "he already knows; this does not help."
+    },
+    {
+     "text": "Wake him earlier so he has time for the ritual before breakfast",
+     "correct": true,
+     "why": "allows the ritual early on while meeting needs."
     }
    ]
   },
@@ -2418,6 +2418,11 @@
      "why": "argues; increases anxiety."
     },
     {
+     "text": "Focus on his feelings and stressors rather than the blindness",
+     "correct": true,
+     "why": "reduces secondary gain and addresses the anxiety."
+    },
+    {
      "text": "Do everything for him",
      "correct": false,
      "why": "reinforces the sick role."
@@ -2426,11 +2431,6 @@
      "text": "Ask the doctor for more eye tests",
      "correct": false,
      "why": "the physical cause has already been ruled out."
-    },
-    {
-     "text": "Focus on his feelings and stressors rather than the blindness",
-     "correct": true,
-     "why": "reduces secondary gain and addresses the anxiety."
     }
    ]
   },
@@ -2441,6 +2441,11 @@
    "stem": "A patient with antisocial personality asks the nurse for a cigarette break outside ward rules: 'You're the nicest nurse here.' Best response?",
    "options": [
     {
+     "text": "'The ward rule applies to everyone. Breaks are at 3 p.m.'",
+     "correct": true,
+     "why": "firm, consistent limit setting."
+    },
+    {
      "text": "'OK, just this once.'",
      "correct": false,
      "why": "breaks limits; rewards manipulation."
@@ -2449,11 +2454,6 @@
      "text": "'Why are you trying to manipulate me?'",
      "correct": false,
      "why": "accusing and defensive."
-    },
-    {
-     "text": "'The ward rule applies to everyone. Breaks are at 3 p.m.'",
-     "correct": true,
-     "why": "firm, consistent limit setting."
     },
     {
      "text": "'I'll ask the other nurses if they will allow it.'",
@@ -2474,6 +2474,11 @@
      "why": "she may vomit."
     },
     {
+     "text": "Supervise her for 1–2 hours after meals",
+     "correct": true,
+     "why": "prevents purging."
+    },
+    {
      "text": "Give her laxatives to prevent constipation",
      "correct": false,
      "why": "laxatives are a purging method."
@@ -2482,11 +2487,6 @@
      "text": "Let her eat alone in her room",
      "correct": false,
      "why": "removes supervision."
-    },
-    {
-     "text": "Supervise her for 1–2 hours after meals",
-     "correct": true,
-     "why": "prevents purging."
     }
    ]
   },
@@ -2497,14 +2497,14 @@
    "stem": "A malnourished man with alcohol dependence is confused, ataxic and has nystagmus. His glucose is low. What should the nurse expect to give first?",
    "options": [
     {
-     "text": "50% dextrose alone",
-     "correct": false,
-     "why": "glucose before thiamine can worsen Wernicke encephalopathy."
-    },
-    {
      "text": "Thiamine",
      "correct": true,
      "why": "treats Wernicke and must come before glucose."
+    },
+    {
+     "text": "50% dextrose alone",
+     "correct": false,
+     "why": "glucose before thiamine can worsen Wernicke encephalopathy."
     },
     {
      "text": "Haloperidol",
@@ -2535,14 +2535,14 @@
      "why": "for Wernicke encephalopathy."
     },
     {
-     "text": "Naloxone",
-     "correct": true,
-     "why": "reverses opioid respiratory depression."
-    },
-    {
      "text": "Diazepam",
      "correct": false,
      "why": "would worsen respiratory depression."
+    },
+    {
+     "text": "Naloxone",
+     "correct": true,
+     "why": "reverses opioid respiratory depression."
     }
    ]
   },
@@ -2553,11 +2553,6 @@
    "stem": "Which finding best suggests delirium rather than dementia?",
    "options": [
     {
-     "text": "Sudden confusion that fluctuates during the day",
-     "correct": true,
-     "why": "acute, fluctuating course is typical of delirium."
-    },
-    {
      "text": "Gradual memory loss over 3 years",
      "correct": false,
      "why": "dementia."
@@ -2566,6 +2561,11 @@
      "text": "Clear level of consciousness",
      "correct": false,
      "why": "seen in dementia."
+    },
+    {
+     "text": "Sudden confusion that fluctuates during the day",
+     "correct": true,
+     "why": "acute, fluctuating course is typical of delirium."
     },
     {
      "text": "Difficulty finding words",
@@ -2614,6 +2614,11 @@
      "why": "can break teeth and block the airway."
     },
     {
+     "text": "Protect his head and turn him on his side",
+     "correct": true,
+     "why": "prevents injury and aspiration."
+    },
+    {
      "text": "Hold his arms and legs firmly",
      "correct": false,
      "why": "restraint can cause injury."
@@ -2622,11 +2627,6 @@
      "text": "Pour water on his face",
      "correct": false,
      "why": "risk of aspiration; a harmful traditional practice."
-    },
-    {
-     "text": "Protect his head and turn him on his side",
-     "correct": true,
-     "why": "prevents injury and aspiration."
     }
    ]
   },
@@ -2647,14 +2647,14 @@
      "why": "threatening escalates aggression."
     },
     {
-     "text": "Ignore him until he calms down",
-     "correct": false,
-     "why": "risk of escalation to violence."
-    },
-    {
      "text": "Talk to him calmly and offer choices while keeping a safe distance",
      "correct": true,
      "why": "verbal de-escalation is the first intervention."
+    },
+    {
+     "text": "Ignore him until he calms down",
+     "correct": false,
+     "why": "risk of escalation to violence."
     }
    ]
   },

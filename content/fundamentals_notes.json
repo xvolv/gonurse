@@ -3565,14 +3565,14 @@
      "why": "objective data is measured or observed by the nurse."
     },
     {
-     "text": "Subjective data",
-     "correct": true,
-     "why": "it is what the patient reports and feels."
-    },
-    {
      "text": "Secondary data",
      "correct": false,
      "why": "the patient is the primary source."
+    },
+    {
+     "text": "Subjective data",
+     "correct": true,
+     "why": "it is what the patient reports and feels."
     },
     {
      "text": "A nursing diagnosis",
@@ -3598,14 +3598,14 @@
      "why": "stable; can wait."
     },
     {
-     "text": "Patient with noisy high-pitched breathing (stridor)",
-     "correct": true,
-     "why": "airway obstruction is the top priority (A of ABC)."
-    },
-    {
      "text": "Patient whose urine bag is full",
      "correct": false,
      "why": "routine task."
+    },
+    {
+     "text": "Patient with noisy high-pitched breathing (stridor)",
+     "correct": true,
+     "why": "airway obstruction is the top priority (A of ABC)."
     }
    ]
   },
@@ -3621,6 +3621,11 @@
      "why": "erasing is illegal tampering with records."
     },
     {
+     "text": "Draw a single line through it, write 'error', initial, and add the correct entry",
+     "correct": true,
+     "why": "keeps the original readable and legal."
+    },
+    {
      "text": "Cover it with correction fluid",
      "correct": false,
      "why": "records must never be obliterated."
@@ -3629,11 +3634,6 @@
      "text": "Tear out the page and rewrite",
      "correct": false,
      "why": "removing pages is falsifying the record."
-    },
-    {
-     "text": "Draw a single line through it, write 'error', initial, and add the correct entry",
-     "correct": true,
-     "why": "keeps the original readable and legal."
     }
    ]
   },
@@ -3644,14 +3644,14 @@
    "stem": "A competent adult patient insists on going home against medical advice. What should the nurse do first?",
    "options": [
     {
-     "text": "Lock the ward door",
-     "correct": false,
-     "why": "restraining a competent adult is false imprisonment."
-    },
-    {
      "text": "Inform the physician and explain the risks to the patient",
      "correct": true,
      "why": "the patient has the right to leave but must be informed; then signs the form."
+    },
+    {
+     "text": "Lock the ward door",
+     "correct": false,
+     "why": "restraining a competent adult is false imprisonment."
     },
     {
      "text": "Give a sedative",
@@ -3672,11 +3672,6 @@
    "stem": "A healthy newborn has pulse 140/min and RR 48/min. What should the nurse tell the mother?",
    "options": [
     {
-     "text": "These values are normal for a newborn",
-     "correct": true,
-     "why": "newborn pulse 120–160 and RR 30–60 are normal."
-    },
-    {
      "text": "The baby has tachycardia and needs oxygen",
      "correct": false,
      "why": "140 is normal for a newborn."
@@ -3685,6 +3680,11 @@
      "text": "The baby has tachypnea and needs a chest X-ray",
      "correct": false,
      "why": "48 is within newborn range."
+    },
+    {
+     "text": "These values are normal for a newborn",
+     "correct": true,
+     "why": "newborn pulse 120–160 and RR 30–60 are normal."
     },
     {
      "text": "The values should be like an adult's",
@@ -3705,14 +3705,14 @@
      "why": "a too-large cuff gives a low reading."
     },
     {
-     "text": "BP reading will be accurate",
-     "correct": false,
-     "why": "cuff size affects accuracy."
-    },
-    {
      "text": "BP reading will be falsely high",
      "correct": true,
      "why": "a narrow cuff needs more pressure to compress the artery."
+    },
+    {
+     "text": "BP reading will be accurate",
+     "correct": false,
+     "why": "cuff size affects accuracy."
     },
     {
      "text": "Pulse will be falsely low",
@@ -3756,6 +3756,11 @@
    "stem": "The nurse has just touched the patient's bed and furniture but not the patient. What should she do?",
    "options": [
     {
+     "text": "Perform hand hygiene",
+     "correct": true,
+     "why": "the surroundings carry the patient's organisms."
+    },
+    {
      "text": "Nothing, because she did not touch the patient",
      "correct": false,
      "why": "moment 5: after touching patient surroundings."
@@ -3764,11 +3769,6 @@
      "text": "Wear gloves for the next patient without cleaning hands",
      "correct": false,
      "why": "gloves do not replace hand hygiene."
-    },
-    {
-     "text": "Perform hand hygiene",
-     "correct": true,
-     "why": "the surroundings carry the patient's organisms."
     },
     {
      "text": "Wash hands only at the end of the shift",
@@ -3794,14 +3794,14 @@
      "why": "measles spreads through air, not just touch."
     },
     {
-     "text": "Sterile gown and gloves",
-     "correct": false,
-     "why": "sterile items are not needed for isolation."
-    },
-    {
      "text": "N95 respirator",
      "correct": true,
      "why": "airborne precautions require a fitted N95."
+    },
+    {
+     "text": "Sterile gown and gloves",
+     "correct": false,
+     "why": "sterile items are not needed for isolation."
     }
    ]
   },
@@ -3812,6 +3812,11 @@
    "stem": "During a sterile catheter insertion, the nurse's sterile glove touches the patient's thigh. What should she do?",
    "options": [
     {
+     "text": "Change the sterile gloves",
+     "correct": true,
+     "why": "a contaminated glove must be replaced."
+    },
+    {
      "text": "Continue, since the thigh is clean",
      "correct": false,
      "why": "skin is not sterile; the glove is now contaminated."
@@ -3820,11 +3825,6 @@
      "text": "Wipe the glove with alcohol",
      "correct": false,
      "why": "this does not make it sterile."
-    },
-    {
-     "text": "Change the sterile gloves",
-     "correct": true,
-     "why": "a contaminated glove must be replaced."
     },
     {
      "text": "Finish quickly to reduce exposure",
@@ -3840,11 +3840,6 @@
    "stem": "What is the first step in processing used instruments?",
    "options": [
     {
-     "text": "Soak in 0.5% chlorine solution for 10 minutes",
-     "correct": true,
-     "why": "decontamination protects staff and starts killing organisms."
-    },
-    {
      "text": "Boil for 20 minutes",
      "correct": false,
      "why": "HLD comes after cleaning."
@@ -3858,6 +3853,11 @@
      "text": "Store in a dry container",
      "correct": false,
      "why": "storage is the last step."
+    },
+    {
+     "text": "Soak in 0.5% chlorine solution for 10 minutes",
+     "correct": true,
+     "why": "decontamination protects staff and starts killing organisms."
     }
    ]
   },
@@ -3901,14 +3901,14 @@
      "why": "the patient may be right; this risks an error."
     },
     {
-     "text": "Withhold it and recheck the order and drug",
-     "correct": true,
-     "why": "a patient's question is a safety alarm."
-    },
-    {
      "text": "Document that the patient refused",
      "correct": false,
      "why": "he has not refused; he raised a concern."
+    },
+    {
+     "text": "Withhold it and recheck the order and drug",
+     "correct": true,
+     "why": "a patient's question is a safety alarm."
     },
     {
      "text": "Crush it in food so he takes it",
@@ -3924,6 +3924,11 @@
    "stem": "A nurse will give an IM injection to a 4-month-old infant. Which site is preferred?",
    "options": [
     {
+     "text": "Vastus lateralis",
+     "correct": true,
+     "why": "largest, well-developed muscle in infants."
+    },
+    {
      "text": "Dorsogluteal",
      "correct": false,
      "why": "risk of sciatic nerve injury; muscle not developed."
@@ -3932,11 +3937,6 @@
      "text": "Deltoid",
      "correct": false,
      "why": "too small in infants."
-    },
-    {
-     "text": "Vastus lateralis",
-     "correct": true,
-     "why": "largest, well-developed muscle in infants."
     },
     {
      "text": "Abdomen",
@@ -3952,11 +3952,6 @@
    "stem": "When mixing regular and NPH insulin in one syringe, which insulin is withdrawn first?",
    "options": [
     {
-     "text": "Regular insulin (clear)",
-     "correct": true,
-     "why": "clear before cloudy prevents contaminating the regular vial with NPH."
-    },
-    {
      "text": "NPH insulin (cloudy)",
      "correct": false,
      "why": "would contaminate the clear vial."
@@ -3970,6 +3965,11 @@
      "text": "They must never be mixed",
      "correct": false,
      "why": "regular and NPH may be mixed."
+    },
+    {
+     "text": "Regular insulin (clear)",
+     "correct": true,
+     "why": "clear before cloudy prevents contaminating the regular vial with NPH."
     }
    ]
   },
@@ -4013,6 +4013,11 @@
      "why": "uses a drop factor of 10."
     },
     {
+     "text": "42 drops/min",
+     "correct": true,
+     "why": "(1500 × 20) ÷ 720 min = 41.7 → 42."
+    },
+    {
      "text": "31 drops/min",
      "correct": false,
      "why": "uses a drop factor of 15."
@@ -4021,11 +4026,6 @@
      "text": "63 drops/min",
      "correct": false,
      "why": "uses 8 hours instead of 12."
-    },
-    {
-     "text": "42 drops/min",
-     "correct": true,
-     "why": "(1500 × 20) ÷ 720 min = 41.7 → 42."
     }
    ]
   },
@@ -4041,11 +4041,6 @@
      "why": "hypotonic; moves into cells, poor volume expansion."
     },
     {
-     "text": "Normal saline 0.9%",
-     "correct": true,
-     "why": "isotonic; stays in vessels and restores volume."
-    },
-    {
      "text": "D5W alone",
      "correct": false,
      "why": "becomes hypotonic in the body."
@@ -4054,6 +4049,11 @@
      "text": "3% NaCl",
      "correct": false,
      "why": "hypertonic; not for routine volume replacement."
+    },
+    {
+     "text": "Normal saline 0.9%",
+     "correct": true,
+     "why": "isotonic; stays in vessels and restores volume."
     }
    ]
   },
@@ -4120,6 +4120,11 @@
    "stem": "A COPD patient needs oxygen. Which device gives the most precise oxygen concentration?",
    "options": [
     {
+     "text": "Venturi mask",
+     "correct": true,
+     "why": "delivers a fixed, exact percentage."
+    },
+    {
      "text": "Non-rebreather mask",
      "correct": false,
      "why": "delivers high, imprecise concentration."
@@ -4133,11 +4138,6 @@
      "text": "Nasal cannula at 6 L/min",
      "correct": false,
      "why": "concentration varies; may be too high."
-    },
-    {
-     "text": "Venturi mask",
-     "correct": true,
-     "why": "delivers a fixed, exact percentage."
     }
    ]
   },
@@ -4148,11 +4148,6 @@
    "stem": "A patient has an intact red area on the sacrum that does not blanch. What stage is this?",
    "options": [
     {
-     "text": "Stage 1",
-     "correct": true,
-     "why": "intact skin with non-blanchable redness."
-    },
-    {
      "text": "Stage 2",
      "correct": false,
      "why": "stage 2 has skin loss or blister."
@@ -4161,6 +4156,11 @@
      "text": "Stage 3",
      "correct": false,
      "why": "stage 3 is full-thickness loss."
+    },
+    {
+     "text": "Stage 1",
+     "correct": true,
+     "why": "intact skin with non-blanchable redness."
     },
     {
      "text": "Unstageable",
@@ -4181,11 +4181,6 @@
      "why": "not used for enema."
     },
     {
-     "text": "Left Sims'",
-     "correct": true,
-     "why": "follows the natural curve of the rectum and sigmoid colon."
-    },
-    {
      "text": "High Fowler's",
      "correct": false,
      "why": "fluid would not flow into the colon well."
@@ -4194,6 +4189,11 @@
      "text": "Right lateral",
      "correct": false,
      "why": "works against the curve of the colon; fluid flows poorly."
+    },
+    {
+     "text": "Left Sims'",
+     "correct": true,
+     "why": "follows the natural curve of the rectum and sigmoid colon."
     }
    ]
   },
@@ -4209,14 +4209,14 @@
      "why": "the weak side cannot bear weight."
     },
     {
-     "text": "At the foot of the bed, far away",
-     "correct": false,
-     "why": "makes the transfer longer and unsafe."
-    },
-    {
      "text": "On the left side",
      "correct": true,
      "why": "the patient pivots on the strong left leg."
+    },
+    {
+     "text": "At the foot of the bed, far away",
+     "correct": false,
+     "why": "makes the transfer longer and unsafe."
     },
     {
      "text": "It does not matter",
@@ -4232,14 +4232,14 @@
    "stem": "During female catheterization, the catheter enters the vagina. What should the nurse do?",
    "options": [
     {
-     "text": "Remove it and reinsert the same catheter into the urethra",
-     "correct": false,
-     "why": "it is now contaminated."
-    },
-    {
      "text": "Leave it in the vagina and insert a new sterile catheter into the urethra",
      "correct": true,
      "why": "keeps a landmark and maintains sterility."
+    },
+    {
+     "text": "Remove it and reinsert the same catheter into the urethra",
+     "correct": false,
+     "why": "it is now contaminated."
     },
     {
      "text": "Clean it with antiseptic and reinsert",
@@ -4270,14 +4270,14 @@
      "why": "brief pause usually relieves cramping."
     },
     {
-     "text": "Lower the container or stop the flow briefly",
-     "correct": true,
-     "why": "slower flow lets the bowel adjust."
-    },
-    {
      "text": "Ask the patient to bear down",
      "correct": false,
      "why": "would expel the solution."
+    },
+    {
+     "text": "Lower the container or stop the flow briefly",
+     "correct": true,
+     "why": "slower flow lets the bowel adjust."
     }
    ]
   },
@@ -4288,11 +4288,6 @@
    "stem": "During NG tube insertion, the patient coughs violently and becomes cyanotic. What should the nurse do?",
    "options": [
     {
-     "text": "Withdraw the tube immediately",
-     "correct": true,
-     "why": "these signs mean airway placement."
-    },
-    {
      "text": "Continue advancing quickly",
      "correct": false,
      "why": "the tube may be in the trachea."
@@ -4301,6 +4296,11 @@
      "text": "Inject air to check placement",
      "correct": false,
      "why": "dangerous if the tube is in the lung."
+    },
+    {
+     "text": "Withdraw the tube immediately",
+     "correct": true,
+     "why": "these signs mean airway placement."
     },
     {
      "text": "Lay the patient flat",
@@ -4321,6 +4321,11 @@
      "why": "causes injury and infection."
     },
     {
+     "text": "Cover with sterile saline-moistened dressing",
+     "correct": true,
+     "why": "keeps organs moist and protected until surgery."
+    },
+    {
      "text": "Apply a dry gauze dressing",
      "correct": false,
      "why": "dry gauze sticks to and damages the bowel."
@@ -4329,11 +4334,6 @@
      "text": "Place the patient prone",
      "correct": false,
      "why": "puts pressure on the organs."
-    },
-    {
-     "text": "Cover with sterile saline-moistened dressing",
-     "correct": true,
-     "why": "keeps organs moist and protected until surgery."
     }
    ]
   },
@@ -4405,6 +4405,11 @@
      "why": "can cause fatal arrhythmia."
     },
     {
+     "text": "Dilute it and infuse slowly as ordered",
+     "correct": true,
+     "why": "slow, diluted infusion is the safe route."
+    },
+    {
      "text": "Give it undiluted IM",
      "correct": false,
      "why": "potassium is not given IM."
@@ -4413,11 +4418,6 @@
      "text": "Give it whether or not the patient is passing urine",
      "correct": false,
      "why": "potassium builds up in renal failure."
-    },
-    {
-     "text": "Dilute it and infuse slowly as ordered",
-     "correct": true,
-     "why": "slow, diluted infusion is the safe route."
     }
    ]
   },
@@ -4433,14 +4433,14 @@
      "why": "hearing is thought to remain until late."
     },
     {
-     "text": "Hearing may be the last sense to go, so speak to him",
-     "correct": true,
-     "why": "encourages comforting communication."
-    },
-    {
      "text": "Only if you shout",
      "correct": false,
      "why": "unnecessary and distressing."
+    },
+    {
+     "text": "Hearing may be the last sense to go, so speak to him",
+     "correct": true,
+     "why": "encourages comforting communication."
     },
     {
      "text": "It is better to leave the room",

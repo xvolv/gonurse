@@ -7204,14 +7204,14 @@
    "stem": "A patient with known angina has chest pain at home. He took one nitroglycerin tablet 5 minutes ago and the pain continues. What should he do?",
    "options": [
     {
-     "text": "Wait 30 minutes before another tablet",
-     "correct": false,
-     "why": "too long; the next dose is due after 5 minutes."
-    },
-    {
      "text": "Take a second tablet and call for emergency help if pain persists",
      "correct": true,
      "why": "repeat every 5 minutes up to 3; persistent pain may be MI."
+    },
+    {
+     "text": "Wait 30 minutes before another tablet",
+     "correct": false,
+     "why": "too long; the next dose is due after 5 minutes."
     },
     {
      "text": "Take aspirin and go to sleep",
@@ -7237,11 +7237,6 @@
      "why": "teaching waits until the patient is stable."
     },
     {
-     "text": "Give aspirin, oxygen if hypoxic, and place on a cardiac monitor",
-     "correct": true,
-     "why": "immediate MI care limits damage and detects arrhythmia."
-    },
-    {
      "text": "Send the patient for a walk to test exercise tolerance",
      "correct": false,
      "why": "activity increases oxygen demand and worsens infarction."
@@ -7250,6 +7245,11 @@
      "text": "Give an IM analgesic injection",
      "correct": false,
      "why": "IM injections are avoided in MI; morphine is given IV."
+    },
+    {
+     "text": "Give aspirin, oxygen if hypoxic, and place on a cardiac monitor",
+     "correct": true,
+     "why": "immediate MI care limits damage and detects arrhythmia."
     }
    ]
   },
@@ -7293,14 +7293,14 @@
      "why": "more fluid worsens the overload."
     },
     {
-     "text": "Stop the infusion, sit the patient upright and give oxygen",
-     "correct": true,
-     "why": "removes the cause and eases breathing immediately."
-    },
-    {
      "text": "Place the patient flat with legs raised",
      "correct": false,
      "why": "increases venous return and worsens lung congestion."
+    },
+    {
+     "text": "Stop the infusion, sit the patient upright and give oxygen",
+     "correct": true,
+     "why": "removes the cause and eases breathing immediately."
     },
     {
      "text": "Give a sedative and observe",
@@ -7321,14 +7321,14 @@
      "why": "wastes time; absent pulse is enough to act."
     },
     {
-     "text": "Start chest compressions at 100–120/min",
-     "correct": true,
-     "why": "compressions first keep blood flowing to the brain."
-    },
-    {
      "text": "Give atropine IV",
      "correct": false,
      "why": "not a first step and not used for arrest anymore."
+    },
+    {
+     "text": "Start chest compressions at 100–120/min",
+     "correct": true,
+     "why": "compressions first keep blood flowing to the brain."
     },
     {
      "text": "Look for the cause in the chart",
@@ -7349,11 +7349,6 @@
      "why": "used for symptomatic bradycardia, not VF."
     },
     {
-     "text": "Defibrillate and start CPR",
-     "correct": true,
-     "why": "VF is a shockable rhythm; shock as soon as possible."
-    },
-    {
      "text": "Record a 12-lead ECG",
      "correct": false,
      "why": "wastes critical time."
@@ -7362,6 +7357,11 @@
      "text": "Check the blood pressure",
      "correct": false,
      "why": "no pulse means no measurable BP; act at once."
+    },
+    {
+     "text": "Defibrillate and start CPR",
+     "correct": true,
+     "why": "VF is a shockable rhythm; shock as soon as possible."
     }
    ]
   },
@@ -7372,14 +7372,14 @@
    "stem": "A COPD patient has leg edema, raised JVP and hematocrit 57%. Which condition best explains this?",
    "options": [
     {
-     "text": "Left-sided heart failure from MI",
-     "correct": false,
-     "why": "would show mainly lung congestion, not a COPD picture."
-    },
-    {
      "text": "Cor pulmonale",
      "correct": true,
      "why": "right heart failure from chronic lung disease; hypoxia raises hematocrit."
+    },
+    {
+     "text": "Left-sided heart failure from MI",
+     "correct": false,
+     "why": "would show mainly lung congestion, not a COPD picture."
     },
     {
      "text": "Iron deficiency anemia",
@@ -7428,14 +7428,14 @@
    "stem": "A patient with RHD has fever for 2 weeks, a changed murmur and splinter hemorrhages. What should the nurse do before the first antibiotic dose?",
    "options": [
     {
-     "text": "Give paracetamol and wait",
-     "correct": false,
-     "why": "delays diagnosis and treatment."
-    },
-    {
      "text": "Draw blood cultures",
      "correct": true,
      "why": "cultures before antibiotics identify the organism."
+    },
+    {
+     "text": "Give paracetamol and wait",
+     "correct": false,
+     "why": "delays diagnosis and treatment."
     },
     {
      "text": "Start oral antibiotics at home",
@@ -7461,11 +7461,6 @@
      "why": "neck veins would be flat, not distended."
     },
     {
-     "text": "Cardiac tamponade",
-     "correct": true,
-     "why": "Beck's triad: low BP, raised JVP, muffled heart sounds."
-    },
-    {
      "text": "Left heart failure",
      "correct": false,
      "why": "would show lung crackles, not muffled sounds."
@@ -7474,6 +7469,11 @@
      "text": "Pneumonia",
      "correct": false,
      "why": "fever and cough, not this triad."
+    },
+    {
+     "text": "Cardiac tamponade",
+     "correct": true,
+     "why": "Beck's triad: low BP, raised JVP, muffled heart sounds."
     }
    ]
   },
@@ -7517,14 +7517,14 @@
      "why": "hypertension is usually silent; symptoms do not show BP control."
     },
     {
-     "text": "Continue the drug daily even when feeling well; stopping suddenly can cause a crisis",
-     "correct": true,
-     "why": "lifelong control prevents stroke, MI and kidney damage."
-    },
-    {
      "text": "Take the tablet only when BP is very high",
      "correct": false,
      "why": "intermittent use leaves BP uncontrolled."
+    },
+    {
+     "text": "Continue the drug daily even when feeling well; stopping suddenly can cause a crisis",
+     "correct": true,
+     "why": "lifelong control prevents stroke, MI and kidney damage."
     },
     {
      "text": "Double the dose when headache occurs",
@@ -7573,11 +7573,6 @@
      "why": "fast pulse and low urine show compensated shock."
     },
     {
-     "text": "Early (compensated) hypovolemic shock",
-     "correct": true,
-     "why": "BP holds up by vasoconstriction while perfusion falls."
-    },
-    {
      "text": "Neurogenic shock",
      "correct": false,
      "why": "would show slow pulse and warm skin."
@@ -7586,6 +7581,11 @@
      "text": "Cardiogenic shock",
      "correct": false,
      "why": "trauma blood loss is the clear cause; no pump failure signs."
+    },
+    {
+     "text": "Early (compensated) hypovolemic shock",
+     "correct": true,
+     "why": "BP holds up by vasoconstriction while perfusion falls."
     }
    ]
   },
@@ -7596,6 +7596,11 @@
    "stem": "A 70 kg adult injured in an accident is confused, pulse 125/min, BP 85/55, urine 10 ml/hour. Which class of hemorrhage is this?",
    "options": [
     {
+     "text": "Class III",
+     "correct": true,
+     "why": "confusion, pulse over 120, falling BP, urine 5–15 ml/h: 30–40% loss."
+    },
+    {
      "text": "Class I",
      "correct": false,
      "why": "pulse would be under 100 with normal BP."
@@ -7604,11 +7609,6 @@
      "text": "Class II",
      "correct": false,
      "why": "BP is still normal in class II."
-    },
-    {
-     "text": "Class III",
-     "correct": true,
-     "why": "confusion, pulse over 120, falling BP, urine 5–15 ml/h: 30–40% loss."
     },
     {
      "text": "No hemorrhage",
@@ -7629,14 +7629,14 @@
      "why": "reduces swelling; this is correct care."
     },
     {
-     "text": "Massaging the calf",
-     "correct": true,
-     "why": "can dislodge the clot and cause pulmonary embolism."
-    },
-    {
      "text": "Giving ordered heparin",
      "correct": false,
      "why": "standard treatment for DVT."
+    },
+    {
+     "text": "Massaging the calf",
+     "correct": true,
+     "why": "can dislodge the clot and cause pulmonary embolism."
     },
     {
      "text": "Monitoring for chest pain and dyspnea",
@@ -7657,11 +7657,6 @@
      "why": "would not cause shock."
     },
     {
-     "text": "Aneurysm rupture",
-     "correct": true,
-     "why": "sudden pain with shock means bleeding from the aorta."
-    },
-    {
      "text": "Kidney stone",
      "correct": false,
      "why": "severe pain but not usually with shock."
@@ -7670,6 +7665,11 @@
      "text": "Varicose vein bleeding",
      "correct": false,
      "why": "superficial and visible, not this picture."
+    },
+    {
+     "text": "Aneurysm rupture",
+     "correct": true,
+     "why": "sudden pain with shock means bleeding from the aorta."
     }
    ]
   },
@@ -7685,14 +7685,14 @@
      "why": "does not reduce the right-to-left shunt."
     },
     {
-     "text": "Place the child in knee-chest position",
-     "correct": true,
-     "why": "raises systemic resistance and sends more blood to the lungs."
-    },
-    {
      "text": "Give IV fluids rapidly",
      "correct": false,
      "why": "not the first step."
+    },
+    {
+     "text": "Place the child in knee-chest position",
+     "correct": true,
+     "why": "raises systemic resistance and sends more blood to the lungs."
     },
     {
      "text": "Encourage crying to expand the lungs",
@@ -7708,14 +7708,14 @@
    "stem": "After a bronchoscopy, a patient wants to drink. What should the nurse do first?",
    "options": [
     {
-     "text": "Give water immediately",
-     "correct": false,
-     "why": "the throat is numb; he may aspirate."
-    },
-    {
      "text": "Check that the gag and cough reflexes have returned",
      "correct": true,
      "why": "oral intake is safe only after reflexes return."
+    },
+    {
+     "text": "Give water immediately",
+     "correct": false,
+     "why": "the throat is numb; he may aspirate."
     },
     {
      "text": "Give a full meal to prevent hypoglycemia",
@@ -7769,14 +7769,14 @@
      "why": "colds are viral."
     },
     {
-     "text": "To prevent rheumatic fever and heart valve damage",
-     "correct": true,
-     "why": "untreated strep can trigger rheumatic fever."
-    },
-    {
      "text": "Because the infection is viral",
      "correct": false,
      "why": "antibiotics do nothing against viruses."
+    },
+    {
+     "text": "To prevent rheumatic fever and heart valve damage",
+     "correct": true,
+     "why": "untreated strep can trigger rheumatic fever."
     },
     {
      "text": "To prevent asthma",
@@ -7825,11 +7825,6 @@
      "why": "causes vomiting and aspiration."
     },
     {
-     "text": "Before meals and at bedtime",
-     "correct": true,
-     "why": "empty stomach, and clears secretions before sleep."
-    },
-    {
      "text": "Only at night",
      "correct": false,
      "why": "usually needed 2–4 times daily."
@@ -7838,6 +7833,11 @@
      "text": "Only when fever is high",
      "correct": false,
      "why": "it is part of daily routine care."
+    },
+    {
+     "text": "Before meals and at bedtime",
+     "correct": true,
+     "why": "empty stomach, and clears secretions before sleep."
     }
    ]
   },
@@ -7848,14 +7848,14 @@
    "stem": "A COPD patient receiving oxygen at 6 L/min by mask becomes drowsy and his breathing slows. What should the nurse do?",
    "options": [
     {
-     "text": "Increase oxygen to 10 L/min",
-     "correct": false,
-     "why": "more oxygen worsens CO2 retention."
-    },
-    {
      "text": "Reduce to low-flow controlled oxygen and notify the doctor",
      "correct": true,
      "why": "high oxygen removed his drive to breathe; target 88–92%."
+    },
+    {
+     "text": "Increase oxygen to 10 L/min",
+     "correct": false,
+     "why": "more oxygen worsens CO2 retention."
     },
     {
      "text": "Give a sedative so he can rest",
@@ -7881,11 +7881,6 @@
      "why": "not a cause."
     },
     {
-     "text": "Stop or never start smoking",
-     "correct": true,
-     "why": "smoking is the leading cause."
-    },
-    {
      "text": "Take antibiotics yearly",
      "correct": false,
      "why": "no preventive role."
@@ -7894,6 +7889,11 @@
      "text": "Drink more milk",
      "correct": false,
      "why": "no effect."
+    },
+    {
+     "text": "Stop or never start smoking",
+     "correct": true,
+     "why": "smoking is the leading cause."
     }
    ]
   },
@@ -7965,14 +7965,14 @@
      "why": "delay can be fatal; this is a clinical diagnosis."
     },
     {
-     "text": "Needle decompression of the affected side",
-     "correct": true,
-     "why": "releases trapped air and restores circulation."
-    },
-    {
      "text": "Give IV fluids only",
      "correct": false,
      "why": "does not relieve the pressure on the heart."
+    },
+    {
+     "text": "Needle decompression of the affected side",
+     "correct": true,
+     "why": "releases trapped air and restores circulation."
     },
     {
      "text": "Lay the patient flat and observe",
@@ -7988,14 +7988,14 @@
    "stem": "Which finding best indicates that a person needs testing for pulmonary TB?",
    "options": [
     {
-     "text": "Cough for 3 days with runny nose",
-     "correct": false,
-     "why": "short cough with cold symptoms is usually viral."
-    },
-    {
      "text": "Cough for 2 weeks or more with night sweats and weight loss",
      "correct": true,
      "why": "classic presumptive TB."
+    },
+    {
+     "text": "Cough for 3 days with runny nose",
+     "correct": false,
+     "why": "short cough with cold symptoms is usually viral."
     },
     {
      "text": "Sharp pain after a rib injury",
@@ -8021,14 +8021,14 @@
      "why": "rifampicin causes orange urine, not neuropathy."
     },
     {
-     "text": "Isoniazid; give pyridoxine (vitamin B6)",
-     "correct": true,
-     "why": "isoniazid depletes B6 and causes peripheral neuropathy."
-    },
-    {
      "text": "Ethambutol; give vitamin K",
      "correct": false,
      "why": "ethambutol affects vision."
+    },
+    {
+     "text": "Isoniazid; give pyridoxine (vitamin B6)",
+     "correct": true,
+     "why": "isoniazid depletes B6 and causes peripheral neuropathy."
     },
     {
      "text": "Pyrazinamide; give iron",
@@ -8077,11 +8077,6 @@
      "why": "phlebotomy actually lowers iron."
     },
     {
-     "text": "Thrombosis such as stroke or MI",
-     "correct": true,
-     "why": "thick blood clots easily; thrombosis is the main cause of death."
-    },
-    {
      "text": "Hypoglycemia",
      "correct": false,
      "why": "not a feature."
@@ -8090,6 +8085,11 @@
      "text": "Hypotension",
      "correct": false,
      "why": "blood volume is increased, not decreased."
+    },
+    {
+     "text": "Thrombosis such as stroke or MI",
+     "correct": true,
+     "why": "thick blood clots easily; thrombosis is the main cause of death."
     }
    ]
   },
@@ -8110,14 +8110,14 @@
      "why": "infected visitors should not visit."
     },
     {
-     "text": "Visitors wash hands and people who are sick stay away",
-     "correct": true,
-     "why": "protects a patient with very low neutrophils."
-    },
-    {
      "text": "Visitors can share fresh fruit from home",
      "correct": false,
      "why": "raw fruit can carry organisms."
+    },
+    {
+     "text": "Visitors wash hands and people who are sick stay away",
+     "correct": true,
+     "why": "protects a patient with very low neutrophils."
     }
    ]
   },
@@ -8128,14 +8128,14 @@
    "stem": "A 68-year-old has back pain, a fracture after a minor fall, high calcium and protein in urine. What is most likely?",
    "options": [
     {
-     "text": "Iron deficiency anemia",
-     "correct": false,
-     "why": "does not cause bone fractures and high calcium."
-    },
-    {
      "text": "Multiple myeloma",
      "correct": true,
      "why": "plasma cell cancer destroys bone and damages kidneys."
+    },
+    {
+     "text": "Iron deficiency anemia",
+     "correct": false,
+     "why": "does not cause bone fractures and high calcium."
     },
     {
      "text": "Hodgkin lymphoma",
@@ -8217,11 +8217,6 @@
      "why": "any blood still entering worsens hemolysis."
     },
     {
-     "text": "Stop the transfusion and keep the line open with normal saline",
-     "correct": true,
-     "why": "stops the reaction and keeps IV access for treatment."
-    },
-    {
      "text": "Give paracetamol and continue",
      "correct": false,
      "why": "masks a dangerous hemolytic reaction."
@@ -8230,6 +8225,11 @@
      "text": "Flush the line with dextrose 5%",
      "correct": false,
      "why": "dextrose damages red cells; only saline is used."
+    },
+    {
+     "text": "Stop the transfusion and keep the line open with normal saline",
+     "correct": true,
+     "why": "stops the reaction and keeps IV access for treatment."
     }
    ]
   },
@@ -8240,14 +8240,14 @@
    "stem": "A 30-year-old man (60 kg) has fever and headache; RDT shows P. vivax. He has no danger signs and is not anemic. What is the correct treatment?",
    "options": [
     {
-     "text": "AL for 3 days only",
-     "correct": false,
-     "why": "AL is for falciparum; vivax needs chloroquine and radical cure."
-    },
-    {
      "text": "Chloroquine for 3 days + primaquine for 14 days",
      "correct": true,
      "why": "chloroquine clears blood forms; primaquine kills liver forms to prevent relapse."
+    },
+    {
+     "text": "AL for 3 days only",
+     "correct": false,
+     "why": "AL is for falciparum; vivax needs chloroquine and radical cure."
     },
     {
      "text": "IV artesunate",
@@ -8296,11 +8296,6 @@
    "stem": "A pregnant woman in her first trimester has uncomplicated P. falciparum malaria. Which treatment is recommended in Ethiopia?",
    "options": [
     {
-     "text": "Artemether-lumefantrine",
-     "correct": true,
-     "why": "recommended in all trimesters for uncomplicated falciparum."
-    },
-    {
      "text": "AL plus primaquine",
      "correct": false,
      "why": "primaquine is contraindicated in pregnancy."
@@ -8309,6 +8304,11 @@
      "text": "No treatment until second trimester",
      "correct": false,
      "why": "untreated malaria endangers mother and fetus."
+    },
+    {
+     "text": "Artemether-lumefantrine",
+     "correct": true,
+     "why": "recommended in all trimesters for uncomplicated falciparum."
     },
     {
      "text": "IV artesunate",
@@ -8329,14 +8329,14 @@
      "why": "would show lymphocytes and normal glucose."
     },
     {
-     "text": "Bacterial meningitis",
-     "correct": true,
-     "why": "neutrophils, high protein and low glucose."
-    },
-    {
      "text": "Normal CSF",
      "correct": false,
      "why": "normal WBC is under 5."
+    },
+    {
+     "text": "Bacterial meningitis",
+     "correct": true,
+     "why": "neutrophils, high protein and low glucose."
     },
     {
      "text": "Tension headache",
@@ -8352,14 +8352,14 @@
    "stem": "When should dexamethasone be given in suspected bacterial meningitis?",
    "options": [
     {
-     "text": "One week after antibiotics",
-     "correct": false,
-     "why": "too late to prevent inflammation damage."
-    },
-    {
      "text": "Shortly before or with the first antibiotic dose",
      "correct": true,
      "why": "blocks the inflammatory burst when bacteria are killed."
+    },
+    {
+     "text": "One week after antibiotics",
+     "correct": false,
+     "why": "too late to prevent inflammation damage."
     },
     {
      "text": "Only if the patient becomes deaf",
@@ -8413,11 +8413,6 @@
      "why": "controller therapy should continue."
     },
     {
-     "text": "Rinse the mouth with water after each use",
-     "correct": true,
-     "why": "removes steroid residue that causes oral thrush."
-    },
-    {
      "text": "Use it only during attacks",
      "correct": false,
      "why": "it is a daily controller, not a reliever."
@@ -8426,6 +8421,11 @@
      "text": "Take it with milk",
      "correct": false,
      "why": "has no effect on thrush."
+    },
+    {
+     "text": "Rinse the mouth with water after each use",
+     "correct": true,
+     "why": "removes steroid residue that causes oral thrush."
     }
    ]
   },
@@ -8436,14 +8436,14 @@
    "stem": "A man's arm caught fire. After the flames are out, what is the best first aid?",
    "options": [
     {
-     "text": "Apply ice directly",
-     "correct": false,
-     "why": "ice worsens tissue damage and causes hypothermia."
-    },
-    {
      "text": "Cool with running water for at least 20 minutes",
      "correct": true,
      "why": "stops ongoing heat damage and reduces pain."
+    },
+    {
+     "text": "Apply ice directly",
+     "correct": false,
+     "why": "ice worsens tissue damage and causes hypothermia."
     },
     {
      "text": "Apply butter to the burn",
@@ -8469,14 +8469,14 @@
      "why": "that is 1 ml × kg × %; Parkland uses 4 ml."
     },
     {
-     "text": "3,600 ml",
-     "correct": true,
-     "why": "total 4 × 60 × 30 = 7,200 ml; half (3,600) in the first 8 hours."
-    },
-    {
      "text": "7,200 ml",
      "correct": false,
      "why": "that is the full 24-hour total."
+    },
+    {
+     "text": "3,600 ml",
+     "correct": true,
+     "why": "total 4 × 60 × 30 = 7,200 ml; half (3,600) in the first 8 hours."
     },
     {
      "text": "14,400 ml",
@@ -8497,11 +8497,6 @@
      "why": "incubation is 1–3 days, not 2 hours."
     },
     {
-     "text": "Staphylococcus aureus toxin",
-     "correct": true,
-     "why": "preformed toxin acts within 1–6 hours."
-    },
-    {
      "text": "Clostridium botulinum",
      "correct": false,
      "why": "causes paralysis, not vomiting within hours."
@@ -8510,6 +8505,11 @@
      "text": "Hepatitis A",
      "correct": false,
      "why": "incubation about 4 weeks."
+    },
+    {
+     "text": "Staphylococcus aureus toxin",
+     "correct": true,
+     "why": "preformed toxin acts within 1–6 hours."
     }
    ]
   },
@@ -8525,6 +8525,11 @@
      "why": "the injury itself; no established low output yet."
     },
     {
+     "text": "Oliguric phase",
+     "correct": true,
+     "why": "urine below 400 ml/24 h with fluid overload and rising creatinine."
+    },
+    {
      "text": "Diuretic phase",
      "correct": false,
      "why": "urine output would be high, not low."
@@ -8533,11 +8538,6 @@
      "text": "Recovery phase",
      "correct": false,
      "why": "function and output would be improving."
-    },
-    {
-     "text": "Oliguric phase",
-     "correct": true,
-     "why": "urine below 400 ml/24 h with fluid overload and rising creatinine."
     }
    ]
   },
@@ -8553,6 +8553,11 @@
      "why": "not the main risk of furosemide."
     },
     {
+     "text": "Hypokalemia",
+     "correct": true,
+     "why": "loop diuretics cause loss of potassium in urine → dysrhythmias."
+    },
+    {
      "text": "Hypernatremia",
      "correct": false,
      "why": "furosemide causes sodium loss."
@@ -8561,11 +8566,6 @@
      "text": "Hypercalcemia",
      "correct": false,
      "why": "furosemide increases calcium loss, not gain."
-    },
-    {
-     "text": "Hypokalemia",
-     "correct": true,
-     "why": "loop diuretics cause loss of potassium in urine → dysrhythmias."
     }
    ]
   },
@@ -8576,11 +8576,6 @@
    "stem": "A patient has K 7.0 mmol/L and peaked T waves. Which drug acts first to protect the heart?",
    "options": [
     {
-     "text": "Calcium gluconate IV",
-     "correct": true,
-     "why": "stabilizes the cardiac membrane within minutes."
-    },
-    {
      "text": "Kayexalate orally",
      "correct": false,
      "why": "removes K slowly over hours."
@@ -8589,6 +8584,11 @@
      "text": "Potassium chloride IV",
      "correct": false,
      "why": "would make hyperkalemia worse."
+    },
+    {
+     "text": "Calcium gluconate IV",
+     "correct": true,
+     "why": "stabilizes the cardiac membrane within minutes."
     },
     {
      "text": "Spironolactone",
@@ -8642,14 +8642,14 @@
      "why": "fluids help flush bacteria."
     },
     {
-     "text": "Collect a clean-catch midstream urine specimen",
-     "correct": true,
-     "why": "culture must be taken before antibiotics."
-    },
-    {
      "text": "Insert an indwelling catheter",
      "correct": false,
      "why": "increases infection risk; not needed."
+    },
+    {
+     "text": "Collect a clean-catch midstream urine specimen",
+     "correct": true,
+     "why": "culture must be taken before antibiotics."
     }
    ]
   },
@@ -8659,11 +8659,6 @@
    "note": "ms2-calculi",
    "stem": "A patient with renal colic is admitted. Which nursing action helps confirm the diagnosis and guide prevention?",
    "options": [
-    {
-     "text": "Strain all urine",
-     "correct": true,
-     "why": "catching the stone allows analysis of its type."
-    },
     {
      "text": "Restrict fluids to 1 L/day",
      "correct": false,
@@ -8678,6 +8673,11 @@
      "text": "Apply ice to the flank",
      "correct": false,
      "why": "warmth, not ice, may ease spasm; not diagnostic."
+    },
+    {
+     "text": "Strain all urine",
+     "correct": true,
+     "why": "catching the stone allows analysis of its type."
     }
    ]
   },
@@ -8687,6 +8687,11 @@
    "note": "ms2-bph",
    "stem": "After TURP, a patient's catheter has 3000 ml total drainage; 2200 ml irrigation solution was infused. What is the urine output?",
    "options": [
+    {
+     "text": "800 ml",
+     "correct": true,
+     "why": "3000 − 2200 = 800 ml true urine."
+    },
     {
      "text": "3000 ml",
      "correct": false,
@@ -8701,11 +8706,6 @@
      "text": "2200 ml",
      "correct": false,
      "why": "this is the irrigation volume."
-    },
-    {
-     "text": "800 ml",
-     "correct": true,
-     "why": "3000 − 2200 = 800 ml true urine."
     }
    ]
   },
@@ -8721,14 +8721,14 @@
      "why": "hematuria points to nephritic."
     },
     {
-     "text": "Recent strep throat",
-     "correct": false,
-     "why": "points to post-streptococcal glomerulonephritis."
-    },
-    {
      "text": "Massive proteinuria with low albumin",
      "correct": true,
      "why": "hallmark of nephrotic syndrome."
+    },
+    {
+     "text": "Recent strep throat",
+     "correct": false,
+     "why": "points to post-streptococcal glomerulonephritis."
     },
     {
      "text": "Marked hypertension",
@@ -8749,14 +8749,14 @@
      "why": "prediabetes range."
     },
     {
-     "text": "Random blood sugar 230 mg/dl",
-     "correct": true,
-     "why": "RBS ≥ 200 with symptoms is diagnostic."
-    },
-    {
      "text": "HbA1c 5.9%",
      "correct": false,
      "why": "below 6.5%."
+    },
+    {
+     "text": "Random blood sugar 230 mg/dl",
+     "correct": true,
+     "why": "RBS ≥ 200 with symptoms is diagnostic."
     },
     {
      "text": "2-hour OGTT 150 mg/dl",
@@ -8777,6 +8777,11 @@
      "why": "NPH has barely started to act."
     },
     {
+     "text": "Between 11 a.m. and 7 p.m.",
+     "correct": true,
+     "why": "NPH peaks about 4–12 hours after injection."
+    },
+    {
      "text": "Never; NPH has no peak",
      "correct": false,
      "why": "glargine has no peak; NPH does."
@@ -8785,11 +8790,6 @@
      "text": "At midnight",
      "correct": false,
      "why": "past the main peak."
-    },
-    {
-     "text": "Between 11 a.m. and 7 p.m.",
-     "correct": true,
-     "why": "NPH peaks about 4–12 hours after injection."
     }
    ]
   },
@@ -8800,11 +8800,6 @@
    "stem": "A conscious diabetic patient has blood sugar 55 mg/dl. What should the nurse do first?",
    "options": [
     {
-     "text": "Give 15 g of fast-acting carbohydrate",
-     "correct": true,
-     "why": "rule of 15 for a conscious patient who can swallow."
-    },
-    {
      "text": "Give the scheduled insulin",
      "correct": false,
      "why": "would drop sugar further."
@@ -8813,6 +8808,11 @@
      "text": "Give a full meal immediately",
      "correct": false,
      "why": "slower; fast sugar first."
+    },
+    {
+     "text": "Give 15 g of fast-acting carbohydrate",
+     "correct": true,
+     "why": "rule of 15 for a conscious patient who can swallow."
     },
     {
      "text": "Give IV glucagon and call the doctor",
@@ -8838,14 +8838,14 @@
      "why": "only for severe acidosis, not first."
     },
     {
-     "text": "Start IV fluid (normal saline) hydration",
-     "correct": true,
-     "why": "dehydration is severe; fluids restore perfusion first."
-    },
-    {
      "text": "Give potassium chloride IV push",
      "correct": false,
      "why": "K is never given IV push."
+    },
+    {
+     "text": "Start IV fluid (normal saline) hydration",
+     "correct": true,
+     "why": "dehydration is severe; fluids restore perfusion first."
     }
    ]
   },
@@ -8856,6 +8856,11 @@
    "stem": "Which statement by a diabetic patient shows correct foot care?",
    "options": [
     {
+     "text": "\"I cut my nails straight across and check my feet daily.\"",
+     "correct": true,
+     "why": "correct practice."
+    },
+    {
      "text": "\"I soak my feet in hot water every night.\"",
      "correct": false,
      "why": "burns and maceration risk."
@@ -8864,11 +8869,6 @@
      "text": "\"I put lotion between my toes.\"",
      "correct": false,
      "why": "moisture between toes promotes fungal infection."
-    },
-    {
-     "text": "\"I cut my nails straight across and check my feet daily.\"",
-     "correct": true,
-     "why": "correct practice."
     },
     {
      "text": "\"I walk barefoot at home to air my feet.\"",
@@ -8884,14 +8884,14 @@
    "stem": "A patient has fatigue, weight gain, cold intolerance and a hoarse voice. What is the most likely diagnosis?",
    "options": [
     {
-     "text": "Hyperthyroidism",
-     "correct": false,
-     "why": "causes weight loss and heat intolerance."
-    },
-    {
      "text": "Hypothyroidism",
      "correct": true,
      "why": "slowed metabolism explains all these signs."
+    },
+    {
+     "text": "Hyperthyroidism",
+     "correct": false,
+     "why": "causes weight loss and heat intolerance."
     },
     {
      "text": "Cushing syndrome",
@@ -8912,14 +8912,14 @@
    "stem": "After thyroidectomy, a patient has tingling of the lips and a positive Trousseau sign. Which drug should be ready?",
    "options": [
     {
-     "text": "Calcium gluconate",
-     "correct": true,
-     "why": "treats hypocalcemia from parathyroid injury."
-    },
-    {
      "text": "Potassium chloride",
      "correct": false,
      "why": "K is not the problem."
+    },
+    {
+     "text": "Calcium gluconate",
+     "correct": true,
+     "why": "treats hypocalcemia from parathyroid injury."
     },
     {
      "text": "Levothyroxine IV push",
@@ -8968,11 +8968,6 @@
    "stem": "A patient with SIADH has serum Na 122 mmol/L. Which nursing action is priority?",
    "options": [
     {
-     "text": "Restrict fluids and take seizure precautions",
-     "correct": true,
-     "why": "limits water gain; low Na causes seizures."
-    },
-    {
      "text": "Encourage oral fluids",
      "correct": false,
      "why": "worsens dilutional hyponatremia."
@@ -8981,6 +8976,11 @@
      "text": "Give desmopressin",
      "correct": false,
      "why": "is ADH; makes SIADH worse."
+    },
+    {
+     "text": "Restrict fluids and take seizure precautions",
+     "correct": true,
+     "why": "limits water gain; low Na causes seizures."
     },
     {
      "text": "Give hypotonic IV fluid",
@@ -8996,6 +8996,11 @@
    "stem": "A patient opens eyes to voice, is confused, and localizes pain. What is the GCS?",
    "options": [
     {
+     "text": "12",
+     "correct": true,
+     "why": "E3 + V4 + M5 = 12."
+    },
+    {
      "text": "10",
      "correct": false,
      "why": "adds the wrong motor score."
@@ -9004,11 +9009,6 @@
      "text": "11",
      "correct": false,
      "why": "E3 + V4 + M4 would be withdrawal, not localizing."
-    },
-    {
-     "text": "12",
-     "correct": true,
-     "why": "E3 + V4 + M5 = 12."
     },
     {
      "text": "13",
@@ -9034,14 +9034,14 @@
      "why": "suction must be under 10 seconds."
     },
     {
-     "text": "Elevate head of bed 30° with head midline",
-     "correct": true,
-     "why": "promotes venous drainage from the brain."
-    },
-    {
      "text": "Encourage coughing every hour",
      "correct": false,
      "why": "coughing raises ICP."
+    },
+    {
+     "text": "Elevate head of bed 30° with head midline",
+     "correct": true,
+     "why": "promotes venous drainage from the brain."
     }
    ]
   },
@@ -9057,6 +9057,11 @@
      "why": "no later deterioration."
     },
     {
+     "text": "Epidural hematoma",
+     "correct": true,
+     "why": "lucid interval then rapid decline from arterial bleeding."
+    },
+    {
      "text": "Basal skull fracture",
      "correct": false,
      "why": "shows raccoon eyes and CSF leak, not this pattern."
@@ -9065,11 +9070,6 @@
      "text": "Chronic subdural hematoma",
      "correct": false,
      "why": "develops over days to weeks."
-    },
-    {
-     "text": "Epidural hematoma",
-     "correct": true,
-     "why": "lucid interval then rapid decline from arterial bleeding."
     }
    ]
   },
@@ -9085,14 +9085,14 @@
      "why": "unsafe before swallow screening."
     },
     {
-     "text": "Perform a swallow screen before any oral intake",
-     "correct": true,
-     "why": "dysphagia is common; aspiration risk."
-    },
-    {
      "text": "Give thin liquids only",
      "correct": false,
      "why": "thin liquids are most easily aspirated."
+    },
+    {
+     "text": "Perform a swallow screen before any oral intake",
+     "correct": true,
+     "why": "dysphagia is common; aspiration risk."
     },
     {
      "text": "Insert an NG tube for all stroke patients",
@@ -9118,14 +9118,14 @@
      "why": "restraint causes injury."
     },
     {
-     "text": "Turn the patient to the side and protect the head",
-     "correct": true,
-     "why": "keeps the airway clear and prevents injury."
-    },
-    {
      "text": "Give oral water to prevent dehydration",
      "correct": false,
      "why": "aspiration risk."
+    },
+    {
+     "text": "Turn the patient to the side and protect the head",
+     "correct": true,
+     "why": "keeps the airway clear and prevents injury."
     }
    ]
   },
@@ -9136,11 +9136,6 @@
    "stem": "A patient with T4 spinal cord injury has BP 210/110 and severe headache. What should the nurse do first?",
    "options": [
     {
-     "text": "Raise the head of bed to sitting position",
-     "correct": true,
-     "why": "first step; lowers BP while the cause is found."
-    },
-    {
      "text": "Lay the patient flat",
      "correct": false,
      "why": "raises BP further."
@@ -9149,6 +9144,11 @@
      "text": "Give an analgesic for headache",
      "correct": false,
      "why": "does not treat the cause."
+    },
+    {
+     "text": "Raise the head of bed to sitting position",
+     "correct": true,
+     "why": "first step; lowers BP while the cause is found."
     },
     {
      "text": "Apply warm blankets",
@@ -9169,6 +9169,11 @@
      "why": "caused by too little drug; no cholinergic signs."
     },
     {
+     "text": "Cholinergic crisis",
+     "correct": true,
+     "why": "drug overdose causes excess acetylcholine effects."
+    },
+    {
      "text": "Parkinson crisis",
      "correct": false,
      "why": "not related to this drug."
@@ -9177,11 +9182,6 @@
      "text": "Autonomic dysreflexia",
      "correct": false,
      "why": "spinal cord injury complication."
-    },
-    {
-     "text": "Cholinergic crisis",
-     "correct": true,
-     "why": "drug overdose causes excess acetylcholine effects."
     }
    ]
   },
@@ -9192,14 +9192,14 @@
    "stem": "A road accident victim is irritable with pain in the right leg. Airway and breathing are normal. What is the priority nursing diagnosis?",
    "options": [
     {
-     "text": "Impaired physical mobility",
-     "correct": false,
-     "why": "true but secondary to pain now."
-    },
-    {
      "text": "Acute pain related to tissue injury",
      "correct": true,
      "why": "airway is clear; severe pain is the immediate problem."
+    },
+    {
+     "text": "Impaired physical mobility",
+     "correct": false,
+     "why": "true but secondary to pain now."
     },
     {
      "text": "Knowledge deficit",
@@ -9225,6 +9225,11 @@
      "why": "never removed by patient."
     },
     {
+     "text": "Neurovascular checks and signs of compartment syndrome",
+     "correct": true,
+     "why": "early detection prevents permanent damage."
+    },
+    {
      "text": "Using a coat hanger to scratch under the cast",
      "correct": false,
      "why": "breaks skin → infection."
@@ -9233,11 +9238,6 @@
      "text": "Keeping the arm hanging down to rest",
      "correct": false,
      "why": "dependent position increases swelling."
-    },
-    {
-     "text": "Neurovascular checks and signs of compartment syndrome",
-     "correct": true,
-     "why": "early detection prevents permanent damage."
     }
    ]
   },
@@ -9365,14 +9365,14 @@
      "why": "heat can cause rupture."
     },
     {
-     "text": "Give a laxative to relieve pain",
-     "correct": false,
-     "why": "laxatives increase rupture risk."
-    },
-    {
      "text": "Refuse heat; keep NPO and apply ice pack if ordered",
      "correct": true,
      "why": "heat is contraindicated; ice may be used if ordered."
+    },
+    {
+     "text": "Give a laxative to relieve pain",
+     "correct": false,
+     "why": "laxatives increase rupture risk."
     },
     {
      "text": "Give an enema",
@@ -9393,11 +9393,6 @@
      "why": "a healthy stoma is pink-red."
     },
     {
-     "text": "Report to the surgeon immediately",
-     "correct": true,
-     "why": "suggests stoma necrosis from poor blood supply."
-    },
-    {
      "text": "Apply a tighter appliance",
      "correct": false,
      "why": "would worsen circulation."
@@ -9406,6 +9401,11 @@
      "text": "Irrigate the colostomy",
      "correct": false,
      "why": "not indicated and unsafe."
+    },
+    {
+     "text": "Report to the surgeon immediately",
+     "correct": true,
+     "why": "suggests stoma necrosis from poor blood supply."
     }
    ]
   },
@@ -9426,14 +9426,14 @@
      "why": "not a placement test."
     },
     {
-     "text": "Place the tube end in water and watch for bubbles",
-     "correct": false,
-     "why": "unsafe and unreliable."
-    },
-    {
      "text": "Chest/abdominal X-ray",
      "correct": true,
      "why": "gold standard for confirming placement."
+    },
+    {
+     "text": "Place the tube end in water and watch for bubbles",
+     "correct": false,
+     "why": "unsafe and unreliable."
     }
    ]
   },
@@ -9477,14 +9477,14 @@
      "why": "stimulates pancreas and worsens pain."
     },
     {
-     "text": "Keep the patient NPO and give IV fluids",
-     "correct": true,
-     "why": "rests the pancreas and treats fluid loss."
-    },
-    {
      "text": "Position flat on the back",
      "correct": false,
      "why": "worsens pain; knees flexed is better."
+    },
+    {
+     "text": "Keep the patient NPO and give IV fluids",
+     "correct": true,
+     "why": "rests the pancreas and treats fluid loss."
     },
     {
      "text": "Encourage oral fluids freely",
@@ -9533,11 +9533,6 @@
      "why": "causes injury and infection."
     },
     {
-     "text": "Cover the wound with sterile saline-moistened gauze",
-     "correct": true,
-     "why": "keeps organs moist and protected."
-    },
-    {
      "text": "Apply a dry dressing tightly",
      "correct": false,
      "why": "dry gauze sticks to and damages tissue."
@@ -9546,6 +9541,11 @@
      "text": "Help the patient walk to bed",
      "correct": false,
      "why": "increases pressure; keep still, knees flexed."
+    },
+    {
+     "text": "Cover the wound with sterile saline-moistened gauze",
+     "correct": true,
+     "why": "keeps organs moist and protected."
     }
    ]
   },

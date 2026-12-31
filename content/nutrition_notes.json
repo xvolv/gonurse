@@ -1177,14 +1177,14 @@
      "why": "fiber and fluid prevent constipation."
     },
     {
-     "text": "Hypoglycemia",
-     "correct": false,
-     "why": "carbohydrate prevents low glucose."
-    },
-    {
      "text": "Wound dehiscence (poor healing)",
      "correct": true,
      "why": "protein repairs tissue and makes collagen; deficiency delays healing and wounds break open."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": false,
+     "why": "carbohydrate prevents low glucose."
     },
     {
      "text": "Night blindness",
@@ -1205,11 +1205,6 @@
      "why": "dose for 12–59 months."
     },
     {
-     "text": "100,000 IU",
-     "correct": true,
-     "why": "correct dose for infants 6–11 months."
-    },
-    {
      "text": "50,000 IU",
      "correct": false,
      "why": "not the routine dose for this age."
@@ -1218,6 +1213,11 @@
      "text": "No dose until 1 year",
      "correct": false,
      "why": "supplementation starts at 6 months."
+    },
+    {
+     "text": "100,000 IU",
+     "correct": true,
+     "why": "correct dose for infants 6–11 months."
     }
    ]
   },
@@ -1238,14 +1238,14 @@
      "why": "rickets is vitamin D deficiency."
     },
     {
-     "text": "To boost immunity",
-     "correct": false,
-     "why": "this is not its role."
-    },
-    {
      "text": "To prevent bleeding from low clotting factors",
      "correct": true,
      "why": "newborns have low vitamin K and gut bacteria to make it."
+    },
+    {
+     "text": "To boost immunity",
+     "correct": false,
+     "why": "this is not its role."
     }
    ]
   },
@@ -1294,14 +1294,14 @@
      "why": "calcium reduces absorption."
     },
     {
-     "text": "Stop if stools turn black",
-     "correct": false,
-     "why": "black stool is an expected effect."
-    },
-    {
      "text": "Take them with orange juice",
      "correct": true,
      "why": "vitamin C increases iron absorption."
+    },
+    {
+     "text": "Stop if stools turn black",
+     "correct": false,
+     "why": "black stool is an expected effect."
     }
    ]
   },
@@ -1311,11 +1311,6 @@
    "note": "nu-iodine-zinc",
    "stem": "Which practice best keeps the iodine in household salt?",
    "options": [
-    {
-     "text": "Store it in a covered container away from sun",
-     "correct": true,
-     "why": "light, heat and moisture destroy iodine."
-    },
     {
      "text": "Add it at the start of long boiling",
      "correct": false,
@@ -1330,6 +1325,11 @@
      "text": "Store it open near the fire",
      "correct": false,
      "why": "heat and air cause loss."
+    },
+    {
+     "text": "Store it in a covered container away from sun",
+     "correct": true,
+     "why": "light, heat and moisture destroy iodine."
     }
    ]
   },
@@ -1340,6 +1340,11 @@
    "stem": "A nurse asks a mother everything her child ate and drank in the last day. Which assessment method is this?",
    "options": [
     {
+     "text": "Dietary (24-hour recall)",
+     "correct": true,
+     "why": "asks about food intake over the previous 24 hours."
+    },
+    {
      "text": "Anthropometric",
      "correct": false,
      "why": "uses body measurements."
@@ -1348,11 +1353,6 @@
      "text": "Biochemical",
      "correct": false,
      "why": "uses laboratory tests."
-    },
-    {
-     "text": "Dietary (24-hour recall)",
-     "correct": true,
-     "why": "asks about food intake over the previous 24 hours."
     },
     {
      "text": "Clinical",
@@ -1373,14 +1373,14 @@
      "why": "normal is 12.5 cm or more."
     },
     {
-     "text": "Moderate acute malnutrition",
-     "correct": false,
-     "why": "MAM is 11.5 to below 12.5 cm."
-    },
-    {
      "text": "Severe acute malnutrition",
      "correct": true,
      "why": "MUAC below 11.5 cm = SAM."
+    },
+    {
+     "text": "Moderate acute malnutrition",
+     "correct": false,
+     "why": "MAM is 11.5 to below 12.5 cm."
     },
     {
      "text": "Stunting",
@@ -1396,14 +1396,14 @@
    "stem": "A child weighs 55% of expected weight and has no edema. What is the diagnosis?",
    "options": [
     {
-     "text": "Kwashiorkor",
-     "correct": false,
-     "why": "needs edema."
-    },
-    {
      "text": "Marasmus",
      "correct": true,
      "why": "below 60% without edema."
+    },
+    {
+     "text": "Kwashiorkor",
+     "correct": false,
+     "why": "needs edema."
     },
     {
      "text": "Marasmic-kwashiorkor",
@@ -1429,6 +1429,11 @@
      "why": "not the hallmark."
     },
     {
+     "text": "Low phosphate",
+     "correct": true,
+     "why": "phosphate shifts into cells as insulin rises."
+    },
+    {
      "text": "High potassium",
      "correct": false,
      "why": "potassium falls, it does not rise."
@@ -1437,11 +1442,6 @@
      "text": "Low calcium only",
      "correct": false,
      "why": "not the main change."
-    },
-    {
-     "text": "Low phosphate",
-     "correct": true,
-     "why": "phosphate shifts into cells as insulin rises."
     }
    ]
   },
@@ -1457,14 +1457,14 @@
      "why": "water adds infection risk and reduces breast milk intake."
     },
     {
-     "text": "Give breast milk only; it meets all fluid needs",
-     "correct": true,
-     "why": "exclusive breastfeeding to 6 months covers water needs."
-    },
-    {
      "text": "Give sugar water instead",
      "correct": false,
      "why": "not recommended."
+    },
+    {
+     "text": "Give breast milk only; it meets all fluid needs",
+     "correct": true,
+     "why": "exclusive breastfeeding to 6 months covers water needs."
     },
     {
      "text": "Start cow's milk",
@@ -1490,14 +1490,14 @@
      "why": "sign of poor attachment."
     },
     {
-     "text": "Chin touching the breast",
-     "correct": true,
-     "why": "one of the 4 good attachment signs."
-    },
-    {
      "text": "Lips pushed forward around the nipple only",
      "correct": false,
      "why": "poor attachment; causes sore nipples."
+    },
+    {
+     "text": "Chin touching the breast",
+     "correct": true,
+     "why": "one of the 4 good attachment signs."
     }
    ]
   },
@@ -1507,11 +1507,6 @@
    "note": "nu-formula",
    "stem": "A grandmother is taught to prepare formula for a 3-day-old. Which statement shows she needs more teaching?",
    "options": [
-    {
-     "text": "I will add extra water to make the tin last longer",
-     "correct": true,
-     "why": "over-dilution causes malnutrition; use the tin's exact ratio."
-    },
     {
      "text": "I will wash my hands before preparing",
      "correct": false,
@@ -1526,6 +1521,11 @@
      "text": "I will feed with a clean cup",
      "correct": false,
      "why": "correct; cups are easier to clean than bottles."
+    },
+    {
+     "text": "I will add extra water to make the tin last longer",
+     "correct": true,
+     "why": "over-dilution causes malnutrition; use the tin's exact ratio."
     }
    ]
   },
@@ -1541,14 +1541,14 @@
      "why": "too early; increases infection risk."
     },
     {
-     "text": "At 6 months, while continuing breastfeeding",
-     "correct": true,
-     "why": "breast milk alone no longer meets needs after 6 months."
-    },
-    {
      "text": "At 12 months",
      "correct": false,
      "why": "too late; risk of malnutrition."
+    },
+    {
+     "text": "At 6 months, while continuing breastfeeding",
+     "correct": true,
+     "why": "breast milk alone no longer meets needs after 6 months."
     },
     {
      "text": "When she stops breastfeeding",
@@ -1569,14 +1569,14 @@
      "why": "low in sodium; encouraged."
     },
     {
-     "text": "Fresh vegetables",
-     "correct": false,
-     "why": "low in sodium; encouraged."
-    },
-    {
      "text": "Canned soup and salted dried meat",
      "correct": true,
      "why": "very high in sodium → fluid retention."
+    },
+    {
+     "text": "Fresh vegetables",
+     "correct": false,
+     "why": "low in sodium; encouraged."
     },
     {
      "text": "Plain boiled rice",
@@ -1592,6 +1592,11 @@
    "stem": "A patient with chronic kidney disease (no dialysis) has potassium 6.2 mmol/L. Which snack is best?",
    "options": [
     {
+     "text": "Apple",
+     "correct": true,
+     "why": "relatively low in potassium."
+    },
+    {
      "text": "Banana",
      "correct": false,
      "why": "high in potassium."
@@ -1605,11 +1610,6 @@
      "text": "Boiled potato",
      "correct": false,
      "why": "high in potassium."
-    },
-    {
-     "text": "Apple",
-     "correct": true,
-     "why": "relatively low in potassium."
     }
    ]
   },
@@ -1625,14 +1625,14 @@
      "why": "full liquid, not clear."
     },
     {
-     "text": "Clear apple juice",
-     "correct": true,
-     "why": "transparent, no residue → clear liquid."
-    },
-    {
      "text": "Ice cream",
      "correct": false,
      "why": "full liquid."
+    },
+    {
+     "text": "Clear apple juice",
+     "correct": true,
+     "why": "transparent, no residue → clear liquid."
     },
     {
      "text": "Cream soup",
@@ -1653,6 +1653,11 @@
      "why": "room temperature lets bacteria multiply."
     },
     {
+     "text": "Refrigerate within 2 hours of cooking",
+     "correct": true,
+     "why": "keeps food out of the danger zone."
+    },
+    {
      "text": "Store raw and cooked meat together",
      "correct": false,
      "why": "cross-contamination."
@@ -1661,11 +1666,6 @@
      "text": "Wash the cooked meat with water",
      "correct": false,
      "why": "does not remove toxins."
-    },
-    {
-     "text": "Refrigerate within 2 hours of cooking",
-     "correct": true,
-     "why": "keeps food out of the danger zone."
     }
    ]
   },

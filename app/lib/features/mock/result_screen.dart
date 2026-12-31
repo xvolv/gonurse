@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
+import '../exam/explanation.dart';
 import 'exam_data.dart';
 
 const _right = Color(0xFF2E7D32);
@@ -279,8 +280,7 @@ class ReviewScreen extends StatelessWidget {
                                       : null,
                                 ),
                               ),
-                              if (o.why.isNotEmpty &&
-                                  (o.correct || chosen == j))
+                              if (o.why.isNotEmpty)
                                 Text(
                                   o.why,
                                   style: TextStyle(
@@ -295,6 +295,7 @@ class ReviewScreen extends StatelessWidget {
                       ],
                     ),
                   ),
+                Explanation(item.question.explain),
               ],
             ),
           );

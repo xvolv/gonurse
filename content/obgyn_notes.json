@@ -3678,14 +3678,14 @@
      "why": "a probable sign: tests can be wrong."
     },
     {
-     "text": "Hegar's sign",
-     "correct": false,
-     "why": "a probable sign found by the examiner."
-    },
-    {
      "text": "Fetal heart beat seen on ultrasound",
      "correct": true,
      "why": "only the fetus itself proves pregnancy."
+    },
+    {
+     "text": "Hegar's sign",
+     "correct": false,
+     "why": "a probable sign found by the examiner."
     },
     {
      "text": "Quickening felt by the woman",
@@ -3701,14 +3701,14 @@
    "stem": "A woman with 3 living children (one set of twins among them, born at term), no abortions, is pregnant now. She had 2 deliveries before. What is her gravida and para?",
    "options": [
     {
-     "text": "G4 P3",
-     "correct": false,
-     "why": "twins count as one delivery for parity."
-    },
-    {
      "text": "G3 P2",
      "correct": true,
      "why": "two previous deliveries (one was twins) plus current pregnancy = G3; para counts deliveries, not babies."
+    },
+    {
+     "text": "G4 P3",
+     "correct": false,
+     "why": "twins count as one delivery for parity."
     },
     {
      "text": "G3 P3",
@@ -3734,14 +3734,14 @@
      "why": "the head would be at the pelvis, not the fundus."
     },
     {
-     "text": "Breech presentation",
-     "correct": true,
-     "why": "the head is in the fundus, so the buttocks present."
-    },
-    {
      "text": "Transverse lie",
      "correct": false,
      "why": "in transverse lie the fundus is empty of poles."
+    },
+    {
+     "text": "Breech presentation",
+     "correct": true,
+     "why": "the head is in the fundus, so the buttocks present."
     },
     {
      "text": "Twin pregnancy",
@@ -3762,11 +3762,6 @@
      "why": "too short to build immunity."
     },
     {
-     "text": "After 4 weeks",
-     "correct": true,
-     "why": "minimum interval between TT1 and TT2 is 4 weeks."
-    },
-    {
      "text": "After 6 months",
      "correct": false,
      "why": "that is the interval between TT2 and TT3."
@@ -3775,6 +3770,11 @@
      "text": "After 1 year",
      "correct": false,
      "why": "that is the interval for TT3 to TT4."
+    },
+    {
+     "text": "After 4 weeks",
+     "correct": true,
+     "why": "minimum interval between TT1 and TT2 is 4 weeks."
     }
    ]
   },
@@ -3790,11 +3790,6 @@
      "why": "it removes fat-soluble vitamins."
     },
     {
-     "text": "Avoid it; increase fibre and water instead",
-     "correct": true,
-     "why": "diet measures are first-line and safe."
-    },
-    {
      "text": "Use an enema daily",
      "correct": false,
      "why": "enemas may start labor."
@@ -3803,6 +3798,11 @@
      "text": "Stop iron tablets permanently",
      "correct": false,
      "why": "iron is needed; manage constipation instead."
+    },
+    {
+     "text": "Avoid it; increase fibre and water instead",
+     "correct": true,
+     "why": "diet measures are first-line and safe."
     }
    ]
   },
@@ -3841,14 +3841,14 @@
    "stem": "What is the correct order of the cardinal movements of labor?",
    "options": [
     {
-     "text": "Flexion, descent, extension, internal rotation",
-     "correct": false,
-     "why": "descent comes first; rotation precedes extension."
-    },
-    {
      "text": "Descent, flexion, internal rotation, extension, external rotation, expulsion",
      "correct": true,
      "why": "the correct sequence."
+    },
+    {
+     "text": "Flexion, descent, extension, internal rotation",
+     "correct": false,
+     "why": "descent comes first; rotation precedes extension."
     },
     {
      "text": "Descent, extension, flexion, expulsion",
@@ -3874,14 +3874,14 @@
      "why": "normal progress stays left of the alert line."
     },
     {
-     "text": "Labor is abnormal: urgent assessment and intervention needed",
-     "correct": true,
-     "why": "crossing the action line means 4 hours behind expected progress."
-    },
-    {
      "text": "The woman is in the latent phase",
      "correct": false,
      "why": "the partograph tracks the active phase."
+    },
+    {
+     "text": "Labor is abnormal: urgent assessment and intervention needed",
+     "correct": true,
+     "why": "crossing the action line means 4 hours behind expected progress."
     },
     {
      "text": "The baby will be born in 1 hour",
@@ -3897,14 +3897,14 @@
    "stem": "Which is the first step of active management of the third stage of labor?",
    "options": [
     {
-     "text": "Pull the cord immediately after birth",
-     "correct": false,
-     "why": "uterotonic and contraction come first; counter-traction is needed."
-    },
-    {
      "text": "Give oxytocin 10 IU IM within 1 minute after birth (after excluding another baby)",
      "correct": true,
      "why": "the uterotonic is the most important step."
+    },
+    {
+     "text": "Pull the cord immediately after birth",
+     "correct": false,
+     "why": "uterotonic and contraction come first; counter-traction is needed."
     },
     {
      "text": "Massage the uterus before the baby is born",
@@ -3930,14 +3930,14 @@
      "why": "these are signs of fetal distress."
     },
     {
-     "text": "Turn the mother to her left side, stop oxytocin, give oxygen and inform the midwife/doctor",
-     "correct": true,
-     "why": "improves placental flow and starts urgent care."
-    },
-    {
      "text": "Encourage pushing at 6 cm",
      "correct": false,
      "why": "pushing before full dilatation is harmful."
+    },
+    {
+     "text": "Turn the mother to her left side, stop oxytocin, give oxygen and inform the midwife/doctor",
+     "correct": true,
+     "why": "improves placental flow and starts urgent care."
     },
     {
      "text": "Give pethidine",
@@ -3986,11 +3986,6 @@
      "why": "too low; count each sign."
     },
     {
-     "text": "6",
-     "correct": true,
-     "why": "appearance 1 + pulse 2 + grimace 1 + activity 1 + respiration 1 = 6."
-    },
-    {
      "text": "8",
      "correct": false,
      "why": "would need vigorous cry or active motion."
@@ -3999,6 +3994,11 @@
      "text": "10",
      "correct": false,
      "why": "requires all signs scored 2."
+    },
+    {
+     "text": "6",
+     "correct": true,
+     "why": "appearance 1 + pulse 2 + grimace 1 + activity 1 + respiration 1 = 6."
     }
    ]
   },
@@ -4009,14 +4009,14 @@
    "stem": "On day 3 postpartum, which finding needs reporting?",
    "options": [
     {
-     "text": "Red lochia with small clots",
-     "correct": false,
-     "why": "normal lochia rubra in the first days."
-    },
-    {
      "text": "Foul-smelling lochia and fever",
      "correct": true,
      "why": "suggests puerperal infection."
+    },
+    {
+     "text": "Red lochia with small clots",
+     "correct": false,
+     "why": "normal lochia rubra in the first days."
     },
     {
      "text": "Afterpains during breastfeeding",
@@ -4042,14 +4042,14 @@
      "why": "mixed feeding increases transmission risk."
     },
     {
-     "text": "Exclusive breastfeeding for 6 months while continuing ART",
-     "correct": true,
-     "why": "safe and protects the baby when the mother is on ART."
-    },
-    {
      "text": "Stop ART while breastfeeding",
      "correct": false,
      "why": "ART must continue to protect mother and baby."
+    },
+    {
+     "text": "Exclusive breastfeeding for 6 months while continuing ART",
+     "correct": true,
+     "why": "safe and protects the baby when the mother is on ART."
     },
     {
      "text": "Never breastfeed",
@@ -4070,11 +4070,6 @@
      "why": "LAM is reliable only until 6 months."
     },
     {
-     "text": "Start another method now",
-     "correct": true,
-     "why": "after 6 months LAM no longer protects."
-    },
-    {
      "text": "Stop breastfeeding",
      "correct": false,
      "why": "breastfeeding should continue."
@@ -4083,6 +4078,11 @@
      "text": "Use the calendar method immediately",
      "correct": false,
      "why": "cycles may not be regular yet; choose a reliable method."
+    },
+    {
+     "text": "Start another method now",
+     "correct": true,
+     "why": "after 6 months LAM no longer protects."
     }
    ]
   },
@@ -4126,11 +4126,6 @@
      "why": "sperm remain in the tubes for weeks."
     },
     {
-     "text": "Use another method until two semen tests show no sperm",
-     "correct": true,
-     "why": "confirmation takes about 3 months."
-    },
-    {
      "text": "Only for 1 week",
      "correct": false,
      "why": "too short."
@@ -4139,6 +4134,11 @@
      "text": "Vasectomy does not prevent pregnancy",
      "correct": false,
      "why": "it is highly effective once confirmed."
+    },
+    {
+     "text": "Use another method until two semen tests show no sperm",
+     "correct": true,
+     "why": "confirmation takes about 3 months."
     }
    ]
   },
@@ -4182,14 +4182,14 @@
      "why": "typical of previa."
     },
     {
-     "text": "Painful, rigid, tender uterus",
-     "correct": true,
-     "why": "typical of abruption."
-    },
-    {
      "text": "Soft uterus",
      "correct": false,
      "why": "seen in previa."
+    },
+    {
+     "text": "Painful, rigid, tender uterus",
+     "correct": true,
+     "why": "typical of abruption."
     },
     {
      "text": "Malpresentation",
@@ -4205,14 +4205,14 @@
    "stem": "A pregnant woman's AFI is 3 cm at 38 weeks. What is this called?",
    "options": [
     {
-     "text": "Normal amniotic fluid",
-     "correct": false,
-     "why": "normal is 5–25 cm."
-    },
-    {
      "text": "Oligohydramnios",
      "correct": true,
      "why": "AFI below 5 cm."
+    },
+    {
+     "text": "Normal amniotic fluid",
+     "correct": false,
+     "why": "normal is 5–25 cm."
     },
     {
      "text": "Polyhydramnios",
@@ -4238,11 +4238,6 @@
      "why": "matures fetal lungs; recommended."
     },
     {
-     "text": "Repeated digital vaginal examinations",
-     "correct": true,
-     "why": "increase the risk of ascending infection."
-    },
-    {
      "text": "Monitoring maternal temperature",
      "correct": false,
      "why": "detects chorioamnionitis early."
@@ -4251,6 +4246,11 @@
      "text": "Giving prophylactic antibiotics",
      "correct": false,
      "why": "recommended in expectant management."
+    },
+    {
+     "text": "Repeated digital vaginal examinations",
+     "correct": true,
+     "why": "increase the risk of ascending infection."
     }
    ]
   },
@@ -4261,14 +4261,14 @@
    "stem": "Why is betamethasone given to a woman in preterm labor at 30 weeks?",
    "options": [
     {
-     "text": "To stop contractions",
-     "correct": false,
-     "why": "it is not a tocolytic."
-    },
-    {
      "text": "To speed fetal lung maturity",
      "correct": true,
      "why": "reduces respiratory distress syndrome."
+    },
+    {
+     "text": "To stop contractions",
+     "correct": false,
+     "why": "it is not a tocolytic."
     },
     {
      "text": "To treat infection",
@@ -4289,14 +4289,14 @@
    "stem": "A newborn with IUGR is 2 hours old and jittery. What should the nurse check first?",
    "options": [
     {
-     "text": "Blood glucose",
-     "correct": true,
-     "why": "IUGR babies have low glycogen stores and develop hypoglycemia."
-    },
-    {
      "text": "Hearing",
      "correct": false,
      "why": "not urgent."
+    },
+    {
+     "text": "Blood glucose",
+     "correct": true,
+     "why": "IUGR babies have low glycogen stores and develop hypoglycemia."
     },
     {
      "text": "Hip dysplasia",
@@ -4322,14 +4322,14 @@
      "why": "vaginal delivery is recommended."
     },
     {
-     "text": "First twin breech",
-     "correct": true,
-     "why": "a non-vertex first twin → cesarean."
-    },
-    {
      "text": "First twin vertex, second breech",
      "correct": false,
      "why": "vaginal for twin A, then assisted breech/version for twin B."
+    },
+    {
+     "text": "First twin breech",
+     "correct": true,
+     "why": "a non-vertex first twin → cesarean."
     },
     {
      "text": "Mother is a multipara",
@@ -4350,14 +4350,14 @@
      "why": "a second-line option; causes neonatal depression."
     },
     {
-     "text": "Magnesium sulfate",
-     "correct": true,
-     "why": "drug of choice to prevent and treat eclamptic fits."
-    },
-    {
      "text": "Ergometrine",
      "correct": false,
      "why": "raises BP; contraindicated."
+    },
+    {
+     "text": "Magnesium sulfate",
+     "correct": true,
+     "why": "drug of choice to prevent and treat eclamptic fits."
     },
     {
      "text": "Furosemide",
@@ -4406,11 +4406,6 @@
      "why": "too late; sensitization happens now."
     },
     {
-     "text": "Within 72 hours after delivery",
-     "correct": true,
-     "why": "prevents antibody formation."
-    },
-    {
      "text": "Only if the baby is jaundiced",
      "correct": false,
      "why": "it protects future pregnancies, not this baby."
@@ -4419,6 +4414,11 @@
      "text": "Never, because Coombs is negative",
      "correct": false,
      "why": "negative Coombs means she is not yet sensitized; give anti-D."
+    },
+    {
+     "text": "Within 72 hours after delivery",
+     "correct": true,
+     "why": "prevents antibody formation."
     }
    ]
   },
@@ -4429,14 +4429,14 @@
    "stem": "A woman with hyperemesis gravidarum is admitted. What is the initial management?",
    "options": [
     {
-     "text": "Encourage large meals",
-     "correct": false,
-     "why": "will provoke vomiting."
-    },
-    {
      "text": "Withhold oral intake and give IV fluids with vitamins",
      "correct": true,
      "why": "rests the gut and corrects dehydration."
+    },
+    {
+     "text": "Encourage large meals",
+     "correct": false,
+     "why": "will provoke vomiting."
     },
     {
      "text": "Give only oral fluids",
@@ -4462,14 +4462,14 @@
      "why": "uncommon."
     },
     {
-     "text": "Iron deficiency",
-     "correct": true,
-     "why": "accounts for 80–95% of cases."
-    },
-    {
      "text": "Sickle cell disease",
      "correct": false,
      "why": "uncommon cause."
+    },
+    {
+     "text": "Iron deficiency",
+     "correct": true,
+     "why": "accounts for 80–95% of cases."
     },
     {
      "text": "Thalassemia",
@@ -4490,11 +4490,6 @@
      "why": "the baby's high insulin causes LOW glucose."
     },
     {
-     "text": "Hypoglycemia",
-     "correct": true,
-     "why": "fetal hyperinsulinemia continues after the glucose supply stops."
-    },
-    {
      "text": "Hypertension",
      "correct": false,
      "why": "not typical."
@@ -4503,6 +4498,11 @@
      "text": "Post-maturity",
      "correct": false,
      "why": "not related."
+    },
+    {
+     "text": "Hypoglycemia",
+     "correct": true,
+     "why": "fetal hyperinsulinemia continues after the glucose supply stops."
     }
    ]
   },
@@ -4513,14 +4513,14 @@
    "stem": "A woman with obstructed labor has a Bandl's ring and fetal distress. What is the correct management?",
    "options": [
     {
-     "text": "Start oxytocin augmentation",
-     "correct": false,
-     "why": "dangerous: can rupture the uterus."
-    },
-    {
      "text": "Rehydrate, catheterize, antibiotics and immediate cesarean section",
      "correct": true,
      "why": "relieves obstruction safely."
+    },
+    {
+     "text": "Start oxytocin augmentation",
+     "correct": false,
+     "why": "dangerous: can rupture the uterus."
     },
     {
      "text": "Wait 4 more hours",
@@ -4569,14 +4569,14 @@
    "stem": "Which presentation at term with a live fetus requires cesarean section?",
    "options": [
     {
-     "text": "Occiput anterior vertex",
-     "correct": false,
-     "why": "the ideal presentation."
-    },
-    {
      "text": "Brow presentation",
      "correct": true,
      "why": "presents the largest diameter; vaginal delivery is not possible."
+    },
+    {
+     "text": "Occiput anterior vertex",
+     "correct": false,
+     "why": "the ideal presentation."
     },
     {
      "text": "Face presentation with chin anterior",
@@ -4602,11 +4602,6 @@
      "why": "handling causes spasm and does not relieve compression."
     },
     {
-     "text": "Relieve pressure on the cord by lifting the presenting part and positioning knee-chest",
-     "correct": true,
-     "why": "keeps blood flowing through the cord."
-    },
-    {
      "text": "Ask the woman to push hard",
      "correct": false,
      "why": "increases cord compression."
@@ -4615,6 +4610,11 @@
      "text": "Start oxytocin",
      "correct": false,
      "why": "worsens compression."
+    },
+    {
+     "text": "Relieve pressure on the cord by lifting the presenting part and positioning knee-chest",
+     "correct": true,
+     "why": "keeps blood flowing through the cord."
     }
    ]
   },
@@ -4630,14 +4630,14 @@
      "why": "scar pain with tachycardia and fetal distress is not normal."
     },
     {
-     "text": "Impending uterine rupture",
-     "correct": true,
-     "why": "classic signs of scar rupture."
-    },
-    {
      "text": "False labor",
      "correct": false,
      "why": "would not cause fetal distress."
+    },
+    {
+     "text": "Impending uterine rupture",
+     "correct": true,
+     "why": "classic signs of scar rupture."
     },
     {
      "text": "Urinary tract infection",
@@ -4653,14 +4653,14 @@
    "stem": "A woman bleeds heavily after delivery and her uterus is soft and boggy. What is the first nursing action?",
    "options": [
     {
-     "text": "Massage the fundus",
-     "correct": true,
-     "why": "stimulates contraction to control atonic bleeding."
-    },
-    {
      "text": "Pack the vagina",
      "correct": false,
      "why": "does not treat atony."
+    },
+    {
+     "text": "Massage the fundus",
+     "correct": true,
+     "why": "stimulates contraction to control atonic bleeding."
     },
     {
      "text": "Give ergometrine without checking BP",
@@ -4686,11 +4686,6 @@
      "why": "milk stasis worsens mastitis."
     },
     {
-     "text": "Continue breastfeeding or express milk, apply warm compresses and take antibiotics as ordered",
-     "correct": true,
-     "why": "emptying the breast resolves stasis."
-    },
-    {
      "text": "Bind the breasts tightly",
      "correct": false,
      "why": "used for suppressing lactation, not mastitis."
@@ -4699,6 +4694,11 @@
      "text": "Apply cold only and wait",
      "correct": false,
      "why": "milk must be removed."
+    },
+    {
+     "text": "Continue breastfeeding or express milk, apply warm compresses and take antibiotics as ordered",
+     "correct": true,
+     "why": "emptying the breast resolves stasis."
     }
    ]
   },
@@ -4714,14 +4714,14 @@
      "why": "hallucinations are not blues."
     },
     {
-     "text": "Ensure the safety of mother and baby and refer urgently to psychiatry",
-     "correct": true,
-     "why": "postpartum psychosis is an emergency."
-    },
-    {
      "text": "Encourage more rest at home",
      "correct": false,
      "why": "inadequate for psychosis."
+    },
+    {
+     "text": "Ensure the safety of mother and baby and refer urgently to psychiatry",
+     "correct": true,
+     "why": "postpartum psychosis is an emergency."
     },
     {
      "text": "Teach breastfeeding technique",
@@ -4737,14 +4737,14 @@
    "stem": "A 38-year-old reports bleeding after intercourse. What must be ruled out first?",
    "options": [
     {
-     "text": "Normal ovulation bleeding",
-     "correct": false,
-     "why": "not a cause of contact bleeding."
-    },
-    {
      "text": "Cervical cancer",
      "correct": true,
      "why": "postcoital bleeding is cervical cancer until proven otherwise."
+    },
+    {
+     "text": "Normal ovulation bleeding",
+     "correct": false,
+     "why": "not a cause of contact bleeding."
     },
     {
      "text": "Menopause",
@@ -4798,11 +4798,6 @@
      "why": "the cervix would be open."
     },
     {
-     "text": "Threatened abortion",
-     "correct": true,
-     "why": "bleeding with closed cervix and live fetus."
-    },
-    {
      "text": "Incomplete abortion",
      "correct": false,
      "why": "tissue passed and open cervix."
@@ -4811,6 +4806,11 @@
      "text": "Missed abortion",
      "correct": false,
      "why": "the fetus would be dead."
+    },
+    {
+     "text": "Threatened abortion",
+     "correct": true,
+     "why": "bleeding with closed cervix and live fetus."
     }
    ]
   },
@@ -4821,11 +4821,6 @@
    "stem": "Under Ethiopian law, which situation allows legal termination of pregnancy?",
    "options": [
     {
-     "text": "Pregnancy resulting from rape",
-     "correct": true,
-     "why": "rape and incest are legal grounds."
-    },
-    {
      "text": "Wanting a baby of a different sex",
      "correct": false,
      "why": "not a legal ground."
@@ -4834,6 +4829,11 @@
      "text": "Partner refuses to marry",
      "correct": false,
      "why": "not a legal ground."
+    },
+    {
+     "text": "Pregnancy resulting from rape",
+     "correct": true,
+     "why": "rape and incest are legal grounds."
     },
     {
      "text": "Pregnancy at 35 weeks for convenience",
@@ -4877,14 +4877,14 @@
    "stem": "What is the main cause of cervical cancer?",
    "options": [
     {
-     "text": "Herpes simplex virus",
-     "correct": false,
-     "why": "not the main cause."
-    },
-    {
      "text": "High-risk human papillomavirus (types 16 and 18)",
      "correct": true,
      "why": "persistent infection causes most cervical cancers."
+    },
+    {
+     "text": "Herpes simplex virus",
+     "correct": false,
+     "why": "not the main cause."
     },
     {
      "text": "Candida infection",
@@ -4905,14 +4905,14 @@
    "stem": "Which factor protects against ovarian cancer?",
    "options": [
     {
-     "text": "Nulliparity",
-     "correct": false,
-     "why": "a risk factor."
-    },
-    {
      "text": "Long-term oral contraceptive use",
      "correct": true,
      "why": "suppressing ovulation lowers risk."
+    },
+    {
+     "text": "Nulliparity",
+     "correct": false,
+     "why": "a risk factor."
     },
     {
      "text": "Family history",
@@ -4966,14 +4966,14 @@
      "why": "increase abdominal pressure."
     },
     {
-     "text": "Kegel (pelvic floor) exercises",
-     "correct": true,
-     "why": "strengthen pelvic support."
-    },
-    {
      "text": "Heavy lifting",
      "correct": false,
      "why": "worsens prolapse."
+    },
+    {
+     "text": "Kegel (pelvic floor) exercises",
+     "correct": true,
+     "why": "strengthen pelvic support."
     },
     {
      "text": "Running long distances",

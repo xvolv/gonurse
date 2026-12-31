@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../data/providers.dart';
+import '../exam/explanation.dart';
 import 'exam_data.dart';
 import 'result_screen.dart';
 
@@ -439,6 +440,7 @@ class _ExamScreenState extends ConsumerState<ExamScreen> {
                             ),
                           ),
                       ],
+                      if (checked) Explanation(item.question.explain),
                       if (!_timed && !checked)
                         Padding(
                           padding: const EdgeInsets.only(top: 8),

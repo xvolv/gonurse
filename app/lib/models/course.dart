@@ -388,6 +388,10 @@ class Question {
   /// "professionalism" for an ethics question in Fundamentals), or ''.
   final String domain;
 
+  /// A few sentences on what the question tests and why the right answer
+  /// is right, shown once she has answered. '' when not written yet.
+  final String explain;
+
   const Question({
     required this.id,
     required this.unitId,
@@ -396,6 +400,7 @@ class Question {
     this.noteId = '',
     this.source = '',
     this.domain = '',
+    this.explain = '',
   });
 
   factory Question.fromJson(Map<String, dynamic> json) {
@@ -406,6 +411,7 @@ class Question {
       noteId: json['note'] as String? ?? '',
       source: json['source'] as String? ?? '',
       domain: json['domain'] as String? ?? '',
+      explain: json['explain'] as String? ?? '',
       stem: json['stem'] as String,
       options: [
         for (final (i, o) in options.indexed)

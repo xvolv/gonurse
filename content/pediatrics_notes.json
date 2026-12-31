@@ -2047,14 +2047,14 @@
      "why": "walking is expected around 12 months; not delayed yet."
     },
     {
-     "text": "Order an X-ray of the legs",
-     "correct": false,
-     "why": "no indication."
-    },
-    {
      "text": "Reassure the mother that development is normal for age",
      "correct": true,
      "why": "sitting and crawling are on time at 9 months."
+    },
+    {
+     "text": "Order an X-ray of the legs",
+     "correct": false,
+     "why": "no indication."
     },
     {
      "text": "Advise a baby walker",
@@ -2098,11 +2098,6 @@
    "stem": "A 4-month-old has a runny nose and temperature 37.8°C at the vaccination session. What should the nurse do?",
    "options": [
     {
-     "text": "Give the scheduled vaccines today",
-     "correct": true,
-     "why": "mild illness is not a contraindication; delay causes missed doses."
-    },
-    {
      "text": "Postpone vaccines for 2 weeks",
      "correct": false,
      "why": "an unnecessary missed opportunity."
@@ -2111,6 +2106,11 @@
      "text": "Refer to hospital",
      "correct": false,
      "why": "no danger signs; not needed."
+    },
+    {
+     "text": "Give the scheduled vaccines today",
+     "correct": true,
+     "why": "mild illness is not a contraindication; delay causes missed doses."
     },
     {
      "text": "Give only oral vaccines",
@@ -2126,6 +2126,11 @@
    "stem": "A 3-year-old with diarrhea is very sleepy and difficult to wake. How does the nurse classify by IMNCI?",
    "options": [
     {
+     "text": "Has a general danger sign: needs urgent referral after pre-referral care",
+     "correct": true,
+     "why": "lethargic/unconscious is a general danger sign."
+    },
+    {
      "text": "Some dehydration, Plan B",
      "correct": false,
      "why": "lethargy points to a severe classification."
@@ -2134,11 +2139,6 @@
      "text": "No danger sign; reassess tomorrow",
      "correct": false,
      "why": "lethargy is a danger sign."
-    },
-    {
-     "text": "Has a general danger sign: needs urgent referral after pre-referral care",
-     "correct": true,
-     "why": "lethargic/unconscious is a general danger sign."
     },
     {
      "text": "Home care with ORS",
@@ -2154,14 +2154,14 @@
    "stem": "A 2-week-old has a temperature of 35.0°C and is feeding poorly. What is the most appropriate action?",
    "options": [
     {
-     "text": "Advise warm clothing and review in 2 days",
-     "correct": false,
-     "why": "low temperature + poor feeding = very severe disease."
-    },
-    {
      "text": "Give first dose of IM ampicillin and gentamicin, keep warm, refer urgently",
      "correct": true,
      "why": "very severe disease needs pre-referral antibiotics and referral."
+    },
+    {
+     "text": "Advise warm clothing and review in 2 days",
+     "correct": false,
+     "why": "low temperature + poor feeding = very severe disease."
     },
     {
      "text": "Give paracetamol",
@@ -2210,14 +2210,14 @@
    "stem": "A 10-kg child has some dehydration. How much ORS should the nurse give in the first 4 hours?",
    "options": [
     {
-     "text": "750 ml",
-     "correct": true,
-     "why": "75 ml/kg × 10 kg = 750 ml over 4 hours (Plan B)."
-    },
-    {
      "text": "100 ml after each stool",
      "correct": false,
      "why": "that is Plan A."
+    },
+    {
+     "text": "750 ml",
+     "correct": true,
+     "why": "75 ml/kg × 10 kg = 750 ml over 4 hours (Plan B)."
     },
     {
      "text": "1000 ml IV",
@@ -2271,14 +2271,14 @@
      "why": "a danger sign means very severe disease."
     },
     {
-     "text": "Give pre-referral artesunate, manage convulsion, prevent hypoglycemia, refer",
-     "correct": true,
-     "why": "danger sign + fever → very severe febrile disease."
-    },
-    {
      "text": "Give paracetamol and review in 2 days",
      "correct": false,
      "why": "dangerous delay."
+    },
+    {
+     "text": "Give pre-referral artesunate, manage convulsion, prevent hypoglycemia, refer",
+     "correct": true,
+     "why": "danger sign + fever → very severe febrile disease."
     },
     {
      "text": "Repeat the RDT tomorrow",
@@ -2299,11 +2299,6 @@
      "why": "only for fever."
     },
     {
-     "text": "Vitamin A, plus tetracycline eye ointment",
-     "correct": true,
-     "why": "vitamin A protects the cornea; ointment treats the eye infection."
-    },
-    {
      "text": "Measles vaccine now",
      "correct": false,
      "why": "not a treatment for current measles."
@@ -2312,6 +2307,11 @@
      "text": "Steroid eye drops",
      "correct": false,
      "why": "can worsen eye infection."
+    },
+    {
+     "text": "Vitamin A, plus tetracycline eye ointment",
+     "correct": true,
+     "why": "vitamin A protects the cornea; ointment treats the eye infection."
     }
    ]
   },
@@ -2321,6 +2321,11 @@
    "note": "pd-sam-criteria",
    "stem": "A 3-year-old has MUAC 11.2 cm, no edema, alert, and refuses RUTF in the appetite test. What is the correct decision?",
    "options": [
+    {
+     "text": "Admit to the stabilization center",
+     "correct": true,
+     "why": "SAM + failed appetite test = complicated SAM."
+    },
     {
      "text": "Outpatient RUTF, follow up weekly",
      "correct": false,
@@ -2335,11 +2340,6 @@
      "text": "Discharge with nutrition counseling",
      "correct": false,
      "why": "SAM needs treatment."
-    },
-    {
-     "text": "Admit to the stabilization center",
-     "correct": true,
-     "why": "SAM + failed appetite test = complicated SAM."
     }
    ]
   },
@@ -2350,14 +2350,14 @@
    "stem": "A child with SAM is admitted, cold and hypoglycemic. Which feed is started in the stabilization phase?",
    "options": [
     {
-     "text": "F-75 in small frequent feeds",
-     "correct": true,
-     "why": "low protein and energy; safe for the weak gut, heart and liver."
-    },
-    {
      "text": "F-100 every 4 hours",
      "correct": false,
      "why": "used in transition/rehabilitation."
+    },
+    {
+     "text": "F-75 in small frequent feeds",
+     "correct": true,
+     "why": "low protein and energy; safe for the weak gut, heart and liver."
     },
     {
      "text": "Family food",
@@ -2406,6 +2406,11 @@
    "stem": "A baby is yellow at 18 hours of age. What is the best interpretation?",
    "options": [
     {
+     "text": "Pathologic jaundice needing urgent evaluation and treatment",
+     "correct": true,
+     "why": "jaundice in the first 24 hours is always pathologic."
+    },
+    {
      "text": "Physiologic jaundice; reassure",
      "correct": false,
      "why": "physiologic jaundice starts after 24 hours."
@@ -2414,11 +2419,6 @@
      "text": "Breast milk jaundice",
      "correct": false,
      "why": "appears after the first week."
-    },
-    {
-     "text": "Pathologic jaundice needing urgent evaluation and treatment",
-     "correct": true,
-     "why": "jaundice in the first 24 hours is always pathologic."
     },
     {
      "text": "Normal newborn color change",
@@ -2434,14 +2434,14 @@
    "stem": "A 6-day-old is lethargic with temperature 35.2°C. Which action is the priority?",
    "options": [
     {
-     "text": "Give first dose of ampicillin and gentamicin and keep warm",
-     "correct": true,
-     "why": "signs of sepsis; antibiotics must start without delay."
-    },
-    {
      "text": "Bathe the baby in warm water",
      "correct": false,
      "why": "bathing causes more heat loss."
+    },
+    {
+     "text": "Give first dose of ampicillin and gentamicin and keep warm",
+     "correct": true,
+     "why": "signs of sepsis; antibiotics must start without delay."
     },
     {
      "text": "Give paracetamol",
@@ -2467,14 +2467,14 @@
      "why": "bathing causes more heat loss."
     },
     {
-     "text": "Place in skin-to-skin contact (KMC), cover the head, keep feeding",
-     "correct": true,
-     "why": "the best and safest way to rewarm a stable LBW baby."
-    },
-    {
      "text": "Give IV antibiotics only",
      "correct": false,
      "why": "warming is needed first; antibiotics only if signs of infection."
+    },
+    {
+     "text": "Place in skin-to-skin contact (KMC), cover the head, keep feeding",
+     "correct": true,
+     "why": "the best and safest way to rewarm a stable LBW baby."
     },
     {
      "text": "Put under a fan to aid breathing",
@@ -2500,14 +2500,14 @@
      "why": "cyanotic, with spells."
     },
     {
-     "text": "Atrial septal defect",
-     "correct": false,
-     "why": "fixed split S2, usually quiet."
-    },
-    {
      "text": "Patent ductus arteriosus",
      "correct": true,
      "why": "classic machinery murmur and bounding pulses, common in preterms."
+    },
+    {
+     "text": "Atrial septal defect",
+     "correct": false,
+     "why": "fixed split S2, usually quiet."
     }
    ]
   },
@@ -2518,14 +2518,14 @@
    "stem": "A child with tetralogy of Fallot has a sudden hypercyanotic spell. What is the first nursing action?",
    "options": [
     {
-     "text": "Lay the child flat on the back",
-     "correct": false,
-     "why": "does not improve lung blood flow."
-    },
-    {
      "text": "Place the child in knee-chest position",
      "correct": true,
      "why": "raises systemic resistance and pushes more blood to the lungs."
+    },
+    {
+     "text": "Lay the child flat on the back",
+     "correct": false,
+     "why": "does not improve lung blood flow."
     },
     {
      "text": "Encourage crying to expand lungs",
@@ -2551,14 +2551,14 @@
      "why": "not needed for most children."
     },
     {
-     "text": "Take aspirin daily for life",
-     "correct": false,
-     "why": "aspirin is only for the acute phase."
-    },
-    {
      "text": "Receive benzathine penicillin injections regularly as prescribed",
      "correct": true,
      "why": "prevents repeat strep infections that damage heart valves."
+    },
+    {
+     "text": "Take aspirin daily for life",
+     "correct": false,
+     "why": "aspirin is only for the acute phase."
     },
     {
      "text": "A low-protein diet",
@@ -2574,11 +2574,6 @@
    "stem": "A child has sudden high fever, drooling and tripod position. Which action must the nurse avoid?",
    "options": [
     {
-     "text": "Examining the throat with a tongue depressor",
-     "correct": true,
-     "why": "can trigger complete airway obstruction."
-    },
-    {
      "text": "Keeping the child on the mother's lap",
      "correct": false,
      "why": "keeps the child calm."
@@ -2592,6 +2587,11 @@
      "text": "Allowing the child to sit upright",
      "correct": false,
      "why": "eases breathing."
+    },
+    {
+     "text": "Examining the throat with a tongue depressor",
+     "correct": true,
+     "why": "can trigger complete airway obstruction."
     }
    ]
   },
@@ -2607,6 +2607,11 @@
      "why": "drowsiness and breathlessness mean worsening."
     },
     {
+     "text": "Silent chest: life-threatening attack needing urgent help",
+     "correct": true,
+     "why": "very little air is moving."
+    },
+    {
      "text": "Wheeze has gone due to salbutamol; send home",
      "correct": false,
      "why": "dangerous misreading."
@@ -2615,11 +2620,6 @@
      "text": "Child is falling asleep from tiredness; let him rest",
      "correct": false,
      "why": "drowsiness may be from hypoxia and CO2 retention."
-    },
-    {
-     "text": "Silent chest: life-threatening attack needing urgent help",
-     "correct": true,
-     "why": "very little air is moving."
     }
    ]
   },
@@ -2630,14 +2630,14 @@
    "stem": "A 4-year-old has generalized edema, frothy urine, 4+ proteinuria and normal BP. What is the most likely diagnosis?",
    "options": [
     {
-     "text": "Acute glomerulonephritis",
-     "correct": false,
-     "why": "would show hematuria and hypertension."
-    },
-    {
      "text": "Nephrotic syndrome",
      "correct": true,
      "why": "massive proteinuria, generalized edema, normal BP, typical age."
+    },
+    {
+     "text": "Acute glomerulonephritis",
+     "correct": false,
+     "why": "would show hematuria and hypertension."
     },
     {
      "text": "Urinary tract infection",
@@ -2691,11 +2691,6 @@
      "why": "causes a sunken fontanelle."
     },
     {
-     "text": "Bacterial meningitis",
-     "correct": true,
-     "why": "bulging fontanelle + fever + irritability in an infant."
-    },
-    {
      "text": "Simple febrile seizure",
      "correct": false,
      "why": "no bulging fontanelle."
@@ -2704,6 +2699,11 @@
      "text": "Teething",
      "correct": false,
      "why": "does not cause bulging fontanelle."
+    },
+    {
+     "text": "Bacterial meningitis",
+     "correct": true,
+     "why": "bulging fontanelle + fever + irritability in an infant."
     }
    ]
   },
@@ -2752,14 +2752,14 @@
      "why": "cold causes vasoconstriction and more sickling."
     },
     {
-     "text": "Hydration and adequate pain relief",
-     "correct": true,
-     "why": "fluids reduce sickling; pain control is essential."
-    },
-    {
      "text": "Encourage exercise",
      "correct": false,
      "why": "increases oxygen demand."
+    },
+    {
+     "text": "Hydration and adequate pain relief",
+     "correct": true,
+     "why": "fluids reduce sickling; pain control is essential."
     }
    ]
   },
@@ -2775,6 +2775,11 @@
      "why": "maternal antibodies make it unreliable before 18 months."
     },
     {
+     "text": "DNA PCR",
+     "correct": true,
+     "why": "detects the virus itself; used for early infant diagnosis."
+    },
+    {
      "text": "CD4 count",
      "correct": false,
      "why": "not a diagnostic test."
@@ -2783,11 +2788,6 @@
      "text": "ELISA",
      "correct": false,
      "why": "also detects maternal antibodies."
-    },
-    {
-     "text": "DNA PCR",
-     "correct": true,
-     "why": "detects the virus itself; used for early infant diagnosis."
     }
    ]
   },
@@ -2831,11 +2831,6 @@
      "why": "this would be 100 mg."
     },
     {
-     "text": "4 ml",
-     "correct": true,
-     "why": "20 × 10 = 200 mg; 200 ÷ 250 × 5 = 4 ml."
-    },
-    {
      "text": "8 ml",
      "correct": false,
      "why": "this would be 400 mg."
@@ -2844,6 +2839,11 @@
      "text": "10 ml",
      "correct": false,
      "why": "this would be 500 mg."
+    },
+    {
+     "text": "4 ml",
+     "correct": true,
+     "why": "20 × 10 = 200 mg; 200 ÷ 250 × 5 = 4 ml."
     }
    ]
   },

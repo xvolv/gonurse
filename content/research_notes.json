@@ -1331,6 +1331,11 @@
    "stem": "Which is the most appropriate specific objective for a study on factors of perinatal asphyxia?",
    "options": [
     {
+     "text": "To identify factors associated with perinatal asphyxia among newborns in Hospital X, 2024",
+     "correct": true,
+     "why": "measurable verb, clear who, where and when."
+    },
+    {
      "text": "To understand perinatal asphyxia",
      "correct": false,
      "why": "vague verb; not measurable."
@@ -1344,11 +1349,6 @@
      "text": "To know about newborn health",
      "correct": false,
      "why": "vague and not specific."
-    },
-    {
-     "text": "To identify factors associated with perinatal asphyxia among newborns in Hospital X, 2024",
-     "correct": true,
-     "why": "measurable verb, clear who, where and when."
     }
    ]
   },
@@ -1387,11 +1387,6 @@
    "stem": "A participant wants to stop an interview halfway. What should the data collector do?",
    "options": [
     {
-     "text": "Allow her to withdraw without any penalty",
-     "correct": true,
-     "why": "voluntary participation includes the right to withdraw at any time."
-    },
-    {
      "text": "Ask her to finish because she signed consent",
      "correct": false,
      "why": "consent can be withdrawn anytime."
@@ -1405,6 +1400,11 @@
      "text": "Ask her husband to decide",
      "correct": false,
      "why": "violates her autonomy."
+    },
+    {
+     "text": "Allow her to withdraw without any penalty",
+     "correct": true,
+     "why": "voluntary participation includes the right to withdraw at any time."
     }
    ]
   },
@@ -1415,14 +1415,14 @@
    "stem": "A study compares average sugar consumption and diabetes rates across 20 countries. What is the design?",
    "options": [
     {
-     "text": "Case-control",
-     "correct": false,
-     "why": "starts with individuals with and without disease."
-    },
-    {
      "text": "Ecological",
      "correct": true,
      "why": "unit of analysis is the country (group)."
+    },
+    {
+     "text": "Case-control",
+     "correct": false,
+     "why": "starts with individuals with and without disease."
     },
     {
      "text": "Cohort",
@@ -1471,11 +1471,6 @@
    "stem": "Using 1990 employment records, researchers identify workers exposed and not exposed to asbestos, then check who developed lung cancer by 2020. Which design is this?",
    "options": [
     {
-     "text": "Retrospective cohort",
-     "correct": true,
-     "why": "starts from past exposure records and looks at later outcome."
-    },
-    {
      "text": "Case-control",
      "correct": false,
      "why": "would start from people with and without lung cancer."
@@ -1489,6 +1484,11 @@
      "text": "Ecological",
      "correct": false,
      "why": "uses group data."
+    },
+    {
+     "text": "Retrospective cohort",
+     "correct": true,
+     "why": "starts from past exposure records and looks at later outcome."
     }
    ]
   },
@@ -1504,6 +1504,11 @@
      "why": "sample size is a separate step."
     },
     {
+     "text": "To balance confounders between groups",
+     "correct": true,
+     "why": "random allocation spreads known and unknown factors equally."
+    },
+    {
      "text": "To make the study cheaper",
      "correct": false,
      "why": "it does not reduce cost."
@@ -1512,11 +1517,6 @@
      "text": "To help participants recall exposure",
      "correct": false,
      "why": "recall relates to case-control."
-    },
-    {
-     "text": "To balance confounders between groups",
-     "correct": true,
-     "why": "random allocation spreads known and unknown factors equally."
     }
    ]
   },
@@ -1532,11 +1532,6 @@
      "why": "needs incidence, from cohort or RCT."
     },
     {
-     "text": "Odds ratio",
-     "correct": true,
-     "why": "case-control studies estimate the odds ratio."
-    },
-    {
      "text": "Prevalence",
      "correct": false,
      "why": "a frequency measure, not association."
@@ -1545,6 +1540,11 @@
      "text": "Attack rate",
      "correct": false,
      "why": "used in outbreaks."
+    },
+    {
+     "text": "Odds ratio",
+     "correct": true,
+     "why": "case-control studies estimate the odds ratio."
     }
    ]
   },
@@ -1555,6 +1555,11 @@
    "stem": "A researcher divides students by year of study and randomly selects students from each year. Which method is this?",
    "options": [
     {
+     "text": "Stratified random sampling",
+     "correct": true,
+     "why": "random selection within each stratum."
+    },
+    {
      "text": "Cluster sampling",
      "correct": false,
      "why": "selects whole groups, not individuals from every group."
@@ -1563,11 +1568,6 @@
      "text": "Quota sampling",
      "correct": false,
      "why": "non-random filling of quotas."
-    },
-    {
-     "text": "Stratified random sampling",
-     "correct": true,
-     "why": "random selection within each stratum."
     },
     {
      "text": "Convenience sampling",
@@ -1583,11 +1583,6 @@
    "stem": "A study of commercial sex workers' experiences recruits participants through referral by other participants. What is this method?",
    "options": [
     {
-     "text": "Snowball sampling",
-     "correct": true,
-     "why": "participants refer others; for hidden populations."
-    },
-    {
      "text": "Systematic sampling",
      "correct": false,
      "why": "every k-th unit from a list."
@@ -1596,6 +1591,11 @@
      "text": "Simple random sampling",
      "correct": false,
      "why": "needs a sampling frame."
+    },
+    {
+     "text": "Snowball sampling",
+     "correct": true,
+     "why": "participants refer others; for hidden populations."
     },
     {
      "text": "Cluster sampling",
@@ -1616,6 +1616,11 @@
      "why": "uses p = 0.5 and d = 0.05."
     },
     {
+     "text": "576",
+     "correct": true,
+     "why": "1.96² × 0.4 × 0.6 ÷ 0.04² ≈ 576."
+    },
+    {
      "text": "96",
      "correct": false,
      "why": "wrong margin of error."
@@ -1624,11 +1629,6 @@
      "text": "634",
      "correct": false,
      "why": "this is after adding 10% non-response."
-    },
-    {
-     "text": "576",
-     "correct": true,
-     "why": "1.96² × 0.4 × 0.6 ÷ 0.04² ≈ 576."
     }
    ]
   },
@@ -1639,14 +1639,14 @@
    "stem": "What is the main purpose of a pretest of a questionnaire?",
    "options": [
     {
-     "text": "To calculate the sample size",
-     "correct": false,
-     "why": "done before tool design."
-    },
-    {
      "text": "To identify unclear questions and improve the tool",
      "correct": true,
      "why": "pretest checks clarity, flow and timing."
+    },
+    {
+     "text": "To calculate the sample size",
+     "correct": false,
+     "why": "done before tool design."
     },
     {
      "text": "To get ethical clearance",
@@ -1700,14 +1700,14 @@
      "why": "the drug does not prevent new cases."
     },
     {
-     "text": "Prevalence falls",
-     "correct": false,
-     "why": "people live longer with the disease."
-    },
-    {
      "text": "Prevalence rises",
      "correct": true,
      "why": "longer duration → more existing cases."
+    },
+    {
+     "text": "Prevalence falls",
+     "correct": false,
+     "why": "people live longer with the disease."
     },
     {
      "text": "Incidence and prevalence both fall",
@@ -1728,11 +1728,6 @@
      "why": "MMR is expressed per 100,000."
     },
     {
-     "text": "300 per 100,000 live births",
-     "correct": true,
-     "why": "6 ÷ 2,000 × 100,000 = 300."
-    },
-    {
      "text": "30 per 100,000 live births",
      "correct": false,
      "why": "arithmetic error."
@@ -1741,6 +1736,11 @@
      "text": "0.3%",
      "correct": false,
      "why": "wrong unit."
+    },
+    {
+     "text": "300 per 100,000 live births",
+     "correct": true,
+     "why": "6 ÷ 2,000 × 100,000 = 300."
     }
    ]
   },
@@ -1784,14 +1784,14 @@
      "why": "pulled by extreme values."
     },
     {
-     "text": "Median",
-     "correct": true,
-     "why": "not affected by outliers; best for skewed data."
-    },
-    {
      "text": "Range",
      "correct": false,
      "why": "a measure of spread, not center."
+    },
+    {
+     "text": "Median",
+     "correct": true,
+     "why": "not affected by outliers; best for skewed data."
     },
     {
      "text": "Standard deviation",
@@ -1807,14 +1807,14 @@
    "stem": "A study reports OR = 1.6, 95% CI 0.8–3.1. How should it be interpreted?",
    "options": [
     {
-     "text": "Not statistically significant",
-     "correct": true,
-     "why": "the CI includes 1."
-    },
-    {
      "text": "Significant risk factor",
      "correct": false,
      "why": "the CI crosses 1, so no clear association."
+    },
+    {
+     "text": "Not statistically significant",
+     "correct": true,
+     "why": "the CI includes 1."
     },
     {
      "text": "Significant protective factor",

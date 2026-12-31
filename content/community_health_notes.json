@@ -1450,6 +1450,11 @@
      "why": "this is under disease prevention and control."
     },
     {
+     "text": "Adolescent reproductive health",
+     "correct": true,
+     "why": "one of the 5 family health packages."
+    },
+    {
      "text": "Excreta disposal",
      "correct": false,
      "why": "this is under hygiene and environmental sanitation."
@@ -1458,11 +1463,6 @@
      "text": "First aid and emergency",
      "correct": false,
      "why": "this is under disease prevention and control."
-    },
-    {
-     "text": "Adolescent reproductive health",
-     "correct": true,
-     "why": "one of the 5 family health packages."
     }
    ]
   },
@@ -1511,14 +1511,14 @@
      "why": "secondary is early detection of existing disease."
     },
     {
-     "text": "Primary",
-     "correct": true,
-     "why": "healthy people are protected from getting the disease."
-    },
-    {
      "text": "Tertiary",
      "correct": false,
      "why": "tertiary limits disability from established disease."
+    },
+    {
+     "text": "Primary",
+     "correct": true,
+     "why": "healthy people are protected from getting the disease."
     }
    ]
   },
@@ -1590,11 +1590,6 @@
      "why": "barriers are the costs or obstacles to acting."
     },
     {
-     "text": "Perceived susceptibility",
-     "correct": true,
-     "why": "she does not believe she can get malaria."
-    },
-    {
      "text": "Cue to action",
      "correct": false,
      "why": "a cue is a trigger, not a belief about risk."
@@ -1603,6 +1598,11 @@
      "text": "Self-efficacy",
      "correct": false,
      "why": "this is belief in one's ability to act."
+    },
+    {
+     "text": "Perceived susceptibility",
+     "correct": true,
+     "why": "she does not believe she can get malaria."
     }
    ]
   },
@@ -1612,6 +1612,11 @@
    "note": "ch-health-education",
    "stem": "What is the best method to teach a group of non-literate mothers how to prepare ORS?",
    "options": [
+    {
+     "text": "Demonstration followed by return demonstration",
+     "correct": true,
+     "why": "mothers see the skill and practise it."
+    },
     {
      "text": "Distributing printed leaflets",
      "correct": false,
@@ -1626,11 +1631,6 @@
      "text": "Lecture on dehydration",
      "correct": false,
      "why": "lectures do not build a hands-on skill."
-    },
-    {
-     "text": "Demonstration followed by return demonstration",
-     "correct": true,
-     "why": "mothers see the skill and practise it."
     }
    ]
   },
@@ -1640,11 +1640,6 @@
    "note": "ch-school-health",
    "stem": "A school nurse checks pupils' eyesight and weight and refers those with problems. Which school health component is this?",
    "options": [
-    {
-     "text": "School health services",
-     "correct": true,
-     "why": "screening and referral are services."
-    },
     {
      "text": "Healthful school environment",
      "correct": false,
@@ -1659,6 +1654,11 @@
      "text": "School–community link",
      "correct": false,
      "why": "this is about parents and community involvement."
+    },
+    {
+     "text": "School health services",
+     "correct": true,
+     "why": "screening and referral are services."
     }
    ]
   },
@@ -1669,6 +1669,11 @@
    "stem": "A factory wants the most effective way to reduce a toxic solvent risk. What should the occupational health nurse recommend first?",
    "options": [
     {
+     "text": "Replace the solvent with a safer one",
+     "correct": true,
+     "why": "substitution removes the hazard near its source."
+    },
+    {
      "text": "Give all workers gloves and masks",
      "correct": false,
      "why": "PPE is the least effective control."
@@ -1677,11 +1682,6 @@
      "text": "Rotate workers to reduce exposure time",
      "correct": false,
      "why": "administrative control, weaker than substitution."
-    },
-    {
-     "text": "Replace the solvent with a safer one",
-     "correct": true,
-     "why": "substitution removes the hazard near its source."
     },
     {
      "text": "Teach workers about the solvent",
@@ -1702,14 +1702,14 @@
      "why": "propagated spread is person to person with successive waves."
     },
     {
-     "text": "Common source, point",
-     "correct": true,
-     "why": "single shared exposure, cases in a short period."
-    },
-    {
      "text": "Endemic",
      "correct": false,
      "why": "endemic means constant usual presence, not an outbreak."
+    },
+    {
+     "text": "Common source, point",
+     "correct": true,
+     "why": "single shared exposure, cases in a short period."
     },
     {
      "text": "Pandemic",
@@ -1730,6 +1730,11 @@
      "why": "wrong calculation."
     },
     {
+     "text": "25%",
+     "correct": true,
+     "why": "50 ÷ 200 × 100 = 25%."
+    },
+    {
      "text": "40%",
      "correct": false,
      "why": "wrong calculation."
@@ -1738,11 +1743,6 @@
      "text": "4%",
      "correct": false,
      "why": "wrong calculation."
-    },
-    {
-     "text": "25%",
-     "correct": true,
-     "why": "50 ÷ 200 × 100 = 25%."
     }
    ]
   },
@@ -1758,14 +1758,14 @@
      "why": "one suspected case must be reported."
     },
     {
-     "text": "Report immediately to the next level",
-     "correct": true,
-     "why": "neonatal tetanus is immediately reportable."
-    },
-    {
      "text": "Include it only in the monthly report",
      "correct": false,
      "why": "it is not a routine monthly item."
+    },
+    {
+     "text": "Report immediately to the next level",
+     "correct": true,
+     "why": "neonatal tetanus is immediately reportable."
     },
     {
      "text": "Report after the baby recovers",
@@ -1781,6 +1781,11 @@
    "stem": "A 4-month-old missed the 10-week vaccines and comes today. What should the nurse do?",
    "options": [
     {
+     "text": "Give the next due doses and continue the schedule",
+     "correct": true,
+     "why": "continue where the child stopped."
+    },
+    {
      "text": "Restart the series from the first dose",
      "correct": false,
      "why": "series are never restarted."
@@ -1794,11 +1799,6 @@
      "text": "Wait until 9 months and give all together",
      "correct": false,
      "why": "delays protection unnecessarily."
-    },
-    {
-     "text": "Give the next due doses and continue the schedule",
-     "correct": true,
-     "why": "continue where the child stopped."
     }
    ]
   },
@@ -1808,11 +1808,6 @@
    "note": "ch-cold-chain",
    "stem": "What is the correct storage temperature for vaccines in a health center refrigerator?",
    "options": [
-    {
-     "text": "+2 to +8 °C",
-     "correct": true,
-     "why": "correct range for all vaccines at facility level."
-    },
     {
      "text": "–15 to –25 °C",
      "correct": false,
@@ -1827,6 +1822,11 @@
      "text": "0 to +2 °C",
      "correct": false,
      "why": "too close to freezing for freeze-sensitive vaccines."
+    },
+    {
+     "text": "+2 to +8 °C",
+     "correct": true,
+     "why": "correct range for all vaccines at facility level."
     }
    ]
   },
@@ -1837,14 +1837,14 @@
    "stem": "During a diarrhea outbreak, a family has only stream water and fuel to boil it. What should the nurse teach?",
    "options": [
     {
-     "text": "Bring it to a rolling boil for at least 1 minute and store covered",
-     "correct": true,
-     "why": "boiling kills pathogens; covering prevents recontamination."
-    },
-    {
      "text": "Let it settle overnight and drink the top layer",
      "correct": false,
      "why": "settling alone does not kill pathogens."
+    },
+    {
+     "text": "Bring it to a rolling boil for at least 1 minute and store covered",
+     "correct": true,
+     "why": "boiling kills pathogens; covering prevents recontamination."
     },
     {
      "text": "Warm it until it feels hot",
@@ -1870,14 +1870,14 @@
      "why": "contaminates the water source."
     },
     {
-     "text": "Downhill from the well and at least 30 m away",
-     "correct": true,
-     "why": "prevents faecal contamination of the well."
-    },
-    {
      "text": "Uphill from the well at 10 m",
      "correct": false,
      "why": "too close and seepage flows down to the well."
+    },
+    {
+     "text": "Downhill from the well and at least 30 m away",
+     "correct": true,
+     "why": "prevents faecal contamination of the well."
     },
     {
      "text": "Anywhere, if it has a cover",
@@ -1893,6 +1893,11 @@
    "stem": "A breastfeeding mother 6 weeks postpartum wants contraception for 3–4 years. Which method is most suitable?",
    "options": [
     {
+     "text": "Implant",
+     "correct": true,
+     "why": "long-acting, progestin-only, safe in breastfeeding."
+    },
+    {
      "text": "Combined oral pills",
      "correct": false,
      "why": "estrogen can reduce milk supply under 6 months."
@@ -1901,11 +1906,6 @@
      "text": "Calendar method",
      "correct": false,
      "why": "unreliable postpartum with irregular cycles."
-    },
-    {
-     "text": "Implant",
-     "correct": true,
-     "why": "long-acting, progestin-only, safe in breastfeeding."
     },
     {
      "text": "Tubal ligation",
@@ -1926,6 +1926,11 @@
      "why": "normal newborn rate is about 30–60/min."
     },
     {
+     "text": "Not able to feed",
+     "correct": true,
+     "why": "a newborn danger sign."
+    },
+    {
      "text": "Small white spots on the nose",
      "correct": false,
      "why": "milia, harmless."
@@ -1934,11 +1939,6 @@
      "text": "Passing yellow seedy stools",
      "correct": false,
      "why": "normal for a breastfed baby."
-    },
-    {
-     "text": "Not able to feed",
-     "correct": true,
-     "why": "a newborn danger sign."
     }
    ]
   },
@@ -1948,11 +1948,6 @@
    "note": "ch-community-nutrition",
    "stem": "A 2-year-old has MUAC 11 cm, no oedema, passes the appetite test and has no complications. Where should the child be managed?",
    "options": [
-    {
-     "text": "Outpatient Therapeutic Program",
-     "correct": true,
-     "why": "uncomplicated SAM with appetite → OTP with RUTF."
-    },
     {
      "text": "Stabilization center",
      "correct": false,
@@ -1967,6 +1962,11 @@
      "text": "Supplementary feeding for MAM",
      "correct": false,
      "why": "MUAC 11 cm is SAM, not MAM."
+    },
+    {
+     "text": "Outpatient Therapeutic Program",
+     "correct": true,
+     "why": "uncomplicated SAM with appetite → OTP with RUTF."
     }
    ]
   },
@@ -1987,14 +1987,14 @@
      "why": "recovery is rebuilding after the event."
     },
     {
-     "text": "Preparedness",
-     "correct": true,
-     "why": "plans, training, drills and stockpiles before the event."
-    },
-    {
      "text": "Rehabilitation",
      "correct": false,
      "why": "part of recovery after the event."
+    },
+    {
+     "text": "Preparedness",
+     "correct": true,
+     "why": "plans, training, drills and stockpiles before the event."
     }
    ]
   },

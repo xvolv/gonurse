@@ -1187,14 +1187,14 @@
    "stem": "A nurse arrives at a road traffic accident. What should she do first?",
    "options": [
     {
-     "text": "Check the victim's airway",
-     "correct": false,
-     "why": "comes after making the scene safe."
-    },
-    {
      "text": "Make sure the scene is safe",
      "correct": true,
      "why": "rescuer safety first (D of DRSABC)."
+    },
+    {
+     "text": "Check the victim's airway",
+     "correct": false,
+     "why": "comes after making the scene safe."
     },
     {
      "text": "Start chest compressions",
@@ -1220,6 +1220,11 @@
      "why": "delays compressions; check after 2 minutes."
     },
     {
+     "text": "Resume chest compressions immediately",
+     "correct": true,
+     "why": "start with compressions for 2 minutes after every shock."
+    },
+    {
      "text": "Give 2 rescue breaths only",
      "correct": false,
      "why": "compressions must restart."
@@ -1228,11 +1233,6 @@
      "text": "Wait for the AED to reanalyze",
      "correct": false,
      "why": "the AED reanalyzes after 2 minutes of CPR."
-    },
-    {
-     "text": "Resume chest compressions immediately",
-     "correct": true,
-     "why": "start with compressions for 2 minutes after every shock."
     }
    ]
   },
@@ -1242,11 +1242,6 @@
    "note": "fa-child-infant-cpr",
    "stem": "Two nurses perform CPR on a 6-month-old infant. What compression-to-ventilation ratio is used?",
    "options": [
-    {
-     "text": "15:2",
-     "correct": true,
-     "why": "two-rescuer infant and child CPR."
-    },
     {
      "text": "30:2",
      "correct": false,
@@ -1261,6 +1256,11 @@
      "text": "30:1",
      "correct": false,
      "why": "not a recommended ratio."
+    },
+    {
+     "text": "15:2",
+     "correct": true,
+     "why": "two-rescuer infant and child CPR."
     }
    ]
   },
@@ -1327,14 +1327,14 @@
    "stem": "A conscious casualty with neck pain after a fall must be turned to check his back. How should this be done?",
    "options": [
     {
-     "text": "Ask him to roll over by himself",
-     "correct": false,
-     "why": "twisting may damage the spinal cord."
-    },
-    {
      "text": "Log roll with several helpers keeping head, neck and body in line",
      "correct": true,
      "why": "moves the spine as one unit."
+    },
+    {
+     "text": "Ask him to roll over by himself",
+     "correct": false,
+     "why": "twisting may damage the spinal cord."
     },
     {
      "text": "Lift him by the arms and legs",
@@ -1360,14 +1360,14 @@
      "why": "would need spontaneous eye opening and orientation."
     },
     {
-     "text": "11",
-     "correct": false,
-     "why": "underestimates; motor obeys = 6."
-    },
-    {
      "text": "13",
      "correct": true,
      "why": "E3 + V4 + M6 = 13."
+    },
+    {
+     "text": "11",
+     "correct": false,
+     "why": "underestimates; motor obeys = 6."
     },
     {
      "text": "8",
@@ -1383,11 +1383,6 @@
    "stem": "A man scalds his forearm with hot water. What is the best immediate first aid?",
    "options": [
     {
-     "text": "Cool under cool running water for 20 minutes",
-     "correct": true,
-     "why": "reduces tissue damage and pain."
-    },
-    {
      "text": "Apply ice directly",
      "correct": false,
      "why": "causes further tissue injury."
@@ -1401,6 +1396,11 @@
      "text": "Burst the blisters to release fluid",
      "correct": false,
      "why": "increases infection risk."
+    },
+    {
+     "text": "Cool under cool running water for 20 minutes",
+     "correct": true,
+     "why": "reduces tissue damage and pain."
     }
    ]
   },
@@ -1416,6 +1416,11 @@
      "why": "blood runs into the throat."
     },
     {
+     "text": "Sit up, lean forward and pinch the soft part of the nose for 10–15 minutes",
+     "correct": true,
+     "why": "direct pressure on the bleeding area."
+    },
+    {
      "text": "Pinch the bony upper part of the nose",
      "correct": false,
      "why": "bleeding usually comes from the soft front part."
@@ -1424,11 +1429,6 @@
      "text": "Pack the nose with tissue paper and blow often",
      "correct": false,
      "why": "blowing restarts bleeding."
-    },
-    {
-     "text": "Sit up, lean forward and pinch the soft part of the nose for 10–15 minutes",
-     "correct": true,
-     "why": "direct pressure on the bleeding area."
     }
    ]
   },
@@ -1439,11 +1439,6 @@
    "stem": "A child swallowed kerosene 30 minutes ago and is alert. What should the nurse avoid?",
    "options": [
     {
-     "text": "Inducing vomiting",
-     "correct": true,
-     "why": "vomited kerosene can be aspirated, causing chemical pneumonia."
-    },
-    {
      "text": "Checking breathing",
      "correct": false,
      "why": "essential; aspiration is the main danger."
@@ -1452,6 +1447,11 @@
      "text": "Taking the child to a health facility",
      "correct": false,
      "why": "needed for observation."
+    },
+    {
+     "text": "Inducing vomiting",
+     "correct": true,
+     "why": "vomited kerosene can be aspirated, causing chemical pneumonia."
     },
     {
      "text": "Asking what and how much was swallowed",
@@ -1467,14 +1467,14 @@
    "stem": "A child has just been bitten by a stray dog. What is the most important immediate first aid?",
    "options": [
     {
-     "text": "Suture the wound tightly",
-     "correct": false,
-     "why": "tight early closure is avoided in bite wounds."
-    },
-    {
      "text": "Wash the wound with soap and running water for 15 minutes",
      "correct": true,
      "why": "removes virus and greatly reduces rabies risk."
+    },
+    {
+     "text": "Suture the wound tightly",
+     "correct": false,
+     "why": "tight early closure is avoided in bite wounds."
     },
     {
      "text": "Apply a tourniquet above the bite",
@@ -1528,11 +1528,6 @@
      "why": "antipyretics do not work in heat stroke."
     },
     {
-     "text": "Rapid cooling of the body",
-     "correct": true,
-     "why": "heat stroke is an emergency; cooling saves the brain."
-    },
-    {
      "text": "Give large amounts of water by mouth",
      "correct": false,
      "why": "confused patients may aspirate."
@@ -1541,6 +1536,11 @@
      "text": "Cover him with a blanket",
      "correct": false,
      "why": "traps heat."
+    },
+    {
+     "text": "Rapid cooling of the body",
+     "correct": true,
+     "why": "heat stroke is an emergency; cooling saves the brain."
     }
    ]
   },
@@ -1556,6 +1556,11 @@
      "why": "restraint causes injury."
     },
     {
+     "text": "Cushion the head and time the seizure",
+     "correct": true,
+     "why": "prevents injury and guides need for help."
+    },
+    {
      "text": "Put a spoon between the teeth",
      "correct": false,
      "why": "breaks teeth and blocks the airway."
@@ -1564,11 +1569,6 @@
      "text": "Pour water on the face",
      "correct": false,
      "why": "risk of aspiration."
-    },
-    {
-     "text": "Cushion the head and time the seizure",
-     "correct": true,
-     "why": "prevents injury and guides need for help."
     }
    ]
   },
@@ -1607,6 +1607,11 @@
    "stem": "In START triage, a casualty is not walking, breathing 34 times/min, and has a radial pulse. Which tag?",
    "options": [
     {
+     "text": "Red",
+     "correct": true,
+     "why": "RR above 30/min = immediate."
+    },
+    {
      "text": "Green",
      "correct": false,
      "why": "only for walking wounded."
@@ -1620,11 +1625,6 @@
      "text": "Black",
      "correct": false,
      "why": "he is breathing."
-    },
-    {
-     "text": "Red",
-     "correct": true,
-     "why": "RR above 30/min = immediate."
     }
    ]
   },
@@ -1634,11 +1634,6 @@
    "note": "fa-transport",
    "stem": "An unconscious casualty is breathing normally and has no suspected spinal injury. How should he be transported?",
    "options": [
-    {
-     "text": "In the recovery (lateral) position",
-     "correct": true,
-     "why": "keeps the airway open and lets vomit drain."
-    },
     {
      "text": "Supine with head tilted back",
      "correct": false,
@@ -1653,6 +1648,11 @@
      "text": "Prone with arms under the body",
      "correct": false,
      "why": "restricts breathing and hides the airway."
+    },
+    {
+     "text": "In the recovery (lateral) position",
+     "correct": true,
+     "why": "keeps the airway open and lets vomit drain."
     }
    ]
   }

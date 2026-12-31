@@ -5,6 +5,7 @@ import 'package:hive/hive.dart';
 import '../../data/providers.dart';
 
 import '../reader/reader_screen.dart';
+import 'explanation.dart';
 import 'question.dart';
 import '../../widgets/brand.dart';
 import '../../widgets/floating_top_bar.dart';
@@ -203,6 +204,7 @@ class _QuizScreenState extends ConsumerState<QuizScreen> {
                   onTap: () => _choose(i),
                 ),
               if (answered) ...[
+                Explanation(q.explain),
                 const SizedBox(height: 8),
                 Row(
                   children: [
