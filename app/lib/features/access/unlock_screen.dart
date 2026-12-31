@@ -78,6 +78,8 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
   final _name = TextEditingController();
   final _phone = TextEditingController();
   final _sms = TextEditingController();
+  final _code = TextEditingController();
+  String? _codeError;
   PayState? _state;
 
   /// How she proves it: false pastes the SMS, true sends a screenshot.
@@ -108,6 +110,7 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     _name.dispose();
     _phone.dispose();
     _sms.dispose();
+    _code.dispose();
     super.dispose();
   }
 
@@ -217,6 +220,45 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
     }
   }
 
+  /// A free access code from the admin: unlocks at once.
+  Future<void> _redeem() async {
+    final code = _code.text.toUpperCase().replaceAll(RegExp('[^A-Z0-9]'), '');
+    if (code.length < 4) {
+      setState(() => _codeError = 'Type the code you were given.');
+      return;
+    }
+    setState(() {
+      _busy = true;
+      _codeError = null;
+    });
+    try {
+      final device = ref.read(deviceCodeProvider);
+      final name = _name.text.trim();
+      final phone = _phone.text.trim();
+      final state = await ref
+          .read(payApiProvider)
+          .redeem(
+            deviceCode: device,
+            code: code,
+            name: name.isEmpty ? null : name,
+            phone: phone.isEmpty ? null : phone,
+          );
+      await applyPayState(ref.read(uiBoxProvider), device, state, (v) {
+        ref.read(unlockedProvider.notifier).state = v;
+      });
+      if (!mounted) return;
+      setState(() => _state = state);
+    } on PayError catch (e) {
+      if (mounted) setState(() => _codeError = e.message);
+    } catch (_) {
+      if (mounted) {
+        setState(() => _codeError = 'No internet. Turn it on and try again.');
+      }
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final unlocked = ref.watch(unlockedProvider);
@@ -316,6 +358,48 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                           ),
                           onPressed: _busy ? null : _submit,
                           child: Text(_busy ? 'Sending...' : 'Send'),
+                        ),
+                        const SizedBox(height: 12),
+                        const SectionLabel('Free access code'),
+                        Text(
+                          'Were you given a code? Type it here.',
+                          style: TextStyle(
+                            fontSize: 15,
+                            color: colors.onSurfaceVariant,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        _Field(
+                          key: const ValueKey('code-field'),
+                          controller: _code,
+                          label: 'Code',
+                          icon: Icons.card_giftcard,
+                        ),
+                        if (_codeError != null)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 12),
+                            child: Text(
+                              _codeError!,
+                              key: const ValueKey('code-error'),
+                              style: TextStyle(
+                                color: colors.error,
+                                fontSize: 15,
+                                height: 1.4,
+                              ),
+                            ),
+                          ),
+                        OutlinedButton(
+                          key: const ValueKey('code-use'),
+                          style: OutlinedButton.styleFrom(
+                            minimumSize: const Size.fromHeight(52),
+                            shape: const RoundedRectangleBorder(),
+                            textStyle: const TextStyle(
+                              fontSize: 17,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          onPressed: _busy ? null : _redeem,
+                          child: const Text('Use code'),
                         ),
                       ],
                     ],

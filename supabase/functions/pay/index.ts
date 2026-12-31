@@ -12,7 +12,10 @@
 // Messages for the student are in Amharic.
 //
 // action "content" lists the notes this phone may download (see content()).
-import { cors, db, findTxId, json, normalize, tryMatch } from "../_shared/core.ts";
+// action "redeem" unlocks the phone with a free access code (see redeem()).
+import {
+  cors, db, findTxId, json, normalize, tryMatch, unlockCode,
+} from "../_shared/core.ts";
 import { notifyAdmins } from "../_shared/notify.ts";
 
 const say = {
@@ -23,6 +26,7 @@ const say = {
   image: "That picture could not be opened. Choose another screenshot.",
   tooMany: "You already sent a screenshot. Wait a little while we check it.",
   nothing: "Paste the SMS or choose a screenshot.",
+  badCode: "This code is not valid, or it has been used up.",
 };
 
 const MAX_IMAGE = 5 * 1024 * 1024;
@@ -41,6 +45,11 @@ Deno.serve(async (req) => {
   await db.rpc("touch_device", { code: device }).then(() => {}, () => {});
 
   if (body.action === "content") return content(device);
+
+  if (body.action === "redeem") {
+    const res = await redeem(device, body);
+    if (res) return res;
+  }
 
   if (body.action === "submit") {
     const name = (body.name ?? "").trim().slice(0, 80);
@@ -73,6 +82,41 @@ Deno.serve(async (req) => {
 
   return json(await status(device));
 });
+
+/**
+ * A free access code the admin shared: unlocks this phone at once, as free
+ * access. Nothing happens if the phone already has access.
+ */
+async function redeem(device: string, body: Record<string, string>) {
+  const code = normalize(body.code ?? "");
+  if (code.length < 4 || code.length > 16) {
+    return json({ error: "bad_code", message: say.badCode }, 400);
+  }
+  if ((await status(device)).status === "approved") return null;
+  const { data: ok } = await db.rpc("use_access_code", { c: code });
+  if (ok !== true) {
+    return json({ error: "bad_code", message: say.badCode }, 400);
+  }
+  const name = (body.name ?? "").trim().slice(0, 80) || `Code ${code}`;
+  const phone = (body.phone ?? "").replace(/[^\d+]/g, "").slice(0, 16);
+  const { error } = await db.from("payments").insert({
+    device_code: device,
+    name,
+    phone,
+    free: true,
+    access_code: code,
+    note: `Free code ${code}`,
+    status: "approved",
+    decided_by: "code",
+    decided_at: new Date().toISOString(),
+    unlock_code: await unlockCode(device),
+  });
+  if (error) {
+    await db.rpc("unuse_access_code", { c: code });
+    return json({ error: "server", message: "Something went wrong. Try again." }, 500);
+  }
+  return null;
+}
 
 /** A transaction number (from the pasted SMS or typed): matched at once. */
 async function submitTx(

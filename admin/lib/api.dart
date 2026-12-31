@@ -7,7 +7,11 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 SupabaseClient get db => Supabase.instance.client;
 
 /// Actions that need the server's signing key go through the admin function.
-Future<void> adminAction(String action, Map<String, Object?> args) async {
+Future<void> adminAction(String action, Map<String, Object?> args) =>
+    adminCall(action, args);
+
+/// Like [adminAction], with the server's answer.
+Future<Map> adminCall(String action, Map<String, Object?> args) async {
   final res = await db.functions.invoke(
     'admin',
     body: {'action': action, ...args},
@@ -16,6 +20,7 @@ Future<void> adminAction(String action, Map<String, Object?> args) async {
   if (data is Map && data['error'] != null) {
     throw Exception(data['error']);
   }
+  return data is Map ? data : const {};
 }
 
 String birr(num? n) =>

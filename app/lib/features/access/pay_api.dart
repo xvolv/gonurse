@@ -119,6 +119,20 @@ class PayApi {
   Future<PayState> status(String deviceCode) =>
       _call({'action': 'status', 'device_code': deviceCode});
 
+  /// Unlocks this phone with a free access code the admin shared.
+  Future<PayState> redeem({
+    required String deviceCode,
+    required String code,
+    String? name,
+    String? phone,
+  }) => _call({
+    'action': 'redeem',
+    'device_code': deviceCode,
+    'code': code,
+    'name': ?name,
+    'phone': ?phone,
+  });
+
   /// Sends the proof: the whole Telebirr SMS ([smsText]) or a screenshot
   /// ([screenshot], PNG or JPEG bytes).
   Future<PayState> submit({

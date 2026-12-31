@@ -123,6 +123,38 @@ Deno.serve(async (req) => {
       if (error) return json({ error: error.message }, 500);
       return json({ ok: true });
     }
+    // Free access codes, with how many uses are left.
+    case "codes": {
+      const { data, error } = await db.from("access_codes").select("*")
+        .order("created_at", { ascending: false });
+      if (error) return json({ error: error.message }, 500);
+      return json({ codes: data });
+    }
+    // A new code for [uses] people. No look-alike letters (0/O, 1/I/L).
+    case "code_create": {
+      const uses = Math.trunc(Number(body.uses));
+      if (!(uses >= 1 && uses <= 1000)) {
+        return json({ error: "Between 1 and 1000 people" }, 400);
+      }
+      const note = (body.note ?? "").toString().trim().slice(0, 200);
+      const abc = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
+      for (let tries = 0; tries < 5; tries++) {
+        const bytes = crypto.getRandomValues(new Uint8Array(8));
+        const code = Array.from(bytes, (b) => abc[b % abc.length]).join("");
+        const { error } = await db.from("access_codes")
+          .insert({ code, max_uses: uses, note: note || null });
+        if (!error) return json({ code });
+        if (error.code !== "23505") return json({ error: error.message }, 500);
+      }
+      return json({ error: "Try again" }, 500);
+    }
+    // Stops a code; phones already unlocked with it stay unlocked.
+    case "code_revoke": {
+      const { error } = await db.from("access_codes").update({ revoked: true })
+        .eq("code", normalize(body.code ?? ""));
+      if (error) return json({ error: error.message }, 500);
+      return json({ ok: true });
+    }
     // The admin's private note on a student.
     case "note": {
       const note = (body.note ?? "").toString().trim().slice(0, 1000);

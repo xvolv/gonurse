@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import 'codes_screen.dart';
 import 'news_screen.dart';
 import 'payments_screen.dart';
 import 'push.dart';
@@ -120,6 +121,14 @@ class _More extends StatelessWidget {
             title: const Text('News'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => open('News', const NewsScreen()),
+          ),
+          const Divider(),
+          ListTile(
+            leading: const Icon(Icons.card_giftcard),
+            title: const Text('Free access codes'),
+            subtitle: const Text('One code for many testers, no phone IDs'),
+            trailing: const Icon(Icons.chevron_right),
+            onTap: () => open('Free access codes', const CodesScreen()),
           ),
           const Divider(),
           ListTile(
