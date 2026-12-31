@@ -282,6 +282,48 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                       else if (_waiting)
                         _Waiting(state: state!, telegram: shop.telegram)
                       else ...[
+                        const SectionLabel('Free access code'),
+                        Text(
+                          'Were you given a code? Type it here to unlock for free.',
+                          style: TextStyle(
+                            fontSize: 15,
+                            color: colors.onSurfaceVariant,
+                          ),
+                        ),
+                        const SizedBox(height: 10),
+                        _Field(
+                          key: const ValueKey('code-field'),
+                          controller: _code,
+                          label: 'Code',
+                          icon: Icons.card_giftcard,
+                        ),
+                        if (_codeError != null)
+                          Padding(
+                            padding: const EdgeInsets.only(bottom: 12),
+                            child: Text(
+                              _codeError!,
+                              key: const ValueKey('code-error'),
+                              style: TextStyle(
+                                color: colors.error,
+                                fontSize: 15,
+                                height: 1.4,
+                              ),
+                            ),
+                          ),
+                        OutlinedButton(
+                          key: const ValueKey('code-use'),
+                          style: OutlinedButton.styleFrom(
+                            minimumSize: const Size.fromHeight(52),
+                            shape: const RoundedRectangleBorder(),
+                            textStyle: const TextStyle(
+                              fontSize: 17,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          onPressed: _busy ? null : _redeem,
+                          child: const Text('Use code'),
+                        ),
+                        const SizedBox(height: 8),
                         const SectionLabel('Pay with Telebirr'),
                         _PayTo(shop: shop),
                         const SectionLabel('Show us you paid'),
@@ -358,48 +400,6 @@ class _UnlockScreenState extends ConsumerState<UnlockScreen> {
                           ),
                           onPressed: _busy ? null : _submit,
                           child: Text(_busy ? 'Sending...' : 'Send'),
-                        ),
-                        const SizedBox(height: 12),
-                        const SectionLabel('Free access code'),
-                        Text(
-                          'Were you given a code? Type it here.',
-                          style: TextStyle(
-                            fontSize: 15,
-                            color: colors.onSurfaceVariant,
-                          ),
-                        ),
-                        const SizedBox(height: 10),
-                        _Field(
-                          key: const ValueKey('code-field'),
-                          controller: _code,
-                          label: 'Code',
-                          icon: Icons.card_giftcard,
-                        ),
-                        if (_codeError != null)
-                          Padding(
-                            padding: const EdgeInsets.only(bottom: 12),
-                            child: Text(
-                              _codeError!,
-                              key: const ValueKey('code-error'),
-                              style: TextStyle(
-                                color: colors.error,
-                                fontSize: 15,
-                                height: 1.4,
-                              ),
-                            ),
-                          ),
-                        OutlinedButton(
-                          key: const ValueKey('code-use'),
-                          style: OutlinedButton.styleFrom(
-                            minimumSize: const Size.fromHeight(52),
-                            shape: const RoundedRectangleBorder(),
-                            textStyle: const TextStyle(
-                              fontSize: 17,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                          onPressed: _busy ? null : _redeem,
-                          child: const Text('Use code'),
                         ),
                       ],
                     ],

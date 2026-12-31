@@ -3,9 +3,10 @@ import 'package:flutter/services.dart';
 
 import 'api.dart';
 
-/// Free access codes: one code for several people. Share it (Telegram); each
-/// person types it on the Unlock screen and their phone unlocks at once.
-/// Their phones then show under Students as free access.
+/// Free access codes, each good for one phone. Make a batch, copy them, send
+/// one to each person (Telegram). They type it at the top of the Unlock
+/// screen and are in at once. A used code shows who used it, and can lock
+/// that phone again (or unlock it back).
 class CodesScreen extends StatefulWidget {
   const CodesScreen({super.key});
 
@@ -13,72 +14,132 @@ class CodesScreen extends StatefulWidget {
   State<CodesScreen> createState() => _CodesScreenState();
 }
 
-class _CodesScreenState extends State<CodesScreen> {
-  late Future<List<Map>> _codes = _load();
+class _Code {
+  final String code;
+  final bool stopped;
+  final String? note;
 
-  Future<List<Map>> _load() async {
+  /// The free access this code gave, if it was used.
+  final Map? payment;
+
+  _Code(Map c, this.payment)
+    : code = c['code'] as String,
+      stopped = c['revoked'] == true,
+      note = c['note'] as String?;
+
+  bool get used => payment != null;
+  bool get locked => payment != null && payment!['status'] != 'approved';
+}
+
+class _CodesScreenState extends State<CodesScreen> {
+  late Future<List<_Code>> _codes = _load();
+
+  Future<List<_Code>> _load() async {
     final res = await adminCall('codes', {});
-    return [for (final c in res['codes'] as List? ?? []) c as Map];
+    // Newest use of each code.
+    final byCode = <String, Map>{};
+    for (final p in res['used'] as List? ?? []) {
+      byCode.putIfAbsent((p as Map)['access_code'] as String, () => p);
+    }
+    return [
+      for (final c in res['codes'] as List? ?? [])
+        _Code(c as Map, byCode[c['code']]),
+    ];
   }
 
   void _reload() => setState(() => _codes = _load());
 
-  /// The message to paste into Telegram.
-  static String message(String code) =>
-      'GoNurse free access code: $code\n\n'
-      'Open GoNurse, tap Unlock, scroll down to "Free access code", type '
-      '$code and tap Use code.';
+  void _say(String text) => ScaffoldMessenger.of(
+    context,
+  ).showSnackBar(SnackBar(content: Text(text)));
 
-  Future<void> _copy(String code) async {
-    await Clipboard.setData(ClipboardData(text: message(code)));
-    if (!mounted) return;
-    ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(content: Text('Copied. Paste it in Telegram.')),
-    );
+  /// The message for one person.
+  static String message(String code) =>
+      'Your GoNurse free access code: $code\n'
+      'Open GoNurse, tap any locked course, type the code at the top and '
+      'tap Use code. It works on one phone only.';
+
+  Future<void> _copy(String text, String done) async {
+    await Clipboard.setData(ClipboardData(text: text));
+    if (mounted) _say(done);
   }
 
   Future<void> _create() async {
-    final made = await showDialog<String>(
+    final made = await showDialog<List<String>>(
       context: context,
-      builder: (_) => const _NewCode(),
+      builder: (_) => const _NewCodes(),
     );
     if (made == null) return;
     _reload();
-    await _copy(made);
+    await _copy(
+      made.join('\n'),
+      '${made.length} codes made and copied. Send one to each person.',
+    );
   }
 
-  Future<void> _revoke(Map c) async {
-    final sure = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text('Stop ${c['code']}?'),
-        content: const Text(
-          'Nobody new can use it. Phones already unlocked with it stay '
-          'unlocked; take one back under Students.',
+  Future<bool> _sure(String title, String body, String action) async =>
+      await showDialog<bool>(
+        context: context,
+        builder: (context) => AlertDialog(
+          title: Text(title),
+          content: Text(body),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(context),
+              child: const Text('Cancel'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: Text(action),
+            ),
+          ],
         ),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.pop(context),
-            child: const Text('Cancel'),
-          ),
-          FilledButton(
-            onPressed: () => Navigator.pop(context, true),
-            child: const Text('Stop code'),
-          ),
-        ],
-      ),
-    );
-    if (sure != true) return;
+      ) ==
+      true;
+
+  Future<void> _run(Future<void> Function() action, String done) async {
     try {
-      await adminAction('code_revoke', {'code': c['code']});
+      await action();
+      if (mounted) _say(done);
       _reload();
     } catch (e) {
-      if (!mounted) return;
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(SnackBar(content: Text('$e')));
+      if (mounted) _say('$e');
     }
   }
+
+  Future<void> _stop(_Code c) async {
+    if (!await _sure(
+      'Cancel ${c.code}?',
+      'Nobody will be able to use this code.',
+      'Cancel code',
+    )) {
+      return;
+    }
+    await _run(
+      () => adminAction('code_revoke', {'code': c.code}),
+      'Code cancelled.',
+    );
+  }
+
+  Future<void> _lock(_Code c) async {
+    final who = c.payment!['name'];
+    if (!await _sure(
+      'Lock $who?',
+      'Their phone locks again the next time it goes online.',
+      'Lock',
+    )) {
+      return;
+    }
+    await _run(
+      () => adminAction('reject', {'id': c.payment!['id']}),
+      'Locked.',
+    );
+  }
+
+  Future<void> _unlock(_Code c) => _run(
+    () => adminAction('approve', {'id': c.payment!['id']}),
+    'Unlocked again.',
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -87,12 +148,12 @@ class _CodesScreenState extends State<CodesScreen> {
       floatingActionButton: FloatingActionButton.extended(
         key: const ValueKey('code-new'),
         icon: const Icon(Icons.add),
-        label: const Text('New code'),
+        label: const Text('Make codes'),
         onPressed: _create,
       ),
       body: RefreshIndicator(
         onRefresh: () async => _reload(),
-        child: FutureBuilder<List<Map>>(
+        child: FutureBuilder<List<_Code>>(
           future: _codes,
           builder: (context, snap) {
             if (snap.hasError) {
@@ -115,97 +176,131 @@ class _CodesScreenState extends State<CodesScreen> {
                   Padding(
                     padding: EdgeInsets.all(24),
                     child: Text(
-                      'No codes yet. Tap New code, choose how many people '
-                      'may use it, and paste the copied message in your '
-                      'Telegram group or channel.',
+                      'No codes yet. Tap Make codes and choose how many. '
+                      'Each code unlocks one phone. They are copied for you; '
+                      'send one to each person.',
                       style: TextStyle(fontSize: 16, height: 1.5),
                     ),
                   ),
                 ],
               );
             }
-            return ListView.separated(
+            final unused = [
+              for (final c in codes)
+                if (!c.used && !c.stopped) c.code,
+            ];
+            return ListView(
               padding: const EdgeInsets.only(bottom: 96),
-              itemCount: codes.length,
-              separatorBuilder: (_, _) => const Divider(height: 1),
-              itemBuilder: (context, i) {
-                final c = codes[i];
-                final code = c['code'] as String;
-                final uses = c['uses'] as int;
-                final max = c['max_uses'] as int;
-                final stopped = c['revoked'] == true;
-                final full = uses >= max;
-                final note = c['note'] as String?;
-                return ListTile(
-                  key: ValueKey('code-$code'),
-                  title: Text(
-                    code,
-                    style: TextStyle(
-                      fontSize: 20,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: 2,
-                      color: stopped || full ? colors.outline : null,
-                      decoration: stopped ? TextDecoration.lineThrough : null,
+              children: [
+                if (unused.isNotEmpty)
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(16, 12, 16, 4),
+                    child: OutlinedButton.icon(
+                      key: const ValueKey('code-copy-unused'),
+                      style: OutlinedButton.styleFrom(
+                        shape: const RoundedRectangleBorder(),
+                        minimumSize: const Size.fromHeight(48),
+                      ),
+                      icon: const Icon(Icons.copy),
+                      label: Text('Copy ${unused.length} unused codes'),
+                      onPressed: () =>
+                          _copy(unused.join('\n'), 'Unused codes copied.'),
                     ),
                   ),
-                  subtitle: Text(
-                    [
-                      '$uses of $max used',
-                      if (stopped) 'stopped' else if (full) 'used up',
-                      ?note,
-                    ].join(' · '),
-                  ),
-                  trailing: Row(
-                    mainAxisSize: MainAxisSize.min,
-                    children: [
-                      IconButton(
-                        tooltip: 'Copy message',
-                        icon: const Icon(Icons.copy),
-                        onPressed: () => _copy(code),
-                      ),
-                      if (!stopped && !full)
-                        IconButton(
-                          tooltip: 'Stop code',
-                          icon: const Icon(Icons.block),
-                          onPressed: () => _revoke(c),
-                        ),
-                    ],
-                  ),
-                );
-              },
+                for (final c in codes) ...[
+                  _row(c, colors),
+                  const Divider(height: 1),
+                ],
+              ],
             );
           },
         ),
       ),
     );
   }
+
+  Widget _row(_Code c, ColorScheme colors) {
+    final p = c.payment;
+    final String state;
+    if (p != null) {
+      final who = [
+        p['name'],
+        if ((p['phone'] as String? ?? '').isNotEmpty) p['phone'],
+      ].join(', ');
+      state = c.locked ? 'Used by $who · locked' : 'Used by $who';
+    } else if (c.stopped) {
+      state = 'Cancelled';
+    } else {
+      state = 'Not used yet';
+    }
+    final faded = c.stopped || c.locked;
+    return ListTile(
+      key: ValueKey('code-${c.code}'),
+      title: Text(
+        c.code,
+        style: TextStyle(
+          fontSize: 20,
+          fontWeight: FontWeight.w800,
+          letterSpacing: 2,
+          color: faded ? colors.outline : null,
+          decoration: c.stopped ? TextDecoration.lineThrough : null,
+        ),
+      ),
+      subtitle: Text([state, ?c.note].join(' · ')),
+      trailing: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (!c.used && !c.stopped) ...[
+            IconButton(
+              tooltip: 'Copy message',
+              icon: const Icon(Icons.copy),
+              onPressed: () =>
+                  _copy(message(c.code), 'Copied. Paste it in Telegram.'),
+            ),
+            IconButton(
+              tooltip: 'Cancel code',
+              icon: const Icon(Icons.block),
+              onPressed: () => _stop(c),
+            ),
+          ],
+          if (c.used && !c.locked)
+            TextButton(onPressed: () => _lock(c), child: const Text('Lock')),
+          if (c.locked)
+            TextButton(
+              onPressed: () => _unlock(c),
+              child: const Text('Unlock'),
+            ),
+        ],
+      ),
+    );
+  }
 }
 
-/// How many people, and a note for yourself. Pops with the new code.
-class _NewCode extends StatefulWidget {
-  const _NewCode();
+/// How many codes, and a note for yourself. Pops with the new codes.
+class _NewCodes extends StatefulWidget {
+  const _NewCodes();
 
   @override
-  State<_NewCode> createState() => _NewCodeState();
+  State<_NewCodes> createState() => _NewCodesState();
 }
 
-class _NewCodeState extends State<_NewCode> {
-  final _uses = TextEditingController(text: '10');
+class _NewCodesState extends State<_NewCodes> {
+  final _count = TextEditingController(text: '10');
   final _note = TextEditingController();
   bool _busy = false;
   String? _error;
 
   @override
   void dispose() {
-    _uses.dispose();
+    _count.dispose();
     _note.dispose();
     super.dispose();
   }
 
   Future<void> _make() async {
-    final uses = int.tryParse(_uses.text.trim());
-    if (uses == null || uses < 1 || uses > 1000) {
-      setState(() => _error = 'Between 1 and 1000 people');
+    final count = int.tryParse(_count.text.trim());
+    if (count == null || count < 1 || count > 200) {
+      setState(() => _error = 'Between 1 and 200 codes');
       return;
     }
     setState(() {
@@ -214,10 +309,14 @@ class _NewCodeState extends State<_NewCode> {
     });
     try {
       final res = await adminCall('code_create', {
-        'uses': uses,
+        'count': count,
         'note': _note.text.trim(),
       });
-      if (mounted) Navigator.pop(context, res['code'] as String);
+      if (mounted) {
+        Navigator.pop(context, [
+          for (final c in res['codes'] as List) c as String,
+        ]);
+      }
     } catch (e) {
       if (mounted) {
         setState(() {
@@ -230,17 +329,17 @@ class _NewCodeState extends State<_NewCode> {
 
   @override
   Widget build(BuildContext context) => AlertDialog(
-    title: const Text('New free access code'),
+    title: const Text('Make free access codes'),
     content: Column(
       mainAxisSize: MainAxisSize.min,
       children: [
+        const Text('Each code unlocks one phone.'),
+        const SizedBox(height: 12),
         TextField(
-          key: const ValueKey('code-uses'),
-          controller: _uses,
+          key: const ValueKey('code-count'),
+          controller: _count,
           keyboardType: TextInputType.number,
-          decoration: const InputDecoration(
-            labelText: 'How many people can use it',
-          ),
+          decoration: const InputDecoration(labelText: 'How many codes'),
         ),
         const SizedBox(height: 12),
         TextField(
@@ -268,7 +367,7 @@ class _NewCodeState extends State<_NewCode> {
       FilledButton(
         key: const ValueKey('code-make'),
         onPressed: _busy ? null : _make,
-        child: Text(_busy ? 'Making...' : 'Make code'),
+        child: Text(_busy ? 'Making...' : 'Make codes'),
       ),
     ],
   );

@@ -126,7 +126,7 @@ class _More extends StatelessWidget {
           ListTile(
             leading: const Icon(Icons.card_giftcard),
             title: const Text('Free access codes'),
-            subtitle: const Text('One code for many testers, no phone IDs'),
+            subtitle: const Text('One-time codes to send to testers'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => open('Free access codes', const CodesScreen()),
           ),

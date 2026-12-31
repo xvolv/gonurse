@@ -123,32 +123,40 @@ Deno.serve(async (req) => {
       if (error) return json({ error: error.message }, 500);
       return json({ ok: true });
     }
-    // Free access codes, with how many uses are left.
+    // Free access codes (each for one phone), with who used each.
     case "codes": {
       const { data, error } = await db.from("access_codes").select("*")
         .order("created_at", { ascending: false });
       if (error) return json({ error: error.message }, 500);
-      return json({ codes: data });
+      const { data: used } = await db.from("payments")
+        .select("id, access_code, name, phone, status, created_at")
+        .not("access_code", "is", null)
+        .order("created_at", { ascending: false });
+      return json({ codes: data, used: used ?? [] });
     }
-    // A new code for [uses] people. No look-alike letters (0/O, 1/I/L).
+    // [count] new codes, each good for one phone. No look-alike letters
+    // (0/O, 1/I/L).
     case "code_create": {
-      const uses = Math.trunc(Number(body.uses));
-      if (!(uses >= 1 && uses <= 1000)) {
-        return json({ error: "Between 1 and 1000 people" }, 400);
+      const count = Math.trunc(Number(body.count));
+      if (!(count >= 1 && count <= 200)) {
+        return json({ error: "Between 1 and 200 codes" }, 400);
       }
       const note = (body.note ?? "").toString().trim().slice(0, 200);
       const abc = "ABCDEFGHJKMNPQRSTUVWXYZ23456789";
-      for (let tries = 0; tries < 5; tries++) {
+      const made = new Set<string>();
+      while (made.size < count) {
         const bytes = crypto.getRandomValues(new Uint8Array(8));
-        const code = Array.from(bytes, (b) => abc[b % abc.length]).join("");
-        const { error } = await db.from("access_codes")
-          .insert({ code, max_uses: uses, note: note || null });
-        if (!error) return json({ code });
-        if (error.code !== "23505") return json({ error: error.message }, 500);
+        made.add(Array.from(bytes, (b) => abc[b % abc.length]).join(""));
       }
-      return json({ error: "Try again" }, 500);
+      const codes = [...made];
+      const { error } = await db.from("access_codes").insert(
+        codes.map((code) => ({ code, max_uses: 1, note: note || null })),
+      );
+      if (error) return json({ error: error.message }, 500);
+      return json({ codes });
     }
-    // Stops a code; phones already unlocked with it stay unlocked.
+    // Stops an unused code. A used one is taken back by locking its phone
+    // (reject, like any free access).
     case "code_revoke": {
       const { error } = await db.from("access_codes").update({ revoked: true })
         .eq("code", normalize(body.code ?? ""));

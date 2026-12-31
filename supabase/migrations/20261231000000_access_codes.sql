@@ -1,6 +1,7 @@
--- Free access codes: the admin makes a code for some number of people and
--- shares it (e.g. in Telegram). Each student types it on the Unlock screen
--- and their phone unlocks at once, without sending the admin their phone ID.
+-- Free access codes: the admin makes a batch of codes, each good for one
+-- phone, and sends them one by one (e.g. in Telegram). The student types it
+-- on the Unlock screen and their phone unlocks at once, without sending the
+-- admin their phone ID. (max_uses is 1 for these; kept as a number.)
 -- Each use becomes a free payment row (free = true, access_code = the code).
 create table public.access_codes (
   code text primary key,
